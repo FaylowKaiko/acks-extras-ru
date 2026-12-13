@@ -1,0 +1,23 @@
+{
+  "ACKS-LOCATION.sceneSearch.keying.tab.drop": "Перетащите сюда ловушку, препятствие или состояние либо на область места на карте. Имущество, перетащенное сюда, всё равно попадёт в имущество места.",
+  "ACKS-LOCATION.sceneSearch.keying.tab.dropTip": "Предмет ловушки, препятствия или состояния становится объектом этого места; любой другой предмет сохраняется как имущество.",
+  "ACKS-LOCATION.sceneSearch.keying.tab.empty": "В этом месте пока ничего не размещено.",
+  "ACKS-LOCATION.sceneSearch.keying.tab.openTip": "Откройте этот объект, чтобы настроить его слои.",
+  "ACKS-LOCATION.sceneSearch.keying.tab.derived": "С карты (только чтение, не размещено)",
+  "ACKS-LOCATION.sceneSearch.keying.summary.layer": "{how}: {parts}",
+  "ACKS-LOCATION.sceneSearch.keying.summary.inspect": "без броска",
+  "ACKS-LOCATION.sceneSearch.keying.summary.search": "бросок поиска",
+  "ACKS-LOCATION.sceneSearch.keying.summary.skill": "{name}",
+  "ACKS-LOCATION.sceneSearch.keying.summary.unnamed": "навык не указан",
+  "ACKS-LOCATION.sceneSearch.keying.summary.clue": "подсказка",
+  "ACKS-LOCATION.sceneSearch.keying.summary.reveal": "показывает {n}",
+  "ACKS-LOCATION.sceneSearch.keying.summary.tools.one": "1 инструмент",
+  "ACKS-LOCATION.sceneSearch.keying.summary.tools.other": "Инструментов: {n}",
+  "ACKS-LOCATION.sceneSearch.keying.flag.hidden": "скрыто",
+  "ACKS-LOCATION.sceneSearch.keying.flag.front": "подсказка перед секретом",
+  "ACKS-LOCATION.sceneSearch.keying.flag.lot": "разыгрывается при открытии",
+  "ACKS-LOCATION.sceneSearch.keying.flag.door": "дверь в стене",
+  "ACKS-LOCATION.sceneSearch.keying.flag.secretDoor": "секретная стена · скрыто",
+  "ACKS-LOCATION.sceneSearch.keying.flag.oldTrap": "зона старой ловушки",
+  "ACKS-LOCATION.sceneSearch.keying.flag.oldTrapHidden": "скрыто (не обнаружено)"
+}

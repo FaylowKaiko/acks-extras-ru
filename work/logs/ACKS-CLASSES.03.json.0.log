@@ -1,0 +1,24 @@
+[0m
+> build · big-pickle
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/glossary.tsv 
+> build · big-pickle
+[0m→ [0mRead work/source/ACKS-CLASSES.03.json 
+> build · big-pickle
+[0m← [0mWrite work/translated/ACKS-CLASSES.03.json
+Created file successfully: work/translated/ACKS-CLASSES.03.json
+[0m$ [0mcat > /tmp/fix_patch.py << 'PY'
+pass
+PY
+(no output, exit code 0)
+> build · big-pickle
+[0m$ [0mpython3 tools/check_part.py ACKS-CLASSES.03.json
+ACKS-CLASSES.03.json: OK (38 keys)
+
+All 1 part(s) OK
+> build · big-pickle
+Готово.
+
+- Файл: `work/translated/ACKS-CLASSES.03.json` (переведён из `work/source/ACKS-CLASSES.03.json`)
+- Ключей: 38
+- Проверка: `python3 tools/check_part.py ACKS-CLASSES.03.json` → `OK (38 keys)`, `All 1 part(s) OK`

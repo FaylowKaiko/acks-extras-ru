@@ -1,0 +1,15 @@
+[0m
+> build · seaglass-alpha-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · seaglass-alpha-free
+[0m→ [0mRead work/source/ACKS-FORMATION.04.json 
+> build · seaglass-alpha-free
+[0m← [0mWrite work/translated/ACKS-FORMATION.04.json
+Created file successfully: work/translated/ACKS-FORMATION.04.json
+> build · seaglass-alpha-free
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.04.json
+ACKS-FORMATION.04.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · seaglass-alpha-free

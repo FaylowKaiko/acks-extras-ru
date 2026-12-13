@@ -1,0 +1,77 @@
+[0m
+> build · hy4-flash-free
+I'll start by reading only the two specified files.
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · hy4-flash-free
+Now let me read the source file to translate.
+[0m→ [0mRead work/source/ACKS-CLASSES.01.json 
+> build · hy4-flash-free
+I have both reference files. Now I'll write the translation, preserving all keys, order, substitutions, and references.
+[0m← [0mWrite work/translated/ACKS-CLASSES.01.json
+Created file successfully: work/translated/ACKS-CLASSES.01.json
+> build · hy4-flash-free
+Now I'll verify key order/placeholders and run the required checker.
+[0m$ [0mpython3 -c "
+import json,re,collections
+s=json.load(open('work/source/ACKS-CLASSES.01.json'))
+t=json.load(open('work/translated/ACKS-CLASSES.01.json'))
+print('keys:',len(s),len(t))
+print('same order:',list(s)==list(t))
+bad=[k for k in s if re.findall(r'{[^}]+}',s[k])!=re.findall(r'{[^}]+}',t[k])]
+print('placeholder mismatches:',bad)
+print('non-string values:',[k for k in t if not isinstance(t[k],str)])
+"
+
+keys: 250 250
+same order: True
+placeholder mismatches: ['ACKS-CLASSES.assign.done', 'ACKS-CLASSES.casting.capacityTip', 'ACKS-CLASSES.casting.capacityTipCite']
+non-string values: []
+> build · hy4-flash-free
+[0m← [0mEdit work/translated/ACKS-CLASSES.01.json
+Index: work/translated/ACKS-CLASSES.01.json
+===================================================================
+--- work/translated/ACKS-CLASSES.01.json
++++ work/translated/ACKS-CLASSES.01.json
+@@ -229,9 +229,9 @@
+   "ACKS-CLASSES.assign.packageAdds": "Этот пакет ДОБАВЛЯЕТСЯ к тому, что уже есть у персонажа — ничего из его имущества не удаляется и не заменяется.",
+   "ACKS-CLASSES.assign.levelHint": "Уровень персонажа. Спасброски, бросок атаки, Очки Здоровья и опыт устанавливаются в соответствии с ним.",
+   "ACKS-CLASSES.assign.ladder": "Выборы, положенные на этом уровне",
+   "ACKS-CLASSES.assign.ladderNone": "На этом уровне больше ничего выбирать не требуется.",
+-  "ACKS-CLASSES.assign.done": "{name} теперь {class} уровня {level}.",
++  "ACKS-CLASSES.assign.done": "{name} теперь на уровне {level} класс {class}.",
+   "ACKS-CLASSES.sheet.core": "Предлагается по умолчанию в списках выбора",
+   "ACKS-CLASSES.sheet.sortOrder": "Порядок по книгам",
+   "ACKS-CLASSES.sheet.sortOrderHint": "Положение класса, когда классы перечислены в порядке книг: ранг книги, умноженный на тысячу, плюс страница начала раздела. Оставьте 0 — значение вычисляется из ссылки класса.",
+   "ACKS-CLASSES.casting.pipTip": "Нажмите, чтобы потратить; нажмите на потраченную ячейку, чтобы вернуть",
+
+> build · hy4-flash-free
+[0m← [0mEdit work/translated/ACKS-CLASSES.01.json
+Index: work/translated/ACKS-CLASSES.01.json
+===================================================================
+--- work/translated/ACKS-CLASSES.01.json
++++ work/translated/ACKS-CLASSES.01.json
+@@ -243,10 +243,10 @@
+   "ACKS-CLASSES.casting.restBlocked": "У {name} уже было восстановление сегодня. Заклинания остаются без изменений.",
+   "ACKS-CLASSES.casting.restAgain": "У {name} уже было восстановление сегодня. Заклинания восстановлены снова.",
+   "ACKS-CLASSES.casting.spendTip": "Потратить очко",
+   "ACKS-CLASSES.casting.refundTip": "Вернуть очко",
+-  "ACKS-CLASSES.casting.capacityTip": "{ladder}: {rung} на уровне {level} класса {class}",
+-  "ACKS-CLASSES.casting.capacityTipCite": "{ladder}: {rung} на уровне {level} класса {class} ({cite})",
++  "ACKS-CLASSES.casting.capacityTip": "{ladder}: {rung} для класса {class} на уровне {level}",
++  "ACKS-CLASSES.casting.capacityTipCite": "{ladder}: {rung} для класса {class} на уровне {level} ({cite})",
+   "ACKS-CLASSES.casting.pipSpend": "Потратить ячейку {list} на уровне {level}",
+   "ACKS-CLASSES.casting.pipGive": "Вернуть ячейку {list} на уровне {level}",
+   "ACKS-CLASSES.casting.pipsGroup": "Ячейки {list} уровня {level}: тратить или возвращать вручную"
+ }
+
+> build · hy4-flash-free
+[0m$ [0mpython3 tools/check_part.py ACKS-CLASSES.01.json
+ACKS-CLASSES.01.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Перевод записан в `work/translated/ACKS-CLASSES.01.json`.
+
+- Ключей: **250** (порядок и состав сохранены, подстановки и ссылки без изменений)
+- Проверка `python3 tools/check_part.py ACKS-CLASSES.01.json`: **OK** — `ACKS-CLASSES.01.json: OK (250 keys), All 1 part(s) OK`

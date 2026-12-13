@@ -1,0 +1,4660 @@
+[
+  {
+    "value": "Special",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 6
+  },
+  {
+    "value": "Paralysis",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 4
+  },
+  {
+    "value": "Class proficiency",
+    "files": [
+      "scripts/importer/books/bta/class-updates.mjs",
+      "scripts/importer/importing/classes.mjs",
+      "scripts/importer/importing/post-class-parts.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Death",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Illusion",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Standard",
+    "files": [
+      "scripts/importer/leader-roles.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Wall",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Acute Vision",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Axes",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Blast",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Body",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Bows & Crossbows",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Ceremonial",
+    "files": [
+      "scripts/classes/constants.mjs",
+      "scripts/importer/importing/builder-values.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Concentration",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Damage",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Disarm",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Disease",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Driver",
+    "files": [
+      "scripts/importer/importing/equipment.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Enchantment",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Fear",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Feet",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Fighting Style",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Fire",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Force Back",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "General proficiency",
+    "files": [
+      "scripts/importer/importing/classes.mjs",
+      "scripts/importer/importing/post-class-parts.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Guard",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Healing",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Hit Points",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Immunity",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Incapacitate",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Juvenile",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Knock Down",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Light",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Mount",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Movement",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "None",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Objects",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Overrun",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Petrification",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Poison",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Proficiency Throw",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Resistance",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Sleep",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Spears & Polearms",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Summoning",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Sunder",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Surprise",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Susceptibility",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Swords & Daggers",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Undead",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Variant",
+    "files": [
+      "scripts/importer/importing/monster.mjs",
+      "scripts/importer/leader-roles.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Weapon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Wrestle",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "A base time plus a time per caster level",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A combat action",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A condition",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A distance",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A distance per caster level",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A fail writes the condition",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A fixed time",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A pass ends the cast",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A pass ends this row",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A rolled time",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A saving throw",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A stated time",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A structure",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A target the caster picks",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A time per caster level",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS Extras — Remove Imports",
+    "files": [
+      "scripts/importer/importing/rebuild.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Character Sheet",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Judges Journal",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Monstrous Manual",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Revised Rulebook",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II System Compatibility Guide",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Treasure Tome",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS Influence: Attitude",
+    "files": [
+      "scripts/influence/module.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS Player's Companion",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX1 The Sinister Stone of Sakkara",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX2 Secrets of the Nethercity",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX3 Capital of the Borderlands",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX4 Ruined City of Cyfandir",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX5 Eyrie of the Dread Eye",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX6 Sepulcher of the Sorceress-Queen",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AXIOMS Compendium, Issues 1-8",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AXIOMS Compendium, Issues 9-16",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AXIOMS procedure",
+    "files": [
+      "scripts/importer/leader-roles.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Absent",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Acid",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Acidic",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Acute Hearing",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Acute Olfaction",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Add",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Adolescent",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Adult",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Aerial Mechanoreception",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Affliction Delay",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Air",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "All missile weapons",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Allies",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "An ally",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "An area",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "An attack throw",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Ancient",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Animal",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Animals",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Any unit",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Any weapon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Anything",
+    "files": [
+      "scripts/lib/choice-spec.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Aquatic Mechanoreception",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Arbalest",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Arcane",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Arcane Value",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Arena Armor, Heavy",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Arena Armor, Light",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Armor",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Armor Class",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Armor Proficiency",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "As printed",
+    "files": [
+      "scripts/importer/leader-roles.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "At a turn start, and on entering during one's own turn",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "At a turn start, and on moving in",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "At the end of the bearer's turn",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "At the start of the bearer's turn",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "At will",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Attack Throw",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Attribute Substitution",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Aura",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Automatic",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Automatic — no throw",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Baby",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Back",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Banded Plate Armor",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Barding, Chain",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Barding, Lamellar",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Barding, Leather",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Barding, Plate",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Barding, Scale",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Barding, Spiked",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Battle Axe",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Beast",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Beastman",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Belt",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Berserk",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Berserkergang",
+    "files": [
+      "scripts/importer/extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Bestial",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Bite",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Bleeding",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Blind",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Blind Fighting",
+    "files": [
+      "scripts/importer/extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Bludgeoning",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Bola",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Bonus Attack",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Bonus Versus, Penalty Otherwise",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Both Hands",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Breakpoints",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Breath Weapon",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Broad",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Burrow",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "By This Axe: The Cyclopedia of Dwarven Civilization",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "By caster level (scheduled)",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Calling",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Capability",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Captive",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Case",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Caster",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Caster Level",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Casting",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cestus",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Chain Mail Armor",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Chaotic",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Charge",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Charm",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Choice",
+    "files": [
+      "scripts/classes/class-data.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Clamber",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Class Inventory",
+    "files": [
+      "scripts/lib/choice-spec.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Class Level",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Class Power",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Class Powers / Proficiencies",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Claw",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cleaves",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Climb",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cloud",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Club",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cold",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Colossal",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Combat Ferocity",
+    "files": [
+      "scripts/importer/extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Combat Reflexes",
+    "files": [
+      "scripts/importer/extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Companion",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Composite Bow",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Concentration, plus a time after",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Concentration, up to a maximum",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Condition / Immunity",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Conditional on a Scale",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cone",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Conjuration",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Constriction",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Construct",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Control",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cooperative",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Countercharging",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cover, chest-high",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cover, waist-high",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Create Object",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Creates",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Creatures",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Creatures, by a pool of Hit Dice",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Critical Hits",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Crossbow",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Crusader",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Crusader (C)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cube",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 1",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 10",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 11",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 12",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 2",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 3",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 4",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 5",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 6",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 7",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 8",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Culture 9",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Curse",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Custom Drawback",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Cylinder",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dagger",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Damage Immunity",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Damage Resistance",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dart",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Day(s)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Days",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dead",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Defending",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Deleted",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dependant",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Destroy Item",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Detect",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Detection",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Diameter",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Diplomacy",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Diseased",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dispel",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dive Attack",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Divine Value",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Does not repeat",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Drained levels",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dreadful",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dual Weapon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dwarven",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dwarven Craftpriest",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dwarven Trader",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Dwarven Vaultguard (D)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Each later round",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Each round",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Earth",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Echolocation",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Economic / Rate",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Effect Immunity",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Effect Resistance",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Egg",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Either side",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Eldritch",
+    "files": [
+      "scripts/importer/importing/builder-values.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Electrical",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Elemental",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Elven",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Elven Nightblade",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Elven Spellsword (E)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Enchanted Creature",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Enchanted creatures",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Enemies",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Energy Drain",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Enervation",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Enslave",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Envelopment",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Esoteric",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Everyone",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Everything in the area",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Fate Point",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Feeler",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Female Names:",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Fighter",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Fighter (F)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Fixed Grant",
+    "files": [
+      "scripts/classes/class-data.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Flail",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Flails, Hammers & Maces",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Flat",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Fly",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Flying",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "For a number of rounds",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "For the duration",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Frostbitten",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Gain",
+    "files": [
+      "scripts/lib/fields.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Gaze",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Gaze Attack",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "General List",
+    "files": [
+      "scripts/lib/choice-spec.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Giant",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Gigantic",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Gnosis",
+    "files": [
+      "scripts/classes/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Gore",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Grab / Restrain",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Grants",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Grappling Hook",
+    "files": [
+      "scripts/importer/extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Great Axe",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Griffon",
+    "files": [
+      "scripts/importer/extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Halves the effect",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hand Axe",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hands",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Head",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Heavy",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Helmet, Heavy",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Helmet, Light",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Henchmen Allowed",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Henchmen's Base Loyalty",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Herald",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Herb, Wolfsbane",
+    "files": [
+      "scripts/importer/extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Heroic Fantasy Handbook",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hide and Fur Armor",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hirelings' Morale",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hit Dice",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hit points",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hold",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Holy Book",
+    "files": [
+      "scripts/importer/extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hoof",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Horn",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Horrific",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hostile",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hours",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hug",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Huge",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Humanoid",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Humanoids",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Hunter",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Ignite",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Immune",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Implements",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Incarnation",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Incorporeal",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Indefinite",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Indifferent",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Infant",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Infectious",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Influencer",
+    "files": [
+      "scripts/influence/actor-data.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Initiative",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Instantaneous",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Intimidation",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Invisibility",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Invocation Level",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Javelin",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Keep the Better",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Keep the New Roll",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Keep the Worse",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Kit",
+    "files": [
+      "scripts/importer/kit-presets.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Knife",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Lairs & Encounters",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Lamellar Armor",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Laminated Linen Armor",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Lance",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Land",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Language",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Large",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Large melee",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Lawful",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Leader",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Leader figures",
+    "files": [
+      "scripts/importer/leader-roles.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Leather Armor",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Length and width",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Level",
+    "files": [
+      "scripts/importer/scene-binding.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Life",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Lightless Vision",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Lightning Reflexes",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Limitation / Drawback",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Line",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Listed Options",
+    "files": [
+      "scripts/lib/choice-spec.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Lit, then bursts",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Litter",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Live Young",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Living",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Lizardman",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Long Bow",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Loyalty",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Luminous",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Mace",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Maces, Flails & Hammers",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Mage",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Mage (M)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Magic Research",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Magic Resistance",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Main Hand",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Male Names:",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Man-Sized",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Market Class",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Market Impact",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Maximum",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Medium",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Medium melee",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Melee attack throw",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Middle-Aged",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Miles",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Military Oil",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Mind-Affecting",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Mindless",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Minutes",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Missile",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Missile attack throw",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Modifier",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Modifies",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Monster Ability",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Monstrosity",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Month(s)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Months",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Morale",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Morning Star",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Mortal Wounds Bonus",
+    "files": [
+      "scripts/classes/builder-logic.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Mortal Wounds Throw",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Narrow",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Natural Attack",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Natural Roll In Band",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Neck",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Necrotic",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Negates the effect",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Net",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Neutral",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Night Vision",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "No attack throw",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "No saving throw",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "No saving throw governs it",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Not available yet",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Obedient",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Off Hand",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Old",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "On Failure",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "On the caster's turn",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once per day",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once per hour",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once per month",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once per round",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once per season",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once per turn",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once per week",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once per year",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once, at a burst",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once, at the cast",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once, at the press",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Once, on a press",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "One round",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Ongoing Damage",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Only Versus This Alignment",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Ooze",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Order Repertoire",
+    "files": [
+      "scripts/classes/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Other",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Other weapons",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Padded Armor",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Parchment",
+    "files": [
+      "scripts/formation/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Path",
+    "files": [
+      "scripts/importer/importing/post-classes.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Path powers",
+    "files": [
+      "scripts/importer/importing/post-classes.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "People 2",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Per Level",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Permanent",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Perpetual",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Piercing",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Pincer",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Plant",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Plants",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Plate Armor",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Poisonous",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Pole, Wooden",
+    "files": [
+      "scripts/formation/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Polearm",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Powers",
+    "files": [
+      "scripts/lib/choice-spec.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Printed frequency 1 (from the book)",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Printed frequency 2 (from the book)",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Printed frequency 3 (from the book)",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Proficiencies",
+    "files": [
+      "scripts/lib/choice-spec.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Proficiency",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Proficiency Grant",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Progresses As Class",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Progression",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Protection",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Purify",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Quill, writing",
+    "files": [
+      "scripts/formation/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Quiver",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Radius",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Raised and lowered",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Ram",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Rank (times taken)",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Reaction Roll",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Reduces the effect",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Regeneration",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Removes Condition",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Renamed",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Replace",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Requires",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Reroll",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Resistant",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Resource",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Restricted",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Result Below Fraction of Target",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Retreating",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Ring",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Ring Mail",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Rituals",
+    "files": [
+      "scripts/classes/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Rock",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Role",
+    "files": [
+      "scripts/importer/leader-roles.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Roll Outcome",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Round Down",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Round Up",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Rounds",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Sap",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Sapient",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Sapient creatures",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Saving Throw",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Scale Armor",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Seal",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Season(s)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Seduction",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Seismic",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Self",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Semi-Sapient",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Sense",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Set",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Shield",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Shield, Mirror",
+    "files": [
+      "scripts/importer/armor-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Short Bow",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Short Sword",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Shoulders",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Silver Arrow",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Silver Dagger",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Single Weapon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Skill",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Slashing",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Slay",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Sling",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Sling Stones",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Slings & Thrown",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Slots + Intellect Bonus",
+    "files": [
+      "scripts/classes/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Small",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Small melee",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Something else",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Souls",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spawn",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spear",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Special Senses",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Speed",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spell Book (Studious)",
+    "files": [
+      "scripts/classes/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spell List",
+    "files": [
+      "scripts/lib/choice-spec.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spell Points",
+    "files": [
+      "scripts/classes/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spell Slot",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spell Slots",
+    "files": [
+      "scripts/classes/constants.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spell-Like Ability",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spell-like Abilities",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spellcasting",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spellcasting Modifier",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spells",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spend",
+    "files": [
+      "scripts/lib/fields.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spent on use",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Sphere",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Spine",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Staff",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Staff Sling",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Starting Template",
+    "files": [
+      "scripts/importer/importing/classes.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Stat block",
+    "files": [
+      "scripts/importer/kit-presets.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Stationary concentration",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Stealth",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Stigma",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Sting",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Stinger",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Strapped",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Structural Damage",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Structures",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Subjacent",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Summon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Surnames:",
+    "files": [
+      "scripts/importer/table-extractions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Swallow Attack",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Swift",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Swim",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Sword",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Tail",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Talon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Target",
+    "files": [
+      "scripts/influence/actor-data.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Teleport",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Tentacle",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Terrestrial Mechanoreception",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Terrifying",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The Judges",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The OSR Catgirl: Nine Lives of Adventure",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The Source's Alignment",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The bearer is a subject",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The bearer is not a subject",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The bearer's own side",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The bearer's own unit",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The bearer's unit or one it leads",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The caster",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The character",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The opponent",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The opposing side",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The recipient",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "The target",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "They go",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "They stay",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "They turn hostile",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Thief",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Thief (T)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Tiny melee",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Tongue",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Topple and Fling",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Touch",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Touch, or a distance",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Tough",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Trample",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Transform",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Transmogrification",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Trauma and lost limbs",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Triggered Attack",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Turns",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Tusk",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Two-Handed Sword",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Two-Handed Weapon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Unarmed",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Unarmoured",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Uncontrolled",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Unit",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Unlimited",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Unrestricted",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Until the bearer's following turn begins",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Until the bearer's next turn ends",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Unusual",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Update Classes",
+    "files": [
+      "scripts/importer/importing/classes.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Update Community Classes",
+    "files": [
+      "scripts/importer/importing/post-classes-run.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Varies by Weapon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Vermin",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Versus Every Alignment But This",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Very Light",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Vicious Attack",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "War Mount",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Ward",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Warhammer",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Warriors",
+    "files": [
+      "scripts/importer/importing/equipment.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Water",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Weapon & Shield",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Weapon Proficiency",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Webbed Mechanoreception",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Webcrawl",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Week(s)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Weeks",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "While inside",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Whip",
+    "files": [
+      "scripts/importer/weapon-tables.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Willing recipients",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Withdrawing",
+    "files": [
+      "scripts/lib/conditions.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Workbeast",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Worn",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Year(s)",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Years",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Young",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ac-probe",
+    "files": [
+      "scripts/lib/roll-mods.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "acks-extras-classes-modifiers__title",
+    "files": [
+      "scripts/classes/class-modifiers.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "class tables",
+    "files": [
+      "scripts/classes/registry.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "item-use",
+    "files": [
+      "scripts/lib/patches/item-use.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "magic-item",
+    "files": [
+      "scripts/importer/tables-phases.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "no target",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "route-alley",
+    "files": [
+      "scripts/battlemap/module.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "spell-use",
+    "files": [
+      "scripts/lib/patches/spell-use.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "weapon rows",
+    "files": [
+      "scripts/equipment/weapon-rows.mjs"
+    ],
+    "count": 1
+  }
+]

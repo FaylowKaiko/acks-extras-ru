@@ -1,0 +1,47 @@
+[0m
+> build · seaglass-alpha-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-FORMATION.09.json 
+> build · seaglass-alpha-free
+[93m[1m! [0mretrying (attempt 2): Connection lost while reading the response: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()
+> build · seaglass-alpha-free
+[0m← [0mWrite work/translated/ACKS-FORMATION.09.json
+Created file successfully: work/translated/ACKS-FORMATION.09.json
+> build · seaglass-alpha-free
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.09.json
+1 problem(s):
+  - ACKS-FORMATION.09.json: ACKS-FORMATION.crossing.ref.jumping: looks untranslated
+> build · seaglass-alpha-free
+[0m← [0mEdit work/translated/ACKS-FORMATION.09.json
+Index: work/translated/ACKS-FORMATION.09.json
+===================================================================
+--- work/translated/ACKS-FORMATION.09.json
++++ work/translated/ACKS-FORMATION.09.json
+@@ -56,9 +56,9 @@
+   "ACKS-FORMATION.crossing.verdict.certain": "Проходит",
+   "ACKS-FORMATION.crossing.verdict.chance": "Есть шанс",
+   "ACKS-FORMATION.crossing.verdict.impossible": "Недосягаемо",
+   "ACKS-FORMATION.crossing.ref.spelunking": "RR ch. 6, Spelunking",
+-  "ACKS-FORMATION.crossing.ref.jumping": "RR ch. 6, Jumping and Leaping",
++  "ACKS-FORMATION.crossing.ref.jumping": "RR ch. 6, Прыжки и прыжки в длину",
+   "ACKS-FORMATION.crossing.tip.stretches.one": "{stretches} отрезок по {stretch} фт",
+   "ACKS-FORMATION.crossing.tip.stretches.other": "Отрезков: {stretches}; длина отрезка: {stretch} фт",
+   "ACKS-FORMATION.crossing.tip.faces": "Очищено граней: {clearing} из {faces}",
+   "ACKS-FORMATION.crossing.tip.fallDice": "Кости падения: {count}d{faces} за {feet} фт",
+
+> build · seaglass-alpha-free
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.09.json
+ACKS-FORMATION.09.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · seaglass-alpha-free
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.09.json
+ACKS-FORMATION.09.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · seaglass-alpha-free
+Готово: `work/translated/ACKS-FORMATION.09.json`.
+
+- Ключей: **250**
+- Проверка `python3 tools/check_part.py ACKS-FORMATION.09.json`: **OK (250 keys); All 1 part(s) OK**

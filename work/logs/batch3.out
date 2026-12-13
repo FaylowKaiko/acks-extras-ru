@@ -1,0 +1,65 @@
+pending parts: 19
+-> ACKS-IMPORTER.02.json [opencode/iceman-free] attempt 1
+-> ACKS-IMPORTER.01.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-IMPORTER.02.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-IMPORTER.02.json.0.log)
+-> ACKS-IMPORTER.03.json [opencode/iceman-free] attempt 1
+OK ACKS-IMPORTER.03.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-IMPORTER.03.json.0.log)
+-> ACKS-IMPORTER.04.json [opencode/iceman-free] attempt 1
+OK ACKS-IMPORTER.04.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-IMPORTER.04.json.0.log)
+-> ACKS-LOCATION.01.json [opencode/iceman-free] attempt 1
+OK ACKS-IMPORTER.01.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-IMPORTER.01.json.0.log)
+-> ACKS-LOCATION.02.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-LOCATION.01.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-LOCATION.01.json.0.log)
+-> ACKS-LOCATION.03.json [opencode/iceman-free] attempt 1
+OK ACKS-LOCATION.03.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-LOCATION.03.json.0.log)
+-> ACKS-MAGIC.01.json [opencode/iceman-free] attempt 1
+OK ACKS-LOCATION.02.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-LOCATION.02.json.0.log)
+-> ACKS-MAGIC.02.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-MAGIC.01.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MAGIC.01.json.0.log)
+-> ACKS-MAGIC.03.json [opencode/iceman-free] attempt 1
+OK ACKS-MAGIC.03.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MAGIC.03.json.0.log)
+-> ACKS-MAGIC.04.json [opencode/iceman-free] attempt 1
+OK ACKS-MAGIC.02.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MAGIC.02.json.0.log)
+-> ACKS-MAGIC.05.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-MAGIC.05.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MAGIC.05.json.0.log)
+-> ACKS-MARKETS.01.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-MAGIC.04.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MAGIC.04.json.0.log)
+-> ACKS-MARKETS.02.json [opencode/iceman-free] attempt 1
+OK ACKS-MARKETS.02.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MARKETS.02.json.0.log)
+-> ACKS-MARKETS.03.json [opencode/iceman-free] attempt 1
+OK ACKS-MARKETS.01.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MARKETS.01.json.0.log)
+-> ACKS-MONSTERS.02.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-MONSTERS.02.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MONSTERS.02.json.0.log)
+-> ACKS-MONSTERS.03.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-MARKETS.03.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MARKETS.03.json.0.log)
+-> ACKS-TREASURE.02.json [opencode/iceman-free] attempt 1
+OK ACKS-TREASURE.02.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-TREASURE.02.json.0.log)
+-> ACKS-VEHICLES.02.json [opencode/iceman-free] attempt 1
+OK ACKS-VEHICLES.02.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-VEHICLES.02.json.0.log)
+OK ACKS-MONSTERS.03.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-MONSTERS.03.json.0.log)
+{
+  "elapsed_seconds": 2178.5,
+  "done": [
+    "ACKS-IMPORTER.01.json",
+    "ACKS-IMPORTER.02.json",
+    "ACKS-IMPORTER.03.json",
+    "ACKS-IMPORTER.04.json",
+    "ACKS-LOCATION.01.json",
+    "ACKS-LOCATION.02.json",
+    "ACKS-LOCATION.03.json",
+    "ACKS-MAGIC.01.json",
+    "ACKS-MAGIC.02.json",
+    "ACKS-MAGIC.03.json",
+    "ACKS-MAGIC.04.json",
+    "ACKS-MAGIC.05.json",
+    "ACKS-MARKETS.01.json",
+    "ACKS-MARKETS.02.json",
+    "ACKS-MARKETS.03.json",
+    "ACKS-MONSTERS.02.json",
+    "ACKS-MONSTERS.03.json",
+    "ACKS-TREASURE.02.json",
+    "ACKS-VEHICLES.02.json"
+  ],
+  "failed": [],
+  "exhausted_models": []
+}

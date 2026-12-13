@@ -1,0 +1,522 @@
+[0m
+> build · iceman-free
+[0m$ [0msed -n '1,220p' /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/TRANSLATION_GUIDE.md
+# Руководство по переводу ACKS Extras
+
+Ты переводишь **только интерфейсные строки** модуля Foundry VTT «ACKS II — Extras» на русский язык. Оригинальный модуль не изменяется. Твоя работа — аккуратный JSON-файл с теми же ключами и переведёнными значениями.
+
+## Вход и выход
+
+- Исходник: `work/source/<part>.json` — плоский объект `{"ключ": "английская строка", ...}`.
+- Результат: `work/translated/<part>.json` — такой же объект, те же ключи, значения по-русски.
+- Не добавляй и не удаляй ключи. Не меняй порядок ключей без необходимости.
+- Только валидный JSON в UTF-8, без комментариев, без Markdown-обёрток.
+- Если значение — не строка, оставь как есть (в исходниках почти всё строки).
+
+## Обязательные правила
+
+1. **Не переводи имена подстановок.** `{name}`, `{count}`, `{cite}`, `{level}` и любые другие `{...}` должны остаться точно такими же. Если в исходнике `{name}` встречается дважды, в переводе тоже должно быть два `{name}`.
+2. **Сохраняй HTML-теги.** `<p>`, `<strong>`, `<em>`, `<br>` и их порядок/количество. Не добавляй новые теги без необходимости.
+3. **Сохраняй числа, формулы, кости и код:** `1d8`, `2d6+1`, `AC 5`, `RR p.267`, `@UUID[...]`, `systems/acks/...`, `ACKS-...`.
+4. **Сохраняй двоеточия, многоточия, восклицательные знаки, ведущие/замыкающие пробелы** там, где они есть. Не добавляй точку в конце, если её не было.
+5. **Не переводи ключи** (левая часть JSON) и технические идентификаторы.
+6. **Не оставляй английский текст без причины.** Латинскими могут оставаться: имена собственные, названия книг/классов из книг, аббревиатуры (`AC`, `HD`, `XP`, `GP`, `SP`, `CP`), коды, формулы, `OK`. Если сомневаешься — переведи.
+7. **Стиль UI:** коротко, по делу, имперсонально/инфинитив. Без «ты» и «вы». Кнопки — с заглавной буквы, подсказки — обычными предложениями.
+8. **Кавычки:** используй русские «ёлочки» для quoted text. Внутри — „лапки“, если нужны вложенные.
+9. **Числа и единицы:** `ft` → `фут`/`футов` по смыслу, `miles` → `мили`, `stone` → `стоун`, `GP` → `зм` (золотые монеты) только если это денежная единица; иначе оставь `GP` для краткости. `XP` → `ОП` (опыт).
+10. **Множественное число.** Модуль выбирает только `.one`/`.other`. В русском это не три формы. Формулируй так, чтобы работало при любом числе: лучше «Раундов: {amount}», «Осталось раундов: {n}», «Количество: {count}», чем «{amount} раундов». Для `.one` — форма для 1, для `.other` — универсальная/родительный падеж.
+    - Исключение: если у ключа `.other` **нет парного** `.one`, то `other` — это не множественное число, а категория «Other». Переводи как «Прочее», «Другое», «Остальные…» по смыслу (например, `ACKS-DOMAINS.role.other` → «Прочее», `ACKS-CHARACTER.magic.other` → «Другие заклинания», `ACKS-LIB.enum.saveKind.other` → «Что-то ещё»).
+11. **Сокращения.** В тесных местах (колонки, чипы) можно использовать: КБ (класс брони), КЗ (кости здоровья), ОЗ (очки здоровья), ОП (опыт), зм/см/мм (монеты), фт (футы) — но в длинных подсказках лучше полные слова.
+12. **Не переводи названия книг и авторские имена.** Например, `Monstrous Manual` можно оставить или дать «Бестиарий (Monstrous Manual)» при первом упоминании; `Revised Rulebook` → «Пересмотренная книга правил (RR)»; `Judges Journal` → «Журнал Арбитра (JJ)»; `Treasure Tome` → «Сокровищница (TT)». Ссылки `RR p.267` не трогай.
+
+## Глоссарий
+
+Полный глоссарий: `work/glossary.tsv` (396 терминов из проекта перевода ACKSII-RU). Сверяйся с ним. Ключевые термины:
+
+| English | Русский |
+|---|---|
+| Judge | Арбитр |
+| Player | игрок |
+| Character | персонаж |
+| Actor | Актёр |
+| Item | Предмет |
+| Token | Токен |
+| Macro | Макрос |
+| Compendium | Компендиум |
+| Sheet | бланк |
+| Proficiencies | Навыки |
+| Class powers | классовые способности |
+| Armor Class (AC) | Класс брони (КБ) |
+| Hit Dice (HD) | Кости Здоровья (КЗ) |
+| Hit Points (HP) | Очки Здоровья (ОЗ) |
+| Experience (XP) | Опыт (ОП) |
+| Saving throw | спасбросок |
+| Proficiency throw | бросок навыка |
+| Attack throw | бросок атаки |
+| Encumbrance | Нагрузка |
+| Domain | Домен |
+| Faction | Фракция |
+| Influence | Влияние |
+| Standing | Положение |
+| Loyalty | Лояльность |
+| Morale | Боевой дух |
+| Henchman | Приспешник |
+| Hireling | Спутник (наёмный работник) |
+| Retainer | Слуга/приспешник по контексту |
+| Vehicle | Транспорт |
+| Market | Рынок |
+| Merchant | Торговец |
+| Treasure | Сокровища |
+| Spell | Заклинание |
+| Spell repertoire | Репертуар заклинаний |
+| Casting tradition | Традиция колдовства |
+| Gnosis | Гнозис |
+| Ritual | Ритуал |
+| Ceremonial | Церемониальная магия |
+| Vancian | ванианская магия |
+| Reaction | Реакция |
+| Wilderness | Дикая местность |
+| Overland travel | Путешествие по местности |
+| Weather | Погода |
+| Encounter | Столкновение/встреча |
+| Round | Раунд |
+| Turn | Ход/тур (по контексту) |
+| Initiative | Инициатива |
+| Surprise | Внезапность |
+| Stronghold | Крепость |
+| Vassal | Вассал |
+| Revenue | Доход |
+| Troop | Отряд |
+| Company | Рота/отряд |
+| Wage | Жалованье |
+| Hire | Нанимать |
+| Recruit | Вербовать |
+| Candidate | Кандидат |
+
+Если термин из глоссария противоречит контексту (например, `Hireling` в конкретном окне — «наёмник»), выбирай контекст, но держись единообразия внутри файла.
+
+## Примеры
+
+Исходник:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Overview",
+  "ACKS-CLASSES.sheet.xpUnread": "Some levels have no experience figure: the import could not read it from your book. Type each level's experience and title on the Progression tab from your copy ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds"
+}
+```
+
+Перевод:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Обзор",
+  "ACKS-CLASSES.sheet.xpUnread": "У некоторых уровней нет значения опыта: импорт не смог прочитать его из вашей книги. Введите опыт и название каждого уровня на вкладке «Прогресс» по вашей копии ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} раунд",
+  "ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}"
+}
+```
+
+## Проверка
+
+После записи файла запусти:
+
+```bash
+python3 tools/check_part.py <part>.json
+```
+
+Исправь все замечания. Если check ругается на «looks untranslated», но строка действительно должна остаться латиницей (код, имя, формула), можно оставить — но отметь это в отчёте.
+
+## Отчёт
+
+В конце ответа напиши:
+- какие файлы перевёл;
+- сколько ключей;
+- какие термины вызвали сомнения;
+- результаты check.
+[0m$ [0mwc -l /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-VEHICLES.02.json && echo '---' && sed -n '1,260p' /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-VEHICLES.02.json
+63 /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-VEHICLES.02.json
+---
+{
+  "ACKS-VEHICLES.team.kind": "Kind of animal",
+  "ACKS-VEHICLES.team.remove": "Remove this row",
+  "ACKS-VEHICLES.tiers.add": "Add a row",
+  "ACKS-VEHICLES.tiers.remove": "Remove this row",
+  "ACKS-VEHICLES.vessel.shpValue": "Structural hit points left",
+  "ACKS-VEHICLES.vessel.shpMax": "Structural hit points when whole",
+  "ACKS-VEHICLES.details.source": "Source: {book} {cite}",
+  "ACKS-VEHICLES.details.description": "Description",
+  "ACKS-VEHICLES.details.speedsLegend": "Printed speeds",
+  "ACKS-VEHICLES.details.speedsHint": "As her row in your book prints them (RR ch. 7). Travel applies the wind, the crew and the hull to them.",
+  "ACKS-VEHICLES.cargo.free": "{free} st free",
+  "ACKS-VEHICLES.cargo.part.freight": "{stone} st freight",
+  "ACKS-VEHICLES.cargo.part.passengers": "{stone} st passengers",
+  "ACKS-VEHICLES.cargo.part.cargoActors": "{stone} st carried as cargo",
+  "ACKS-VEHICLES.cargo.part.marineGear": "{stone} st of a non-motive crew's gear",
+  "ACKS-VEHICLES.cargo.passengerRate": "Stone per unnamed passenger",
+  "ACKS-VEHICLES.cargo.passengerRateImported": "Imported rate",
+  "ACKS-VEHICLES.cargo.passengerRateHint": "What each unnamed passenger costs this hold. Blank uses the rate imported with the voyage tables (RR ch. 7).",
+  "ACKS-VEHICLES.cargo.ridersLegend": "Carried as cargo",
+  "ACKS-VEHICLES.cargo.freightLegend": "Freight",
+  "ACKS-VEHICLES.cargo.merchandise": "Trade goods",
+  "ACKS-VEHICLES.cargo.merchandiseHint": "Merchandise bought at a market.",
+  "ACKS-VEHICLES.cargo.storedForHint": "Kept aboard for this character.",
+  "ACKS-VEHICLES.cargo.empty": "Nothing aboard.",
+  "ACKS-VEHICLES.cargo.handOverHint": "Drag a row onto a character's sheet to hand it over. It leaves the hold.",
+  "ACKS-VEHICLES.place.legend": "Deployed as a place",
+  "ACKS-VEHICLES.place.status": "Deployed as a place.",
+  "ACKS-VEHICLES.place.statusAt": "Deployed at {place}.",
+  "ACKS-VEHICLES.place.markerOn": "Its marker stands on {scene}.",
+  "ACKS-VEHICLES.place.markerGone": "Its marker is no longer on the map.",
+  "ACKS-VEHICLES.place.onTheMove": "On the move.",
+  "ACKS-VEHICLES.place.markerWillStand": "Deploying stands its marker on {scene}, beside the party.",
+  "ACKS-VEHICLES.place.noScene": "No scene to stand a marker on; it is filed as a place without one.",
+  "ACKS-VEHICLES.place.filedUnder": "Filed under",
+  "ACKS-VEHICLES.place.deployUnder": "Deploy under",
+  "ACKS-VEHICLES.place.noParent": "(No place)",
+  "ACKS-VEHICLES.place.siteParent": "Where the party stands: {place}",
+  "ACKS-VEHICLES.place.siteNone": "Where the party stands (no place there)",
+  "ACKS-VEHICLES.place.openParent": "Open this place",
+  "ACKS-VEHICLES.place.deploy": "Deploy",
+  "ACKS-VEHICLES.place.deployHint": "Stand it as a place: its token becomes a point of interest, goods can be kept aboard, and whoever is aboard reaches it.",
+  "ACKS-VEHICLES.place.strike": "Strike",
+  "ACKS-VEHICLES.place.strikeHint": "Take up the marker and move on. Everything aboard stays aboard.",
+  "ACKS-VEHICLES.place.goodsLegend": "Goods kept aboard",
+  "ACKS-VEHICLES.place.noGoods": "Nobody keeps goods aboard.",
+  "ACKS-VEHICLES.place.goodsHint": "Characters keep and take back goods from their own Storage tab.",
+  "ACKS-VEHICLES.place.nobody": "(Unattributed)",
+  "ACKS-VEHICLES.place.nowhere": "Deployed",
+  "ACKS-VEHICLES.place.deployed": "{name} is deployed as a place.",
+  "ACKS-VEHICLES.place.deployedAt": "{name} is deployed at {place}.",
+  "ACKS-VEHICLES.place.struck": "{name} is struck and ready to move.",
+  "ACKS-VEHICLES.place.refused.notOwner": "You do not own this vehicle.",
+  "ACKS-VEHICLES.place.refused.notAVehicle": "Only a vehicle deploys this way.",
+  "ACKS-VEHICLES.reason.aloft.share": "Aloft",
+  "ACKS-VEHICLES.reason.aloft.windy": "Wind aloft",
+  "ACKS-VEHICLES.reason.aloft.stormy": "Storm aloft",
+  "ACKS-VEHICLES.reason.aloft.heavy": "Heavy for a flier",
+  "ACKS-VEHICLES.reason.aloft.overloaded": "Too heavy to fly",
+  "ACKS-VEHICLES.reason.road.plain": "Road",
+  "ACKS-VEHICLES.reason.road.driver": "Road, driven well",
+  "ACKS-VEHICLES.reason.road.washedOut": "Road washed out — worth nothing in this weather"
+}
+[0m$ [0msed -n '1,220p' /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/glossary.tsv
+en	ru	abbr	category
+Judge	Арбитр		Системные термины (несортированных)
+Attributes	Атрибуты		Системные термины (несортированных)
+Proficiencies	Навыки		Системные термины (несортированных)
+Class powers	классовые способности		Системные термины (несортированных)
+Armor Class (AC)	Класс брони	КБ	Системные термины (несортированных)
+Stone	Стоун		Системные термины (несортированных)
+Hit Dice	Кости Здоровья	КЗ	Системные термины (несортированных)
+Hit Points	Очки Здоровья	ОЗ	Системные термины (несортированных)
+PC	ПИ		Системные термины (несортированных)
+NPC	НИП		Системные термины (несортированных)
+Exp	Опыт		Системные термины (несортированных)
+Mercantile Ventures	коммерческая деятельность		Системные термины (несортированных)
+Arcane power	Магическая сила		Системные термины (несортированных)
+Hex	гекс		Системные термины (несортированных)
+Populating	популяция		Системные термины (несортированных)
+Strength (STR)	Сила	СИЛ	Системные термины (несортированных)
+Intellect (INT)	Интеллект	ИНТ	Системные термины (несортированных)
+Will (WIL)	Воля	ВОЛ	Системные термины (несортированных)
+Constitution (CON)	Телосложение	ТЕЛ	Системные термины (несортированных)
+Dexterity (DEX)	Ловкость	ЛОВ	Системные термины (несортированных)
+Charisma (CHA)	Харизма	ХАР	Системные термины (несортированных)
+Longbowman	стрелок		Системные термины (несортированных)
+Equipment	Снаряжение		Системные термины (несортированных)
+equip	снарядить		Системные термины (несортированных)
+party	группа		Системные термины (несортированных)
+adventurers	авантюристы, искатели приключений		Системные термины (несортированных)
+party formation/ marching	Боевой / походный порядок		Системные термины (несортированных)
+secret doors	секретные двери		Системные термины (несортированных)
+Hunting and Foraging	охота и собирательство		Системные термины (несортированных)
+Wild	дикие земли		Системные термины (несортированных)
+Evasion	Избегание		Системные термины (несортированных)
+Simulating / simulation	Симуляция		Системные термины (несортированных)
+Reactions	Реакция		Системные термины (несортированных)
+round	Раунд		Системные термины (несортированных)
+initiative segment	сегмент инициативы		Системные термины (несортированных)
+retreat	отступление		Системные термины (несортированных)
+withdraw	отход		Системные термины (несортированных)
+Readied to Attack/combat action	подготовленная атака / боевое действие		Системные термины (несортированных)
+initiative number	номер инициативы		Системные термины (несортированных)
+March	маршировать		Системные термины (несортированных)
+take cover	укрыться		Системные термины (несортированных)
+Escape	побег		Системные термины (несортированных)
+To hit	бросок атаки		Системные термины (несортированных)
+attack sequence	последовательность атак		Системные термины (несортированных)
+missile	дальнобойный		Системные термины (несортированных)
+line of sight	линия видимости		Системные термины (несортированных)
+range	радиус действия		Системные термины (несортированных)
+Unholy, Holy	Проклятая, Святая		Системные термины (несортированных)
+extraordinary (damage)	Особый		Системные термины (несортированных)
+Resistance	устойчивость		Системные термины (несортированных)
+enchanted	заколдованный, зачарованный		Системные термины (несортированных)
+Fear	страх		Системные термины (несортированных)
+Halt	остановка		Системные термины (несортированных)
+Spell-like	подобный заклинанию		Системные термины (несортированных)
+concentration	концентрация		Системные термины (несортированных)
+a second-rank combatant’s	боец второго ряда		Системные термины (несортированных)
+Lance	кавалерийское копье		Системные термины (несортированных)
+noiseleness	бесшумный		Системные термины (несортированных)
+Staff	посох		Системные термины (несортированных)
+Rod	жезл		Системные термины (несортированных)
+Wand	волшебная палочка		Системные термины (несортированных)
+flail	цеп		Системные термины (несортированных)
+Polearm	древковое		Системные термины (несортированных)
+Hide	прятаться		Системные термины (несортированных)
+optional	опциональное правило		Системные термины (несортированных)
+Full Round Actions	действие полного раунда		Системные термины (несортированных)
+Movement Actions	действие движения		Системные термины (несортированных)
+Combat Actions	боевое действие		Системные термины (несортированных)
+Cast a spell	Произносить заклинание		Системные термины (несортированных)
+Ready or loosen a shield	поднять или опустить щит		Системные термины (несортированных)
+Ready Action	подготовить действие		Системные термины (несортированных)
+vehicle	транспортные средства, Транспорт		Системные термины (несортированных)
+mount	ездовое животное		Системные термины (несортированных)
+Mortal Wounds	смертельные раны		Системные термины (несортированных)
+permanent wound	необратимые раны		Системные термины (несортированных)
+Tampering with Mortality	игра со смертью		Системные термины (несортированных)
+nonlethal	Нелетальный		Системные термины (несортированных)
+lay on hands	возложение рук		Системные термины (несортированных)
+Countercharge	противодействие натиску		Системные термины (несортированных)
+Horsetail	Хвощ		Системные термины (несортированных)
+proselytizing	проповедование		Системные термины (несортированных)
+Caster	заклинатель		Системные термины (несортированных)
+Encumbrance	Нагрузка		Системные термины (несортированных)
+alignment	Мировоззрение		Системные термины (несортированных)
+Order, lawful	порядочное		Системные термины (несортированных)
+Chaos	хаотичное		Системные термины (несортированных)
+Hijinks	Происки		Системные термины (несортированных)
+DELVES	Вылазки		Авантюрные предприятия
+EXPEDITIONS	Экспедиции		Авантюрные предприятия
+VOYAGES	Плавания		Авантюрные предприятия
+ENCOUNTERS	Столкновения		Авантюрные предприятия
+Youth	Юность		Возрасты
+Adult	Взрослый		Возрасты
+Middle Aged	Средний возраст		Возрасты
+Old	Старый		Возрасты
+Ancient	Древний		Возрасты
+dedicated activities	Целенаправленная деятельность		Типы (активности) деятельности
+ancillary activities	Вспомогательная деятельность		Типы (активности) деятельности
+incidental activities	Несущественная деятельность		Типы (активности) деятельности
+strenuous activities	Утомительная деятельность		Типы (активности) деятельности
+mercantile activity	Коммерческая активность		Типы (активности) деятельности
+Assassin	Ассасин		Классы
+Barbarian	Варвар		Классы
+Bard	Бард		Классы
+Bladedancer	Дева клинков		Классы
+Crusader	Крестоносец		Классы
+Explorer	Исследователь		Классы
+Fighter	Воин		Классы
+Mage	Маг		Классы
+Paladin	Паладин		Классы
+Priestess	Жрица		Классы
+Thief	Вор		Классы
+Shaman	Шаман		Классы
+Venturer	Торговец		Классы
+Warlock	Колдун		Классы
+Witch	Ведьма		Классы
+Dwarven Vaultguard	Дварфийский страж убежищ		Классы
+Dwarven Craftpriest	Дварфийский мастер-жрец		Классы
+Elven nightblade	Эльфийский ночной клинок		Классы
+Elven spellswords	Эльфийский мечник-чародей		Классы
+Nobiran wonderworker	Нобирийский чудотворцец		Классы
+Zaharan ruinguard	Захарийский страж руин		Классы
+Searching	поиск		Class Power Способности класса (стартовые и дополнительные)
+Lockpicking	взлом		Class Power Способности класса (стартовые и дополнительные)
+Listening	подслушивание		Class Power Способности класса (стартовые и дополнительные)
+Avoid surprise	раунд внезапности		Class Power Способности класса (стартовые и дополнительные)
+Graceful Fighting	грациозный бой		Class Power Способности класса (стартовые и дополнительные)
+Paralysis	от паралича		Saving throw - Спасбросок
+Death	от смерти		Saving throw - Спасбросок
+Blast	от разрушений		Saving throw - Спасбросок
+Implements	от артефактов		Saving throw - Спасбросок
+Spells	от заклинаний		Saving throw - Спасбросок
+Realm	Владение		Места
+Domain	Домен		Места
+Hideout	Укрытие		Крепости
+Vault	Убежище		Крепости
+Lair	Логово		Крепости
+Fastness	Оплот		Крепости
+Sanctum	Санктум		Крепости
+Dungeon	Подземелья		Крепости
+Cloister	Монастырь		Крепости
+Castle	Замок		Крепости
+Chieftain Hall	Зал вождей		Крепости
+Great Hall	Большой зал		Крепости
+Fortress	Крепость		Крепости
+Medicine Lodge	Капище		Крепости
+Cottage	Изба		Крепости
+Guildhouse	Торговый дом		Крепости
+Dark Fortress	Тёмная крепость		Крепости
+Border Fort	Пограничный форт		Крепости
+Fortified Church	Укреплённая церковь		Крепости
+Auran (Empire)	Ауранская		Топонимы
+Jutland (coast)	Ютландское		Топонимы
+Skysos	Скизия		Топонимы
+Ivory Kingdoms	Королевства слоновой кости		Топонимы
+Clear	Равнины		Terrain types Типы местности 
+Grass	Поля		Terrain types Типы местности 
+Scrub	Саванна		Terrain types Типы местности 
+Hills	Холмы		Terrain types Типы местности 
+Barren	Степь		Terrain types Типы местности 
+Desert	Пустыня		Terrain types Типы местности 
+Mountains	Горы		Terrain types Типы местности 
+Woods	Лес		Terrain types Типы местности 
+Swamp	Болота		Terrain types Типы местности 
+Jugnle	Джунгли		Terrain types Типы местности 
+Apprentice	ученик		Наёмники и прочие типы
+Companion	компаньон		Наёмники и прочие типы
+Military troops	военные		Наёмники и прочие типы
+Syndicate Members	члены синдиката		Наёмники и прочие типы
+Cleave	рассечение		Особенности
+Backstab	Удар в спину		Особенности
+Traversing	прорывание		Особенности
+Shadowy senses	теневое чутье		Особенности
+Lightless vision	тёмное зрение		Особенности
+Rebuke undead	Изгнание нежити		Особенности
+Manual of Arms	военная подготовка		Особенности
+Adventuring	Авантюризм		Особенности
+Ambushing	Засада		Особенности
+Battlefield Prowess	Боевая доблесть		Особенности
+Animal Reflexes	Животные инстинкты		Особенности
+small	малый		Размер
+tiny	крошечный		Размер
+Large	Большие		Размер
+huge	Огромные		Размер
+gigantic	Гигантский		Размер
+colossal	Колоссальные		Размер
+Venturers	Купцы		НПС
+Hireling	Спутник		НПС
+Henchmen	Приспешник		НПС
+Mercenary	Наемник		НПС
+Specialist	специалист		НПС
+Studious Spellcasters	Учёные заклинатели		НПС
+Sell-sword / Man-at-arms	Наёмник		НПС
+Swordmaster	Мастер меча		НПС
+Oozes	слизь		Название существ
+Incarnations	воплощения		Название существ
+Vermin	вредители		Название существ
+Ravila	Равила		Имена
+Augilar	Огилар		Имена
+Skandara	Скандара		Имена
+Orm	Орм		Имена
+Quintus	Квинт		Имена
+Norden	Норден		Имена
+Athelstan	Этельстан		Имена
+Marcus	Маркус		Имена
+Balbus	Бальбус		Имена
+Acrobatics	Акробатика		▶ Навыки
+Alchemy	Алхимия		▶ Навыки
+Alertness	Внимательность		▶ Навыки
+Animal Husbandry	Уход за животными		▶ Навыки
+Animal Training	Дрессировка		▶ Навыки
+Arcane Dabbling	Основы магии		▶ Навыки
+Armor Training	Тренировка в доспехах		▶ Навыки
+Art/Craft	Искусство/Ремесло		▶ Навыки
+Backstabbing	Удар в спину		▶ Навыки
+Bargaining	Торг		▶ Навыки
+Battle Magic	Боевая магия		▶ Навыки
+Beast Friendship	Дружба с животными		▶ Навыки
+Berserkergang	Берсерк		▶ Навыки
+> build · iceman-free
+[0m$ [0mcat > /tmp/translate_vehicles_02.py << 'PY'
+import json
+
+data = {
+  "ACKS-VEHICLES.team.kind": "Вид животного",
+  "ACKS-VEHICLES.team.remove": "Удалить эту строку",
+  "ACKS-VEHICLES.tiers.add": "Добавить строку",
+  "ACKS-VEHICLES.tiers.remove": "Удалить эту строку",
+  "ACKS-VEHICLES.vessel.shpValue": "Оставшиеся структурные очки прочности",
+  "ACKS-VEHICLES.vessel.shpMax": "Структурные очки прочности при полной целости",
+  "ACKS-VEHICLES.details.source": "Источник: {book} {cite}",
+  "ACKS-VEHICLES.details.description": "Описание",
+  "ACKS-VEHICLES.details.speedsLegend": "Скорости из книги",
+  "ACKS-VEHICLES.details.speedsHint": "Как указано в строке вашей книги (RR гл. 7). При путешествии к ним применяются ветер, команда и состояние корпуса.",
+  "ACKS-VEHICLES.cargo.free": "Свободно: {free} ст.",
+  "ACKS-VEHICLES.cargo.part.freight": "Груз: {stone} ст.",
+  "ACKS-VEHICLES.cargo.part.passengers": "Пассажиры: {stone} ст.",
+  "ACKS-VEHICLES.cargo.part.cargoActors": "Перевозится как груз: {stone} ст.",
+  "ACKS-VEHICLES.cargo.part.marineGear": "Снаряжение неходовой команды: {stone} ст.",
+  "ACKS-VEHICLES.cargo.passengerRate": "Стоунов на безымянного пассажира",
+  "ACKS-VEHICLES.cargo.passengerRateImported": "Импортированная норма",
+  "ACKS-VEHICLES.cargo.passengerRateHint": "Сколько места в трюме занимает каждый безымянный пассажир. Пустое значение использует норму, импортированную с таблицами плаваний (RR гл. 7).",
+  "ACKS-VEHICLES.cargo.ridersLegend": "Перевозится как груз",
+  "ACKS-VEHICLES.cargo.freightLegend": "Груз",
+  "ACKS-VEHICLES.cargo.merchandise": "Товары",
+  "ACKS-VEHICLES.cargo.merchandiseHint": "Товары, купленные на рынке.",
+  "ACKS-VEHICLES.cargo.storedForHint": "Хранится на борту для этого персонажа.",
+  "ACKS-VEHICLES.cargo.empty": "На борту пусто.",
+  "ACKS-VEHICLES.cargo.handOverHint": "Перетащите строку на бланк персонажа, чтобы передать её. Она покинет трюм.",
+  "ACKS-VEHICLES.place.legend": "Развёрнут как место",
+  "ACKS-VEHICLES.place.status": "Развёрнут как место.",
+  "ACKS-VEHICLES.place.statusAt": "Развёрнут в: {place}.",
+  "ACKS-VEHICLES.place.markerOn": "Его маркер находится на сцене {scene}.",
+  "ACKS-VEHICLES.place.markerGone": "Его маркера больше нет на карте.",
+  "ACKS-VEHICLES.place.onTheMove": "В пути.",
+  "ACKS-VEHICLES.place.markerWillStand": "При развёртывании его маркер появится на сцене {scene} рядом с группой.",
+  "ACKS-VEHICLES.place.noScene": "Нет сцены для размещения маркера; он сохранён как место без маркера.",
+  "ACKS-VEHICLES.place.filedUnder": "Относится к",
+  "ACKS-VEHICLES.place.deployUnder": "Развернуть в",
+  "ACKS-VEHICLES.place.noParent": "(Без места)",
+  "ACKS-VEHICLES.place.siteParent": "Там, где стоит группа: {place}",
+  "ACKS-VEHICLES.place.siteNone": "Там, где стоит группа (места нет)",
+  "ACKS-VEHICLES.place.openParent": "Открыть это место",
+  "ACKS-VEHICLES.place.deploy": "Развернуть",
+  "ACKS-VEHICLES.place.deployHint": "Развернуть как место: его токен станет точкой интереса, на борту можно хранить товары, а находящиеся на борту смогут до него добраться.",
+  "ACKS-VEHICLES.place.strike": "Свернуть",
+  "ACKS-VEHICLES.place.strikeHint": "Убрать маркер и двинуться дальше. Всё на борту остаётся на борту.",
+  "ACKS-VEHICLES.place.goodsLegend": "Товары на борту",
+  "ACKS-VEHICLES.place.noGoods": "Никто не хранит товары на борту.",
+  "ACKS-VEHICLES.place.goodsHint": "Персонажи хранят и забирают товары на своей вкладке «Хранилище».",
+  "ACKS-VEHICLES.place.nobody": "(Без владельца)",
+  "ACKS-VEHICLES.place.nowhere": "Развёрнут",
+  "ACKS-VEHICLES.place.deployed": "{name} развёрнут как место.",
+  "ACKS-VEHICLES.place.deployedAt": "{name} развёрнут в: {place}.",
+  "ACKS-VEHICLES.place.struck": "{name} свёрнут и готов к движению.",
+  "ACKS-VEHICLES.place.refused.notOwner": "Вы не владеете этим транспортом.",
+  "ACKS-VEHICLES.place.refused.notAVehicle": "Так можно развернуть только транспорт.",
+  "ACKS-VEHICLES.reason.aloft.share": "В воздухе",
+  "ACKS-VEHICLES.reason.aloft.windy": "Ветрено в воздухе",
+  "ACKS-VEHICLES.reason.aloft.stormy": "Шторм в воздухе",
+  "ACKS-VEHICLES.reason.aloft.heavy": "Тяжело для летательного средства",
+  "ACKS-VEHICLES.reason.aloft.overloaded": "Слишком тяжело для полёта",
+  "ACKS-VEHICLES.reason.road.plain": "Дорога",
+  "ACKS-VEHICLES.reason.road.driver": "Дорога, умелый возница",
+  "ACKS-VEHICLES.reason.road.washedOut": "Дорога размыта — в такую погоду бесполезна"
+}
+
+out = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-VEHICLES.02.json'
+with open(out, 'w', encoding='utf-8') as f:
+    json.dump(data, f, ensure_ascii=False, indent=2)
+    f.write('\n')
+
+# Verify keys match
+src = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-VEHICLES.02.json', encoding='utf-8'))
+assert list(data.keys()) == list(src.keys())
+assert len(data) == len(src)
+print('keys:', len(data))
+print('order_match:', list(data.keys()) == list(src.keys()))
+PY
+python3 /tmp/translate_vehicles_02.py
+keys: 61
+order_match: True
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 tools/check_part.py ACKS-VEHICLES.02.json
+ACKS-VEHICLES.02.json: OK (61 keys)
+
+All 1 part(s) OK
+> build · iceman-free
+Готово.
+
+- **Файл перевода:** `work/translated/ACKS-VEHICLES.02.json` (источник: `work/source/ACKS-VEHICLES.02.json`)
+- **Ключей:** 61
+- **Проверка:** `python3 tools/check_part.py ACKS-VEHICLES.02.json` → `ACKS-VEHICLES.02.json: OK (61 keys)` / `All 1 part(s) OK`
+
+**Замечания/термины (на всякий случай):**
+- `Deploy/Strike` переведены как «Развернуть/Свернуть» (размещение транспорта как точки интереса на карте и снятие маркера).
+- Сокращение `st` (stone) передано как «ст.» для компактности в интерфейсе.
+- `a non-motive crew's gear` переведено как «снаряжение неходовой команды» (по контексту грузового расчёта). Если в модуле это означает именно морскую команду/морпехов, можно уточнить формулировку.

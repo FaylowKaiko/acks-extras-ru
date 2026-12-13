@@ -1,0 +1,68 @@
+pending parts: 19
+-> ACKS-EQUIPMENT.03.json [opencode/iceman-free] attempt 1
+-> ACKS-EQUIPMENT.04.json [opencode/flint-v1.1-free] attempt 1
+-> ACKS-FORMATION.01.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-FORMATION.01.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.01.json.0.log)
+-> ACKS-FORMATION.02.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-FORMATION.02.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.02.json.0.log)
+-> ACKS-FORMATION.03.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-EQUIPMENT.03.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-EQUIPMENT.03.json.0.log)
+-> ACKS-FORMATION.08.json [opencode/iceman-free] attempt 1
+OK ACKS-EQUIPMENT.04.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-EQUIPMENT.04.json.0.log)
+-> ACKS-FORMATION.10.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-FORMATION.03.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.03.json.0.log)
+-> ACKS-FORMATION.11.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-FORMATION.11.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.11.json.0.log)
+-> ACKS-FORMATION.12.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-FORMATION.08.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.08.json.0.log)
+-> ACKS-HENCHMEN.02.json [opencode/iceman-free] attempt 1
+OK ACKS-FORMATION.12.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.12.json.0.log)
+-> ACKS-HENCHMEN.03.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-FORMATION.10.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.10.json.0.log)
+-> ACKS-HENCHMEN.04.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-HENCHMEN.03.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-HENCHMEN.03.json.0.log)
+-> ACKS-HENCHMEN.05.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-HENCHMEN.05.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-HENCHMEN.05.json.0.log)
+-> ACKS-LIB.02.json [opencode/hy4-flash-free] attempt 1
+FAIL ACKS-LIB.02.json [opencode/hy4-flash-free]: usage limit (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-LIB.02.json.0.log)
+!! model exhausted: opencode/hy4-flash-free
+-> ACKS-LIB.03.json [opencode/iceman-free] attempt 1
+OK ACKS-HENCHMEN.02.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-HENCHMEN.02.json.0.log)
+-> ACKS-LIB.04.json [opencode/iceman-free] attempt 1
+OK ACKS-HENCHMEN.04.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-HENCHMEN.04.json.0.log)
+-> ACKS-LIB.06.json [opencode/flint-v1.1-free] attempt 1
+OK ACKS-LIB.03.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-LIB.03.json.0.log)
+-> ACKS-LIB.07.json [opencode/iceman-free] attempt 1
+OK ACKS-LIB.04.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-LIB.04.json.0.log)
+-> ACKS-LIB.08.json [opencode/iceman-free] attempt 1
+OK ACKS-LIB.07.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-LIB.07.json.0.log)
+OK ACKS-LIB.06.json [opencode/flint-v1.1-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-LIB.06.json.0.log)
+OK ACKS-LIB.08.json [opencode/iceman-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-LIB.08.json.0.log)
+{
+  "elapsed_seconds": 1861.5,
+  "done": [
+    "ACKS-EQUIPMENT.03.json",
+    "ACKS-EQUIPMENT.04.json",
+    "ACKS-FORMATION.01.json",
+    "ACKS-FORMATION.02.json",
+    "ACKS-FORMATION.03.json",
+    "ACKS-FORMATION.08.json",
+    "ACKS-FORMATION.10.json",
+    "ACKS-FORMATION.11.json",
+    "ACKS-FORMATION.12.json",
+    "ACKS-HENCHMEN.02.json",
+    "ACKS-HENCHMEN.03.json",
+    "ACKS-HENCHMEN.04.json",
+    "ACKS-HENCHMEN.05.json",
+    "ACKS-LIB.02.json",
+    "ACKS-LIB.03.json",
+    "ACKS-LIB.04.json",
+    "ACKS-LIB.06.json",
+    "ACKS-LIB.07.json",
+    "ACKS-LIB.08.json"
+  ],
+  "failed": [],
+  "exhausted_models": [
+    "opencode/hy4-flash-free"
+  ]
+}

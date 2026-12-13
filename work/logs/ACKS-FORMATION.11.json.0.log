@@ -1,0 +1,175 @@
+[0m
+> build · hy4-flash-free
+Я начну с чтения двух указанных файлов и исходного JSON.
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-FORMATION.11.json 
+> build · hy4-flash-free
+Я прочитал оба файла. Теперь записываю перевод всех 250 ключей.
+[0m← [0mWrite work/translated/ACKS-FORMATION.11.json
+Created file successfully: work/translated/ACKS-FORMATION.11.json
+> build · hy4-flash-free
+Заметил две опечатки в записанном файле — исправляю их.
+[0m← [0mEdit work/translated/ACKS-FORMATION.11.json
+Index: work/translated/ACKS-FORMATION.11.json
+===================================================================
+--- work/translated/ACKS-FORMATION.11.json
++++ work/translated/ACKS-FORMATION.11.json
+@@ -4,9 +4,9 @@
+   "ACKS-FORMATION.repair.check.members.detail": "{count} участник(ов), чьи актёры больше не существуют.",
+   "ACKS-FORMATION.repair.check.shadows.label": "Маркеры истинного положения не на месте",
+   "ACKS-FORMATION.repair.check.shadows.hint": "Скрытый токен, отмечающий истинное местоположение заблудившейся группы, остался там, где он больше не нужен. Исправление удаляет маркер. Собственный токен группы не перемещается.",
+   "ACKS-FORMATION.repair.check.shadows.orphan": "На сцене {scene}. Его группа больше не существует.",
+-  "ACKS-FORMATION.repair.check.shadows.closed": "На сцене {scene}. Его grupo не заблудилась.",
++  "ACKS-FORMATION.repair.check.shadows.closed": "На сцене {scene}. Его группа не заблудилась.",
+   "ACKS-FORMATION.repair.check.shadows.orMove": "Он отмечает место, где группа действительно находилась в последний раз. Чтобы вместо этого переместить группу туда, используйте «Переместить группу на него» в разделе «Потерявшиеся» бланка группы.",
+   "ACKS-FORMATION.repair.check.shadows.duplicate": "На сцене {scene}. Второй маркер для того же эпизода.",
+   "ACKS-FORMATION.repair.check.shadows.misplaced": "На сцене {scene}. Эпизод разыгрывается на другой сцене.",
+   "ACKS-FORMATION.repair.check.shadows.missing": "Заблудилась, но маркера её истинного положения нет.",
+
+> build · hy4-flash-free
+[0m← [0mEdit work/translated/ACKS-FORMATION.11.json
+Index: work/translated/ACKS-FORMATION.11.json
+===================================================================
+--- work/translated/ACKS-FORMATION.11.json
++++ work/translated/ACKS-FORMATION.11.json
+@@ -96,9 +96,9 @@
+   "ACKS-FORMATION.crossing.balance.card.title": "Переход · {name} получил урон",
+   "ACKS-FORMATION.crossing.balance.card.kind": "Спасбросок на равновесие, {kind}",
+   "ACKS-FORMATION.crossing.balance.card.target": "Спасбросок на равновесие, {kind}: {target}+",
+   "ACKS-FORMATION.crossing.balance.card.waiting": "Спасбросок ещё не сделан.",
+-  "ACKS-FORMATION.crossing.balance.card.meta": "Опубликовано главным ГМ, когда очки здоровья {name} уменьшились. Кому: Ар BITрам.",
++  "ACKS-FORMATION.crossing.balance.card.meta": "Опубликовано главным ГМ, когда очки здоровья {name} уменьшились. Кому: Арбитрам.",
+   "ACKS-FORMATION.crossing.balance.card.resultTitle": "Спасбросок на равновесие",
+   "ACKS-FORMATION.crossing.balance.save": "Спасбросок",
+   "ACKS-FORMATION.crossing.balance.saveFor": "Спасбросок на равновесие для {name}",
+   "ACKS-FORMATION.crossing.balance.outcome.holds": "Удержался",
+
+> build · hy4-flash-free
+Теперь запускаю проверку.
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.11.json
+ACKS-FORMATION.11.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Проверка прошла. Дополнительно быстро проверю, что не осталось случайных латинских слов.
+[0m✱ [0mGrep "[A-Za-z]{3,}" [90min work/translated/ACKS-FORMATION.11.json · 100 matches[0m
+> build · hy4-flash-free
+grep совпал по самим ключам — это нормально. Проверю именно значения.
+[0m$ [0mpython3 - <<'PY'
+import json,re
+p='work/translated/ACKS-FORMATION.11.json'
+d=json.load(open(p,encoding='utf-8'))
+allowed={'RR','p','AC','GP','SP','CP','XP','HD','HP','OK','GM','UUID'}
+for k,v in d.items():
+    words=re.findall(r'\b[A-Za-z]{2,}\b',v)
+    bad=[w for w in words if w not in allowed]
+    if bad: print(k, '->', bad)
+print('keys',len(d))
+PY
+ACKS-FORMATION.repair.check.members.detail -> ['count']
+ACKS-FORMATION.repair.check.shadows.orphan -> ['scene']
+ACKS-FORMATION.repair.check.shadows.closed -> ['scene']
+ACKS-FORMATION.repair.check.shadows.duplicate -> ['scene']
+ACKS-FORMATION.repair.check.shadows.misplaced -> ['scene']
+ACKS-FORMATION.repair.check.hexStock.detail -> ['count']
+ACKS-FORMATION.repair.check.partyTokens.orphan -> ['scene']
+ACKS-FORMATION.repair.check.partyTokens.twin -> ['scene', 'party']
+ACKS-FORMATION.repair.check.partyTokens.elsewhere -> ['scene', 'party']
+ACKS-FORMATION.repair.check.partyTokens.ambiguous -> ['scene', 'party']
+ACKS-FORMATION.repair.check.partyTokens.adopt -> ['scene', 'party']
+ACKS-FORMATION.repair.check.partyTokens.adopted -> ['party']
+ACKS-FORMATION.rest.armourThrow -> ['roll', 'stone']
+ACKS-FORMATION.rest.donRounds -> ['name', 'rounds']
+ACKS-FORMATION.rest.healing.healed -> ['roll', 'die', 'cite', 'before', 'after']
+ACKS-FORMATION.rest.healing.healedSet -> ['roll', 'die', 'before', 'after']
+ACKS-FORMATION.rest.healing.healedTyped -> ['roll', 'die', 'before', 'after']
+ACKS-FORMATION.rest.healing.healedSystem -> ['roll', 'die', 'before', 'after']
+ACKS-FORMATION.rest.healing.barred -> ['why']
+ACKS-FORMATION.toll.heat.detail -> ['hours']
+ACKS-FORMATION.toll.heat.failed -> ['hour']
+ACKS-FORMATION.toll.frostbite.detail -> ['die', 'row']
+ACKS-FORMATION.toll.disease.detail -> ['pct']
+ACKS-FORMATION.toll.held.item -> ['kind', 'items', 'cite']
+ACKS-FORMATION.chat.encounterDetailNoDistance -> ['minute']
+ACKS-FORMATION.chat.cadenceFrom.zone -> ['name']
+ACKS-FORMATION.chat.cadenceFrom.import -> ['cite']
+ACKS-FORMATION.crossing.refusal.balanceDue -> ['name']
+ACKS-FORMATION.crossing.refusal.notDue -> ['name']
+ACKS-FORMATION.crossing.refusal.notThrown -> ['name']
+ACKS-FORMATION.crossing.refusal.alreadyDue -> ['name']
+ACKS-FORMATION.crossing.balance.card.title -> ['name']
+ACKS-FORMATION.crossing.balance.card.kind -> ['kind']
+ACKS-FORMATION.crossing.balance.card.target -> ['kind', 'target']
+ACKS-FORMATION.crossing.balance.card.meta -> ['name']
+ACKS-FORMATION.crossing.balance.saveFor -> ['name']
+ACKS-FORMATION.crossing.balance.line -> ['total', 'target', 'outcome']
+ACKS-FORMATION.crossing.balance.tip.save -> ['save', 'base']
+ACKS-FORMATION.crossing.balance.damagedFor -> ['name']
+ACKS-FORMATION.crossing.balance.last -> ['total', 'outcome']
+ACKS-FORMATION.request.crossingBalance -> ['name']
+ACKS-FORMATION.hexStock.player.meta -> ['kind', 'day']
+ACKS-FORMATION.camp.heads.of.hours -> ['name']
+ACKS-FORMATION.camp.heads.of.fire -> ['name']
+ACKS-FORMATION.camp.heads.of.wet -> ['name']
+ACKS-FORMATION.camp.heads.of.armour -> ['name']
+ACKS-FORMATION.camp.heads.of.noSleep -> ['name']
+ACKS-FORMATION.camp.heads.of.steal -> ['name']
+ACKS-FORMATION.camp.heads.dawn.carrying -> ['stone']
+ACKS-FORMATION.camp.throwVaries -> ['modifier']
+ACKS-FORMATION.crossing.hook.acHint -> ['min', 'max']
+ACKS-FORMATION.crossing.hook.acBy -> ['by']
+ACKS-FORMATION.crossing.hook.byBlocked -> ['name', 'reason']
+ACKS-FORMATION.crossing.hook.part.throw -> ['value']
+ACKS-FORMATION.crossing.hook.part.ac -> ['value', 'by']
+ACKS-FORMATION.crossing.hook.part.range -> ['feet', 'value']
+ACKS-FORMATION.crossing.fellRule.for -> ['name']
+ACKS-FORMATION.crossing.refusal.hookThrow -> ['name']
+ACKS-FORMATION.crossing.refusal.settled -> ['name']
+ACKS-FORMATION.crossing.rig.rigger -> ['name']
+ACKS-FORMATION.crossing.rig.load -> ['load', 'limit']
+ACKS-FORMATION.crossing.lead.riggedChip -> ['name']
+ACKS-FORMATION.crossing.rounds.rig -> ['parts', 'rounds']
+ACKS-FORMATION.crossing.rounds.rigStep -> ['step', 'rounds']
+ACKS-FORMATION.crossing.rounds.rigRopes -> ['step', 'rounds', 'ropes']
+ACKS-FORMATION.request.crossingRigSecure -> ['name']
+ACKS-FORMATION.request.crossingRigTighten -> ['name']
+ACKS-FORMATION.crossing.refusal.belaySelf -> ['name']
+ACKS-FORMATION.crossing.refusal.belayFell -> ['name']
+ACKS-FORMATION.crossing.refusal.belayBehind -> ['name']
+ACKS-FORMATION.crossing.refusal.belayShort -> ['name']
+ACKS-FORMATION.crossing.belay.selectFor -> ['name']
+ACKS-FORMATION.crossing.belay.ropeFor -> ['name']
+ACKS-FORMATION.crossing.belay.chip -> ['name', 'rope']
+ACKS-FORMATION.crossing.belay.part.stone -> ['value']
+ACKS-FORMATION.crossing.belay.climbRow -> ['name']
+ACKS-FORMATION.crossing.belay.climbUnread -> ['name']
+ACKS-FORMATION.crossing.belay.stalled -> ['name']
+ACKS-FORMATION.crossing.belay.drops -> ['name', 'fall']
+ACKS-FORMATION.crossing.belay.skipped -> ['name', 'reason']
+ACKS-FORMATION.request.crossingBelay -> ['name', 'climber']
+ACKS-FORMATION.request.crossingBelayClear -> ['name', 'climber']
+keys 250
+> build · hy4-flash-free
+[0m$ [0mpython3 - <<'PY'
+import json,re
+s=json.load(open('work/source/ACKS-FORMATION.11.json',encoding='utf-8'))
+t=json.load(open('work/translated/ACKS-FORMATION.11.json',encoding='utf-8'))
+print('same keys/order:', list(s)==list(t))
+bad=[]
+for k in s:
+    a=sorted(re.findall(r'\{[^}]+\}',s[k])); b=sorted(re.findall(r'\{[^}]+\}',t[k]))
+    if a!=b: bad.append((k,a,b))
+print('placeholder mismatches:',len(bad))
+for x in bad[:10]:print(x)
+PY
+same keys/order: True
+placeholder mismatches: 0
+> build · hy4-flash-free
+Перевод завершён.
+
+- **Файл:** `work/translated/ACKS-FORMATION.11.json`
+- **Ключей:** 250 (порядок и состав совпадают с исходником; все подстановки сохранены)
+- **Проверка:** `python3 tools/check_part.py ACKS-FORMATION.11.json` → `OK (250 keys)`, `All 1 part(s) OK`
+
+Сомнения по терминологии: `grappling hook` переведён как «крюк-кошка» (в коротких чипах — «крюк»), `belay` — «страховка», `subgroup` — «подгруппа» (чтобы не смешивать с `party` — «группа»), `Work the country` — «Работа в местности», `toll` в заголовке — «Ущерб от погоды». Ссылки `RR 277-279`, `RR p.280` и `AC/КБ` сохранены.

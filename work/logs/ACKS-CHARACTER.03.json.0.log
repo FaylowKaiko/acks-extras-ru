@@ -1,0 +1,19 @@
+[0m
+> build · seaglass-alpha-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-CHARACTER.03.json 
+> build · seaglass-alpha-free
+[0m← [0mWrite work/translated/ACKS-CHARACTER.03.json
+Created file successfully: work/translated/ACKS-CHARACTER.03.json
+> build · seaglass-alpha-free
+[0m$ [0mpython3 tools/check_part.py ACKS-CHARACTER.03.json
+ACKS-CHARACTER.03.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · seaglass-alpha-free
+Переведён файл `work/translated/ACKS-CHARACTER.03.json`.
+
+- Ключей: **250**
+- Проверка `python3 tools/check_part.py ACKS-CHARACTER.03.json`: **OK**
+- Результат: `ACKS-CHARACTER.03.json: OK (250 keys); All 1 part(s) OK`

@@ -1,0 +1,2642 @@
+[0m
+> build · iceman-free
+[0m$ [0mls /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work | head -20
+batch_report.json
+en.snapshot.json
+glossary.tsv
+literal-candidates.json
+logs
+manifest.json
+reports
+source
+translated
+TRANSLATION_GUIDE.md
+[0m$ [0msed -n '1,220p' /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/glossary.tsv
+en	ru	abbr	category
+Judge	Арбитр		Системные термины (несортированных)
+Attributes	Атрибуты		Системные термины (несортированных)
+Proficiencies	Навыки		Системные термины (несортированных)
+Class powers	классовые способности		Системные термины (несортированных)
+Armor Class (AC)	Класс брони	КБ	Системные термины (несортированных)
+Stone	Стоун		Системные термины (несортированных)
+Hit Dice	Кости Здоровья	КЗ	Системные термины (несортированных)
+Hit Points	Очки Здоровья	ОЗ	Системные термины (несортированных)
+PC	ПИ		Системные термины (несортированных)
+NPC	НИП		Системные термины (несортированных)
+Exp	Опыт		Системные термины (несортированных)
+Mercantile Ventures	коммерческая деятельность		Системные термины (несортированных)
+Arcane power	Магическая сила		Системные термины (несортированных)
+Hex	гекс		Системные термины (несортированных)
+Populating	популяция		Системные термины (несортированных)
+Strength (STR)	Сила	СИЛ	Системные термины (несортированных)
+Intellect (INT)	Интеллект	ИНТ	Системные термины (несортированных)
+Will (WIL)	Воля	ВОЛ	Системные термины (несортированных)
+Constitution (CON)	Телосложение	ТЕЛ	Системные термины (несортированных)
+Dexterity (DEX)	Ловкость	ЛОВ	Системные термины (несортированных)
+Charisma (CHA)	Харизма	ХАР	Системные термины (несортированных)
+Longbowman	стрелок		Системные термины (несортированных)
+Equipment	Снаряжение		Системные термины (несортированных)
+equip	снарядить		Системные термины (несортированных)
+party	группа		Системные термины (несортированных)
+adventurers	авантюристы, искатели приключений		Системные термины (несортированных)
+party formation/ marching	Боевой / походный порядок		Системные термины (несортированных)
+secret doors	секретные двери		Системные термины (несортированных)
+Hunting and Foraging	охота и собирательство		Системные термины (несортированных)
+Wild	дикие земли		Системные термины (несортированных)
+Evasion	Избегание		Системные термины (несортированных)
+Simulating / simulation	Симуляция		Системные термины (несортированных)
+Reactions	Реакция		Системные термины (несортированных)
+round	Раунд		Системные термины (несортированных)
+initiative segment	сегмент инициативы		Системные термины (несортированных)
+retreat	отступление		Системные термины (несортированных)
+withdraw	отход		Системные термины (несортированных)
+Readied to Attack/combat action	подготовленная атака / боевое действие		Системные термины (несортированных)
+initiative number	номер инициативы		Системные термины (несортированных)
+March	маршировать		Системные термины (несортированных)
+take cover	укрыться		Системные термины (несортированных)
+Escape	побег		Системные термины (несортированных)
+To hit	бросок атаки		Системные термины (несортированных)
+attack sequence	последовательность атак		Системные термины (несортированных)
+missile	дальнобойный		Системные термины (несортированных)
+line of sight	линия видимости		Системные термины (несортированных)
+range	радиус действия		Системные термины (несортированных)
+Unholy, Holy	Проклятая, Святая		Системные термины (несортированных)
+extraordinary (damage)	Особый		Системные термины (несортированных)
+Resistance	устойчивость		Системные термины (несортированных)
+enchanted	заколдованный, зачарованный		Системные термины (несортированных)
+Fear	страх		Системные термины (несортированных)
+Halt	остановка		Системные термины (несортированных)
+Spell-like	подобный заклинанию		Системные термины (несортированных)
+concentration	концентрация		Системные термины (несортированных)
+a second-rank combatant’s	боец второго ряда		Системные термины (несортированных)
+Lance	кавалерийское копье		Системные термины (несортированных)
+noiseleness	бесшумный		Системные термины (несортированных)
+Staff	посох		Системные термины (несортированных)
+Rod	жезл		Системные термины (несортированных)
+Wand	волшебная палочка		Системные термины (несортированных)
+flail	цеп		Системные термины (несортированных)
+Polearm	древковое		Системные термины (несортированных)
+Hide	прятаться		Системные термины (несортированных)
+optional	опциональное правило		Системные термины (несортированных)
+Full Round Actions	действие полного раунда		Системные термины (несортированных)
+Movement Actions	действие движения		Системные термины (несортированных)
+Combat Actions	боевое действие		Системные термины (несортированных)
+Cast a spell	Произносить заклинание		Системные термины (несортированных)
+Ready or loosen a shield	поднять или опустить щит		Системные термины (несортированных)
+Ready Action	подготовить действие		Системные термины (несортированных)
+vehicle	транспортные средства, Транспорт		Системные термины (несортированных)
+mount	ездовое животное		Системные термины (несортированных)
+Mortal Wounds	смертельные раны		Системные термины (несортированных)
+permanent wound	необратимые раны		Системные термины (несортированных)
+Tampering with Mortality	игра со смертью		Системные термины (несортированных)
+nonlethal	Нелетальный		Системные термины (несортированных)
+lay on hands	возложение рук		Системные термины (несортированных)
+Countercharge	противодействие натиску		Системные термины (несортированных)
+Horsetail	Хвощ		Системные термины (несортированных)
+proselytizing	проповедование		Системные термины (несортированных)
+Caster	заклинатель		Системные термины (несортированных)
+Encumbrance	Нагрузка		Системные термины (несортированных)
+alignment	Мировоззрение		Системные термины (несортированных)
+Order, lawful	порядочное		Системные термины (несортированных)
+Chaos	хаотичное		Системные термины (несортированных)
+Hijinks	Происки		Системные термины (несортированных)
+DELVES	Вылазки		Авантюрные предприятия
+EXPEDITIONS	Экспедиции		Авантюрные предприятия
+VOYAGES	Плавания		Авантюрные предприятия
+ENCOUNTERS	Столкновения		Авантюрные предприятия
+Youth	Юность		Возрасты
+Adult	Взрослый		Возрасты
+Middle Aged	Средний возраст		Возрасты
+Old	Старый		Возрасты
+Ancient	Древний		Возрасты
+dedicated activities	Целенаправленная деятельность		Типы (активности) деятельности
+ancillary activities	Вспомогательная деятельность		Типы (активности) деятельности
+incidental activities	Несущественная деятельность		Типы (активности) деятельности
+strenuous activities	Утомительная деятельность		Типы (активности) деятельности
+mercantile activity	Коммерческая активность		Типы (активности) деятельности
+Assassin	Ассасин		Классы
+Barbarian	Варвар		Классы
+Bard	Бард		Классы
+Bladedancer	Дева клинков		Классы
+Crusader	Крестоносец		Классы
+Explorer	Исследователь		Классы
+Fighter	Воин		Классы
+Mage	Маг		Классы
+Paladin	Паладин		Классы
+Priestess	Жрица		Классы
+Thief	Вор		Классы
+Shaman	Шаман		Классы
+Venturer	Торговец		Классы
+Warlock	Колдун		Классы
+Witch	Ведьма		Классы
+Dwarven Vaultguard	Дварфийский страж убежищ		Классы
+Dwarven Craftpriest	Дварфийский мастер-жрец		Классы
+Elven nightblade	Эльфийский ночной клинок		Классы
+Elven spellswords	Эльфийский мечник-чародей		Классы
+Nobiran wonderworker	Нобирийский чудотворцец		Классы
+Zaharan ruinguard	Захарийский страж руин		Классы
+Searching	поиск		Class Power Способности класса (стартовые и дополнительные)
+Lockpicking	взлом		Class Power Способности класса (стартовые и дополнительные)
+Listening	подслушивание		Class Power Способности класса (стартовые и дополнительные)
+Avoid surprise	раунд внезапности		Class Power Способности класса (стартовые и дополнительные)
+Graceful Fighting	грациозный бой		Class Power Способности класса (стартовые и дополнительные)
+Paralysis	от паралича		Saving throw - Спасбросок
+Death	от смерти		Saving throw - Спасбросок
+Blast	от разрушений		Saving throw - Спасбросок
+Implements	от артефактов		Saving throw - Спасбросок
+Spells	от заклинаний		Saving throw - Спасбросок
+Realm	Владение		Места
+Domain	Домен		Места
+Hideout	Укрытие		Крепости
+Vault	Убежище		Крепости
+Lair	Логово		Крепости
+Fastness	Оплот		Крепости
+Sanctum	Санктум		Крепости
+Dungeon	Подземелья		Крепости
+Cloister	Монастырь		Крепости
+Castle	Замок		Крепости
+Chieftain Hall	Зал вождей		Крепости
+Great Hall	Большой зал		Крепости
+Fortress	Крепость		Крепости
+Medicine Lodge	Капище		Крепости
+Cottage	Изба		Крепости
+Guildhouse	Торговый дом		Крепости
+Dark Fortress	Тёмная крепость		Крепости
+Border Fort	Пограничный форт		Крепости
+Fortified Church	Укреплённая церковь		Крепости
+Auran (Empire)	Ауранская		Топонимы
+Jutland (coast)	Ютландское		Топонимы
+Skysos	Скизия		Топонимы
+Ivory Kingdoms	Королевства слоновой кости		Топонимы
+Clear	Равнины		Terrain types Типы местности 
+Grass	Поля		Terrain types Типы местности 
+Scrub	Саванна		Terrain types Типы местности 
+Hills	Холмы		Terrain types Типы местности 
+Barren	Степь		Terrain types Типы местности 
+Desert	Пустыня		Terrain types Типы местности 
+Mountains	Горы		Terrain types Типы местности 
+Woods	Лес		Terrain types Типы местности 
+Swamp	Болота		Terrain types Типы местности 
+Jugnle	Джунгли		Terrain types Типы местности 
+Apprentice	ученик		Наёмники и прочие типы
+Companion	компаньон		Наёмники и прочие типы
+Military troops	военные		Наёмники и прочие типы
+Syndicate Members	члены синдиката		Наёмники и прочие типы
+Cleave	рассечение		Особенности
+Backstab	Удар в спину		Особенности
+Traversing	прорывание		Особенности
+Shadowy senses	теневое чутье		Особенности
+Lightless vision	тёмное зрение		Особенности
+Rebuke undead	Изгнание нежити		Особенности
+Manual of Arms	военная подготовка		Особенности
+Adventuring	Авантюризм		Особенности
+Ambushing	Засада		Особенности
+Battlefield Prowess	Боевая доблесть		Особенности
+Animal Reflexes	Животные инстинкты		Особенности
+small	малый		Размер
+tiny	крошечный		Размер
+Large	Большие		Размер
+huge	Огромные		Размер
+gigantic	Гигантский		Размер
+colossal	Колоссальные		Размер
+Venturers	Купцы		НПС
+Hireling	Спутник		НПС
+Henchmen	Приспешник		НПС
+Mercenary	Наемник		НПС
+Specialist	специалист		НПС
+Studious Spellcasters	Учёные заклинатели		НПС
+Sell-sword / Man-at-arms	Наёмник		НПС
+Swordmaster	Мастер меча		НПС
+Oozes	слизь		Название существ
+Incarnations	воплощения		Название существ
+Vermin	вредители		Название существ
+Ravila	Равила		Имена
+Augilar	Огилар		Имена
+Skandara	Скандара		Имена
+Orm	Орм		Имена
+Quintus	Квинт		Имена
+Norden	Норден		Имена
+Athelstan	Этельстан		Имена
+Marcus	Маркус		Имена
+Balbus	Бальбус		Имена
+Acrobatics	Акробатика		▶ Навыки
+Alchemy	Алхимия		▶ Навыки
+Alertness	Внимательность		▶ Навыки
+Animal Husbandry	Уход за животными		▶ Навыки
+Animal Training	Дрессировка		▶ Навыки
+Arcane Dabbling	Основы магии		▶ Навыки
+Armor Training	Тренировка в доспехах		▶ Навыки
+Art/Craft	Искусство/Ремесло		▶ Навыки
+Backstabbing	Удар в спину		▶ Навыки
+Bargaining	Торг		▶ Навыки
+Battle Magic	Боевая магия		▶ Навыки
+Beast Friendship	Дружба с животными		▶ Навыки
+Berserkergang	Берсерк		▶ Навыки
+[0m$ [0msed -n '1,160p' /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/TRANSLATION_GUIDE.md
+# Руководство по переводу ACKS Extras
+
+Ты переводишь **только интерфейсные строки** модуля Foundry VTT «ACKS II — Extras» на русский язык. Оригинальный модуль не изменяется. Твоя работа — аккуратный JSON-файл с теми же ключами и переведёнными значениями.
+
+## Вход и выход
+
+- Исходник: `work/source/<part>.json` — плоский объект `{"ключ": "английская строка", ...}`.
+- Результат: `work/translated/<part>.json` — такой же объект, те же ключи, значения по-русски.
+- Не добавляй и не удаляй ключи. Не меняй порядок ключей без необходимости.
+- Только валидный JSON в UTF-8, без комментариев, без Markdown-обёрток.
+- Если значение — не строка, оставь как есть (в исходниках почти всё строки).
+
+## Обязательные правила
+
+1. **Не переводи имена подстановок.** `{name}`, `{count}`, `{cite}`, `{level}` и любые другие `{...}` должны остаться точно такими же. Если в исходнике `{name}` встречается дважды, в переводе тоже должно быть два `{name}`.
+2. **Сохраняй HTML-теги.** `<p>`, `<strong>`, `<em>`, `<br>` и их порядок/количество. Не добавляй новые теги без необходимости.
+3. **Сохраняй числа, формулы, кости и код:** `1d8`, `2d6+1`, `AC 5`, `RR p.267`, `@UUID[...]`, `systems/acks/...`, `ACKS-...`.
+4. **Сохраняй двоеточия, многоточия, восклицательные знаки, ведущие/замыкающие пробелы** там, где они есть. Не добавляй точку в конце, если её не было.
+5. **Не переводи ключи** (левая часть JSON) и технические идентификаторы.
+6. **Не оставляй английский текст без причины.** Латинскими могут оставаться: имена собственные, названия книг/классов из книг, аббревиатуры (`AC`, `HD`, `XP`, `GP`, `SP`, `CP`), коды, формулы, `OK`. Если сомневаешься — переведи.
+7. **Стиль UI:** коротко, по делу, имперсонально/инфинитив. Без «ты» и «вы». Кнопки — с заглавной буквы, подсказки — обычными предложениями.
+8. **Кавычки:** используй русские «ёлочки» для quoted text. Внутри — „лапки“, если нужны вложенные.
+9. **Числа и единицы:** `ft` → `фут`/`футов` по смыслу, `miles` → `мили`, `stone` → `стоун`, `GP` → `зм` (золотые монеты) только если это денежная единица; иначе оставь `GP` для краткости. `XP` → `ОП` (опыт).
+10. **Множественное число.** Модуль выбирает только `.one`/`.other`. В русском это не три формы. Формулируй так, чтобы работало при любом числе: лучше «Раундов: {amount}», «Осталось раундов: {n}», «Количество: {count}», чем «{amount} раундов». Для `.one` — форма для 1, для `.other` — универсальная/родительный падеж.
+11. **Сокращения.** В тесных местах (колонки, чипы) можно использовать: КБ (класс брони), КЗ (кости здоровья), ОЗ (очки здоровья), ОП (опыт), зм/см/мм (монеты), фт (футы) — но в длинных подсказках лучше полные слова.
+12. **Не переводи названия книг и авторские имена.** Например, `Monstrous Manual` можно оставить или дать «Бестиарий (Monstrous Manual)» при первом упоминании; `Revised Rulebook` → «Пересмотренная книга правил (RR)»; `Judges Journal` → «Журнал Арбитра (JJ)»; `Treasure Tome` → «Сокровищница (TT)». Ссылки `RR p.267` не трогай.
+
+## Глоссарий
+
+Полный глоссарий: `work/glossary.tsv` (396 терминов из проекта перевода ACKSII-RU). Сверяйся с ним. Ключевые термины:
+
+| English | Русский |
+|---|---|
+| Judge | Арбитр |
+| Player | игрок |
+| Character | персонаж |
+| Actor | Актёр |
+| Item | Предмет |
+| Token | Токен |
+| Macro | Макрос |
+| Compendium | Компендиум |
+| Sheet | бланк |
+| Proficiencies | Навыки |
+| Class powers | классовые способности |
+| Armor Class (AC) | Класс брони (КБ) |
+| Hit Dice (HD) | Кости Здоровья (КЗ) |
+| Hit Points (HP) | Очки Здоровья (ОЗ) |
+| Experience (XP) | Опыт (ОП) |
+| Saving throw | спасбросок |
+| Proficiency throw | бросок навыка |
+| Attack throw | бросок атаки |
+| Encumbrance | Нагрузка |
+| Domain | Домен |
+| Faction | Фракция |
+| Influence | Влияние |
+| Standing | Положение |
+| Loyalty | Лояльность |
+| Morale | Боевой дух |
+| Henchman | Приспешник |
+| Hireling | Спутник (наёмный работник) |
+| Retainer | Слуга/приспешник по контексту |
+| Vehicle | Транспорт |
+| Market | Рынок |
+| Merchant | Торговец |
+| Treasure | Сокровища |
+| Spell | Заклинание |
+| Spell repertoire | Репертуар заклинаний |
+| Casting tradition | Традиция колдовства |
+| Gnosis | Гнозис |
+| Ritual | Ритуал |
+| Ceremonial | Церемониальная магия |
+| Vancian | ванианская магия |
+| Reaction | Реакция |
+| Wilderness | Дикая местность |
+| Overland travel | Путешествие по местности |
+| Weather | Погода |
+| Encounter | Столкновение/встреча |
+| Round | Раунд |
+| Turn | Ход/тур (по контексту) |
+| Initiative | Инициатива |
+| Surprise | Внезапность |
+| Stronghold | Крепость |
+| Vassal | Вассал |
+| Revenue | Доход |
+| Troop | Отряд |
+| Company | Рота/отряд |
+| Wage | Жалованье |
+| Hire | Нанимать |
+| Recruit | Вербовать |
+| Candidate | Кандидат |
+
+Если термин из глоссария противоречит контексту (например, `Hireling` в конкретном окне — «наёмник»), выбирай контекст, но держись единообразия внутри файла.
+
+## Примеры
+
+Исходник:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Overview",
+  "ACKS-CLASSES.sheet.xpUnread": "Some levels have no experience figure: the import could not read it from your book. Type each level's experience and title on the Progression tab from your copy ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds"
+}
+```
+
+Перевод:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Обзор",
+  "ACKS-CLASSES.sheet.xpUnread": "У некоторых уровней нет значения опыта: импорт не смог прочитать его из вашей книги. Введите опыт и название каждого уровня на вкладке «Прогресс» по вашей копии ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} раунд",
+  "ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}"
+}
+```
+
+## Проверка
+
+После записи файла запусти:
+
+```bash
+python3 tools/check_part.py <part>.json
+```
+
+Исправь все замечания. Если check ругается на «looks untranslated», но строка действительно должна остаться латиницей (код, имя, формула), можно оставить — но отметь это в отчёте.
+
+## Отчёт
+
+В конце ответа напиши:
+- какие файлы перевёл;
+- сколько ключей;
+- какие термины вызвали сомнения;
+- результаты check.
+[0m$ [0mwc -l /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/literal-candidates.json && echo "---" && python3 -c "import json; d=json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/literal-candidates.json')); print(len(d))"
+4625 /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/literal-candidates.json
+---
+656
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && sed -n '520,780p' work/literal-candidates.json
+],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Judges Journal",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Monstrous Manual",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Revised Rulebook",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II System Compatibility Guide",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Treasure Tome",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS Influence: Attitude",
+    "files": [
+      "scripts/influence/module.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS Player's Companion",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX1 The Sinister Stone of Sakkara",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX2 Secrets of the Nethercity",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX3 Capital of the Borderlands",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX4 Ruined City of Cyfandir",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX5 Eyrie of the Dread Eye",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AX6 Sepulcher of the Sorceress-Queen",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AXIOMS Compendium, Issues 1-8",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AXIOMS Compendium, Issues 9-16",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "AXIOMS procedure",
+    "files": [
+      "scripts/importer/leader-roles.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Absent",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Acid",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Acidic",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Acute Hearing",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Acute Olfaction",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Add",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Adolescent",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Adult",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Aerial Mechanoreception",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Affliction Delay",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Air",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "All missile weapons",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Allies",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "An ally",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "An area",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "An attack throw",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Ancient",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Animal",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Animals",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Any unit",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "Any weapon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 1
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && sed -n '260,520p' work/literal-candidates.json
+{
+    "value": "Movement",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "None",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Objects",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Overrun",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Petrification",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Poison",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Proficiency Throw",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Resistance",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Sleep",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Spears & Polearms",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Summoning",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Sunder",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Surprise",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Susceptibility",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Swords & Daggers",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Undead",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Variant",
+    "files": [
+      "scripts/importer/importing/monster.mjs",
+      "scripts/importer/leader-roles.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Weapon",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Wrestle",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "A base time plus a time per caster level",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A combat action",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A condition",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A distance",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A distance per caster level",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A fail writes the condition",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A fixed time",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A pass ends the cast",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A pass ends this row",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A rolled time",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A saving throw",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A stated time",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A structure",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A target the caster picks",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "A time per caster level",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS Extras — Remove Imports",
+    "files": [
+      "scripts/importer/importing/rebuild.mjs"
+    ],
+    "count": 1
+  },
+  {
+    "value": "ACKS II Character Sheet",
+    "files": [
+      "scripts/importer/books.mjs"
+    ],
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && sed -n '1,260p' work/literal-candidates.json
+[
+  {
+    "value": "Special",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 6
+  },
+  {
+    "value": "Paralysis",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 4
+  },
+  {
+    "value": "Class proficiency",
+    "files": [
+      "scripts/importer/books/bta/class-updates.mjs",
+      "scripts/importer/importing/classes.mjs",
+      "scripts/importer/importing/post-class-parts.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Death",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Illusion",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Standard",
+    "files": [
+      "scripts/importer/leader-roles.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Wall",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Acute Vision",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Axes",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Blast",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Body",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Bows & Crossbows",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Ceremonial",
+    "files": [
+      "scripts/classes/constants.mjs",
+      "scripts/importer/importing/builder-values.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Concentration",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Damage",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Disarm",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Disease",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Driver",
+    "files": [
+      "scripts/importer/importing/equipment.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Enchantment",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Fear",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Feet",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Fighting Style",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Fire",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Force Back",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "General proficiency",
+    "files": [
+      "scripts/importer/importing/classes.mjs",
+      "scripts/importer/importing/post-class-parts.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Guard",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Healing",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Hit Points",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Immunity",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Incapacitate",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Juvenile",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Knock Down",
+    "files": [
+      "scripts/equipment/overlays/maneuvers.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Light",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Mount",
+    "files": [
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 -c "import json; d=json.load(open('work/literal-candidates.json')); print('\n'.join(x['value'] for x in d))" | sed -n '440,700p'
+Once, at the cast
+Once, at the press
+Once, on a press
+One round
+Ongoing Damage
+Only Versus This Alignment
+Ooze
+Order Repertoire
+Other
+Other weapons
+Padded Armor
+Parchment
+Path
+Path powers
+People 2
+Per Level
+Permanent
+Perpetual
+Piercing
+Pincer
+Plant
+Plants
+Plate Armor
+Poisonous
+Pole, Wooden
+Polearm
+Powers
+Printed frequency 1 (from the book)
+Printed frequency 2 (from the book)
+Printed frequency 3 (from the book)
+Proficiencies
+Proficiency
+Proficiency Grant
+Progresses As Class
+Progression
+Protection
+Purify
+Quill, writing
+Quiver
+Radius
+Raised and lowered
+Ram
+Rank (times taken)
+Reaction Roll
+Reduces the effect
+Regeneration
+Removes Condition
+Renamed
+Replace
+Requires
+Reroll
+Resistant
+Resource
+Restricted
+Result Below Fraction of Target
+Retreating
+Ring
+Ring Mail
+Rituals
+Rock
+Role
+Roll Outcome
+Round Down
+Round Up
+Rounds
+Sap
+Sapient
+Sapient creatures
+Saving Throw
+Scale Armor
+Seal
+Season(s)
+Seduction
+Seismic
+Self
+Semi-Sapient
+Sense
+Set
+Shield
+Shield, Mirror
+Short Bow
+Short Sword
+Shoulders
+Silver Arrow
+Silver Dagger
+Skill
+Slashing
+Slay
+Sling
+Sling Stones
+Slings & Thrown
+Slots + Intellect Bonus
+Small
+Small melee
+Something else
+Souls
+Spawn
+Spear
+Special Senses
+Speed
+Spell Book (Studious)
+Spell List
+Spell Points
+Spell Slot
+Spell Slots
+Spell-Like Ability
+Spell-like Abilities
+Spellcasting
+Spellcasting Modifier
+Spells
+Spend
+Spent on use
+Sphere
+Spine
+Staff
+Staff Sling
+Starting Template
+Stat block
+Stationary concentration
+Stealth
+Stigma
+Sting
+Stinger
+Strapped
+Structural Damage
+Structures
+Subjacent
+Summon
+Surnames:
+Swallow Attack
+Swift
+Swim
+Sword
+Tail
+Talon
+Target
+Teleport
+Tentacle
+Terrestrial Mechanoreception
+Terrifying
+The Judges
+The OSR Catgirl: Nine Lives of Adventure
+The Source's Alignment
+The bearer is a subject
+The bearer is not a subject
+The bearer's own side
+The bearer's own unit
+The bearer's unit or one it leads
+The caster
+The character
+The opponent
+The opposing side
+The recipient
+The target
+They go
+They stay
+They turn hostile
+Thief
+Thief (T)
+Tiny melee
+Tongue
+Topple and Fling
+Touch
+Touch, or a distance
+Tough
+Trample
+Transform
+Transmogrification
+Trauma and lost limbs
+Triggered Attack
+Turns
+Tusk
+Two-Handed Sword
+Unarmed
+Unarmoured
+Uncontrolled
+Unit
+Unlimited
+Unrestricted
+Until the bearer's following turn begins
+Until the bearer's next turn ends
+Unusual
+Update Classes
+Update Community Classes
+Varies by Weapon
+Vermin
+Versus Every Alignment But This
+Very Light
+Vicious Attack
+War Mount
+Ward
+Warhammer
+Warriors
+Water
+Weapon Proficiency
+Webbed Mechanoreception
+Webcrawl
+Week(s)
+Weeks
+While inside
+Whip
+Willing recipients
+Withdrawing
+Workbeast
+Worn
+Year(s)
+Years
+Young
+ac-probe
+acks-extras-classes-modifiers__title
+class tables
+item-use
+magic-item
+no target
+route-alley
+spell-use
+weapon rows
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 -c "import json; d=json.load(open('work/literal-candidates.json')); print('\n'.join(x['value'] for x in d))" | sed -n '1,220p'
+Special
+Paralysis
+Class proficiency
+Death
+Illusion
+Standard
+Wall
+Acute Vision
+Axes
+Blast
+Body
+Bows & Crossbows
+Ceremonial
+Concentration
+Damage
+Disarm
+Disease
+Driver
+Enchantment
+Fear
+Feet
+Fighting Style
+Fire
+Force Back
+General proficiency
+Guard
+Healing
+Hit Points
+Immunity
+Incapacitate
+Juvenile
+Knock Down
+Light
+Mount
+Movement
+None
+Objects
+Overrun
+Petrification
+Poison
+Proficiency Throw
+Resistance
+Sleep
+Spears & Polearms
+Summoning
+Sunder
+Surprise
+Susceptibility
+Swords & Daggers
+Undead
+Variant
+Weapon
+Wrestle
+A base time plus a time per caster level
+A combat action
+A condition
+A distance
+A distance per caster level
+A fail writes the condition
+A fixed time
+A pass ends the cast
+A pass ends this row
+A rolled time
+A saving throw
+A stated time
+A structure
+A target the caster picks
+A time per caster level
+ACKS Extras — Remove Imports
+ACKS II Character Sheet
+ACKS II Judges Journal
+ACKS II Monstrous Manual
+ACKS II Revised Rulebook
+ACKS II System Compatibility Guide
+ACKS II Treasure Tome
+ACKS Influence: Attitude
+ACKS Player's Companion
+AX1 The Sinister Stone of Sakkara
+AX2 Secrets of the Nethercity
+AX3 Capital of the Borderlands
+AX4 Ruined City of Cyfandir
+AX5 Eyrie of the Dread Eye
+AX6 Sepulcher of the Sorceress-Queen
+AXIOMS Compendium, Issues 1-8
+AXIOMS Compendium, Issues 9-16
+AXIOMS procedure
+Absent
+Acid
+Acidic
+Acute Hearing
+Acute Olfaction
+Add
+Adolescent
+Adult
+Aerial Mechanoreception
+Affliction Delay
+Air
+All missile weapons
+Allies
+An ally
+An area
+An attack throw
+Ancient
+Animal
+Animals
+Any unit
+Any weapon
+Anything
+Aquatic Mechanoreception
+Arbalest
+Arcane
+Arcane Value
+Arena Armor, Heavy
+Arena Armor, Light
+Armor
+Armor Class
+Armor Proficiency
+As printed
+At a turn start, and on entering during one's own turn
+At a turn start, and on moving in
+At the end of the bearer's turn
+At the start of the bearer's turn
+At will
+Attack Throw
+Attribute Substitution
+Aura
+Automatic
+Automatic — no throw
+Baby
+Back
+Banded Plate Armor
+Barding, Chain
+Barding, Lamellar
+Barding, Leather
+Barding, Plate
+Barding, Scale
+Barding, Spiked
+Battle Axe
+Beast
+Beastman
+Belt
+Berserk
+Berserkergang
+Bestial
+Bite
+Bleeding
+Blind
+Blind Fighting
+Bludgeoning
+Bola
+Bonus Attack
+Bonus Versus, Penalty Otherwise
+Both Hands
+Breakpoints
+Breath Weapon
+Broad
+Burrow
+By This Axe: The Cyclopedia of Dwarven Civilization
+By caster level (scheduled)
+Calling
+Capability
+Captive
+Case
+Caster
+Caster Level
+Casting
+Cestus
+Chain Mail Armor
+Chaotic
+Charge
+Charm
+Choice
+Clamber
+Class Inventory
+Class Level
+Class Power
+Class Powers / Proficiencies
+Claw
+Cleaves
+Climb
+Cloud
+Club
+Cold
+Colossal
+Combat Ferocity
+Combat Reflexes
+Companion
+Composite Bow
+Concentration, plus a time after
+Concentration, up to a maximum
+Condition / Immunity
+Conditional on a Scale
+Cone
+Conjuration
+Constriction
+Construct
+Control
+Cooperative
+Countercharging
+Cover, chest-high
+Cover, waist-high
+Create Object
+Creates
+Creatures
+Creatures, by a pool of Hit Dice
+Critical Hits
+Crossbow
+Crusader
+Crusader (C)
+Cube
+Culture 1
+Culture 10
+Culture 11
+Culture 12
+Culture 2
+Culture 3
+Culture 4
+Culture 5
+Culture 6
+Culture 7
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 -c "import json; d=json.load(open('work/literal-candidates.json')); print('\n'.join(x['value'] for x in d))" | sed -n '220,440p'
+Culture 7
+Culture 8
+Culture 9
+Curse
+Custom Drawback
+Cylinder
+Dagger
+Damage Immunity
+Damage Resistance
+Dart
+Day(s)
+Days
+Dead
+Defending
+Deleted
+Dependant
+Destroy Item
+Detect
+Detection
+Diameter
+Diplomacy
+Diseased
+Dispel
+Dive Attack
+Divine Value
+Does not repeat
+Drained levels
+Dreadful
+Dwarven
+Dwarven Craftpriest
+Dwarven Trader
+Dwarven Vaultguard (D)
+Each later round
+Each round
+Earth
+Echolocation
+Economic / Rate
+Effect Immunity
+Effect Resistance
+Egg
+Either side
+Eldritch
+Electrical
+Elemental
+Elven
+Elven Nightblade
+Elven Spellsword (E)
+Enchanted Creature
+Enchanted creatures
+Enemies
+Energy Drain
+Enervation
+Enslave
+Envelopment
+Esoteric
+Everyone
+Everything in the area
+Fate Point
+Feeler
+Female Names:
+Fighter
+Fighter (F)
+Fixed Grant
+Flail
+Flails, Hammers & Maces
+Flat
+Fly
+Flying
+For a number of rounds
+For the duration
+Frostbitten
+Gain
+Gaze
+Gaze Attack
+General List
+Giant
+Gigantic
+Gnosis
+Gore
+Grab / Restrain
+Grants
+Grappling Hook
+Great Axe
+Griffon
+Halves the effect
+Hand Axe
+Hands
+Head
+Heavy
+Helmet, Heavy
+Helmet, Light
+Henchmen Allowed
+Henchmen's Base Loyalty
+Herald
+Herb, Wolfsbane
+Heroic Fantasy Handbook
+Hide and Fur Armor
+Hirelings' Morale
+Hit Dice
+Hit points
+Hold
+Holy Book
+Hoof
+Horn
+Horrific
+Hostile
+Hours
+Hug
+Huge
+Humanoid
+Humanoids
+Hunter
+Ignite
+Immune
+Implements
+Incarnation
+Incorporeal
+Indefinite
+Indifferent
+Infant
+Infectious
+Influencer
+Initiative
+Instantaneous
+Intimidation
+Invisibility
+Invocation Level
+Javelin
+Keep the Better
+Keep the New Roll
+Keep the Worse
+Kit
+Knife
+Lairs & Encounters
+Lamellar Armor
+Laminated Linen Armor
+Lance
+Land
+Language
+Large
+Large melee
+Lawful
+Leader
+Leader figures
+Leather Armor
+Length and width
+Level
+Life
+Lightless Vision
+Lightning Reflexes
+Limitation / Drawback
+Line
+Listed Options
+Lit, then bursts
+Litter
+Live Young
+Living
+Lizardman
+Long Bow
+Loyalty
+Luminous
+Mace
+Maces, Flails & Hammers
+Mage
+Mage (M)
+Magic Research
+Magic Resistance
+Main Hand
+Male Names:
+Man-Sized
+Market Class
+Market Impact
+Maximum
+Medium
+Medium melee
+Melee attack throw
+Middle-Aged
+Miles
+Military Oil
+Mind-Affecting
+Mindless
+Minutes
+Missile attack throw
+Modifier
+Modifies
+Monster Ability
+Monstrosity
+Month(s)
+Months
+Morale
+Morning Star
+Mortal Wounds Bonus
+Mortal Wounds Throw
+Narrow
+Natural Attack
+Natural Roll In Band
+Neck
+Necrotic
+Negates the effect
+Net
+Neutral
+Night Vision
+No attack throw
+No saving throw
+No saving throw governs it
+Not available yet
+Obedient
+Off Hand
+Old
+On Failure
+On the caster's turn
+Once per day
+Once per hour
+Once per month
+Once per round
+Once per season
+Once per turn
+Once per week
+Once per year
+Once, at a burst
+Once, at the cast
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && sed -n '1,220p' tools/check_literals.py
+#!/usr/bin/env python3
+"""Validate work/literal-labels.json against work/literal-candidates.json.
+
+Usage:
+    python3 tools/check_literals.py
+"""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CANDIDATES = ROOT / "work" / "literal-candidates.json"
+LABELS = ROOT / "work" / "literal-labels.json"
+
+
+def main() -> None:
+    if not LABELS.exists():
+        print(f"missing {LABELS}")
+        raise SystemExit(1)
+
+    candidates = json.loads(CANDIDATES.read_text(encoding="utf-8"))
+    expected = {row["value"] for row in candidates}
+    labels = json.loads(LABELS.read_text(encoding="utf-8"))
+
+    missing = sorted(expected - set(labels))
+    extra = sorted(set(labels) - expected)
+    dotted = [key for key in labels if "." in key]
+    empty = [key for key, value in labels.items() if not isinstance(value, str) or not value.strip()]
+
+    print(f"candidates: {len(expected)}")
+    print(f"labels: {len(labels)}")
+    print(f"missing: {len(missing)}")
+    for key in missing[:40]:
+        print("  -", repr(key))
+    print(f"extra: {len(extra)}")
+    for key in extra[:40]:
+        print("  +", repr(key))
+    print(f"keys containing a dot: {len(dotted)}")
+    for key in dotted[:20]:
+        print("  .", repr(key))
+    print(f"empty translations: {len(empty)}")
+    for key in empty[:20]:
+        print("  !", repr(key))
+
+    if missing or extra or dotted or empty:
+        sys.exit(1)
+    print("OK")
+
+
+if __name__ == "__main__":
+    main()
+> build · iceman-free
+[0m$ [0mcat > /tmp/opencode/make_literals.py << 'PY'
+import json
+from pathlib import Path
+
+root = Path('/home/nikita/Документы/acks-extras-ru/acks-extras-ru')
+candidates = json.loads((root/'work/literal-candidates.json').read_text(encoding='utf-8'))
+
+# Mapping: exact key -> Russian label
+M = {
+  "Special": "Особое",
+  "Paralysis": "Паралич",
+  "Class proficiency": "Классовый навык",
+  "Death": "Смерть",
+  "Illusion": "Иллюзия",
+  "Standard": "Стандартный",
+  "Wall": "Стена",
+  "Acute Vision": "Острое зрение",
+  "Axes": "Топоры",
+  "Blast": "Взрыв",
+  "Body": "Тело",
+  "Bows & Crossbows": "Луки и арбалеты",
+  "Ceremonial": "Церемониальная",
+  "Concentration": "Концентрация",
+  "Damage": "Урон",
+  "Disarm": "Обезоруживание",
+  "Disease": "Болезнь",
+  "Driver": "Погонщик",
+  "Enchantment": "Чары",
+  "Fear": "Страх",
+  "Feet": "Ноги",
+  "Fighting Style": "Боевой стиль",
+  "Fire": "Огонь",
+  "Force Back": "Отбрасывание",
+  "General proficiency": "Общий навык",
+  "Guard": "Страж",
+  "Healing": "Исцеление",
+  "Hit Points": "Очки Здоровья",
+  "Immunity": "Иммунитет",
+  "Incapacitate": "Обездвиживание",
+  "Juvenile": "Молодой",
+  "Knock Down": "Сбивание с ног",
+  "Light": "Лёгкий",
+  "Mount": "Ездовое животное",
+  "Movement": "Движение",
+  "None": "Нет",
+  "Objects": "Предметы",
+  "Overrun": "Затаптывание",
+  "Petrification": "Окаменение",
+  "Poison": "Яд",
+  "Proficiency Throw": "Бросок навыка",
+  "Resistance": "Сопротивление",
+  "Sleep": "Сон",
+  "Spears & Polearms": "Копья и древковое",
+  "Summoning": "Призыв",
+  "Sunder": "Раскол",
+  "Surprise": "Внезапность",
+  "Susceptibility": "Уязвимость",
+  "Swords & Daggers": "Мечи и кинжалы",
+  "Undead": "Нежить",
+  "Variant": "Вариант",
+  "Weapon": "Оружие",
+  "Wrestle": "Борьба",
+  "A base time plus a time per caster level": "Базовое время плюс время за уровень заклинателя",
+  "A combat action": "Боевое действие",
+  "A condition": "Состояние",
+  "A distance": "Расстояние",
+  "A distance per caster level": "Расстояние за уровень заклинателя",
+  "A fail writes the condition": "Провал накладывает состояние",
+  "A fixed time": "Фиксированное время",
+  "A pass ends the cast": "Успех прерывает сотворение",
+  "A pass ends this row": "Успех завершает этот эффект",
+  "A rolled time": "Случайное время",
+  "A saving throw": "Спасбросок",
+  "A stated time": "Указанное время",
+  "A structure": "Сооружение",
+  "A target the caster picks": "Цель по выбору заклинателя",
+  "A time per caster level": "Время за уровень заклинателя",
+  "ACKS Extras — Remove Imports": "ACKS Extras — Удаление импортов",
+  "ACKS II Character Sheet": "ACKS II Character Sheet",
+  "ACKS II Judges Journal": "ACKS II Judges Journal",
+  "ACKS II Monstrous Manual": "ACKS II Monstrous Manual",
+  "ACKS II Revised Rulebook": "ACKS II Revised Rulebook",
+  "ACKS II System Compatibility Guide": "ACKS II System Compatibility Guide",
+  "ACKS II Treasure Tome": "ACKS II Treasure Tome",
+  "ACKS Influence: Attitude": "ACKS Влияние: Отношение",
+  "ACKS Player's Companion": "ACKS Player's Companion",
+  "AX1 The Sinister Stone of Sakkara": "AX1 The Sinister Stone of Sakkara",
+  "AX2 Secrets of the Nethercity": "AX2 Secrets of the Nethercity",
+  "AX3 Capital of the Borderlands": "AX3 Capital of the Borderlands",
+  "AX4 Ruined City of Cyfandir": "AX4 Ruined City of Cyfandir",
+  "AX5 Eyrie of the Dread Eye": "AX5 Eyrie of the Dread Eye",
+  "AX6 Sepulcher of the Sorceress-Queen": "AX6 Sepulcher of the Sorceress-Queen",
+  "AXIOMS Compendium, Issues 1-8": "AXIOMS Compendium, Issues 1-8",
+  "AXIOMS Compendium, Issues 9-16": "AXIOMS Compendium, Issues 9-16",
+  "AXIOMS procedure": "Процедура AXIOMS",
+  "Absent": "Отсутствует",
+  "Acid": "Кислота",
+  "Acidic": "Кислотный",
+  "Acute Hearing": "Острый слух",
+  "Acute Olfaction": "Острое обоняние",
+  "Add": "Добавить",
+  "Adolescent": "Подросток",
+  "Adult": "Взрослый",
+  "Aerial Mechanoreception": "Воздушная механорецепция",
+  "Affliction Delay": "Отсрочка недуга",
+  "Air": "Воздух",
+  "All missile weapons": "Всё дальнобойное оружие",
+  "Allies": "Союзники",
+  "An ally": "Союзник",
+  "An area": "Область",
+  "An attack throw": "Бросок атаки",
+  "Ancient": "Древний",
+  "Animal": "Животное",
+  "Animals": "Животные",
+  "Any unit": "Любой отряд",
+  "Any weapon": "Любое оружие",
+  "Anything": "Что угодно",
+  "Aquatic Mechanoreception": "Водная механорецепция",
+  "Arbalest": "Арбалет",
+  "Arcane": "Магический",
+  "Arcane Value": "Магическая ценность",
+  "Arena Armor, Heavy": "Арена, тяжёлый доспех",
+  "Arena Armor, Light": "Арена, лёгкий доспех",
+  "Armor": "Доспех",
+  "Armor Class": "Класс брони",
+  "Armor Proficiency": "Навык владения доспехами",
+  "As printed": "Как в книге",
+  "At a turn start, and on entering during one's own turn": "В начале хода и при входе в свой ход",
+  "At a turn start, and on moving in": "В начале хода и при входе",
+  "At the end of the bearer's turn": "В конце хода носителя",
+  "At the start of the bearer's turn": "В начале хода носителя",
+  "At will": "По желанию",
+  "Attack Throw": "Бросок атаки",
+  "Attribute Substitution": "Замена атрибута",
+  "Aura": "Аура",
+  "Automatic": "Автоматически",
+  "Automatic — no throw": "Автоматически — без броска",
+  "Baby": "Детёныш",
+  "Back": "Спина",
+  "Banded Plate Armor": "Полосатый пластинчатый доспех",
+  "Barding, Chain": "Конская броня, кольчужная",
+  "Barding, Lamellar": "Конская броня, ламеллярная",
+  "Barding, Leather": "Конская броня, кожаная",
+  "Barding, Plate": "Конская броня, пластинчатая",
+  "Barding, Scale": "Конская броня, чешуйчатая",
+  "Barding, Spiked": "Конская броня, шипованная",
+  "Battle Axe": "Боевой топор",
+  "Beast": "Зверь",
+  "Beastman": "Зверолюд",
+  "Belt": "Пояс",
+  "Berserk": "Берсерк",
+  "Berserkergang": "Берсерк",
+  "Bestial": "Звериный",
+  "Bite": "Укус",
+  "Bleeding": "Кровотечение",
+  "Blind": "Слепота",
+  "Blind Fighting": "Бой вслепую",
+  "Bludgeoning": "Дробящий",
+  "Bola": "Бола",
+  "Bonus Attack": "Дополнительная атака",
+  "Bonus Versus, Penalty Otherwise": "Бонус против одних, штраф иначе",
+  "Both Hands": "Обе руки",
+  "Breakpoints": "Пороги",
+  "Breath Weapon": "Оружие дыхания",
+  "Broad": "Широкий",
+  "Burrow": "Рытьё",
+  "By This Axe: The Cyclopedia of Dwarven Civilization": "By This Axe: The Cyclopedia of Dwarven Civilization",
+  "By caster level (scheduled)": "По уровню заклинателя (по расписанию)",
+  "Calling": "Призвание",
+  "Capability": "Способность",
+  "Captive": "Пленник",
+  "Case": "Футляр",
+  "Caster": "Заклинатель",
+  "Caster Level": "Уровень заклинателя",
+  "Casting": "Сотворение",
+  "Cestus": "Цестус",
+  "Chain Mail Armor": "Кольчужный доспех",
+  "Chaotic": "Хаотичный",
+  "Charge": "Натиск",
+  "Charm": "Очарование",
+  "Choice": "Выбор",
+  "Clamber": "Карабканье",
+  "Class Inventory": "Снаряжение класса",
+  "Class Level": "Уровень класса",
+  "Class Power": "Классовая способность",
+  "Class Powers / Proficiencies": "Классовые способности / Навыки",
+  "Claw": "Коготь",
+  "Cleaves": "Рассечения",
+  "Climb": "Лазание",
+  "Cloud": "Облако",
+  "Club": "Дубина",
+  "Cold": "Холод",
+  "Colossal": "Колоссальный",
+  "Combat Ferocity": "Боевая свирепость",
+  "Combat Reflexes": "Боевые рефлексы",
+  "Companion": "Компаньон",
+  "Composite Bow": "Составной лук",
+  "Concentration, plus a time after": "Концентрация плюс время после",
+  "Concentration, up to a maximum": "Концентрация, до максимума",
+  "Condition / Immunity": "Состояние / Иммунитет",
+  "Conditional on a Scale": "Условный по шкале",
+  "Cone": "Конус",
+  "Conjuration": "Вызов",
+  "Constriction": "Сдавливание",
+  "Construct": "Конструкт",
+  "Control": "Контроль",
+  "Cooperative": "Сотрудничающий",
+  "Countercharging": "Противодействие натиску",
+  "Cover, chest-high": "Укрытие по грудь",
+  "Cover, waist-high": "Укрытие по пояс",
+  "Create Object": "Создание предмета",
+  "Creates": "Создаёт",
+  "Creatures": "Существа",
+  "Creatures, by a pool of Hit Dice": "Существа, по сумме Костей Здоровья",
+  "Critical Hits": "Критические удары",
+  "Crossbow": "Арбалет",
+  "Crusader": "Крестоносец",
+  "Crusader (C)": "Крестоносец (C)",
+  "Cube": "Куб",
+  "Culture 1": "Культура 1",
+  "Culture 10": "Культура 10",
+  "Culture 11": "Культура 11",
+  "Culture 12": "Культура 12",
+  "Culture 2": "Культура 2",
+  "Culture 3": "Культура 3",
+  "Culture 4": "Культура 4",
+  "Culture 5": "Культура 5",
+  "Culture 6": "Культура 6",
+  "Culture 7": "Культура 7",
+  "Culture 8": "Культура 8",
+  "Culture 9": "Культура 9",
+  "Curse": "Проклятие",
+  "Custom Drawback": "Особый недостаток",
+  "Cylinder": "Цилиндр",
+  "Dagger": "Кинжал",
+  "Damage Immunity": "Иммунитет к урону",
+  "Damage Resistance": "Сопротивление урону",
+  "Dart": "Дротик",
+  "Day(s)": "Дни",
+  "Days": "Дни",
+  "Dead": "Мёртвый",
+  "Defending": "Защита",
+  "Deleted": "Удалено",
+  "Dependant": "Зависимый",
+  "Destroy Item": "Уничтожение предмета",
+  "Detect": "Обнаружение",
+  "Detection": "Обнаружение",
+  "Diameter": "Диаметр",
+  "Diplomacy": "Дипломатия",
+  "Diseased": "Больной",
+  "Dispel": "Рассеивание",
+  "Dive Attack": "Пикирующая атака",
+  "Divine Value": "Божественная ценность",
+  "Does not repeat": "Не повторяется",
+  "Drained levels": "Потерянные уровни",
+  "Dreadful": "Ужасающий",
+  "Dwarven": "Дварфийский",
+  "Dwarven Craftpriest": "Дварфийский мастер-жрец",
+  "Dwarven Trader": "Дварфийский торговец",
+  "Dwarven Vaultguard (D)": "Дварфийский страж убежищ (D)",
+  "Each later round": "Каждый следующий раунд",
+  "Each round": "Каждый раунд",
+  "Earth": "Земля",
+  "Echolocation": "Эхолокация",
+  "Economic / Rate": "Экономика / ставка",
+  "Effect Immunity": "Иммунитет к эффекту",
+  "Effect Resistance": "Сопротивление эффекту",
+  "Egg": "Яйцо",
+  "Either side": "Любая сторона",
+  "Eldritch": "Потусторонний",
+  "Electrical": "Электрический",
+  "Elemental": "Элементаль",
+  "Elven": "Эльфийский",
+  "Elven Nightblade": "Эльфийский ночной клинок",
+  "Elven Spellsword (E)": "Эльфийский мечник-чародей (E)",
+  "Enchanted Creature": "Зачарованное существо",
+  "Enchanted creatures": "Зачарованные существа",
+  "Enemies": "Враги",
+  "Energy Drain": "Вытягивание энергии",
+  "Enervation": "Истощение",
+  "Enslave": "Порабощение",
+  "Envelopment": "Поглощение",
+  "Esoteric": "Эзотерический",
+  "Everyone": "Все",
+  "Everything in the area": "Всё в области",
+  "Fate Point": "Очко судьбы",
+  "Feeler": "Щупальце",
+  "Female Names:": "Женские имена:",
+  "Fighter": "Воин",
+  "Fighter (F)": "Воин (F)",
+  "Fixed Grant": "Фиксированное дарование",
+  "Flail": "Цеп",
+  "Flails, Hammers & Maces": "Цепы, молоты и булавы",
+  "Flat": "Плоский",
+  "Fly": "Полёт",
+  "Flying": "Летающий",
+  "For a number of rounds": "На несколько раундов",
+  "For the duration": "На время действия",
+  "Frostbitten": "Обмороженный",
+  "Gain": "Получить",
+  "Gaze": "Взгляд",
+  "Gaze Attack": "Атака взглядом",
+  "General List": "Общий список",
+  "Giant": "Великан",
+  "Gigantic": "Гигантский",
+  "Gnosis": "Гнозис",
+  "Gore": "Бодание",
+  "Grab / Restrain": "Захват / удержание",
+  "Grants": "Даёт",
+  "Grappling Hook": "Абордажный крюк",
+  "Great Axe": "Большой топор",
+  "Griffon": "Грифон",
+  "Halves the effect": "Половинный эффект",
+  "Hand Axe": "Ручной топор",
+  "Hands": "Руки",
+  "Head": "Голова",
+  "Heavy": "Тяжёлый",
+  "Helmet, Heavy": "Шлем, тяжёлый",
+  "Helmet, Light": "Шлем, лёгкий",
+  "Henchmen Allowed": "Допустимые приспешники",
+  "Henchmen's Base Loyalty": "Базовая лояльность приспешников",
+  "Herald": "Герольд",
+  "Herb, Wolfsbane": "Трава, аконит",
+  "Heroic Fantasy Handbook": "Heroic Fantasy Handbook",
+  "Hide and Fur Armor": "Доспех из шкур и меха",
+  "Hirelings' Morale": "Боевой дух спутников",
+  "Hit Dice": "Кости Здоровья",
+  "Hit points": "Очки Здоровья",
+  "Hold": "Удержание",
+  "Holy Book": "Священная книга",
+  "Hoof": "Копыто",
+  "Horn": "Рог",
+  "Horrific": "Ужасающий",
+  "Hostile": "Враждебный",
+  "Hours": "Часы",
+  "Hug": "Объятие",
+  "Huge": "Огромный",
+  "Humanoid": "Гуманоид",
+  "Humanoids": "Гуманоиды",
+  "Hunter": "Охотник",
+  "Ignite": "Воспламенение",
+  "Immune": "Иммунен",
+  "Implements": "Артефакты",
+  "Incarnation": "Воплощение",
+  "Incorporeal": "Бестелесный",
+  "Indefinite": "Неопределённый",
+  "Indifferent": "Безразличный",
+  "Infant": "Младенец",
+  "Infectious": "Заразный",
+  "Influencer": "Влияющий",
+  "Initiative": "Инициатива",
+  "Instantaneous": "Мгновенно",
+  "Intimidation": "Запугивание",
+  "Invisibility": "Невидимость",
+  "Invocation Level": "Уровень воззвания",
+  "Javelin": "Метательное копьё",
+  "Keep the Better": "Оставить лучший",
+  "Keep the New Roll": "Оставить новый бросок",
+  "Keep the Worse": "Оставить худший",
+  "Kit": "Набор",
+  "Knife": "Нож",
+  "Lairs & Encounters": "Lairs & Encounters",
+  "Lamellar Armor": "Ламеллярный доспех",
+  "Laminated Linen Armor": "Ламинированный льняной доспех",
+  "Lance": "Кавалерийское копьё",
+  "Land": "Земля",
+  "Language": "Язык",
+  "Large": "Большой",
+  "Large melee": "Большое рукопашное",
+  "Lawful": "Порядочный",
+  "Leader": "Лидер",
+  "Leader figures": "Лидерские фигуры",
+  "Leather Armor": "Кожаный доспех",
+  "Length and width": "Длина и ширина",
+  "Level": "Уровень",
+  "Life": "Жизнь",
+  "Lightless Vision": "Зрение в темноте",
+  "Lightning Reflexes": "Молниеносные рефлексы",
+  "Limitation / Drawback": "Ограничение / недостаток",
+  "Line": "Линия",
+  "Listed Options": "Перечисленные варианты",
+  "Lit, then bursts": "Зажигается, затем взрывается",
+  "Litter": "Помёт",
+  "Live Young": "Живорождение",
+  "Living": "Живой",
+  "Lizardman": "Ящеролюд",
+  "Long Bow": "Длинный лук",
+  "Loyalty": "Лояльность",
+  "Luminous": "Светящийся",
+  "Mace": "Булава",
+  "Maces, Flails & Hammers": "Булавы, цепы и молоты",
+  "Mage": "Маг",
+  "Mage (M)": "Маг (M)",
+  "Magic Research": "Магическое исследование",
+  "Magic Resistance": "Сопротивление магии",
+  "Main Hand": "Основная рука",
+  "Male Names:": "Мужские имена:",
+  "Man-Sized": "Человеческий размер",
+  "Market Class": "Класс рынка",
+  "Market Impact": "Влияние на рынок",
+  "Maximum": "Максимум",
+  "Medium": "Средний",
+  "Medium melee": "Среднее рукопашное",
+  "Melee attack throw": "Бросок рукопашной атаки",
+  "Middle-Aged": "Средний возраст",
+  "Miles": "Мили",
+  "Military Oil": "Военное масло",
+  "Mind-Affecting": "Влияние на разум",
+  "Mindless": "Неразумный",
+  "Minutes": "Минуты",
+  "Missile attack throw": "Бросок дальнобойной атаки",
+  "Modifier": "Модификатор",
+  "Modifies": "Изменяет",
+  "Monster Ability": "Способность монстра",
+  "Monstrosity": "Чудовище",
+  "Month(s)": "Месяцы",
+  "Months": "Месяцы",
+  "Morale": "Боевой дух",
+  "Morning Star": "Моргенштерн",
+  "Mortal Wounds Bonus": "Бонус к смертельным ранам",
+  "Mortal Wounds Throw": "Бросок смертельных ран",
+  "Narrow": "Узкий",
+  "Natural Attack": "Природная атака",
+  "Natural Roll In Band": "Натуральный бросок в диапазоне",
+  "Neck": "Шея",
+  "Necrotic": "Некротический",
+  "Negates the effect": "Отменяет эффект",
+  "Net": "Сеть",
+  "Neutral": "Нейтральный",
+  "Night Vision": "Ночное зрение",
+  "No attack throw": "Без броска атаки",
+  "No saving throw": "Без спасброска",
+  "No saving throw governs it": "Спасбросок не применяется",
+  "Not available yet": "Пока недоступно",
+  "Obedient": "Послушный",
+  "Off Hand": "Вторая рука",
+  "Old": "Старый",
+  "On Failure": "При провале",
+  "On the caster's turn": "В ход заклинателя",
+  "Once per day": "Раз в день",
+  "Once per hour": "Раз в час",
+  "Once per month": "Раз в месяц",
+  "Once per round": "Раз в раунд",
+  "Once per season": "Раз в сезон",
+  "Once per turn": "Раз в ход",
+  "Once per week": "Раз в неделю",
+  "Once per year": "Раз в год",
+  "Once, at a burst": "Один раз, при вспышке",
+  "Once, at the cast": "Один раз, при сотворении",
+  "Once, at the press": "Один раз, при нажатии",
+  "Once, on a press": "Один раз, при нажатии",
+  "One round": "Один раунд",
+  "Ongoing Damage": "Периодический урон",
+  "Only Versus This Alignment": "Только против этого мировоззрения",
+  "Ooze": "Слизь",
+  "Order Repertoire": "Порядок репертуара",
+  "Other": "Другое",
+  "Other weapons": "Прочее оружие",
+  "Padded Armor": "Стёганый доспех",
+  "Parchment": "Пергамент",
+  "Path": "Путь",
+  "Path powers": "Способности пути",
+  "People 2": "Люди 2",
+  "Per Level": "За уровень",
+  "Permanent": "Постоянно",
+  "Perpetual": "Бессрочно",
+  "Piercing": "Колющий",
+  "Pincer": "Клешня",
+  "Plant": "Растение",
+  "Plants": "Растения",
+  "Plate Armor": "Пластинчатый доспех",
+  "Poisonous": "Ядовитый",
+  "Pole, Wooden": "Шест, деревянный",
+  "Polearm": "Древковое",
+  "Powers": "Способности",
+  "Printed frequency 1 (from the book)": "Частота из книги 1",
+  "Printed frequency 2 (from the book)": "Частота из книги 2",
+  "Printed frequency 3 (from the book)": "Частота из книги 3",
+  "Proficiencies": "Навыки",
+  "Proficiency": "Навык",
+  "Proficiency Grant": "Дарование навыка",
+  "Progresses As Class": "Развивается как класс",
+  "Progression": "Прогрессия",
+  "Protection": "Защита",
+  "Purify": "Очищение",
+  "Quill, writing": "Перо писчее",
+  "Quiver": "Колчан",
+  "Radius": "Радиус",
+  "Raised and lowered": "Поднятый и опущенный",
+  "Ram": "Таран",
+  "Rank (times taken)": "Ранг (число взятий)",
+  "Reaction Roll": "Бросок реакции",
+  "Reduces the effect": "Ослабляет эффект",
+  "Regeneration": "Регенерация",
+  "Removes Condition": "Снимает состояние",
+  "Renamed": "Переименовано",
+  "Replace": "Заменить",
+  "Requires": "Требует",
+  "Reroll": "Переброс",
+  "Resistant": "Устойчивый",
+  "Resource": "Ресурс",
+  "Restricted": "Ограниченный",
+  "Result Below Fraction of Target": "Результат ниже доли цели",
+  "Retreating": "Отступающий",
+  "Ring": "Кольцо",
+  "Ring Mail": "Кольчатый доспех",
+  "Rituals": "Ритуалы",
+  "Rock": "Камень",
+  "Role": "Роль",
+  "Roll Outcome": "Исход броска",
+  "Round Down": "Округлять вниз",
+  "Round Up": "Округлять вверх",
+  "Rounds": "Раунды",
+  "Sap": "Оглушение",
+  "Sapient": "Разумный",
+  "Sapient creatures": "Разумные существа",
+  "Saving Throw": "Спасбросок",
+  "Scale Armor": "Чешуйчатый доспех",
+  "Seal": "Печать",
+  "Season(s)": "Сезоны",
+  "Seduction": "Соблазнение",
+  "Seismic": "Сейсмический",
+  "Self": "На себя",
+  "Semi-Sapient": "Полуразумный",
+  "Sense": "Чувство",
+  "Set": "Задать",
+  "Shield": "Щит",
+  "Shield, Mirror": "Щит, зеркальный",
+  "Short Bow": "Короткий лук",
+  "Short Sword": "Короткий меч",
+  "Shoulders": "Плечи",
+  "Silver Arrow": "Серебряная стрела",
+  "Silver Dagger": "Серебряный кинжал",
+  "Skill": "Умение",
+  "Slashing": "Рубящий",
+  "Slay": "Умерщвление",
+  "Sling": "Праща",
+  "Sling Stones": "Камни для пращи",
+  "Slings & Thrown": "Пращи и метательное",
+  "Slots + Intellect Bonus": "Ячейки + бонус Интеллекта",
+  "Small": "Маленький",
+  "Small melee": "Малое рукопашное",
+  "Something else": "Что-то другое",
+  "Souls": "Души",
+  "Spawn": "Порождение",
+  "Spear": "Копьё",
+  "Special Senses": "Особые чувства",
+  "Speed": "Скорость",
+  "Spell Book (Studious)": "Книга заклинаний (учёная)",
+  "Spell List": "Список заклинаний",
+  "Spell Points": "Очки заклинаний",
+  "Spell Slot": "Ячейка заклинания",
+  "Spell Slots": "Ячейки заклинаний",
+  "Spell-Like Ability": "Способность, подобная заклинанию",
+  "Spell-like Abilities": "Способности, подобные заклинаниям",
+  "Spellcasting": "Сотворение заклинаний",
+  "Spellcasting Modifier": "Модификатор колдовства",
+  "Spells": "Заклинания",
+  "Spend": "Потратить",
+  "Spent on use": "Тратится при использовании",
+  "Sphere": "Сфера",
+  "Spine": "Шип",
+  "Staff": "Посох",
+  "Staff Sling": "Посох-праща",
+  "Starting Template": "Стартовый шаблон",
+  "Stat block": "Блок характеристик",
+  "Stationary concentration": "Неподвижная концентрация",
+  "Stealth": "Скрытность",
+  "Stigma": "Стигма",
+  "Sting": "Жало",
+  "Stinger": "Жало",
+  "Strapped": "Пристёгнутый",
+  "Structural Damage": "Урон сооружениям",
+  "Structures": "Сооружения",
+  "Subjacent": "Смежный",
+  "Summon": "Призыв",
+  "Surnames:": "Фамилии:",
+  "Swallow Attack": "Проглатывание",
+  "Swift": "Быстрый",
+  "Swim": "Плавание",
+  "Sword": "Меч",
+  "Tail": "Хвост",
+  "Talon": "Коготь",
+  "Target": "Цель",
+  "Teleport": "Телепортация",
+  "Tentacle": "Щупальце",
+  "Terrestrial Mechanoreception": "Наземная механорецепция",
+  "Terrifying": "Ужасающий",
+  "The Judges": "The Judges",
+  "The OSR Catgirl: Nine Lives of Adventure": "The OSR Catgirl: Nine Lives of Adventure",
+  "The Source's Alignment": "Мировоззрение источника",
+  "The bearer is a subject": "Носитель является субъектом",
+  "The bearer is not a subject": "Носитель не является субъектом",
+  "The bearer's own side": "Собственная сторона носителя",
+  "The bearer's own unit": "Собственный отряд носителя",
+  "The bearer's unit or one it leads": "Отряд носителя или отряд под его командованием",
+  "The caster": "Заклинатель",
+  "The character": "Персонаж",
+  "The opponent": "Противник",
+  "The opposing side": "Противоборствующая сторона",
+  "The recipient": "Получатель",
+  "The target": "Цель",
+  "They go": "Уходят",
+  "They stay": "Остаются",
+  "They turn hostile": "Становятся враждебными",
+  "Thief": "Вор",
+  "Thief (T)": "Вор (T)",
+  "Tiny melee": "Крошечное рукопашное",
+  "Tongue": "Язык",
+  "Topple and Fling": "Опрокидывание и швыряние",
+  "Touch": "Касание",
+  "Touch, or a distance": "Касание или расстояние",
+  "Tough": "Крепкий",
+  "Trample": "Затаптывание",
+  "Transform": "Преображение",
+  "Transmogrification": "Трансмутация",
+  "Trauma and lost limbs": "Травмы и потеря конечностей",
+  "Triggered Attack": "Спровоцированная атака",
+  "Turns": "Ходы",
+  "Tusk": "Бивень",
+  "Two-Handed Sword": "Двуручный меч",
+  "Unarmed": "Безоружный",
+  "Unarmoured": "Без доспеха",
+  "Uncontrolled": "Неконтролируемый",
+  "Unit": "Отряд",
+  "Unlimited": "Неограниченно",
+  "Unrestricted": "Неограниченный",
+  "Until the bearer's following turn begins": "До начала следующего хода носителя",
+  "Until the bearer's next turn ends": "До конца следующего хода носителя",
+  "Unusual": "Необычный",
+  "Update Classes": "Обновить классы",
+  "Update Community Classes": "Обновить классы сообщества",
+  "Varies by Weapon": "Зависит от оружия",
+  "Vermin": "Вредители",
+  "Versus Every Alignment But This": "Против любого мировоззрения, кроме этого",
+  "Very Light": "Очень лёгкий",
+  "Vicious Attack": "Свирепая атака",
+  "War Mount": "Боевое ездовое животное",
+  "Ward": "Оберег",
+  "Warhammer": "Боевой молот",
+  "Warriors": "Воины",
+  "Water": "Вода",
+  "Weapon Proficiency": "Владение оружием",
+  "Webbed Mechanoreception": "Сетевая механорецепция",
+  "Webcrawl": "Перемещение по паутине",
+  "Week(s)": "Недели",
+  "Weeks": "Недели",
+  "While inside": "Пока внутри",
+  "Whip": "Кнут",
+  "Willing recipients": "Согласные получатели",
+  "Withdrawing": "Отход",
+  "Workbeast": "Рабочее животное",
+  "Worn": "Носимый",
+  "Year(s)": "Годы",
+  "Years": "Годы",
+  "Young": "Молодой",
+  "ac-probe": "ac-probe",
+  "acks-extras-classes-modifiers__title": "acks-extras-classes-modifiers__title",
+  "class tables": "class tables",
+  "item-use": "item-use",
+  "magic-item": "magic-item",
+  "no target": "no target",
+  "route-alley": "route-alley",
+  "spell-use": "spell-use",
+  "weapon rows": "weapon rows",
+}
+
+# Make sure all candidates are covered
+missing = [row['value'] for row in candidates if row['value'] not in M]
+extra = [k for k in M if k not in {row['value'] for row in candidates}]
+if missing:
+    print('MISSING', len(missing))
+    for m in missing:
+        print(repr(m))
+    raise SystemExit(2)
+if extra:
+    print('EXTRA', len(extra))
+    for e in extra:
+        print(repr(e))
+    raise SystemExit(2)
+
+out = root/'work/literal-labels.json'
+out.write_text(json.dumps(M, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+print('written', len(M))
+PY
+python3 /tmp/opencode/make_literals.py
+
+written 656
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 - <<'PY'
+import json
+p='work/literal-labels.json'
+d=json.load(open(p,encoding='utf-8'))
+fixes = {
+    "ACKS Influence: Attitude": "ACKS Influence: Attitude",
+    "Retreating": "Отступление",
+    "Dreadful": "Грозный",
+    "Horrific": "Ужасающий",
+    "Terrifying": "Вселяющий ужас",
+    "Sting": "Жало",
+    "Stinger": "Жало",
+    "Talon": "Коготь",
+    "Claw": "Коготь",
+    "Hide and Fur Armor": "Доспех из шкур и меха",
+    "Barding, Spiked": "Конская броня, шипованная",
+    "Hug": "Обхват",
+    "Lairs & Encounters": "Lairs & Encounters",
+    "Infectious": "Заразный",
+}
+d.update(fixes)
+open(p,'w',encoding='utf-8').write(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+print('ok')
+PY
+
+ok
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 - <<'PY'
+import json
+p='work/literal-labels.json'
+d=json.load(open(p,encoding='utf-8'))
+fixes = {
+    "Trample": "Топтание",
+    "Overrun": "Затаптывание",
+    "Sap": "Оглушение",
+    "Hold": "Удержание",
+    "Guard": "Страж",
+    "Ward": "Оберег",
+    "Webcrawl": "Хождение по паутине",
+    "Webbed Mechanoreception": "Паутинная механорецепция",
+    "Thermoreception": "Терморецепция",  # not in list but just in case
+}
+# only update keys that exist
+for k,v in fixes.items():
+    if k in d:
+        d[k]=v
+open(p,'w',encoding='utf-8').write(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+print('ok')
+PY
+
+ok
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 tools/check_literals.py
+candidates: 656
+labels: 656
+missing: 0
+extra: 0
+keys containing a dot: 0
+empty translations: 0
+OK
+> build · iceman-free
+Создан файл `work/literal-labels.json` (ключи точно совпадают с `value` из `work/literal-candidates.json`).
+
+- Ключей: **656** (все значения из `work/literal-candidates.json` покрыты).
+- Проверка: `python3 tools/check_literals.py` → **OK**
+  - candidates: 656
+  - labels: 656
+  - missing: 0
+  - extra: 0
+  - keys containing a dot: 0
+  - empty translations: 0
+
+Примечания по решениям:
+- Названия книг/продуктов и собственные имена оставлены как есть (например, `ACKS II ...`, `AX1...`, `Heroic Fantasy Handbook`, `Lairs & Encounters`, `The Judges`, `The OSR Catgirl...`).
+- Технические идентификаторы/slug-и оставлены как есть (`ac-probe`, `acks-extras-classes-modifiers__title`, `route-alley`, `item-use`, `spell-use`, `weapon rows`, `class tables`, `no target`).
+- Термины приведены к глоссарию (Артефакты/Implements, Навыки/Proficiencies, Спасбросок, Очки/Кости Здоровья, Боевой дух, Лояльность, Приспешники, Спутники и т.д.).
+- Для потенциальных коллизий выбраны различимые варианты: `Overrun` → «Затаптывание», `Trample` → «Топтание»; `Terrifying`/`Horrific`/`Dreadful` → «Вселяющий ужас»/«Ужасающий»/«Грозный».
+EXIT=0

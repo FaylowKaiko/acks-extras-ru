@@ -1,0 +1,14 @@
+[0m
+> build · hy4-flash-free
+I'll start by reading the two specified files.
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · hy4-flash-free
+Now let me read the source file to translate.
+[0m→ [0mRead work/source/ACKS-LIB.02.json 
+> build · hy4-flash-free
+I have everything I need. Now I'll write the translated JSON file.
+[0m← [0mWrite work/translated/ACKS-LIB.02.json
+Created file successfully: work/translated/ACKS-LIB.02.json
+> build · hy4-flash-free
+[91m[1mError: [0mFree usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models.

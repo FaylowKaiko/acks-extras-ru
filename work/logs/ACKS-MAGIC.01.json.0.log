@@ -1,0 +1,24 @@
+[0m
+> build · iceman-free
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-MAGIC.01.json 
+[0m→ [0mRead work/glossary.tsv 
+> build · iceman-free
+[0m← [0mWrite work/translated/ACKS-MAGIC.01.json
+Created file successfully: work/translated/ACKS-MAGIC.01.json
+> build · iceman-free
+[0m$ [0mpython3 tools/check_part.py ACKS-MAGIC.01.json
+ACKS-MAGIC.01.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · iceman-free
+Готово.
+
+- Переведён файл: `work/translated/ACKS-MAGIC.01.json` (источник: `work/source/ACKS-MAGIC.01.json`)
+- Ключей: 250
+- Проверка: `python3 tools/check_part.py ACKS-MAGIC.01.json` → **OK (250 keys), All 1 part(s) OK**
+
+Термины, требующие возможного уточнения по контексту модуля:
+- `Beholding` → переведено как «созерцание» (в глоссарии состояние «Наблюдающий»; выбрана форма, подходящая для требования к цели).
+- `Facilities` (исследования) → «Объекты» (библиотека/мастерская как исследовательские объекты места).
+- `Corruption` (BTA) → «Порча» (множитель порчи для воззвания).

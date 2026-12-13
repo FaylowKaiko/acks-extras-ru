@@ -1,0 +1,40 @@
+[0m
+> build · hy4-flash-free
+I'll read the guide, glossary, and the source file.
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/source/ACKS-EQUIPMENT.02.json 
+> build · hy4-flash-free
+I've read the guide, glossary, and source. Now I'll write the translation.
+[0m← [0mWrite work/translated/ACKS-EQUIPMENT.02.json
+Created file successfully: work/translated/ACKS-EQUIPMENT.02.json
+> build · hy4-flash-free
+[0m$ [0mpython3 tools/check_part.py ACKS-EQUIPMENT.02.json
+ACKS-EQUIPMENT.02.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Check passed. Let me do a final verification of key order and placeholders.
+[0m$ [0mpython3 -c "
+import json,re
+s=json.load(open('work/source/ACKS-EQUIPMENT.02.json'))
+t=json.load(open('work/translated/ACKS-EQUIPMENT.02.json'))
+print('keys equal & ordered:', list(s)==list(t))
+print('count:',len(t))
+bad=[k for k in s if re.findall(r'\{[^}]+\}',s[k])!=re.findall(r'\{[^}]+\}',t[k])]
+print('placeholder mismatches:',bad)
+print('refs ok:', all((re.findall(r'(?:RR|JJ) pp?\.? ?[0-9-]+',s[k])==re.findall(r'(?:RR|JJ) pp?\.? ?[0-9-]+',t[k])) for k in s))
+"
+keys equal & ordered: True
+count: 250
+placeholder mismatches: []
+refs ok: True
+> build · hy4-flash-free
+Готово.
+
+- **Файл:** `work/translated/ACKS-EQUIPMENT.02.json`
+- **Ключей:** 250 (все сохранены, порядок совпадает с исходником)
+- **Проверка:** `python3 tools/check_part.py ACKS-EQUIPMENT.02.json` → `OK (250 keys)`, `All 1 part(s) OK`
+- Дополнительно проверено: подстановки `{...}` и ссылки `RR/JJ p.` совпадают с исходником.
+
+Замечания по терминам: `st` переведено как «стоун»; `AC`, `GM`-коды категорий (`hit, damage, ac, ...`) и названия книг (`Treasure Tome`, ссылки) оставлены без изменений; «Ruledata Browser» переведено как «Обозреватель данных правил».

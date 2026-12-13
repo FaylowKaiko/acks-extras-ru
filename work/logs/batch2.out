@@ -1,0 +1,42 @@
+pending parts: 50
+-> ACKS-BATTLEMAP.02.json [opencode/hy4-flash-free] attempt 1
+-> ACKS-CHARACTER.04.json [opencode/big-pickle] attempt 1
+-> ACKS-CHARACTER.03.json [opencode/seaglass-alpha-free] attempt 1
+OK ACKS-BATTLEMAP.02.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-BATTLEMAP.02.json.0.log)
+-> ACKS-CLASSES.01.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-CLASSES.01.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-CLASSES.01.json.0.log)
+-> ACKS-CLASSES.02.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-CHARACTER.04.json [opencode/big-pickle] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-CHARACTER.04.json.0.log)
+-> ACKS-CLASSES.03.json [opencode/big-pickle] attempt 1
+OK ACKS-CLASSES.03.json [opencode/big-pickle] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-CLASSES.03.json.0.log)
+-> ACKS-EQUIPMENT.01.json [opencode/big-pickle] attempt 1
+OK ACKS-CLASSES.02.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-CLASSES.02.json.0.log)
+-> ACKS-EQUIPMENT.02.json [opencode/hy4-flash-free] attempt 1
+OK ACKS-EQUIPMENT.02.json [opencode/hy4-flash-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-EQUIPMENT.02.json.0.log)
+-> ACKS-EQUIPMENT.03.json [opencode/hy4-flash-free] attempt 1
+FAIL ACKS-EQUIPMENT.03.json [opencode/hy4-flash-free]: usage limit (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-EQUIPMENT.03.json.0.log)
+!! model exhausted: opencode/hy4-flash-free
+-> ACKS-EQUIPMENT.04.json [opencode/seaglass-alpha-free] attempt 1
+OK ACKS-EQUIPMENT.01.json [opencode/big-pickle] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-EQUIPMENT.01.json.0.log)
+-> ACKS-EQUIPMENT.05.json [opencode/seaglass-alpha-free] attempt 1
+OK ACKS-CHARACTER.03.json [opencode/seaglass-alpha-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-CHARACTER.03.json.0.log)
+-> ACKS-FORMATION.01.json [opencode/big-pickle] attempt 1
+FAIL ACKS-FORMATION.01.json [opencode/big-pickle]: usage limit (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.01.json.0.log)
+!! model exhausted: opencode/big-pickle
+-> ACKS-FORMATION.02.json [opencode/seaglass-alpha-free] attempt 1
+OK ACKS-EQUIPMENT.05.json [opencode/seaglass-alpha-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-EQUIPMENT.05.json.0.log)
+-> ACKS-FORMATION.03.json [opencode/seaglass-alpha-free] attempt 1
+FAIL ACKS-EQUIPMENT.04.json [opencode/seaglass-alpha-free]: timeout (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-EQUIPMENT.04.json.0.log)
+-> ACKS-FORMATION.04.json [opencode/seaglass-alpha-free] attempt 1
+FAIL ACKS-FORMATION.02.json [opencode/seaglass-alpha-free]: timeout (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.02.json.0.log)
+-> ACKS-FORMATION.07.json [opencode/seaglass-alpha-free] attempt 1
+FAIL ACKS-FORMATION.03.json [opencode/seaglass-alpha-free]: timeout (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.03.json.0.log)
+-> ACKS-FORMATION.08.json [opencode/seaglass-alpha-free] attempt 1
+FAIL ACKS-FORMATION.04.json [opencode/seaglass-alpha-free]: timeout (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.04.json.0.log)
+-> ACKS-FORMATION.09.json [opencode/seaglass-alpha-free] attempt 1
+OK ACKS-FORMATION.07.json [opencode/seaglass-alpha-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.07.json.0.log)
+-> ACKS-FORMATION.10.json [opencode/seaglass-alpha-free] attempt 1
+FAIL ACKS-FORMATION.08.json [opencode/seaglass-alpha-free]: timeout (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.08.json.0.log)
+-> ACKS-FORMATION.11.json [opencode/seaglass-alpha-free] attempt 1
+OK ACKS-FORMATION.09.json [opencode/seaglass-alpha-free] (/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/logs/ACKS-FORMATION.09.json.0.log)
+-> ACKS-FORMATION.12.json [opencode/seaglass-alpha-free] attempt 1

@@ -1,0 +1,20 @@
+[0m
+> build · seaglass-alpha-free
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/source/ACKS-EQUIPMENT.05.json 
+> build · seaglass-alpha-free
+Прочитал руководство и глоссарий. Перевожу все ключи и затем запускаю проверку.
+[0m← [0mWrite work/translated/ACKS-EQUIPMENT.05.json
+Created file successfully: work/translated/ACKS-EQUIPMENT.05.json
+> build · seaglass-alpha-free
+[0m$ [0mpython3 tools/check_part.py ACKS-EQUIPMENT.05.json
+ACKS-EQUIPMENT.05.json: OK (108 keys)
+
+All 1 part(s) OK
+> build · seaglass-alpha-free
+Переведён `work/translated/ACKS-EQUIPMENT.05.json`.
+
+- Ключей: **108**
+- Проверка `python3 tools/check_part.py ACKS-EQUIPMENT.05.json`: **OK (108 keys); All 1 part(s) OK**
+- Сомнения по терминам: «Выбивание дверей», «особый рубящий урон», «комплект снаряжения».

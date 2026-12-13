@@ -1,0 +1,27 @@
+[0m
+> build · hy4-flash-free
+I'll read the guide, glossary, and the source file I need to translate.
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-BATTLEMAP.02.json 
+> build · hy4-flash-free
+I've read the guide, glossary, and source. Now I'll write the translated file with all 104 keys preserved in order.
+[0m← [0mWrite work/translated/ACKS-BATTLEMAP.02.json
+Created file successfully: work/translated/ACKS-BATTLEMAP.02.json
+> build · hy4-flash-free
+Now I'll run the check script.
+[0m$ [0mpython3 tools/check_part.py ACKS-BATTLEMAP.02.json
+ACKS-BATTLEMAP.02.json: OK (103 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+[0m$ [0mpython3 -c "import json; a=json.load(open('work/source/ACKS-BATTLEMAP.02.json')); b=json.load(open('work/translated/ACKS-BATTLEMAP.02.json')); print('source',len(a),'translated',len(b)); print('keys equal:',list(a)==list(b))"
+source 103 translated 103
+keys equal: True
+> build · hy4-flash-free
+Готово. Переведён файл `work/translated/ACKS-BATTLEMAP.02.json`.
+
+- **Ключей:** 103 (порядок и состав полностью совпадают с исходником).
+- **Проверка:** `python3 tools/check_part.py ACKS-BATTLEMAP.02.json` → `OK (103 keys)`, `All 1 part(s) OK`. Замечаний нет.
+
+All place holders,单位的 abbreviations (ft/yd/mi/m/km), названия Foundry и пунктуация сохранены; латиница осталась только в `Foundry` и общепринятых единицах.

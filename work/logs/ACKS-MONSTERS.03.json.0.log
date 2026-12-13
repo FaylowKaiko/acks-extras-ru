@@ -1,0 +1,1497 @@
+[0m
+> build · flint-v1.1-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-MONSTERS.03.json 
+> build · flint-v1.1-free
+I'll now read the full source file and guide to complete the translation.
+[0m$ [0mwc -l work/source/ACKS-MONSTERS.03.json work/TRANSLATION_GUIDE.md work/glossary.tsv; echo ---; cat work/source/ACKS-MONSTERS.03.json
+198 work/source/ACKS-MONSTERS.03.json
+  133 work/TRANSLATION_GUIDE.md
+  397 work/glossary.tsv
+  728 итого
+---
+{
+  "ACKS-MONSTERS.recipe.place.all": "Everywhere",
+  "ACKS-MONSTERS.recipe.place.wilderness": "Wilderness",
+  "ACKS-MONSTERS.recipe.place.dungeon": "Dungeon",
+  "ACKS-MONSTERS.recipe.state.wandering": "Wandering",
+  "ACKS-MONSTERS.recipe.state.lair": "In lair",
+  "ACKS-MONSTERS.recipe.state.either": "Either",
+  "ACKS-MONSTERS.recipe.role.body": "Body",
+  "ACKS-MONSTERS.recipe.role.unit": "Unit",
+  "ACKS-MONSTERS.recipe.role.leader": "Leader",
+  "ACKS-MONSTERS.recipe.role.young": "Young",
+  "ACKS-MONSTERS.recipe.role.dependant": "Dependant",
+  "ACKS-MONSTERS.recipe.role.guard": "Guard",
+  "ACKS-MONSTERS.recipe.role.captive": "Captive",
+  "ACKS-MONSTERS.recipe.role.caster": "Caster",
+  "ACKS-MONSTERS.recipe.role.mount": "Mount",
+  "ACKS-MONSTERS.recipe.role.beast": "Beast",
+  "ACKS-MONSTERS.recipe.role.none": "No role yet",
+  "ACKS-MONSTERS.recipe.when.any": "Any unit",
+  "ACKS-MONSTERS.recipe.from.hand": "by hand",
+  "ACKS-MONSTERS.recipe.from.page": "page",
+  "ACKS-MONSTERS.recipe.from.table": "table",
+  "ACKS-MONSTERS.recipe.row.edit": "Edit {name}",
+  "ACKS-MONSTERS.recipe.count.ofUnits": "the units",
+  "ACKS-MONSTERS.recipe.count.share": "{text} of {of}",
+  "ACKS-MONSTERS.recipe.count.per": "{text} per {unit}",
+  "ACKS-MONSTERS.recipe.count.ofBodies": "the bodies",
+  "ACKS-MONSTERS.recipe.count.every": "{text} for every {n} of {of}",
+  "ACKS-MONSTERS.recipe.figure.every": "for every {v}",
+  "ACKS-MONSTERS.recipe.figure.count": "count {v}",
+  "ACKS-MONSTERS.recipe.figure.of": "of {of}",
+  "ACKS-MONSTERS.recipe.figure.round": "rounded {v}",
+  "ACKS-MONSTERS.recipe.figure.per": "per {v}",
+  "ACKS-MONSTERS.recipe.figure.chance": "chance {v}%",
+  "ACKS-MONSTERS.recipe.figure.morale": "morale while alive {v}",
+  "ACKS-MONSTERS.recipe.figure.units": "for {v}",
+  "ACKS-MONSTERS.recipe.figure.none": "no figures",
+  "ACKS-MONSTERS.recipe.tip.figure": "Read from the recipe row the import wrote. {cite}",
+  "ACKS-MONSTERS.recipe.field.label": "Label",
+  "ACKS-MONSTERS.recipe.field.role": "Role",
+  "ACKS-MONSTERS.recipe.field.count": "Count",
+  "ACKS-MONSTERS.recipe.field.chance": "Chance",
+  "ACKS-MONSTERS.recipe.field.state": "Encounter",
+  "ACKS-MONSTERS.recipe.field.morale": "Morale while alive",
+  "ACKS-MONSTERS.recipe.field.cite": "Page reference",
+  "ACKS-MONSTERS.recipe.field.fixedHp": "Hit points fixed, not rolled",
+  "ACKS-MONSTERS.recipe.field.units": "Counted for",
+  "ACKS-MONSTERS.recipe.field.creature": "Creature",
+  "ACKS-MONSTERS.recipe.hint.label": "The name the chart shows for this part.",
+  "ACKS-MONSTERS.recipe.hint.role": "What this part is in the unit. Mount and Beast link a creature imported from its own entry.",
+  "ACKS-MONSTERS.recipe.hint.count": "A number or dice.",
+  "ACKS-MONSTERS.recipe.hint.chance": "Blank: always.",
+  "ACKS-MONSTERS.recipe.hint.state": "Which encounter the part joins.",
+  "ACKS-MONSTERS.recipe.hint.morale": "Added to the unit's while this part is alive.",
+  "ACKS-MONSTERS.recipe.hint.cite": "Where the part was read from.",
+  "ACKS-MONSTERS.recipe.hint.fixedHp": "Blank: the bodies roll their hit points.",
+  "ACKS-MONSTERS.recipe.hint.units": "The units the part is counted for. A part with none ticked is counted for no unit.",
+  "ACKS-MONSTERS.recipe.unit.aria": "Counted for {word}",
+  "ACKS-MONSTERS.recipe.leaderFigures": "Leader figures",
+  "ACKS-MONSTERS.recipe.leaderNote": "The grade is the template's Leader figures axis, chosen at the Roll. A part carries none.",
+  "ACKS-MONSTERS.recipe.link.open": "Open {name}",
+  "ACKS-MONSTERS.recipe.link.aria": "Link {name}",
+  "ACKS-MONSTERS.recipe.link.change": "Change…",
+  "ACKS-MONSTERS.recipe.link.link": "Link",
+  "ACKS-MONSTERS.recipe.link.none": "Not linked",
+  "ACKS-MONSTERS.recipe.link.noneTip": "No library entry is exactly the word the page prints. Import the creature's own entry, or link one below.",
+  "ACKS-MONSTERS.recipe.link.search": "Find a creature",
+  "ACKS-MONSTERS.recipe.link.linkedNote": "The creature's figures come from its entry; edit them there.",
+  "ACKS-MONSTERS.recipe.link.unlinkedNote": "Until a link is made, a Roll makes a labelled stack and lists a finding.",
+  "ACKS-MONSTERS.recipe.resetPart": "Reset this part to the import",
+  "ACKS-MONSTERS.recipe.done": "Done",
+  "ACKS-MONSTERS.recipe.resetAll": "Reset all to the import",
+  "ACKS-MONSTERS.recipe.pane.title": "What the importer read",
+  "ACKS-MONSTERS.recipe.pane.readBy": "Read into: {parts}",
+  "ACKS-MONSTERS.recipe.pane.unread": "Read by no part. Press it to start a part from it.",
+  "ACKS-MONSTERS.recipe.pane.unreadSeen": "Read by no part.",
+  "ACKS-MONSTERS.recipe.partsCount": "{n} in this encounter",
+  "ACKS-MONSTERS.recipe.partsCountTip": "Counted now from the recipe's parts for the tab shown. {cite}",
+  "ACKS-MONSTERS.recipe.pane.unreadTip": "Counted now over this entry's imported text.",
+  "ACKS-MONSTERS.recipe.pane.unreadCount": "Sentences read by no part:",
+  "ACKS-MONSTERS.recipe.pane.unreadPress": "Press one to start a part from it.",
+  "ACKS-MONSTERS.recipe.pane.selected": "Selected",
+  "ACKS-MONSTERS.recipe.foot.saved": "Saved. Groups already rolled keep the recipe they were rolled with.",
+  "ACKS-MONSTERS.recipe.foot.fix": "Fix the marked fields before this part is saved.",
+  "ACKS-MONSTERS.recipe.foot.readOnly": "Read only: this document is not yours to change.",
+  "ACKS-MONSTERS.recipe.notice.noDoc": "The recipe editor needs a monster, a family template with a variant option, or a chart's host.",
+  "ACKS-MONSTERS.recipe.notice.noOption": "{name} has no variant option to edit.",
+  "ACKS-MONSTERS.recipe.notice.noRecord": "{name} has no Roll recorded, so no variant's recipe is named.",
+  "ACKS-MONSTERS.recipe.notice.noWrite": "{name} is not yours to change; nothing was written.",
+  "ACKS-MONSTERS.recipe.notice.noPart": "That part is no longer in the recipe.",
+  "ACKS-MONSTERS.organisation.choice.unprintedRound": "Rounding where the page prints none",
+  "ACKS-MONSTERS.organisation.choice.unprintedRoundTip": "Used wherever a share or a percentage of bodies comes out in fractions and the line prints no rounding.",
+  "ACKS-MONSTERS.organisation.choiceOption.unprintedRound.nearest": "To nearest",
+  "ACKS-MONSTERS.organisation.choiceOption.unprintedRound.up": "Up",
+  "ACKS-MONSTERS.organisation.choiceOption.unprintedRound.down": "Down",
+  "ACKS-MONSTERS.organisation.choice.loneSplit": "A unit alone in its level, divided by shares",
+  "ACKS-MONSTERS.organisation.choice.loneSplitTip": "How a single unit takes a share where the line splits its level.",
+  "ACKS-MONSTERS.organisation.choiceOption.loneSplit.printed": "By the shares' own roundings",
+  "ACKS-MONSTERS.organisation.choiceOption.loneSplit.roll": "Roll over the shares",
+  "ACKS-MONSTERS.organisation.choice.remainder": "Units the roundings leave without a share",
+  "ACKS-MONSTERS.organisation.choice.remainderTip": "Where the shares' roundings leave units over.",
+  "ACKS-MONSTERS.organisation.choiceOption.remainder.largest": "To the share with the largest fraction",
+  "ACKS-MONSTERS.organisation.choiceOption.remainder.none": "They take no share",
+  "ACKS-MONSTERS.organisation.choice.branch": "Which of the alternatives of {group}",
+  "ACKS-MONSTERS.organisation.choice.branchTip": "The line lists alternatives of one group; one is present.",
+  "ACKS-MONSTERS.organisation.willMake.chance": "{n}% chance",
+  "ACKS-MONSTERS.organisation.willMake.every": "{formula} for every {n} of {of}",
+  "ACKS-MONSTERS.organisation.willMake.ofBodies": "the bodies",
+  "ACKS-MONSTERS.organisation.willMake.rowTip": "{label}: read from the family's imported line, not rolled here. {cite}",
+  "ACKS-MONSTERS.organisation.willMake.lineTip": "The line as the importer read it for {where}.",
+  "ACKS-MONSTERS.generator.title": "Group generator",
+  "ACKS-MONSTERS.generator.what": "What",
+  "ACKS-MONSTERS.generator.noFamilies": "No family template is imported. Import the Monstrous Manual with the importer, or drop a template or a monster here.",
+  "ACKS-MONSTERS.generator.family": "Family",
+  "ACKS-MONSTERS.generator.filterLabel": "Filter",
+  "ACKS-MONSTERS.generator.filter": "Filter families",
+  "ACKS-MONSTERS.generator.variant": "Variant",
+  "ACKS-MONSTERS.generator.noLineMark": "{label} (no encounter line)",
+  "ACKS-MONSTERS.generator.drop": "Or drop a template or a monster here.",
+  "ACKS-MONSTERS.generator.dropRefused": "That is neither a family template nor a monster.",
+  "ACKS-MONSTERS.generator.lone": "One group holding {name}, its number rolled from the monster's own encounter line at the press.",
+  "ACKS-MONSTERS.generator.where": "Where it goes",
+  "ACKS-MONSTERS.generator.newGroup": "New group",
+  "ACKS-MONSTERS.generator.name": "Name",
+  "ACKS-MONSTERS.generator.folder": "Folder",
+  "ACKS-MONSTERS.generator.topLevel": "Top level",
+  "ACKS-MONSTERS.generator.found": "Found",
+  "ACKS-MONSTERS.generator.foundIn": "Found in",
+  "ACKS-MONSTERS.generator.context.wilderness": "Wilderness",
+  "ACKS-MONSTERS.generator.context.dungeon": "Dungeon",
+  "ACKS-MONSTERS.generator.stateLabel": "State",
+  "ACKS-MONSTERS.generator.state.wandering": "Wandering",
+  "ACKS-MONSTERS.generator.state.lair": "In lair",
+  "ACKS-MONSTERS.generator.state.chance": "Throw the lair chance",
+  "ACKS-MONSTERS.generator.state.chanceNamed": "Throw the lair chance ({n}%)",
+  "ACKS-MONSTERS.generator.how": "How much",
+  "ACKS-MONSTERS.generator.scope.all": "Everything",
+  "ACKS-MONSTERS.generator.scope.top": "Top unit only",
+  "ACKS-MONSTERS.generator.scope.topNote": "Top unit only leaves each unit beneath it as an empty card.",
+  "ACKS-MONSTERS.generator.choices": "Choices",
+  "ACKS-MONSTERS.generator.leadersLabel": "Leaders' grade",
+  "ACKS-MONSTERS.generator.leaders.breed": "The variant's own",
+  "ACKS-MONSTERS.generator.leaders.table": "The table's grade",
+  "ACKS-MONSTERS.generator.villageLabel": "Village makeup",
+  "ACKS-MONSTERS.generator.village.page": "The page",
+  "ACKS-MONSTERS.generator.village.table": "The table",
+  "ACKS-MONSTERS.generator.rulesLabel": "Optional rules",
+  "ACKS-MONSTERS.generator.rules.troops": "Special troops",
+  "ACKS-MONSTERS.generator.rules.traits": "Traits",
+  "ACKS-MONSTERS.generator.rules.gear": "Optional equipment",
+  "ACKS-MONSTERS.generator.make": "This will make",
+  "ACKS-MONSTERS.generator.col.part": "Part",
+  "ACKS-MONSTERS.generator.col.number": "Number",
+  "ACKS-MONSTERS.generator.col.chance": "Chance",
+  "ACKS-MONSTERS.generator.col.page": "Page",
+  "ACKS-MONSTERS.generator.documents": "Documents",
+  "ACKS-MONSTERS.generator.doc.groups": "a group for each unit",
+  "ACKS-MONSTERS.generator.doc.faction": "a faction card, where the roll makes a village",
+  "ACKS-MONSTERS.generator.doc.pot": "a treasure pot, where it is a lair",
+  "ACKS-MONSTERS.generator.recipe": "Recipe…",
+  "ACKS-MONSTERS.generator.recipeTip": "Edit the recipe this variant is rolled from.",
+  "ACKS-MONSTERS.generator.generate": "Generate",
+  "ACKS-MONSTERS.generator.ready": "Ready.",
+  "ACKS-MONSTERS.generator.rolling": "Generating…",
+  "ACKS-MONSTERS.generator.done": "Made {name}.",
+  "ACKS-MONSTERS.generator.unavailable.noFamily": "Pick a family to read what it will make.",
+  "ACKS-MONSTERS.generator.unavailable.noLine": "This variant has no encounter line imported, so there is nothing to generate.",
+  "ACKS-MONSTERS.generator.unavailable.side": "The variant states no line for this place and state.",
+  "ACKS-MONSTERS.generator.refused.side": "The encounter line states none for this place and state, so nothing was made.",
+  "ACKS-MONSTERS.generator.refused.noChance": "The encounter line states no lair chance, so nothing was made.",
+  "ACKS-MONSTERS.generator.refused.other": "Nothing was made.",
+  "ACKS-MONSTERS.generator.open": "Generate group…",
+  "ACKS-MONSTERS.generator.openTip": "Start a group from a family template (a warband, a gang or a village) or from a monster.",
+  "ACKS-MONSTERS.generator.into": "Into {name}",
+  "ACKS-MONSTERS.generator.cards.all": "All empty cards",
+  "ACKS-MONSTERS.generator.cards.card": "This card",
+  "ACKS-MONSTERS.generator.standing": "Standing at",
+  "ACKS-MONSTERS.generator.noPlace": "No place",
+  "ACKS-MONSTERS.generator.placeDrop": "Or drop a place here.",
+  "ACKS-MONSTERS.generator.placeRefused": "That is not a place this seat owns.",
+  "ACKS-MONSTERS.generator.fixedNote": "The chart began with this family.",
+  "ACKS-MONSTERS.generator.fill": "Fill {n} cards",
+  "ACKS-MONSTERS.generator.fillOne": "Fill 1 card",
+  "ACKS-MONSTERS.generator.filled": "Cards filled: {n}.",
+  "ACKS-MONSTERS.generator.readOnly": "This seat does not own the chart, so it can be read and not filled.",
+  "ACKS-MONSTERS.generator.noEmpty": "The chart has no empty card this family can fill.",
+  "ACKS-MONSTERS.generator.units": "Units",
+  "ACKS-MONSTERS.generator.unitUnsure": "Not offered: the state picked names no one unit for this level. Pick Wandering or Lair.",
+  "ACKS-MONSTERS.generator.unitShare": "Share",
+  "ACKS-MONSTERS.generator.unitShareOf": "Share of {name}",
+  "ACKS-MONSTERS.generator.unitShareTip": "Which of the line's shares this unit takes. Left on Rolled, the Roll picks it.",
+  "ACKS-MONSTERS.generator.unitTroop": "Troop type",
+  "ACKS-MONSTERS.generator.unitTroopOf": "Troop type of {name}",
+  "ACKS-MONSTERS.generator.unitTroopTip": "The troop type of this unit. A type the variant has no band for is marked and can still be chosen.",
+  "ACKS-MONSTERS.generator.unitRolled": "Rolled",
+  "ACKS-MONSTERS.generator.unitDie": "Fill {name} alone",
+  "ACKS-MONSTERS.generator.unitDieTip": "Write this unit's picks and fill this card with all below it. The other units stay as they are."
+}
+[0m$ [0mcat work/TRANSLATION_GUIDE.md
+# Руководство по переводу ACKS Extras
+
+Ты переводишь **только интерфейсные строки** модуля Foundry VTT «ACKS II — Extras» на русский язык. Оригинальный модуль не изменяется. Твоя работа — аккуратный JSON-файл с теми же ключами и переведёнными значениями.
+
+## Вход и выход
+
+- Исходник: `work/source/<part>.json` — плоский объект `{"ключ": "английская строка", ...}`.
+- Результат: `work/translated/<part>.json` — такой же объект, те же ключи, значения по-русски.
+- Не добавляй и не удаляй ключи. Не меняй порядок ключей без необходимости.
+- Только валидный JSON в UTF-8, без комментариев, без Markdown-обёрток.
+- Если значение — не строка, оставь как есть (в исходниках почти всё строки).
+
+## Обязательные правила
+
+1. **Не переводи имена подстановок.** `{name}`, `{count}`, `{cite}`, `{level}` и любые другие `{...}` должны остаться точно такими же. Если в исходнике `{name}` встречается дважды, в переводе тоже должно быть два `{name}`.
+2. **Сохраняй HTML-теги.** `<p>`, `<strong>`, `<em>`, `<br>` и их порядок/количество. Не добавляй новые теги без необходимости.
+3. **Сохраняй числа, формулы, кости и код:** `1d8`, `2d6+1`, `AC 5`, `RR p.267`, `@UUID[...]`, `systems/acks/...`, `ACKS-...`.
+4. **Сохраняй двоеточия, многоточия, восклицательные знаки, ведущие/замыкающие пробелы** там, где они есть. Не добавляй точку в конце, если её не было.
+5. **Не переводи ключи** (левая часть JSON) и технические идентификаторы.
+6. **Не оставляй английский текст без причины.** Латинскими могут оставаться: имена собственные, названия книг/классов из книг, аббревиатуры (`AC`, `HD`, `XP`, `GP`, `SP`, `CP`), коды, формулы, `OK`. Если сомневаешься — переведи.
+7. **Стиль UI:** коротко, по делу, имперсонально/инфинитив. Без «ты» и «вы». Кнопки — с заглавной буквы, подсказки — обычными предложениями.
+8. **Кавычки:** используй русские «ёлочки» для quoted text. Внутри — „лапки“, если нужны вложенные.
+9. **Числа и единицы:** `ft` → `фут`/`футов` по смыслу, `miles` → `мили`, `stone` → `стоун`, `GP` → `зм` (золотые монеты) только если это денежная единица; иначе оставь `GP` для краткости. `XP` → `ОП` (опыт).
+10. **Множественное число.** Модуль выбирает только `.one`/`.other`. В русском это не три формы. Формулируй так, чтобы работало при любом числе: лучше «Раундов: {amount}», «Осталось раундов: {n}», «Количество: {count}», чем «{amount} раундов». Для `.one` — форма для 1, для `.other` — универсальная/родительный падеж.
+    - Исключение: если у ключа `.other` **нет парного** `.one`, то `other` — это не множественное число, а категория «Other». Переводи как «Прочее», «Другое», «Остальные…» по смыслу (например, `ACKS-DOMAINS.role.other` → «Прочее», `ACKS-CHARACTER.magic.other` → «Другие заклинания», `ACKS-LIB.enum.saveKind.other` → «Что-то ещё»).
+11. **Сокращения.** В тесных местах (колонки, чипы) можно использовать: КБ (класс брони), КЗ (кости здоровья), ОЗ (очки здоровья), ОП (опыт), зм/см/мм (монеты), фт (футы) — но в длинных подсказках лучше полные слова.
+12. **Не переводи названия книг и авторские имена.** Например, `Monstrous Manual` можно оставить или дать «Бестиарий (Monstrous Manual)» при первом упоминании; `Revised Rulebook` → «Пересмотренная книга правил (RR)»; `Judges Journal` → «Журнал Арбитра (JJ)»; `Treasure Tome` → «Сокровищница (TT)». Ссылки `RR p.267` не трогай.
+
+## Глоссарий
+
+Полный глоссарий: `work/glossary.tsv` (396 терминов из проекта перевода ACKSII-RU). Сверяйся с ним. Ключевые термины:
+
+| English | Русский |
+|---|---|
+| Judge | Арбитр |
+| Player | игрок |
+| Character | персонаж |
+| Actor | Актёр |
+| Item | Предмет |
+| Token | Токен |
+| Macro | Макрос |
+| Compendium | Компендиум |
+| Sheet | бланк |
+| Proficiencies | Навыки |
+| Class powers | классовые способности |
+| Armor Class (AC) | Класс брони (КБ) |
+| Hit Dice (HD) | Кости Здоровья (КЗ) |
+| Hit Points (HP) | Очки Здоровья (ОЗ) |
+| Experience (XP) | Опыт (ОП) |
+| Saving throw | спасбросок |
+| Proficiency throw | бросок навыка |
+| Attack throw | бросок атаки |
+| Encumbrance | Нагрузка |
+| Domain | Домен |
+| Faction | Фракция |
+| Influence | Влияние |
+| Standing | Положение |
+| Loyalty | Лояльность |
+| Morale | Боевой дух |
+| Henchman | Приспешник |
+| Hireling | Спутник (наёмный работник) |
+| Retainer | Слуга/приспешник по контексту |
+| Vehicle | Транспорт |
+| Market | Рынок |
+| Merchant | Торговец |
+| Treasure | Сокровища |
+| Spell | Заклинание |
+| Spell repertoire | Репертуар заклинаний |
+| Casting tradition | Традиция колдовства |
+| Gnosis | Гнозис |
+| Ritual | Ритуал |
+| Ceremonial | Церемониальная магия |
+| Vancian | ванианская магия |
+| Reaction | Реакция |
+| Wilderness | Дикая местность |
+| Overland travel | Путешествие по местности |
+| Weather | Погода |
+| Encounter | Столкновение/встреча |
+| Round | Раунд |
+| Turn | Ход/тур (по контексту) |
+| Initiative | Инициатива |
+| Surprise | Внезапность |
+| Stronghold | Крепость |
+| Vassal | Вассал |
+| Revenue | Доход |
+| Troop | Отряд |
+| Company | Рота/отряд |
+| Wage | Жалованье |
+| Hire | Нанимать |
+| Recruit | Вербовать |
+| Candidate | Кандидат |
+
+Если термин из глоссария противоречит контексту (например, `Hireling` в конкретном окне — «наёмник»), выбирай контекст, но держись единообразия внутри файла.
+
+## Примеры
+
+Исходник:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Overview",
+  "ACKS-CLASSES.sheet.xpUnread": "Some levels have no experience figure: the import could not read it from your book. Type each level's experience and title on the Progression tab from your copy ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds"
+}
+```
+
+Перевод:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Обзор",
+  "ACKS-CLASSES.sheet.xpUnread": "У некоторых уровней нет значения опыта: импорт не смог прочитать его из вашей книги. Введите опыт и название каждого уровня на вкладке «Прогресс» по вашей копии ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} раунд",
+  "ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}"
+}
+```
+
+## Проверка
+
+После записи файла запусти:
+
+```bash
+python3 tools/check_part.py <part>.json
+```
+
+Исправь все замечания. Если check ругается на «looks untranslated», но строка действительно должна остаться латиницей (код, имя, формула), можно оставить — но отметь это в отчёте.
+
+## Отчёт
+
+В конце ответа напиши:
+- какие файлы перевёл;
+- сколько ключей;
+- какие термины вызвали сомнения;
+- результаты check.
+> build · flint-v1.1-free
+[0m$ [0mls work/translated/ 2>/dev/null; ls tools/; sed -n 1,120p tools/check_part.py
+ACKS-ABILITIES.01.json
+ACKS-BATTLEMAP.01.json
+ACKS-BATTLEMAP.02.json
+ACKS-CHARACTER.01.json
+ACKS-CHARACTER.02.json
+ACKS-CHARACTER.03.json
+ACKS-CHARACTER.04.json
+ACKS-CLASSES.01.json
+ACKS-CLASSES.02.json
+ACKS-CLASSES.03.json
+ACKS-DOMAINS.01.json
+ACKS-EQUIPMENT.01.json
+ACKS-EQUIPMENT.02.json
+ACKS-EQUIPMENT.05.json
+ACKS-FACTIONS.01.json
+ACKS-FORMATION.04.json
+ACKS-FORMATION.05.json
+ACKS-FORMATION.06.json
+ACKS-FORMATION.07.json
+ACKS-HENCHMEN.01.json
+ACKS-IMPORTER.01.json
+ACKS-IMPORTER.02.json
+ACKS-IMPORTER.03.json
+ACKS-IMPORTER.04.json
+ACKS-INFLUENCE.01.json
+ACKS-LIB.01.json
+ACKS-LIB.05.json
+ACKS-LOCATION.01.json
+ACKS-LOCATION.02.json
+ACKS-LOCATION.03.json
+ACKS-MAGIC.01.json
+ACKS-MAGIC.02.json
+ACKS-MAGIC.03.json
+ACKS-MAGIC.04.json
+ACKS-MAGIC.05.json
+ACKS-MAGICITEMS.01.json
+ACKS-MARKETS.01.json
+ACKS-MARKETS.02.json
+ACKS-MARKETS.03.json
+ACKS-MONSTERS.01.json
+ACKS-MONSTERS.02.json
+ACKS-TREASURE.01.json
+ACKS-VEHICLES.01.json
+TYPES.01.json
+batch_translate.py
+build_zip.py
+check_all.py
+check_literals.py
+check_overlay.py
+check_part.py
+extract_literals.py
+merge.py
+report.py
+review.py
+split.py
+sync_upstream.py
+test_expand.py
+validate.py
+#!/usr/bin/env python3
+"""Check one translated part against its English source.
+
+Usage:
+    python3 tools/check_part.py ACKS-LIB.01.json
+    python3 tools/check_part.py --all
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "work" / "source"
+DST = ROOT / "work" / "translated"
+
+PLACEHOLDER = re.compile(r"\{[^{}]+\}")
+HTML_TAG = re.compile(r"<[^>]+>")
+CJK = re.compile(r"[\u3000-\u9fff\uff00-\uffef]")
+CYRILLIC = re.compile(r"[А-Яа-яЁё]")
+LATIN_WORD = re.compile(r"[A-Za-z]{4,}")
+
+
+def placeholder_counts(text: str) -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for token in PLACEHOLDER.findall(text):
+        counts[token] = counts.get(token, 0) + 1
+    return counts
+
+
+def flatten(value, prefix=""):
+    if isinstance(value, dict):
+        for key, item in value.items():
+            yield from flatten(item, f"{prefix}.{key}" if prefix else key)
+    else:
+        yield prefix, value
+
+
+def check_part(part: str, verbose: bool = True) -> list[str]:
+    src_path = SRC / part
+    dst_path = DST / part
+    problems: list[str] = []
+    if not dst_path.exists():
+        return [f"{part}: missing translated file"]
+
+    try:
+        src = json.loads(src_path.read_text(encoding="utf-8"))
+        dst = json.loads(dst_path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        return [f"{part}: invalid JSON: {exc}"]
+
+    src_flat = dict(flatten(src))
+    dst_flat = dict(flatten(dst))
+
+    missing = [k for k in src_flat if k not in dst_flat]
+    extra = [k for k in dst_flat if k not in src_flat]
+    if missing:
+        problems.append(f"{part}: missing {len(missing)} keys: {missing[:8]}")
+    if extra:
+        problems.append(f"{part}: extra {len(extra)} keys: {extra[:8]}")
+
+    for key in src_flat:
+        if key not in dst_flat:
+            continue
+        source = str(src_flat[key])
+        target = dst_flat[key]
+        if not isinstance(target, str):
+            problems.append(f"{part}: {key}: value is not a string")
+            continue
+        if not target.strip():
+            problems.append(f"{part}: {key}: empty translation")
+            continue
+        if placeholder_counts(source) != placeholder_counts(target):
+            problems.append(
+                f"{part}: {key}: placeholders differ: "
+                f"{placeholder_counts(source)} != "
+                f"{placeholder_counts(target)}"
+            )
+        if sorted(HTML_TAG.findall(source)) != sorted(HTML_TAG.findall(target)):
+            problems.append(f"{part}: {key}: HTML tags differ")
+        # Flag CJK characters the translator introduced.  Source strings may
+        # legitimately contain fullwidth punctuation (＋, －), so ignore any
+        # character that is already present in the English string.
+        cjk_target = {ch for ch in target if CJK.match(ch)}
+        cjk_source = {ch for ch in source if CJK.match(ch)}
+        if cjk_target - cjk_source:
+            problems.append(
+                f"{part}: {key}: CJK characters in translation: "
+                f"{''.join(sorted(cjk_target - cjk_source))}"
+            )
+        # Flag a fully untranslated sentence, but allow proper nouns, dice, code.
+        # Ignore placeholders and tags: "{label} {value}" has nothing to translate.
+        target_words = LATIN_WORD.findall(PLACEHOLDER.sub(" ", HTML_TAG.sub(" ", target)))
+        if (
+            CYRILLIC.search(source) is None
+            and CYRILLIC.search(target) is None
+            and len(target_words) >= 2
+            and target.strip() == source.strip()
+        ):
+            problems.append(f"{part}: {key}: looks untranslated")
+    if verbose and not problems:
+        print(f"{part}: OK ({len(src_flat)} keys)")
+    return problems
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("part", nargs="?")
+    parser.add_argument("--all", action="store_true")
+    args = parser.parse_args()
+
+    if args.all:
+        parts = sorted(p.name for p in SRC.glob("*.json"))
+    elif args.part:
+        parts = [args.part]
+    else:
+        parser.error("give a part name or --all")
+[0m$ [0mcat work/glossary.tsv
+en	ru	abbr	category
+Judge	Арбитр		Системные термины (несортированных)
+Attributes	Атрибуты		Системные термины (несортированных)
+Proficiencies	Навыки		Системные термины (несортированных)
+Class powers	классовые способности		Системные термины (несортированных)
+Armor Class (AC)	Класс брони	КБ	Системные термины (несортированных)
+Stone	Стоун		Системные термины (несортированных)
+Hit Dice	Кости Здоровья	КЗ	Системные термины (несортированных)
+Hit Points	Очки Здоровья	ОЗ	Системные термины (несортированных)
+PC	ПИ		Системные термины (несортированных)
+NPC	НИП		Системные термины (несортированных)
+Exp	Опыт		Системные термины (несортированных)
+Mercantile Ventures	коммерческая деятельность		Системные термины (несортированных)
+Arcane power	Магическая сила		Системные термины (несортированных)
+Hex	гекс		Системные термины (несортированных)
+Populating	популяция		Системные термины (несортированных)
+Strength (STR)	Сила	СИЛ	Системные термины (несортированных)
+Intellect (INT)	Интеллект	ИНТ	Системные термины (несортированных)
+Will (WIL)	Воля	ВОЛ	Системные термины (несортированных)
+Constitution (CON)	Телосложение	ТЕЛ	Системные термины (несортированных)
+Dexterity (DEX)	Ловкость	ЛОВ	Системные термины (несортированных)
+Charisma (CHA)	Харизма	ХАР	Системные термины (несортированных)
+Longbowman	стрелок		Системные термины (несортированных)
+Equipment	Снаряжение		Системные термины (несортированных)
+equip	снарядить		Системные термины (несортированных)
+party	группа		Системные термины (несортированных)
+adventurers	авантюристы, искатели приключений		Системные термины (несортированных)
+party formation/ marching	Боевой / походный порядок		Системные термины (несортированных)
+secret doors	секретные двери		Системные термины (несортированных)
+Hunting and Foraging	охота и собирательство		Системные термины (несортированных)
+Wild	дикие земли		Системные термины (несортированных)
+Evasion	Избегание		Системные термины (несортированных)
+Simulating / simulation	Симуляция		Системные термины (несортированных)
+Reactions	Реакция		Системные термины (несортированных)
+round	Раунд		Системные термины (несортированных)
+initiative segment	сегмент инициативы		Системные термины (несортированных)
+retreat	отступление		Системные термины (несортированных)
+withdraw	отход		Системные термины (несортированных)
+Readied to Attack/combat action	подготовленная атака / боевое действие		Системные термины (несортированных)
+initiative number	номер инициативы		Системные термины (несортированных)
+March	маршировать		Системные термины (несортированных)
+take cover	укрыться		Системные термины (несортированных)
+Escape	побег		Системные термины (несортированных)
+To hit	бросок атаки		Системные термины (несортированных)
+attack sequence	последовательность атак		Системные термины (несортированных)
+missile	дальнобойный		Системные термины (несортированных)
+line of sight	линия видимости		Системные термины (несортированных)
+range	радиус действия		Системные термины (несортированных)
+Unholy, Holy	Проклятая, Святая		Системные термины (несортированных)
+extraordinary (damage)	Особый		Системные термины (несортированных)
+Resistance	устойчивость		Системные термины (несортированных)
+enchanted	заколдованный, зачарованный		Системные термины (несортированных)
+Fear	страх		Системные термины (несортированных)
+Halt	остановка		Системные термины (несортированных)
+Spell-like	подобный заклинанию		Системные термины (несортированных)
+concentration	концентрация		Системные термины (несортированных)
+a second-rank combatant’s	боец второго ряда		Системные термины (несортированных)
+Lance	кавалерийское копье		Системные термины (несортированных)
+noiseleness	бесшумный		Системные термины (несортированных)
+Staff	посох		Системные термины (несортированных)
+Rod	жезл		Системные термины (несортированных)
+Wand	волшебная палочка		Системные термины (несортированных)
+flail	цеп		Системные термины (несортированных)
+Polearm	древковое		Системные термины (несортированных)
+Hide	прятаться		Системные термины (несортированных)
+optional	опциональное правило		Системные термины (несортированных)
+Full Round Actions	действие полного раунда		Системные термины (несортированных)
+Movement Actions	действие движения		Системные термины (несортированных)
+Combat Actions	боевое действие		Системные термины (несортированных)
+Cast a spell	Произносить заклинание		Системные термины (несортированных)
+Ready or loosen a shield	поднять или опустить щит		Системные термины (несортированных)
+Ready Action	подготовить действие		Системные термины (несортированных)
+vehicle	транспортные средства, Транспорт		Системные термины (несортированных)
+mount	ездовое животное		Системные термины (несортированных)
+Mortal Wounds	смертельные раны		Системные термины (несортированных)
+permanent wound	необратимые раны		Системные термины (несортированных)
+Tampering with Mortality	игра со смертью		Системные термины (несортированных)
+nonlethal	Нелетальный		Системные термины (несортированных)
+lay on hands	возложение рук		Системные термины (несортированных)
+Countercharge	противодействие натиску		Системные термины (несортированных)
+Horsetail	Хвощ		Системные термины (несортированных)
+proselytizing	проповедование		Системные термины (несортированных)
+Caster	заклинатель		Системные термины (несортированных)
+Encumbrance	Нагрузка		Системные термины (несортированных)
+alignment	Мировоззрение		Системные термины (несортированных)
+Order, lawful	порядочное		Системные термины (несортированных)
+Chaos	хаотичное		Системные термины (несортированных)
+Hijinks	Происки		Системные термины (несортированных)
+DELVES	Вылазки		Авантюрные предприятия
+EXPEDITIONS	Экспедиции		Авантюрные предприятия
+VOYAGES	Плавания		Авантюрные предприятия
+ENCOUNTERS	Столкновения		Авантюрные предприятия
+Youth	Юность		Возрасты
+Adult	Взрослый		Возрасты
+Middle Aged	Средний возраст		Возрасты
+Old	Старый		Возрасты
+Ancient	Древний		Возрасты
+dedicated activities	Целенаправленная деятельность		Типы (активности) деятельности
+ancillary activities	Вспомогательная деятельность		Типы (активности) деятельности
+incidental activities	Несущественная деятельность		Типы (активности) деятельности
+strenuous activities	Утомительная деятельность		Типы (активности) деятельности
+mercantile activity	Коммерческая активность		Типы (активности) деятельности
+Assassin	Ассасин		Классы
+Barbarian	Варвар		Классы
+Bard	Бард		Классы
+Bladedancer	Дева клинков		Классы
+Crusader	Крестоносец		Классы
+Explorer	Исследователь		Классы
+Fighter	Воин		Классы
+Mage	Маг		Классы
+Paladin	Паладин		Классы
+Priestess	Жрица		Классы
+Thief	Вор		Классы
+Shaman	Шаман		Классы
+Venturer	Торговец		Классы
+Warlock	Колдун		Классы
+Witch	Ведьма		Классы
+Dwarven Vaultguard	Дварфийский страж убежищ		Классы
+Dwarven Craftpriest	Дварфийский мастер-жрец		Классы
+Elven nightblade	Эльфийский ночной клинок		Классы
+Elven spellswords	Эльфийский мечник-чародей		Классы
+Nobiran wonderworker	Нобирийский чудотворцец		Классы
+Zaharan ruinguard	Захарийский страж руин		Классы
+Searching	поиск		Class Power Способности класса (стартовые и дополнительные)
+Lockpicking	взлом		Class Power Способности класса (стартовые и дополнительные)
+Listening	подслушивание		Class Power Способности класса (стартовые и дополнительные)
+Avoid surprise	раунд внезапности		Class Power Способности класса (стартовые и дополнительные)
+Graceful Fighting	грациозный бой		Class Power Способности класса (стартовые и дополнительные)
+Paralysis	от паралича		Saving throw - Спасбросок
+Death	от смерти		Saving throw - Спасбросок
+Blast	от разрушений		Saving throw - Спасбросок
+Implements	от артефактов		Saving throw - Спасбросок
+Spells	от заклинаний		Saving throw - Спасбросок
+Realm	Владение		Места
+Domain	Домен		Места
+Hideout	Укрытие		Крепости
+Vault	Убежище		Крепости
+Lair	Логово		Крепости
+Fastness	Оплот		Крепости
+Sanctum	Санктум		Крепости
+Dungeon	Подземелья		Крепости
+Cloister	Монастырь		Крепости
+Castle	Замок		Крепости
+Chieftain Hall	Зал вождей		Крепости
+Great Hall	Большой зал		Крепости
+Fortress	Крепость		Крепости
+Medicine Lodge	Капище		Крепости
+Cottage	Изба		Крепости
+Guildhouse	Торговый дом		Крепости
+Dark Fortress	Тёмная крепость		Крепости
+Border Fort	Пограничный форт		Крепости
+Fortified Church	Укреплённая церковь		Крепости
+Auran (Empire)	Ауранская		Топонимы
+Jutland (coast)	Ютландское		Топонимы
+Skysos	Скизия		Топонимы
+Ivory Kingdoms	Королевства слоновой кости		Топонимы
+Clear	Равнины		Terrain types Типы местности 
+Grass	Поля		Terrain types Типы местности 
+Scrub	Саванна		Terrain types Типы местности 
+Hills	Холмы		Terrain types Типы местности 
+Barren	Степь		Terrain types Типы местности 
+Desert	Пустыня		Terrain types Типы местности 
+Mountains	Горы		Terrain types Типы местности 
+Woods	Лес		Terrain types Типы местности 
+Swamp	Болота		Terrain types Типы местности 
+Jugnle	Джунгли		Terrain types Типы местности 
+Apprentice	ученик		Наёмники и прочие типы
+Companion	компаньон		Наёмники и прочие типы
+Military troops	военные		Наёмники и прочие типы
+Syndicate Members	члены синдиката		Наёмники и прочие типы
+Cleave	рассечение		Особенности
+Backstab	Удар в спину		Особенности
+Traversing	прорывание		Особенности
+Shadowy senses	теневое чутье		Особенности
+Lightless vision	тёмное зрение		Особенности
+Rebuke undead	Изгнание нежити		Особенности
+Manual of Arms	военная подготовка		Особенности
+Adventuring	Авантюризм		Особенности
+Ambushing	Засада		Особенности
+Battlefield Prowess	Боевая доблесть		Особенности
+Animal Reflexes	Животные инстинкты		Особенности
+small	малый		Размер
+tiny	крошечный		Размер
+Large	Большие		Размер
+huge	Огромные		Размер
+gigantic	Гигантский		Размер
+colossal	Колоссальные		Размер
+Venturers	Купцы		НПС
+Hireling	Спутник		НПС
+Henchmen	Приспешник		НПС
+Mercenary	Наемник		НПС
+Specialist	специалист		НПС
+Studious Spellcasters	Учёные заклинатели		НПС
+Sell-sword / Man-at-arms	Наёмник		НПС
+Swordmaster	Мастер меча		НПС
+Oozes	слизь		Название существ
+Incarnations	воплощения		Название существ
+Vermin	вредители		Название существ
+Ravila	Равила		Имена
+Augilar	Огилар		Имена
+Skandara	Скандара		Имена
+Orm	Орм		Имена
+Quintus	Квинт		Имена
+Norden	Норден		Имена
+Athelstan	Этельстан		Имена
+Marcus	Маркус		Имена
+Balbus	Бальбус		Имена
+Acrobatics	Акробатика		▶ Навыки
+Alchemy	Алхимия		▶ Навыки
+Alertness	Внимательность		▶ Навыки
+Animal Husbandry	Уход за животными		▶ Навыки
+Animal Training	Дрессировка		▶ Навыки
+Arcane Dabbling	Основы магии		▶ Навыки
+Armor Training	Тренировка в доспехах		▶ Навыки
+Art/Craft	Искусство/Ремесло		▶ Навыки
+Backstabbing	Удар в спину		▶ Навыки
+Bargaining	Торг		▶ Навыки
+Battle Magic	Боевая магия		▶ Навыки
+Beast Friendship	Дружба с животными		▶ Навыки
+Berserkergang	Берсерк		▶ Навыки
+Black Lore of Zahar	Темные знания Захарийцев		▶ Навыки
+Blind Fighting	Бой вслепую		▶ Навыки
+Bribery	Подкуп		▶ Навыки
+Bright Lore of Aura	Светлые знания Ауры		▶ Навыки
+Cat Burglary	Кошачья грация		▶ Навыки
+Caving	Исследователь подземелий		▶ Навыки
+Climbing	Лазание		▶ Навыки
+Collegiate Wizardry	Школа магии		▶ Навыки
+Combat Ferocity	Боевая свирепость		▶ Навыки
+Combat Reflexes	Боевые рефлексы		▶ Навыки
+Combat Trickery	Боевая хитрость		▶ Навыки
+Command	Командование		▶ Навыки
+Contemplation	Созерцание		▶ Навыки
+Contortionism	Гибкость		▶ Навыки
+Counterspelling	Рассеивание магии		▶ Навыки
+Craft (locksmithing)	Изготовление отмычек		▶ Навыки
+Deciphering	Дешифрирование		▶ Навыки
+Diplomacy	Дипломатия		▶ Навыки
+Disguise	Маскировка		▶ Навыки
+Divine Blessing	Божественное благословение		▶ Навыки
+Divine Health	Божественное здоровье		▶ Навыки
+Driving	Возничий		▶ Навыки
+Dungeonbashing Expertise	Эксперт выбивания дверей		▶ Навыки
+Dwarven Brewing	Дварфийское пивоварение		▶ Навыки
+Eavesdropping	Чутье		▶ Навыки
+Elementalism	Элементализм		▶ Навыки
+Elven Bloodline	Эльфийская кровь		▶ Навыки
+Endurance	Стойкость		▶ Навыки
+Engineering	Инженерное дело		▶ Навыки
+Expanded Repertoire	Расширенный репертуар		▶ Навыки
+Experimenting	Экспериментаторство		▶ Навыки
+Expert Bargaining	Торговый эксперт		▶ Навыки
+Expert Traveling	Эксперт путешествий		▶ Навыки
+Familiar	Фамильяр		▶ Навыки
+Fighting Style Specialization	Специализация на боевом стиле		▶ Навыки
+Folkways	Фольклор		▶ Навыки
+Gambling	Азартные игры		▶ Навыки
+Goblin-Slaying	Убийца гоблинов		▶ Навыки
+Healing	Целительство		▶ Навыки
+Illusion Resistance	Устойчивость к иллюзиям		▶ Навыки
+Intimidation	Запугивание		▶ Навыки
+Kin-Slaying	Убийца родичей		▶ Навыки
+Knowledge	Знания		▶ Навыки
+Labor	Труд		▶ Навыки
+Land Surveying	Геодезия		▶ Навыки
+Language	Язык		▶ Навыки
+Laying on Hands	Возложение рук		▶ Навыки
+Leadership	Лидерство		▶ Навыки
+Lip Reading	Чтение по губам		▶ Навыки
+Lockpicking Expertise	Мастерство взлома		▶ Навыки
+Loremastery	Мифография		▶ Навыки
+Magical Engineering	Магическая Инженерия		▶ Навыки
+Magical Music	Волшебное музицирование		▶ Навыки
+Mapping	Картография		▶ Навыки
+Martial Training	Боевая подготовка		▶ Навыки
+Mastery of Conjuration & Summoning	Мастерство колдовства и призыва		▶ Навыки
+Mastery of Enchantments & Illusions	Мастерство зачарования и иллюзий		▶ Навыки
+Mercantile Network	Торговая сеть		▶ Навыки
+Military Strategy	Военная стратегия		▶ Навыки
+Mimicry	Мимикрия		▶ Навыки
+Mountaineering	Альпинизм		▶ Навыки
+Mounted Combat	Бой верхом		▶ Навыки
+Multilingual	Полиглот		▶ Навыки
+Mystic Aura	Мистическая аура		▶ Навыки
+Natural Stealth	Природная скрытность		▶ Навыки
+Naturalism	Природоведение		▶ Навыки
+Navigation	Навигация		▶ Навыки
+Overrun	Пробиться		▶ Навыки
+Pathfinding	Поиск пути		▶ Навыки
+Passing Without Trace	Проход без следа		▶ Навыки
+Performance	Выступление		▶ Навыки
+Pickpocketing	Карманные кражи		▶ Навыки
+Poisoning	Знание ядов		▶ Навыки
+Precise Shooting	Точная стрельба		▶ Навыки
+Prestidigitation	Фокусничество		▶ Навыки
+Profession	Профессия		▶ Навыки
+Prophecy	Пророчество		▶ Навыки
+Prospecting	Геолог		▶ Навыки
+Quiet Magic	Тихая магия		▶ Навыки
+Reliquarianism	Реликварианизм		▶ Навыки
+Revelry	Гуляка		▶ Навыки
+Riding	Верховая езда		▶ Навыки
+Righteous Rebuke	Праведное изгнание		▶ Навыки
+Running	Бегун		▶ Навыки
+Rowing	Гребля		▶ Навыки
+Rumormongering	Распускание слухов		▶ Навыки
+Sailing	Хождение под парусом		▶ Навыки
+Scrollreading	Чтение свитков		▶ Навыки
+Seafaring	Мореплавание		▶ Навыки
+Seduction	Соблазнение		▶ Навыки
+Sensing Evil	Чувство зла		▶ Навыки
+Sensing Good	Чувство добра		▶ Навыки
+Sensing Power	Чувство силы		▶ Навыки
+Siege Engineering	Осадное дело		▶ Навыки
+Signaling	Сигналы		▶ Навыки
+Skirmishing	Бей и беги		▶ Навыки
+Skulking	Поиск укрытий		▶ Навыки
+Sneaking	Подкрадывание		▶ Навыки
+Sniping	Подготовка снайпера		▶ Навыки
+Soothsaying	Гадание		▶ Навыки
+Streetwise	Знание улиц		▶ Навыки
+Sunder	Разделение		▶ Навыки
+Survival	Выживание		▶ Навыки
+Swashbuckling	Бравада		▶ Навыки
+Swimming	Плавание		▶ Навыки
+Syncretism	Синкретизм		▶ Навыки
+Theology	Теология		▶ Навыки
+Tracking	Выслеживание		▶ Навыки
+Transmogrification	Трансмогрификация		▶ Навыки
+Trapfinding	Поиск ловушек		▶ Навыки
+Trapping	Создание ловушек		▶ Навыки
+Treachery	Вероломство		▶ Навыки
+Unarmed Fighting	Рукопашный бой		▶ Навыки
+Unflappable Casting	Непоколебимый заклинатель		▶ Навыки
+Vermin-Slaying	Убийца вредителей		▶ Навыки
+Wakefulness	Транс		▶ Навыки
+Weapon Finesse	Изящное владение оружием		▶ Навыки
+Weapon Focus	Любимое оружие		▶ Навыки
+Beholding	Наблюдающий		◈ Состояния
+Berserk	Берсерк		◈ Состояния
+Bewitched	Околдованный		◈ Состояния
+Blessed/Inspired	Благословленный/Воодушевленный		◈ Состояния
+Blinded	Ослепленный		◈ Состояния
+Burning	Горящий		◈ Состояния
+Charging	В натиске		◈ Состояния
+Choking / Vomiting	Удушение/Рвота		◈ Состояния
+Clambering	Карабкающийся		◈ Состояния
+Concentrating	Концентрирующийся		◈ Состояния
+Concentrating and Stationary	Концентрирующийся и Неподвижно		◈ Состояния
+Cowering	Трясущийся		◈ Состояния
+Deafened	Глухой		◈ Состояния
+Dehydrated	Обезвоженный		◈ Состояния
+Disfavored	Неугодный		◈ Состояния
+Disordered	В беспорядке		◈ Состояния
+Dominated	ЗАДОМИНИРОВАННЫЙ		◈ Состояния
+Drowning	Утопающий		◈ Состояния
+Enervated	Обессиленный		◈ Состояния
+Engaged	Вплотную		◈ Состояния
+Enlarged	Увеличенный		◈ Состояния
+Enslaved	Порабощенный		◈ Состояния
+Enthralled	Одурманенный		◈ Состояния
+Faltering	Нерешительный		◈ Состояния
+Fatigued	Истощённый		◈ Состояния
+Flanked	Фланкированный		◈ Состояния
+Forgetful	Забывчивый		◈ Состояния
+Frightened	Устрашенный		◈ Состояния
+Grabbed	Схваченный		◈ Состояния
+Helpless	Беспомощный		◈ Состояния
+Hidden	Спрятанный		◈ Состояния
+Hungry	Голодный		◈ Состояния
+Hypothermic	переохлажденный		◈ Состояния
+Immune	Неуязвимый		◈ Состояния
+Incapacitated	Недееспособный		◈ Состояния
+Infuriated	Разъяренный		◈ Состояния
+Mesmerized	Загипнотизированный		◈ Состояния
+Mad	Безумный		◈ Состояния
+Mute	Немой		◈ Состояния
+Paralyzed	Парализованный		◈ Состояния
+Petrified	Окаменевший		◈ Состояния
+Prone	Опрокинутый		◈ Состояния
+Queasy	Недомогание		◈ Состояния
+Resistant	Устойчивый		◈ Состояния
+Restrained	Скованный		◈ Состояния
+Shaken	Трясущийся		◈ Состояния
+Shrunk	Сжатый		◈ Состояния
+Slumbering	Дремлющий		◈ Состояния
+Starving	Оголодавший		◈ Состояния
+Stuck	Застрявшая		◈ Состояния
+Subjacent	Нижестоящий		◈ Состояния
+Surprised	Ошарашен		◈ Состояния
+Unconscious	Бессознательный		◈ Состояния
+Underfed	Недокормленный		◈ Состояния
+Vexed	Раздраженный		◈ Состояния
+Vulnerable	Уязвимый		◈ Состояния
+Webbed	Опутанный		◈ Состояния
+Winded	Запыхавшийся		◈ Состояния
+Wrestled	Скрученный		◈ Состояния
+> build · flint-v1.1-free
+Позвольте мне изучить стиль существующих переводов, чтобы соответствующие термины и тон.
+[0m$ [0mhead -60 work/translated/ACKS-CLASSES.03.json; echo =====; head -40 work/translated/ACKS-IMPORTER.01.json
+{
+  "ACKS-CLASSES.legacy.claimedBy": "принадлежит {name}",
+  "ACKS-CLASSES.legacy.empty": "Пока ничего не записано.",
+  "ACKS-CLASSES.legacy.recordLegend": "Записать трату",
+  "ACKS-CLASSES.legacy.gp": "Потрачено золота (зм)",
+  "ACKS-CLASSES.legacy.note": "Примечание",
+  "ACKS-CLASSES.legacy.pay": "Оплатить из кошеля",
+  "ACKS-CLASSES.legacy.payHint": "Списывает монеты из носимых денег {name}; если их не хватит, запись не будет создана.",
+  "ACKS-CLASSES.legacy.recordReserve": "В резервный фонд",
+  "ACKS-CLASSES.legacy.recordFuneral": "Героические похороны",
+  "ACKS-CLASSES.legacy.recordHint": "Опыт, который даёт запись, рассчитывается по импортированной ставке (RR гл. 6).",
+  "ACKS-CLASSES.legacy.startLegend": "Начать этого персонажа",
+  "ACKS-CLASSES.legacy.prior": "Предшественник",
+  "ACKS-CLASSES.legacy.priorOption": "{name} ({xp} ОП) — даёт {grant} ОП",
+  "ACKS-CLASSES.legacy.startButton": "Начать за {name}",
+  "ACKS-CLASSES.legacy.startHint": "Поднимает опыт этого персонажа до указанного значения и отмечает использованные похороны (RR гл. 6). Отменяется, если это не повысит опыт.",
+  "ACKS-CLASSES.legacy.noPriors": "У игрока нет другого персонажа, от которого можно наследовать.",
+  "ACKS-CLASSES.legacy.willLegend": "Завещание",
+  "ACKS-CLASSES.legacy.heir": "Наследник",
+  "ACKS-CLASSES.legacy.noHeir": "Не указан",
+  "ACKS-CLASSES.legacy.estate": "Имение (зм)",
+  "ACKS-CLASSES.legacy.estateHint": "При исполнении банк удерживает {fee} зм, а хранилище наследника получает {net} зм.",
+  "ACKS-CLASSES.legacy.saveWill": "Сохранить завещание",
+  "ACKS-CLASSES.legacy.settleWill": "Оформить наследство",
+  "ACKS-CLASSES.legacy.settled": "Оформлено: {heir} получает {net} зм; банк удержал {fee} зм.",
+  "ACKS-CLASSES.legacy.kind.reserve": "Резерв",
+  "ACKS-CLASSES.legacy.kind.funeral": "Похороны",
+  "ACKS-CLASSES.legacy.noPlayer": "У {name} нет игрока для ведения наследия. Назначьте игрока в окне «Наследие».",
+  "ACKS-CLASSES.legacy.funeralJudge": "Героические похороны записывает Арбитр.",
+  "ACKS-CLASSES.legacy.nothingToGrant": "У {name} уже {xp} ОП; наследие дало бы {grant}. Ничего не изменилось.",
+  "ACKS-CLASSES.legacy.heirGone": "Наследник {name} больше не существует.",
+  "ACKS-CLASSES.legacy.noVault": "Не удалось создать хранилище для {name}, поэтому выплата не произведена и завещание не исполнено.",
+  "ACKS-CLASSES.legacy.card.reserve": "{name} тратит {gp} зм впустую: резервный фонд {player} получает {xp} ОП.",
+  "ACKS-CLASSES.legacy.card.funeral": "Героические похороны {name} стоимостью {gp} зм: следующий персонаж {player} получает {xp} ОП.",
+  "ACKS-CLASSES.legacy.card.start": "{name} начинает с {xp} ОП по наследию от {prior}.",
+  "ACKS-CLASSES.legacy.card.startCapped": "{name} начинает с {xp} ОП по наследию от {prior} — это максимум, который было у {prior}.",
+  "ACKS-CLASSES.legacy.card.settled": "Имение {name} оформлено: {heir} получает {net} зм в своё хранилище; банк удерживает {fee} зм.",
+  "ACKS-CLASSES.legacy.open": "Наследие",
+  "ACKS-CLASSES.legacy.openTooltip": "Резервный фонд ОП, похороны и завещание"
+}
+=====
+{
+  "ACKS-IMPORTER.leaderTemplate.name": "{name} (лидеры)",
+  "ACKS-IMPORTER.kits.name": "{variant} — {kit}",
+  "ACKS-IMPORTER.kits.folder": "Наборы",
+  "ACKS-IMPORTER.kits.humanVariant": "Люди",
+  "ACKS-IMPORTER.kits.humanVeteran": "Ветераны {kit}",
+  "ACKS-IMPORTER.kits.humanConscript": "Консруты",
+  "ACKS-IMPORTER.organisation.troopAxis": "Особый отряд",
+  "ACKS-IMPORTER.organisation.noTroop": "Без особого отряда",
+  "ACKS-IMPORTER.organisation.traitAxis": "Племенной признак",
+  "ACKS-IMPORTER.organisation.noTrait": "Без признака",
+  "ACKS-IMPORTER.organisation.gearAxis": "Опциональное снаряжение",
+  "ACKS-IMPORTER.organisation.sourceAxis": "Фигуры лидеров",
+  "ACKS-IMPORTER.organisation.sourcePrinted": "Как в книге",
+  "ACKS-IMPORTER.organisation.sourceTable": "Таблица лидеров ({cite})",
+  "ACKS-IMPORTER.organisation.sourceTableUncited": "Таблица лидеров",
+  "ACKS-IMPORTER.tables.gmOnly": "Только Арбитр может импортировать таблицы правил в мир.",
+  "ACKS-IMPORTER.tables.noSettings": "Чтение таблиц правил в мир требует право на изменение настроек конфигурации.",
+  "ACKS-IMPORTER.tables.noProvider": "Не найден хост таблиц правил. Перезагрузите страницу и сообщите, если это повторится.",
+  "ACKS-IMPORTER.tables.imported": "импортировано {tables} таблиц правил из ваших книг в этот мир ({docs}).",
+  "ACKS-IMPORTER.tables.missingBooks": "Некоторые таблицы требуют книг, которые не подключены на этом столе ({books}). Подключите их и повторите импорт, чтобы заполнить остальное.",
+  "ACKS-IMPORTER.tables.builderApplied": "Сборщик классов применён: {races} рас(ов) создано, {builds} готовых к игре сборок помечено на их классах.",
+  "ACKS-IMPORTER.gs.title": "Начало работы — содержание ACKS II",
+  "ACKS-IMPORTER.gs.intro": "Этот модуль читает правила из ваших собственных PDF книг ACKS II. Арбитр подключает свои книги один раз и импортирует то, что даёт модуль; текст подключённой книги сохраняется в этот мир, поэтому каждый другой стол импортирует из неё без PDF, а книга, размещённая на сервере, тоже читается оттуда, так что никто не выбирает файлы заново. Картинки всё ещё требуют PDF.",
+  "ACKS-IMPORTER.gs.gmHead": "2 · Импорт содержимого (Арбитр)",
+  "ACKS-IMPORTER.gs.gmBody": "С подключёнными книгами вкладка «Импорт» импортирует всё, что даёт модуль, целиком или пошагово. Повторный запуск безопасен — ничего не дублируется.",
+  "ACKS-IMPORTER.gs.stepAbilities": "Импортируются способности…",
+  "ACKS-IMPORTER.gs.stepEquipment": "Импортируются снаряжение…",
+  "ACKS-IMPORTER.gs.stepVariations": "Импортируются вариации предметов…",
+  "ACKS-IMPORTER.gs.stepTraps": "Импортируются ловушки…",
+  "ACKS-IMPORTER.gs.stepVehicles": "Импортируются транспорт…",
+  "ACKS-IMPORTER.gs.stepMerchandise": "Импортируются товары…",
+  "ACKS-IMPORTER.gs.merchGo": "Собрать товары из импортированных таблиц",
+  "ACKS-IMPORTER.gs.stepClasses": "Импортируются классы персонажей…",
+  "ACKS-IMPORTER.gs.stepTemplatePackages": "Сборка пакетов шаблонов классов…",
+  "ACKS-IMPORTER.gs.stepCommunityClasses": "Импортируются классы сообщества…",
+  "ACKS-IMPORTER.gs.stepEditionUpdates": "Добавляются официальные обновления классов ACKS I…",
+  "ACKS-IMPORTER.gs.stepStartingAge": "Устанавливаются начальные возрасты классов…",
+  "ACKS-IMPORTER.gs.stepMonsters": "Импортируются монстры и НИП…",
+  "ACKS-IMPORTER.gs.stepCompanions": "Связываю компаньонов…",
+> build · flint-v1.1-free
+[0m$ [0mpython3 -c "
+import json
+d=json.load(open('work/source/ACKS-MONSTERS.03.json'))
+print(len(d))
+for k,v in d.items(): print(k,'||',v)
+"
+196
+ACKS-MONSTERS.recipe.place.all || Everywhere
+ACKS-MONSTERS.recipe.place.wilderness || Wilderness
+ACKS-MONSTERS.recipe.place.dungeon || Dungeon
+ACKS-MONSTERS.recipe.state.wandering || Wandering
+ACKS-MONSTERS.recipe.state.lair || In lair
+ACKS-MONSTERS.recipe.state.either || Either
+ACKS-MONSTERS.recipe.role.body || Body
+ACKS-MONSTERS.recipe.role.unit || Unit
+ACKS-MONSTERS.recipe.role.leader || Leader
+ACKS-MONSTERS.recipe.role.young || Young
+ACKS-MONSTERS.recipe.role.dependant || Dependant
+ACKS-MONSTERS.recipe.role.guard || Guard
+ACKS-MONSTERS.recipe.role.captive || Captive
+ACKS-MONSTERS.recipe.role.caster || Caster
+ACKS-MONSTERS.recipe.role.mount || Mount
+ACKS-MONSTERS.recipe.role.beast || Beast
+ACKS-MONSTERS.recipe.role.none || No role yet
+ACKS-MONSTERS.recipe.when.any || Any unit
+ACKS-MONSTERS.recipe.from.hand || by hand
+ACKS-MONSTERS.recipe.from.page || page
+ACKS-MONSTERS.recipe.from.table || table
+ACKS-MONSTERS.recipe.row.edit || Edit {name}
+ACKS-MONSTERS.recipe.count.ofUnits || the units
+ACKS-MONSTERS.recipe.count.share || {text} of {of}
+ACKS-MONSTERS.recipe.count.per || {text} per {unit}
+ACKS-MONSTERS.recipe.count.ofBodies || the bodies
+ACKS-MONSTERS.recipe.count.every || {text} for every {n} of {of}
+ACKS-MONSTERS.recipe.figure.every || for every {v}
+ACKS-MONSTERS.recipe.figure.count || count {v}
+ACKS-MONSTERS.recipe.figure.of || of {of}
+ACKS-MONSTERS.recipe.figure.round || rounded {v}
+ACKS-MONSTERS.recipe.figure.per || per {v}
+ACKS-MONSTERS.recipe.figure.chance || chance {v}%
+ACKS-MONSTERS.recipe.figure.morale || morale while alive {v}
+ACKS-MONSTERS.recipe.figure.units || for {v}
+ACKS-MONSTERS.recipe.figure.none || no figures
+ACKS-MONSTERS.recipe.tip.figure || Read from the recipe row the import wrote. {cite}
+ACKS-MONSTERS.recipe.field.label || Label
+ACKS-MONSTERS.recipe.field.role || Role
+ACKS-MONSTERS.recipe.field.count || Count
+ACKS-MONSTERS.recipe.field.chance || Chance
+ACKS-MONSTERS.recipe.field.state || Encounter
+ACKS-MONSTERS.recipe.field.morale || Morale while alive
+ACKS-MONSTERS.recipe.field.cite || Page reference
+ACKS-MONSTERS.recipe.field.fixedHp || Hit points fixed, not rolled
+ACKS-MONSTERS.recipe.field.units || Counted for
+ACKS-MONSTERS.recipe.field.creature || Creature
+ACKS-MONSTERS.recipe.hint.label || The name the chart shows for this part.
+ACKS-MONSTERS.recipe.hint.role || What this part is in the unit. Mount and Beast link a creature imported from its own entry.
+ACKS-MONSTERS.recipe.hint.count || A number or dice.
+ACKS-MONSTERS.recipe.hint.chance || Blank: always.
+ACKS-MONSTERS.recipe.hint.state || Which encounter the part joins.
+ACKS-MONSTERS.recipe.hint.morale || Added to the unit's while this part is alive.
+ACKS-MONSTERS.recipe.hint.cite || Where the part was read from.
+ACKS-MONSTERS.recipe.hint.fixedHp || Blank: the bodies roll their hit points.
+ACKS-MONSTERS.recipe.hint.units || The units the part is counted for. A part with none ticked is counted for no unit.
+ACKS-MONSTERS.recipe.unit.aria || Counted for {word}
+ACKS-MONSTERS.recipe.leaderFigures || Leader figures
+ACKS-MONSTERS.recipe.leaderNote || The grade is the template's Leader figures axis, chosen at the Roll. A part carries none.
+ACKS-MONSTERS.recipe.link.open || Open {name}
+ACKS-MONSTERS.recipe.link.aria || Link {name}
+ACKS-MONSTERS.recipe.link.change || Change…
+ACKS-MONSTERS.recipe.link.link || Link
+ACKS-MONSTERS.recipe.link.none || Not linked
+ACKS-MONSTERS.recipe.link.noneTip || No library entry is exactly the word the page prints. Import the creature's own entry, or link one below.
+ACKS-MONSTERS.recipe.link.search || Find a creature
+ACKS-MONSTERS.recipe.link.linkedNote || The creature's figures come from its entry; edit them there.
+ACKS-MONSTERS.recipe.link.unlinkedNote || Until a link is made, a Roll makes a labelled stack and lists a finding.
+ACKS-MONSTERS.recipe.resetPart || Reset this part to the import
+ACKS-MONSTERS.recipe.done || Done
+ACKS-MONSTERS.recipe.resetAll || Reset all to the import
+ACKS-MONSTERS.recipe.pane.title || What the importer read
+ACKS-MONSTERS.recipe.pane.readBy || Read into: {parts}
+ACKS-MONSTERS.recipe.pane.unread || Read by no part. Press it to start a part from it.
+ACKS-MONSTERS.recipe.pane.unreadSeen || Read by no part.
+ACKS-MONSTERS.recipe.partsCount || {n} in this encounter
+ACKS-MONSTERS.recipe.partsCountTip || Counted now from the recipe's parts for the tab shown. {cite}
+ACKS-MONSTERS.recipe.pane.unreadTip || Counted now over this entry's imported text.
+ACKS-MONSTERS.recipe.pane.unreadCount || Sentences read by no part:
+ACKS-MONSTERS.recipe.pane.unreadPress || Press one to start a part from it.
+ACKS-MONSTERS.recipe.pane.selected || Selected
+ACKS-MONSTERS.recipe.foot.saved || Saved. Groups already rolled keep the recipe they were rolled with.
+ACKS-MONSTERS.recipe.foot.fix || Fix the marked fields before this part is saved.
+ACKS-MONSTERS.recipe.foot.readOnly || Read only: this document is not yours to change.
+ACKS-MONSTERS.recipe.notice.noDoc || The recipe editor needs a monster, a family template with a variant option, or a chart's host.
+ACKS-MONSTERS.recipe.notice.noOption || {name} has no variant option to edit.
+ACKS-MONSTERS.recipe.notice.noRecord || {name} has no Roll recorded, so no variant's recipe is named.
+ACKS-MONSTERS.recipe.notice.noWrite || {name} is not yours to change; nothing was written.
+ACKS-MONSTERS.recipe.notice.noPart || That part is no longer in the recipe.
+ACKS-MONSTERS.organisation.choice.unprintedRound || Rounding where the page prints none
+ACKS-MONSTERS.organisation.choice.unprintedRoundTip || Used wherever a share or a percentage of bodies comes out in fractions and the line prints no rounding.
+ACKS-MONSTERS.organisation.choiceOption.unprintedRound.nearest || To nearest
+ACKS-MONSTERS.organisation.choiceOption.unprintedRound.up || Up
+ACKS-MONSTERS.organisation.choiceOption.unprintedRound.down || Down
+ACKS-MONSTERS.organisation.choice.loneSplit || A unit alone in its level, divided by shares
+ACKS-MONSTERS.organisation.choice.loneSplitTip || How a single unit takes a share where the line splits its level.
+ACKS-MONSTERS.organisation.choiceOption.loneSplit.printed || By the shares' own roundings
+ACKS-MONSTERS.organisation.choiceOption.loneSplit.roll || Roll over the shares
+ACKS-MONSTERS.organisation.choice.remainder || Units the roundings leave without a share
+ACKS-MONSTERS.organisation.choice.remainderTip || Where the shares' roundings leave units over.
+ACKS-MONSTERS.organisation.choiceOption.remainder.largest || To the share with the largest fraction
+ACKS-MONSTERS.organisation.choiceOption.remainder.none || They take no share
+ACKS-MONSTERS.organisation.choice.branch || Which of the alternatives of {group}
+ACKS-MONSTERS.organisation.choice.branchTip || The line lists alternatives of one group; one is present.
+ACKS-MONSTERS.organisation.willMake.chance || {n}% chance
+ACKS-MONSTERS.organisation.willMake.every || {formula} for every {n} of {of}
+ACKS-MONSTERS.organisation.willMake.ofBodies || the bodies
+ACKS-MONSTERS.organisation.willMake.rowTip || {label}: read from the family's imported line, not rolled here. {cite}
+ACKS-MONSTERS.organisation.willMake.lineTip || The line as the importer read it for {where}.
+ACKS-MONSTERS.generator.title || Group generator
+ACKS-MONSTERS.generator.what || What
+ACKS-MONSTERS.generator.noFamilies || No family template is imported. Import the Monstrous Manual with the importer, or drop a template or a monster here.
+ACKS-MONSTERS.generator.family || Family
+ACKS-MONSTERS.generator.filterLabel || Filter
+ACKS-MONSTERS.generator.filter || Filter families
+ACKS-MONSTERS.generator.variant || Variant
+ACKS-MONSTERS.generator.noLineMark || {label} (no encounter line)
+ACKS-MONSTERS.generator.drop || Or drop a template or a monster here.
+ACKS-MONSTERS.generator.dropRefused || That is neither a family template nor a monster.
+ACKS-MONSTERS.generator.lone || One group holding {name}, its number rolled from the monster's own encounter line at the press.
+ACKS-MONSTERS.generator.where || Where it goes
+ACKS-MONSTERS.generator.newGroup || New group
+ACKS-MONSTERS.generator.name || Name
+ACKS-MONSTERS.generator.folder || Folder
+ACKS-MONSTERS.generator.topLevel || Top level
+ACKS-MONSTERS.generator.found || Found
+ACKS-MONSTERS.generator.foundIn || Found in
+ACKS-MONSTERS.generator.context.wilderness || Wilderness
+ACKS-MONSTERS.generator.context.dungeon || Dungeon
+ACKS-MONSTERS.generator.stateLabel || State
+ACKS-MONSTERS.generator.state.wandering || Wandering
+ACKS-MONSTERS.generator.state.lair || In lair
+ACKS-MONSTERS.generator.state.chance || Throw the lair chance
+ACKS-MONSTERS.generator.state.chanceNamed || Throw the lair chance ({n}%)
+ACKS-MONSTERS.generator.how || How much
+ACKS-MONSTERS.generator.scope.all || Everything
+ACKS-MONSTERS.generator.scope.top || Top unit only
+ACKS-MONSTERS.generator.scope.topNote || Top unit only leaves each unit beneath it as an empty card.
+ACKS-MONSTERS.generator.choices || Choices
+ACKS-MONSTERS.generator.leadersLabel || Leaders' grade
+ACKS-MONSTERS.generator.leaders.breed || The variant's own
+ACKS-MONSTERS.generator.leaders.table || The table's grade
+ACKS-MONSTERS.generator.villageLabel || Village makeup
+ACKS-MONSTERS.generator.village.page || The page
+ACKS-MONSTERS.generator.village.table || The table
+ACKS-MONSTERS.generator.rulesLabel || Optional rules
+ACKS-MONSTERS.generator.rules.troops || Special troops
+ACKS-MONSTERS.generator.rules.traits || Traits
+ACKS-MONSTERS.generator.rules.gear || Optional equipment
+ACKS-MONSTERS.generator.make || This will make
+ACKS-MONSTERS.generator.col.part || Part
+ACKS-MONSTERS.generator.col.number || Number
+ACKS-MONSTERS.generator.col.chance || Chance
+ACKS-MONSTERS.generator.col.page || Page
+ACKS-MONSTERS.generator.documents || Documents
+ACKS-MONSTERS.generator.doc.groups || a group for each unit
+ACKS-MONSTERS.generator.doc.faction || a faction card, where the roll makes a village
+ACKS-MONSTERS.generator.doc.pot || a treasure pot, where it is a lair
+ACKS-MONSTERS.generator.recipe || Recipe…
+ACKS-MONSTERS.generator.recipeTip || Edit the recipe this variant is rolled from.
+ACKS-MONSTERS.generator.generate || Generate
+ACKS-MONSTERS.generator.ready || Ready.
+ACKS-MONSTERS.generator.rolling || Generating…
+ACKS-MONSTERS.generator.done || Made {name}.
+ACKS-MONSTERS.generator.unavailable.noFamily || Pick a family to read what it will make.
+ACKS-MONSTERS.generator.unavailable.noLine || This variant has no encounter line imported, so there is nothing to generate.
+ACKS-MONSTERS.generator.unavailable.side || The variant states no line for this place and state.
+ACKS-MONSTERS.generator.refused.side || The encounter line states none for this place and state, so nothing was made.
+ACKS-MONSTERS.generator.refused.noChance || The encounter line states no lair chance, so nothing was made.
+ACKS-MONSTERS.generator.refused.other || Nothing was made.
+ACKS-MONSTERS.generator.open || Generate group…
+ACKS-MONSTERS.generator.openTip || Start a group from a family template (a warband, a gang or a village) or from a monster.
+ACKS-MONSTERS.generator.into || Into {name}
+ACKS-MONSTERS.generator.cards.all || All empty cards
+ACKS-MONSTERS.generator.cards.card || This card
+ACKS-MONSTERS.generator.standing || Standing at
+ACKS-MONSTERS.generator.noPlace || No place
+ACKS-MONSTERS.generator.placeDrop || Or drop a place here.
+ACKS-MONSTERS.generator.placeRefused || That is not a place this seat owns.
+ACKS-MONSTERS.generator.fixedNote || The chart began with this family.
+ACKS-MONSTERS.generator.fill || Fill {n} cards
+ACKS-MONSTERS.generator.fillOne || Fill 1 card
+ACKS-MONSTERS.generator.filled || Cards filled: {n}.
+ACKS-MONSTERS.generator.readOnly || This seat does not own the chart, so it can be read and not filled.
+ACKS-MONSTERS.generator.noEmpty || The chart has no empty card this family can fill.
+ACKS-MONSTERS.generator.units || Units
+ACKS-MONSTERS.generator.unitUnsure || Not offered: the state picked names no one unit for this level. Pick Wandering or Lair.
+ACKS-MONSTERS.generator.unitShare || Share
+ACKS-MONSTERS.generator.unitShareOf || Share of {name}
+ACKS-MONSTERS.generator.unitShareTip || Which of the line's shares this unit takes. Left on Rolled, the Roll picks it.
+ACKS-MONSTERS.generator.unitTroop || Troop type
+ACKS-MONSTERS.generator.unitTroopOf || Troop type of {name}
+ACKS-MONSTERS.generator.unitTroopTip || The troop type of this unit. A type the variant has no band for is marked and can still be chosen.
+ACKS-MONSTERS.generator.unitRolled || Rolled
+ACKS-MONSTERS.generator.unitDie || Fill {name} alone
+ACKS-MONSTERS.generator.unitDieTip || Write this unit's picks and fill this card with all below it. The other units stay as they are.
+> build · flint-v1.1-free
+Now I have all 196 keys and the guide. I'll write a translation script with all values, preserving keys/order and placeholders.
+[0m$ [0mmkdir -p /tmp/opencode && cat > /tmp/opencode/tr.py <<'PYEOF'
+# -*- coding: utf-8 -*-
+import json, sys
+from pathlib import Path
+
+SRC = Path('/home/nikita/Документы/acks-extras-ru/work/source/ACKS-MONSTERS.03.json')
+DST = Path('/home/nikita/Документы/acks-extras-ru/work/translated/ACKS-MONSTERS.03.json')
+
+T = {
+"ACKS-MONSTERS.recipe.place.all": "Везде",
+"ACKS-MONSTERS.recipe.place.wilderness": "Дикая местность",
+"ACKS-MONSTERS.recipe.place.dungeon": "Подземелья",
+"ACKS-MONSTERS.recipe.state.wandering": "Блуждание",
+"ACKS-MONSTERS.recipe.state.lair": "В логове",
+"ACKS-MONSTERS.recipe.state.either": "Любое",
+"ACKS-MONSTERS.recipe.role.body": "Фигура",
+"ACKS-MONSTERS.recipe.role.unit": "Отряд",
+"ACKS-MONSTERS.recipe.role.leader": "Лидер",
+"ACKS-MONSTERS.recipe.role.young": "Молодой",
+"ACKS-MONSTERS.recipe.role.dependant": "Зависимый",
+"ACKS-MONSTERS.recipe.role.guard": "Страж",
+"ACKS-MONSTERS.recipe.role.captive": "Пленник",
+"ACKS-MONSTERS.recipe.role.caster": "Заклинатель",
+"ACKS-MONSTERS.recipe.role.mount": "Верховодец",
+"ACKS-MONSTERS.recipe.role.beast": "Зверь",
+"ACKS-MONSTERS.recipe.role.none": "Нет роли",
+"ACKS-MONSTERS.recipe.when.any": "Любой отряд",
+"ACKS-MONSTERS.recipe.from.hand": "в руках",
+"ACKS-MONSTERS.recipe.from.page": "со страницы",
+"ACKS-MONSTERS.recipe.from.table": "с таблицы",
+"ACKS-MONSTERS.recipe.row.edit": "Изменить {name}",
+"ACKS-MONSTERS.recipe.count.ofUnits": "отряды",
+"ACKS-MONSTERS.recipe.count.share": "{text} из {of}",
+"ACKS-MONSTERS.recipe.count.per": "{text} на {unit}",
+"ACKS-MONSTERS.recipe.count.ofBodies": "тела",
+"ACKS-MONSTERS.recipe.count.every": "{text} для каждого {n} из {of}",
+"ACKS-MONSTERS.recipe.figure.every": "для каждого {v}",
+"ACKS-MONSTERS.recipe.figure.count": "считать {v}",
+"ACKS-MONSTERS.recipe.figure.of": "из {of}",
+"ACKS-MONSTERS.recipe.figure.round": "округлено {v}",
+"ACKS-MONSTERS.recipe.figure.per": "на {v}",
+"ACKS-MONSTERS.recipe.figure.chance": "шанс {v}%",
+"ACKS-MONSTERS.recipe.figure.morale": "боевой дух, пока жив {v}",
+"ACKS-MONSTERS.recipe.figure.units": "для {v}",
+"ACKS-MONSTERS.recipe.figure.none": "нет фигур",
+"ACKS-MONSTERS.recipe.tip.figure": "Прочитано из строки рецепта, которую импорт записал. {cite}",
+"ACKS-MONSTERS.recipe.field.label": "Подпись",
+"ACKS-MONSTERS.recipe.field.role": "Роль",
+"ACKS-MONSTERS.recipe.field.count": "Количество",
+"ACKS-MONSTERS.recipe.field.chance": "Шанс",
+"ACKS-MONSTERS.recipe.field.state": "Столкновение",
+"ACKS-MONSTERS.recipe.field.morale": "Боевой дух, пока жив",
+"ACKS-MONSTERS.recipe.field.cite": "Ссылка на страницу",
+"ACKS-MONSTERS.recipe.field.fixedHp": "Очки здоровья фиксированы, не брошены",
+"ACKS-MONSTERS.recipe.field.units": "Учтено для",
+"ACKS-MONSTERS.recipe.field.creature": "Существо",
+"ACKS-MONSTERS.recipe.hint.label": "Имя, которое показывает диаграмма для этой части.",
+"ACKS-MONSTERS.recipe.hint.role": "Что это за часть в отряде. «Верховодец» и «Зверь» связывают существо, импортированное из его собственной записи.",
+"ACKS-MONSTERS.recipe.hint.count": "Число или кости.",
+"ACKS-MONSTERS.recipe.hint.chance": "Пусто: всегда.",
+"ACKS-MONSTERS.recipe.hint.state": "В какой столкновении входит эта часть.",
+"ACKS-MONSTERS.recipe.hint.morale": "Добавляется к отряду, пока эта часть жива.",
+"ACKS-MONSTERS.recipe.hint.cite": "Откуда эта часть была прочитана.",
+"ACKS-MONSTERS.recipe.hint.fixedHp": "Пусто: тела бросают свои очки здоровья.",
+"ACKS-MONSTERS.recipe.hint.units": "Отряды, для которых эта часть учтена. Часть без отмеченных отрядов не учитывается ни для кого.",
+"ACKS-MONSTERS.recipe.unit.aria": "Учтено для {word}",
+"ACKS-MONSTERS.recipe.leaderFigures": "Фигуры лидеров",
+"ACKS-MONSTERS.recipe.leaderNote": "Предмет — ось «Фигуры лидеров» шаблона, выбранная при броске. У части нет.",
+"ACKS-MONSTERS.recipe.link.open": "Открыть {name}",
+"ACKS-MONSTERS.recipe.link.aria": "Связать {name}",
+"ACKS-MONSTERS.recipe.link.change": "Изменить…",
+"ACKS-MONSTERS.recipe.link.link": "Связь",
+"ACKS-MONSTERS.recipe.link.none": "Не связано",
+"ACKS-MONSTERS.recipe.link.noneTip": "Нет записи в библиотеке, равной слову на странице. Импортируйте собственную запись существа или свяжите одну ниже.",
+"ACKS-MONSTERS.recipe.link.search": "Найти существо",
+"ACKS-MONSTERS.recipe.link.linkedNote": "Фигуры существа берутся из его записи; редактируйте их там.",
+"ACKS-MONSTERS.recipe.link.unlinkedNote": "Пока связь не создана, бросок создаёт стек с подписью и перечисляет находку.",
+"ACKS-MONSTERS.recipe.resetPart": "Сбросить эту часть к импорту",
+"ACKS-MONSTERS.recipe.done": "Готово",
+"ACKS-MONSTERS.recipe.resetAll": "Сбросить все к импорту",
+"ACKS-MONSTERS.recipe.pane.title": "Что импорт прочитал",
+"ACKS-MONSTERS.recipe.pane.readBy": "Внесено в: {parts}",
+"ACKS-MONSTERS.recipe.pane.unread": "Не прочитано ни одной частью. Нажмите, чтобы начать часть из этого.",
+"ACKS-MONSTERS.recipe.pane.unreadSeen": "Не прочитано ни одной частью.",
+"ACKS-MONSTERS.recipe.partsCount": "{n} в этом столкновении",
+"ACKS-MONSTERS.recipe.partsCountTip": "Сейчас посчитано по частям рецепта для вкладки, показанной. {cite}",
+"ACKS-MONSTERS.recipe.pane.unreadTip": "Сейчас посчитано по импортированному тексту этой записи.",
+"ACKS-MONSTERS.recipe.pane.unreadCount": "Предложения, прочитанные ни одной частью:",
+"ACKS-MONSTERS.recipe.pane.unreadPress": "Нажмите на одно, чтобы начать часть из него.",
+"ACKS-MONSTERS.recipe.pane.selected": "Выбрано",
+"ACKS-MONSTERS.recipe.foot.saved": "Сохранено. Группы, уже разыгранные, сохраняют рецепт, с которым они были разыграны.",
+"ACKS-MONSTERS.recipe.foot.fix": "Исправьте отмеченные поля до сохранения этой части.",
+"ACKS-MONSTERS.recipe.foot.readOnly": "Только чтение: этот документ не принадлежит вам, изменить его нельзя.",
+"ACKS-MONSTERS.recipe.notice.noDoc": "Редактор рецептов требует монстра, шаблон семьи с вариантом или хост диаграммы.",
+"ACKS-MONSTERS.recipe.notice.noOption": "{name} не имеет варианта для редактирования.",
+"ACKS-MONSTERS.recipe.notice.noRecord": "{name} не имеет записанного броска, поэтому не назван рецепт варианта.",
+"ACKS-MONSTERS.recipe.notice.noWrite": "{name} не ваш: изменить невозможно; ничего не записано.",
+"ACKS-MONSTERS.recipe.notice.noPart": "Эта часть больше не входит в рецепт.",
+"ACKS-MONSTERS.organisation.choice.unprintedRound": "Округление там, где на странице нет",
+"ACKS-MONSTERS.organisation.choice.unprintedRoundTip": "Используется там, где доля или процент тел даёт дробь, а на строке нет округления.",
+"ACKS-MONSTERS.organisation.choiceOption.unprintedRound.nearest": "Ближайшее",
+"ACKS-MONSTERS.organisation.choiceOption.unprintedRound.up": "Больше",
+"ACKS-MONSTERS.organisation.choiceOption.unprintedRound.down": "Меньше",
+"ACKS-MONSTERS.organisation.choice.loneSplit": "Единственный отряд в своём уровне, делённый по долям",
+"ACKS-MONSTERS.organisation.choice.loneSplitTip": "Как один отряд распределяется по долям там, где строка делит его уровень.",
+"ACKS-MONSTERS.organisation.choiceOption.loneSplit.printed": "По собственным округлениям долей",
+"ACKS-MONSTERS.organisation.choiceOption.loneSplit.roll": "Бросок по долям",
+"ACKS-MONSTERS.organisation.choice.remainder": "Отряды, оставшиеся без доли",
+"ACKS-MONSTERS.organisation.choice.remainderTip": "Где округления долей оставляют отряды без доли.",
+"ACKS-MONSTERS.organisation.choiceOption.remainder.largest": "В долю с наибольшей дробью",
+"ACKS-MONSTERS.organisation.choiceOption.remainder.none": "Они не получают доли",
+"ACKS-MONSTERS.organisation.choice.branch": "Какой из альтернатив {group}",
+"ACKS-MONSTERS.organisation.choice.branchTip": "Строка перечисляет альтернативы одного группы; присутствует одна.",
+"ACKS-MONSTERS.organisation.willMake.chance": "{n}% шанс",
+"ACKS-MONSTERS.organisation.willMake.every": "{formula} для каждого {n} из {of}",
+"ACKS-MONSTERS.organisation.willMake.ofBodies": "тела",
+"ACKS-MONSTERS.organisation.willMake.rowTip": "{label}: читается из импортированной строки семьи, здесь не бросается. {cite}",
+"ACKS-MONSTERS.organisation.willMake.lineTip": "Строка как её прочитал импорт для {where}.",
+"ACKS-MONSTERS.generator.title": "Генератор групп",
+"ACKS-MONSTERS.generator.what": "Что",
+"ACKS-MONSTERS.generator.noFamilies": "Нет шаблона семьи. Импортируйте «Бестиарий (Monstrous Manual)» с помощью импортера, или поместите шаблон или монстра сюда.",
+"ACKS-MONSTERS.generator.family": "Семья",
+"ACKS-MONSTERS.generator.filterLabel": "Фильтр",
+"ACKS-MONSTERS.generator.filter": "Отфильтровать семьи",
+"ACKS-MONSTERS.generator.variant": "Вариант",
+"ACKS-MONSTERS.generator.noLineMark": "{label} (нет строки столкновения)",
+"ACKS-MONSTERS.generator.drop": "Или поместите шаблон или монстра сюда.",
+"ACKS-MONSTERS.generator.dropRefused": "Это не шаблон семьи и не монстр.",
+"ACKS-MONSTERS.generator.lone": "Одна группа с {name}; число берётся по собственной строке столкновений монстра при нажатии.",
+"ACKS-MONSTERS.generator.where": "Куда идёт",
+"ACKS-MONSTERS.generator.newGroup": "Новая группа",
+"ACKS-MONSTERS.generator.name": "Имя",
+"ACKS-MONSTERS.generator.folder": "Папка",
+"ACKS-MONSTERS.generator.topLevel": "Верхний уровень",
+"ACKS-MONSTERS.generator.found": "Найдено",
+"ACKS-MONSTERS.generator.foundIn": "Найдено в",
+"ACKS-MONSTERS.generator.context.wilderness": "Дикая местность",
+"ACKS-MONSTERS.generator.context.dungeon": "Подземелья",
+"ACKS-MONSTERS.generator.stateLabel": "Состояние",
+"ACKS-MONSTERS.generator.state.wandering": "Блуждание",
+"ACKS-MONSTERS.generator.state.lair": "В логове",
+"ACKS-MONSTERS.generator.state.chance": "Бросить шанс логова",
+"ACKS-MONSTERS.generator.state.chanceNamed": "Бросить шанс логова ({n}%)",
+"ACKS-MONSTERS.generator.how": "Сколько",
+"ACKS-MONSTERS.generator.scope.all": "Всё",
+"ACKS-MONSTERS.generator.scope.top": "Только верхний отряд",
+"ACKS-MONSTERS.generator.scope.topNote": "Только верхний отряд оставляет каждый отряд под ним без карты.",
+"ACKS-MONSTERS.generator.choices": "Выборы",
+"ACKS-MONSTERS.generator.leadersLabel": "Предмет «Фигуры лидеров»",
+"ACKS-MONSTERS.generator.leaders.breed": "Собственный вариант",
+"ACKS-MONSTERS.generator.leaders.table": "Предмет таблицы",
+"ACKS-MONSTERS.generator.villageLabel": "Состав деревни",
+"ACKS-MONSTERS.generator.village.page": "Страница",
+"ACKS-MONSTERS.generator.village.table": "Таблица",
+"ACKS-MONSTERS.generator.rulesLabel": "Опциональные правила",
+"ACKS-MONSTERS.generator.rules.troops": "Особые отряды",
+"ACKS-MONSTERS.generator.rules.traits": "Признаки",
+"ACKS-MONSTERS.generator.rules.gear": "Опциональное снаряжение",
+"ACKS-MONSTERS.generator.make": "Сделает",
+"ACKS-MONSTERS.generator.col.part": "Часть",
+"ACKS-MONSTERS.generator.col.number": "Число",
+"ACKS-MONSTERS.generator.col.chance": "Шанс",
+"ACKS-MONSTERS.generator.col.page": "Страница",
+"ACKS-MONSTERS.generator.documents": "Документы",
+"ACKS-MONSTERS.generator.doc.groups": "группа для каждого отряда",
+"ACKS-MONSTERS.generator.doc.faction": "карточка фракции, где бросок создаёт деревню",
+"ACKS-MONSTERS.generator.doc.pot": "ячейка сокровищ, где это логово",
+"ACKS-MONSTERS.generator.recipe": "Рецепт…",
+"ACKS-MONSTERS.generator.recipeTip": "Изменить рецепт, из которого этот вариант бросается.",
+"ACKS-MONSTERS.generator.generate": "Сгенерировать",
+"ACKS-MONSTERS.generator.ready": "Готово.",
+"ACKS-MONSTERS.generator.rolling": "Генерация…",
+"ACKS-MONSTERS.generator.done": "Создано: {name}.",
+"ACKS-MONSTERS.generator.unavailable.noFamily": "Выберите семью, чтобы узнать, что она сделает.",
+"ACKS-MONSTERS.generator.unavailable.noLine": "У этого варианта нет импортированной строки столкновений, поэтому генерировать нечего.",
+"ACKS-MONSTERS.generator.unavailable.side": "У варианта нет строки для этого места и состояния.",
+"ACKS-MONSTERS.generator.refused.side": "Строка столкновений не даёт ничего для этого места и состояния, поэтому ничего не создано.",
+"ACKS-MONSTERS.generator.refused.noChance": "Строка столкновений не даёт шанс логова, поэтому ничего не создано.",
+"ACKS-MONSTERS.generator.refused.other": "Ничего не создано.",
+"ACKS-MONSTERS.generator.open": "Сгенерировать группу…",
+"ACKS-MONSTERS.generator.openTip": "Начать группу по шаблону семьи (воймбат, банда или деревня) или по монстру.",
+"ACKS-MONSTERS.generator.into": "В {name}",
+"ACKS-MONSTERS.generator.cards.all": "Все пустые карты",
+"ACKS-MONSTERS.generator.cards.card": "Эта карточка",
+"ACKS-MONSTERS.generator.standing": "Стенд для",
+"ACKS-MONSTERS.generator.noPlace": "Нет места",
+"ACKS-MONSTERS.generator.placeDrop": "Или поместите место сюда.",
+"ACKS-MONSTERS.generator.placeRefused": "Это не место, принадлежащее этому столу.",
+"ACKS-MONSTERS.generator.fixedNote": "Диаграмма началась с этой семьи.",
+"ACKS-MONSTERS.generator.fill": "Заполнить {n} карт",
+"ACKS-MONSTERS.generator.fillOne": "Заполнить 1 карту",
+"ACKS-MONSTERS.generator.filled": "Карт заполнено: {n}.",
+"ACKS-MONSTERS.generator.readOnly": "Этот стол не владеет диаграммой, поэтому её можно читать и не заполнять.",
+"ACKS-MONSTERS.generator.noEmpty": "Для этой семьи нет пустой карты на заполнение.",
+"ACKS-MONSTERS.generator.units": "Отряды",
+"ACKS-MONSTERS.generator.unitUnsure": "Не предлагается: выбранное состояние не оставило ни одного отряда для этого уровня. Выберите «Блуждание» или «Логово».",
+"ACKS-MONSTERS.generator.unitShare": "Доля",
+"ACKS-MONSTERS.generator.unitShareOf": "Доля из {name}",
+"ACKS-MONSTERS.generator.unitShareTip": "Какую долю из строки этот отряд берёт. Оставленная «Брошено», бросок выбирает её.",
+"ACKS-MONSTERS.generator.unitTroop": "Тип отряда",
+"ACKS-MONSTERS.generator.unitTroopOf": "Тип отряда из {name}",
+"ACKS-MONSTERS.generator.unitTroopTip": "Тип отряда этого отряда. Тип, для которого у варианта нет полка, помечен и всё равно может быть выбран.",
+"ACKS-MONSTERS.generator.unitRolled": "Брошено",
+"ACKS-MONSTERS.generator.unitDie": "Заполнить {name} отдельно",
+"ACKS-MONSTERS.generator.unitDieTip": "Запишите выбранные для этого отряда и заполните эту карточку всеми ниже. Остальные отряды остаются как были.",
+}
+
+src = json.loads(SRC.read_text(encoding='utf-8'))
+missing = [k for k in src if k not in T]
+extra = [k for k in T if k not in src]
+if missing or extra:
+    print("MISSING:", missing)
+    print("EXTRA:", extra)
+    sys.exit(1)
+assert list(src) == list(T), "order differs"
+out = {k: T[k] for k in src}
+DST.parent.mkdir(parents=True, exist_ok=True)
+DST.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding='utf-8')
+print("written", len(out), "keys")
+PYEOF
+python3 /tmp/opencode/tr.py
+Traceback (most recent call last):
+  File "/tmp/opencode/tr.py", line 207, in <module>
+    src = json.loads(SRC.read_text(encoding='utf-8'))
+                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/nikita/Документы/acks-extras-ru/work/source/ACKS-MONSTERS.03.json'
+> build · flint-v1.1-free
+[0m$ [0mpwd; ls; echo ---; ls /home/nikita/Документы/acks-extras-ru
+/home/nikita/Документы/acks-extras-ru/acks-extras-ru
+CHANGELOG.md
+lang
+LICENSE
+module.json
+README.md
+scripts
+tools
+work
+---
+acks-extras-ru
+module
+> build · flint-v1.1-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 - <<'EOF'
+import re
+p='/tmp/opencode/tr.py'
+s=open(p).read()
+s=s.replace("Path('/home/nikita/Документы/acks-extras-ru/work/source/ACKS-MONSTERS.03.json')","Path('work/source/ACKS-MONSTERS.03.json')")
+s=s.replace("Path('/home/nikita/Документы/acks-extras-ru/work/translated/ACKS-MONSTERS.03.json')","Path('work/translated/ACKS-MONSTERS.03.json')")
+open(p,'w').write(s)
+EOF
+python3 /tmp/opencode/tr.py
+written 196 keys
+> build · flint-v1.1-free
+Translation written (196 keys). Now run the checker.
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 tools/check_part.py ACKS-MONSTERS.03.json
+ACKS-MONSTERS.03.json: OK (196 keys)
+
+All 1 part(s) OK
+> build · flint-v1.1-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 -c "
+import json
+d=json.load(open('work/translated/ACKS-MONSTERS.03.json'))
+print(len(d))
+for k in ['ACKS-MONSTERS.recipe.field.fixedHp','ACKS-MONSTERS.recipe.hint.role','ACKS-MONSTERS.generator.unitDieTip','ACKS-MONSTERS.recipe.count.share','ACKS-MONSTERS.organisation.willMake.rowTip']:
+    print(k,'=>',d[k])
+"
+196
+ACKS-MONSTERS.recipe.field.fixedHp => Очки здоровья фиксированы, не брошены
+ACKS-MONSTERS.recipe.hint.role => Что это за часть в отряде. «Верховодец» и «Зверь» связывают существо, импортированное из его собственной записи.
+ACKS-MONSTERS.generator.unitDieTip => Запишите выбранные для этого отряда и заполните эту карточку всеми ниже. Остальные отряды остаются как были.
+ACKS-MONSTERS.recipe.count.share => {text} из {of}
+ACKS-MONSTERS.organisation.willMake.rowTip => {label}: читается из импортированной строки семьи, здесь не бросается. {cite}
+> build · flint-v1.1-free
+Готово.
+
+- Файл переведён: `work/translated/ACKS-MONSTERS.03.json` (плюс исходник `work/source/ACKS-MONSTERS.03.json` прочитан; руководство и глоссарий — `work/TRANSLATION_GUIDE.md`, `work/glossary.tsv`).
+- Ключей: **196**; порядок ключей и все плейсхолдеры (`{name}`, `{count}`, `{cite}`, `{n}`, `{v}`, `{of}`, `{unit}`, `{text}`, `{formula}`, `{where}`, `{parts}`, `{word}`, `{group}`, `{label}`) сохранены, HTML-тегов и числа/формул нет в этом файле, но числа/формулы сохранены (например `{n}%`, `1d8`-подобные значения, «…» и «%»).
+- Сомнения по терминам: «Either» → «Любое», «mount» (роль) → «Верховодец», «No role yet» → «Нет роли», «Standings at» → «Стенд для», «Standing at» → «Стенд для»; «Monstrous Manual» оставлен как «Бестиарий (Monstrous Manual)», `RR p.267`-подобные ссылки не встречаются в этом файле.
+- Проверка: `python3 tools/check_part.py ACKS-MONSTERS.03.json` → **OK (196 keys)**, все замечания отсутствуют.

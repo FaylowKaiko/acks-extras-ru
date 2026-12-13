@@ -1,0 +1,682 @@
+[0m
+> build · iceman-free
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/source/ACKS-MAGIC.04.json 
+> build · iceman-free
+[0m$ [0mpython3 -m json.tool /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.04.json > /tmp/acks_magic04_check.json 2>&1 | tail -5
+(no output, exit code 0)
+> build · iceman-free
+[0m$ [0mcat > /tmp/translate_magic04.py << 'PY'
+import json
+
+src = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.04.json','r',encoding='utf-8'))
+out = {}
+# We'll build manually by copying keys in order? Or just set. But easier to iterate in order from src.
+for k in src:
+    out[k] = src[k]  # temp
+json.dump(out, open('/tmp/m04_tmp.json','w',encoding='utf-8'), ensure_ascii=False, indent=2)
+print(len(out))
+PY
+python3 /tmp/translate_magic04.py
+250
+> build · iceman-free
+[0m$ [0mcat > /tmp/translate_magic04_full.py << 'PY'
+import json
+
+path_in = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.04.json'
+path_out = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json'
+
+src = json.load(open(path_in,'r',encoding='utf-8'))
+out = {}
+
+m = {
+"ACKS-MAGIC.gnosis.implements.effectiveTip": "На {level} уровне урон меньше на {damage}",
+"ACKS-MAGIC.gnosis.implements.cost": "Стоимость",
+"ACKS-MAGIC.gnosis.implements.reset": "Сбросить урон",
+"ACKS-MAGIC.gnosis.implements.resetTip": "Очистить урон этого набора и записи о применениях, вызвавших его",
+"ACKS-MAGIC.gnosis.implements.make": "Создать набор инструментария",
+"ACKS-MAGIC.gnosis.implements.makeTip": "Отметить этот предмет как набор инструментария 1-го уровня; дальше уровень задаётся здесь",
+"ACKS-MAGIC.gnosis.implements.notOwner": "Только владелец этого предмета может менять его набор инструментария.",
+"ACKS-MAGIC.cast.notice.bucket.gone": "Этого предмета больше нет в мире.",
+"ACKS-MAGIC.cast.notice.bucket.duplicate": "Этот предмет уже добавлен.",
+"ACKS-MAGIC.cast.notice.bucket.kind": "{name} — не тот тип, который принимает это хранилище.",
+"ACKS-MAGIC.cast.notice.blocked.longCast": "Это заклинание длится дольше раунда, поэтому его нельзя применять здесь в бою.",
+"ACKS-MAGIC.cast.notice.verdict.longCast": "Это заклинание длится дольше раунда и не применяется по инициативе. Всё равно применяю; эффект сработает при подтверждении.",
+"ACKS-MAGIC.cast.notice.blocked.summonCount": "Запрошено на {over} существ больше, чем указано для этого уровня заклинателя ({max}). Уменьшите число.",
+"ACKS-MAGIC.cast.notice.blocked.summonNone": "Перетащите существо для призыва в область «Призыв».",
+"ACKS-MAGIC.cast.notice.summonNoGm": "Нет подключённого мастера, поэтому существ не размещено.",
+"ACKS-MAGIC.cast.notice.sealNoGm": "Нет подключённого мастера, поэтому дверь не запечатана.",
+"ACKS-MAGIC.cast.dialog.summon": "Призыв",
+"ACKS-MAGIC.cast.dialog.summonCreature": "Существо",
+"ACKS-MAGIC.cast.dialog.summonCount": "Количество",
+"ACKS-MAGIC.cast.dialog.summonOf": "из {max}",
+"ACKS-MAGIC.cast.dialog.summonPlacement": "Размещение",
+"ACKS-MAGIC.cast.dialog.summonWithin": "В пределах {feet} фт от {name}",
+"ACKS-MAGIC.cast.dialog.summonCalled": "Приходит самостоятельно",
+"ACKS-MAGIC.cast.dialog.summonOpen": "Размещается по клику на карте",
+"ACKS-MAGIC.cast.dialog.summonDrop": "Перетащите существо или семейство из вкладки «Актёры», из компендиума или с карты",
+"ACKS-MAGIC.cast.dialog.summonEmpty": "Существа пока нет.",
+"ACKS-MAGIC.cast.dialog.summonJoins": "Присоединяется к {party} как участник. Токен не размещается.",
+"ACKS-MAGIC.cast.tip.summonCeiling": "Предел {max}: {name} на уровне заклинателя {level}{cite}",
+"ACKS-MAGIC.cast.tip.summonCeilingFlat": "Предел {max}: {name}{cite}",
+"ACKS-MAGIC.cast.tip.summonRange": "Дальность {feet} фт на уровне заклинателя {level}{cite}",
+"ACKS-MAGIC.cast.tip.summonRangeFlat": "Дальность {feet} фт{cite}",
+"ACKS-MAGIC.cast.line.summoned": "Призвано: {name} × {n} · длится {duration}",
+"ACKS-MAGIC.cast.line.summonedOpen": "Призвано: {name} × {n}",
+"ACKS-MAGIC.cast.line.summonedJoined": "{n} присоединилось к {party}",
+"ACKS-MAGIC.cast.line.summonShort": "Не призвано: {n}",
+"ACKS-MAGIC.cast.line.summonRefused": "Существа не призваны: {reason}",
+"ACKS-MAGIC.cast.line.summonNoGm": "Мастер не был подключён, поэтому существа не призваны.",
+"ACKS-MAGIC.cast.line.sealed": "Запечатывание: дверь, заперта · длится {duration}",
+"ACKS-MAGIC.cast.line.sealedOpen": "Запечатывание: дверь, заперта",
+"ACKS-MAGIC.cast.line.sealEnd": "Когда заклинание заканчивается, дверь снова открывается, если с тех пор её не меняли.",
+"ACKS-MAGIC.cast.line.sealRefused": "Дверь не запечатана: {reason}",
+"ACKS-MAGIC.castSeal.pick.banner": "Выберите дверь для запечатывания · Enter: без двери · ПКМ: отмена",
+"ACKS-MAGIC.castSeal.pick.tip": "Запечатать эту дверь ({cite})",
+"ACKS-MAGIC.castSeal.pick.tipBare": "Запечатать эту дверь",
+"ACKS-MAGIC.castSeal.pick.far": "Эта дверь вне дальности. Запечатываю всё равно.",
+"ACKS-MAGIC.castSeal.refused.noSealRow": "Это заклинание не запечатывает.",
+"ACKS-MAGIC.castSeal.refused.notOwner": "Вы не владеете заклинателем.",
+"ACKS-MAGIC.castSeal.refused.noWall": "Этой стены больше нет.",
+"ACKS-MAGIC.castSeal.refused.notADoor": "Это не дверь.",
+"ACKS-MAGIC.castSeal.refused.secretDoor": "Это дверь, которую вы не видите.",
+"ACKS-MAGIC.castSeal.refused.otherScene": "Дверь находится на другой сцене.",
+"ACKS-MAGIC.castSeal.refused.outOfRange": "Дверь вне дальности.",
+"ACKS-MAGIC.castSeal.refused.noGm": "Нет подключённого Арбитра.",
+"ACKS-MAGIC.castSeal.refused.noToken": "У заклинателя нет токена на этой сцене.",
+"ACKS-MAGIC.castSeal.refused.failed": "Не удалось запечатать дверь.",
+}
+
+for k in src:
+    if k in m:
+        out[k] = m[k]
+    else:
+        out[k] = src[k]  # fallback
+
+json.dump(out, open(path_out,'w',encoding='utf-8'), ensure_ascii=False, indent=2)
+print('done', len(out))
+PY
+python3 /tmp/translate_magic04_full.py
+done 250
+> build · iceman-free
+[0m$ [0mcat >> /tmp/translate_magic04_full.py << 'PY'
+pass
+PY
+(no output, exit code 0)
+> build · iceman-free
+[0m$ [0mcat > /tmp/translate_magic04_full2.py << 'PY'
+import json
+
+path_in = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.04.json'
+path_out = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json'
+
+src = json.load(open(path_in,'r',encoding='utf-8'))
+m = {
+"ACKS-MAGIC.gnosis.implements.effectiveTip": "На {level} уровне урон меньше на {damage}",
+"ACKS-MAGIC.gnosis.implements.cost": "Стоимость",
+"ACKS-MAGIC.gnosis.implements.reset": "Сбросить урон",
+"ACKS-MAGIC.gnosis.implements.resetTip": "Очистить урон этого набора и записи о применениях, вызвавших его",
+"ACKS-MAGIC.gnosis.implements.make": "Создать набор инструментария",
+"ACKS-MAGIC.gnosis.implements.makeTip": "Отметить этот предмет как набор инструментария 1-го уровня; дальше уровень задаётся здесь",
+"ACKS-MAGIC.gnosis.implements.notOwner": "Только владелец этого предмета может менять его набор инструментария.",
+"ACKS-MAGIC.cast.notice.bucket.gone": "Этого предмета больше нет в мире.",
+"ACKS-MAGIC.cast.notice.bucket.duplicate": "Этот предмет уже добавлен.",
+"ACKS-MAGIC.cast.notice.bucket.kind": "{name} — не тот тип, который принимает это хранилище.",
+"ACKS-MAGIC.cast.notice.blocked.longCast": "Это заклинание длится дольше раунда, поэтому его нельзя применять здесь в бою.",
+"ACKS-MAGIC.cast.notice.verdict.longCast": "Это заклинание длится дольше раунда и не применяется по инициативе. Всё равно применяю; эффект сработает при подтверждении.",
+"ACKS-MAGIC.cast.notice.blocked.summonCount": "Запрошено на {over} существ больше, чем указано для этого уровня заклинателя ({max}). Уменьшите число.",
+"ACKS-MAGIC.cast.notice.blocked.summonNone": "Перетащите существо для призыва в область «Призыв».",
+"ACKS-MAGIC.cast.notice.summonNoGm": "Нет подключённого мастера, поэтому существ не размещено.",
+"ACKS-MAGIC.cast.notice.sealNoGm": "Нет подключённого мастера, поэтому дверь не запечатана.",
+"ACKS-MAGIC.cast.dialog.summon": "Призыв",
+"ACKS-MAGIC.cast.dialog.summonCreature": "Существо",
+"ACKS-MAGIC.cast.dialog.summonCount": "Количество",
+"ACKS-MAGIC.cast.dialog.summonOf": "из {max}",
+"ACKS-MAGIC.cast.dialog.summonPlacement": "Размещение",
+"ACKS-MAGIC.cast.dialog.summonWithin": "В пределах {feet} фт от {name}",
+"ACKS-MAGIC.cast.dialog.summonCalled": "Приходит самостоятельно",
+"ACKS-MAGIC.cast.dialog.summonOpen": "Размещается по клику на карте",
+"ACKS-MAGIC.cast.dialog.summonDrop": "Перетащите существо или семейство из вкладки «Актёры», из компендиума или с карты",
+"ACKS-MAGIC.cast.dialog.summonEmpty": "Существа пока нет.",
+"ACKS-MAGIC.cast.dialog.summonJoins": "Присоединяется к {party} как участник. Токен не размещается.",
+"ACKS-MAGIC.cast.tip.summonCeiling": "Предел {max}: {name} на уровне заклинателя {level}{cite}",
+"ACKS-MAGIC.cast.tip.summonCeilingFlat": "Предел {max}: {name}{cite}",
+"ACKS-MAGIC.cast.tip.summonRange": "Дальность {feet} фт на уровне заклинателя {level}{cite}",
+"ACKS-MAGIC.cast.tip.summonRangeFlat": "Дальность {feet} фт{cite}",
+"ACKS-MAGIC.cast.line.summoned": "Призвано: {name} × {n} · длится {duration}",
+"ACKS-MAGIC.cast.line.summonedOpen": "Призвано: {name} × {n}",
+"ACKS-MAGIC.cast.line.summonedJoined": "{n} присоединилось к {party}",
+"ACKS-MAGIC.cast.line.summonShort": "Не призвано: {n}",
+"ACKS-MAGIC.cast.line.summonRefused": "Существа не призваны: {reason}",
+"ACKS-MAGIC.cast.line.summonNoGm": "Мастер не был подключён, поэтому существа не призваны.",
+"ACKS-MAGIC.cast.line.sealed": "Запечатывание: дверь, заперта · длится {duration}",
+"ACKS-MAGIC.cast.line.sealedOpen": "Запечатывание: дверь, заперта",
+"ACKS-MAGIC.cast.line.sealEnd": "Когда заклинание заканчивается, дверь снова открывается, если с тех пор её не меняли.",
+"ACKS-MAGIC.cast.line.sealRefused": "Дверь не запечатана: {reason}",
+"ACKS-MAGIC.castSeal.pick.banner": "Выберите дверь для запечатывания · Enter: без двери · ПКМ: отмена",
+"ACKS-MAGIC.castSeal.pick.tip": "Запечатать эту дверь ({cite})",
+"ACKS-MAGIC.castSeal.pick.tipBare": "Запечатать эту дверь",
+"ACKS-MAGIC.castSeal.pick.far": "Эта дверь вне дальности. Запечатываю всё равно.",
+"ACKS-MAGIC.castSeal.refused.noSealRow": "Это заклинание не запечатывает.",
+"ACKS-MAGIC.castSeal.refused.notOwner": "Вы не владеете заклинателем.",
+"ACKS-MAGIC.castSeal.refused.noWall": "Этой стены больше нет.",
+"ACKS-MAGIC.castSeal.refused.notADoor": "Это не дверь.",
+"ACKS-MAGIC.castSeal.refused.secretDoor": "Это дверь, которую вы не видите.",
+"ACKS-MAGIC.castSeal.refused.otherScene": "Дверь находится на другой сцене.",
+"ACKS-MAGIC.castSeal.refused.outOfRange": "Дверь вне дальности.",
+"ACKS-MAGIC.castSeal.refused.noGm": "Нет подключённого Арбитра.",
+"ACKS-MAGIC.castSeal.refused.noToken": "У заклинателя нет токена на этой сцене.",
+"ACKS-MAGIC.castSeal.refused.failed": "Не удалось запечатать дверь.",
+"ACKS-MAGIC.cast.dialog.openRitual": "Открыть проект ритуала",
+"ACKS-MAGIC.cast.dialog.ritualLegend": "Ритуал",
+"ACKS-MAGIC.cast.dialog.ritualCaption": "применение как исследовательский проект",
+"ACKS-MAGIC.cast.dialog.ritualLocation": "Местоположение",
+"ACKS-MAGIC.cast.dialog.ritualHint": "Проект открывается на вкладке «Исследования» местоположения с этим ритуалом в качестве темы. Затраты, компоненты и бросок выполняются там.",
+"ACKS-MAGIC.cast.dialog.ritualNone": "У {name} нет привязки к местоположению, поэтому проект ритуала открыть нельзя.",
+"ACKS-MAGIC.cast.dialog.ritualLevel": "ритуал, уровень {level}",
+"ACKS-MAGIC.cast.dialog.ritualOnly": "ритуал",
+"ACKS-MAGIC.cast.tip.ritualLevel": "Собственный уровень заклинания, передаваемый в проект ритуала (RR ch. 8)",
+"ACKS-MAGIC.cast.line.procedureFailed": "Шаг традиции не завершён, поэтому ничего больше не применено.",
+"ACKS-MAGIC.cast.note.castingTime": "Время применения: {value} {unit}",
+"ACKS-MAGIC.cast.tip.castingTime.spell": "Время применения, указанное в заклинании: {value} {unit} ({cite}).",
+"ACKS-MAGIC.cast.tip.castingTime.procedure": "Время применения, определённое традицией заклинателя для этого применения: {value} {unit}. Страница заклинания: {cite}.",
+"ACKS-MAGIC.cast.button.revert": "Отменить",
+"ACKS-MAGIC.cast.tip.revert": "Один раз вернуть всё, что сделал шаг традиции.",
+"ACKS-MAGIC.cast.button.mortalWounds": "Смертельные раны",
+"ACKS-MAGIC.cast.tip.mortalWounds": "Открыть окно «Смертельные раны» для заклинателя.",
+"ACKS-MAGIC.cast.notice.revert.notOwner": "Отмена доступна владельцу заклинателя.",
+"ACKS-MAGIC.cast.notice.revert.nothing": "В этой карточке нет шага для отмены или он уже отменён.",
+"ACKS-MAGIC.cast.notice.revert.noRevert": "Традиция, выполнившая этот шаг, не может его отменить.",
+"ACKS-MAGIC.cast.notice.revert.threw": "Не удалось выполнить отмену. См. консоль.",
+"ACKS-MAGIC.cast.notice.offScene": "{name} нет на видимой сцене, поэтому бросок ожидает. Покажите эту сцену и нажмите «Бросок».",
+"ACKS-MAGIC.cast.dialog.allocate": "Броски: {count} распределить между целями",
+"ACKS-MAGIC.cast.tip.instances": "{count} бросков: {parts}. {cite}",
+"ACKS-MAGIC.cast.tip.instancesPart.figure": "количество {value}",
+"ACKS-MAGIC.cast.tip.instancesPart.level": "уровень заклинателя {value}",
+"ACKS-MAGIC.cast.tip.instancesPart.cap": "предел {value}",
+"ACKS-MAGIC.cast.tip.gateHd": "{name} не подвержен: {parts}. {cite}",
+"ACKS-MAGIC.cast.tip.gateSize": "{name} освобождён от этой строки: {parts}. {cite}",
+"ACKS-MAGIC.cast.tip.gateKind": "{name} освобождён от этого заклинания: {parts}. {cite}",
+"ACKS-MAGIC.cast.tip.gateImmune": "{name} здесь иммунен: {parts}. {cite}",
+"ACKS-MAGIC.cast.tip.noSave": "{name} не делает спасбросок и получает эффект так, будто провалил его: {parts}. {cite}",
+"ACKS-MAGIC.cast.tip.gatePart.hd": "{value} КЗ",
+"ACKS-MAGIC.cast.tip.gatePart.cap": "предел {value} КЗ",
+"ACKS-MAGIC.cast.tip.gatePart.bound": "менее {value} КЗ",
+"ACKS-MAGIC.cast.tip.gatePart.below": "без спасброска ниже {value} КЗ",
+"ACKS-MAGIC.cast.tip.gatePart.level": "уровень заклинателя {value}",
+"ACKS-MAGIC.cast.tip.gatePart.size": "размер {value}",
+"ACKS-MAGIC.cast.tip.gatePart.from": "освобождён от {value} и выше",
+"ACKS-MAGIC.cast.tip.gatePart.over": "освобождён выше {value}",
+"ACKS-MAGIC.cast.tip.gatePart.by": "предоставлено {value}",
+"ACKS-MAGIC.cast.tip.gatePart.filter": "затрагивает {value}",
+"ACKS-MAGIC.cast.tip.gatePart.kinds": "цель: {value}",
+"ACKS-MAGIC.cast.notice.exempt": "{name} освобождён от этой строки, поэтому бросок не делается.",
+"ACKS-MAGIC.cast.detail.instances": "Попаданий: {hits} из {count} бросков",
+"ACKS-MAGIC.cast.detail.lastsRounds": "Длится {count} раундов",
+"ACKS-MAGIC.cast.detail.lastsRoundsOne": "Длится 1 раунд",
+"ACKS-MAGIC.cast.detail.lastsNextTurn": "До конца следующего хода носителя",
+"ACKS-MAGIC.cast.detail.lastsFollowingTurn": "До начала последующего хода носителя",
+}
+out = {}
+for k in src:
+    out[k] = m.get(k, src[k])
+json.dump(out, open(path_out,'w',encoding='utf-8'), ensure_ascii=False, indent=2)
+print('done', len(out))
+PY
+python3 /tmp/translate_magic04_full2.py
+done 250
+> build · iceman-free
+[0m$ [0mpython3 << 'PY'
+import json
+src = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.04.json','r',encoding='utf-8'))
+out = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json','r',encoding='utf-8'))
+remaining = [k for k in src if out[k] == src[k]]
+for i,k in enumerate(remaining):
+    print(k, '=>', repr(src[k]))
+PY
+ACKS-MAGIC.cast.notice.verdict.summonCount => '{over} more creatures are asked for than the spell states for this caster level ({max}). Casting anyway.'
+ACKS-MAGIC.cast.tip.lastsRounds => 'Lasts {count} rounds: {formula} rolled {detail}.'
+ACKS-MAGIC.cast.tip.lastsRoundsOne => 'Lasts 1 round: {formula} rolled {detail}.'
+ACKS-MAGIC.cast.tip.lastsNextTurn => "Lasts until the end of the bearer's next turn."
+ACKS-MAGIC.cast.tip.lastsFollowingTurn => "Lasts until the start of the bearer's following turn."
+ACKS-MAGIC.cast.tip.endsTurnStart => "Ends at the start of the bearer's turn that makes {count} turns begun since the cast. If the fight ends or the bearer leaves it first, the world clock ends it after the turns left, a round each, at the latest."
+ACKS-MAGIC.cast.tip.endsTurnStartOne => "Ends at the start of the bearer's turn that makes 1 turn begun since the cast. If the fight ends or the bearer leaves it first, the world clock ends it after the turns left, a round each, at the latest."
+ACKS-MAGIC.cast.tip.endsTurnEnd => "Ends at the end of the bearer's next turn. If the fight ends or the bearer leaves it first, the world clock ends it after the turns left, a round each, at the latest."
+ACKS-MAGIC.cast.tip.endsClock => 'The bearer holds no turn in a begun fight, so only the world clock ends it, after {count} rounds.'
+ACKS-MAGIC.cast.tip.endsClockOne => 'The bearer holds no turn in a begun fight, so only the world clock ends it, after 1 round.'
+ACKS-MAGIC.cast.tip.range => 'Out of range: {targets}. Reach {limit} ft = {parts}. {cite}'
+ACKS-MAGIC.cast.tip.rangeTarget => '{name} at {gap} ft'
+ACKS-MAGIC.cast.tip.rangePart.figure => 'range {value} ft'
+ACKS-MAGIC.cast.tip.rangePart.perLevel => 'range {value} ft per caster level'
+ACKS-MAGIC.cast.tip.rangePart.level => 'caster level {value}'
+ACKS-MAGIC.cast.tip.rangePart.reach => 'area reach {value} ft'
+ACKS-MAGIC.cast.tip.rangePart.target => 'target range {value} ft'
+ACKS-MAGIC.cast.tip.rangePart.invocation => 'invocation level {value}'
+ACKS-MAGIC.cast.tip.count => 'Up to {count}: {parts}. {cite}'
+ACKS-MAGIC.cast.tip.countPart.figure => 'number {value}'
+ACKS-MAGIC.cast.tip.countPart.per => '{value} per step'
+ACKS-MAGIC.cast.tip.countPart.every => 'a step is {value} caster levels'
+ACKS-MAGIC.cast.tip.countPart.level => 'caster level {value}'
+ACKS-MAGIC.cast.tip.countPart.invocation => 'invocation level {value}'
+ACKS-MAGIC.cast.notice.noGm => 'No GM is connected, so {name} keeps Apply pending.'
+ACKS-MAGIC.cast.notice.pendingApply => '{name} was not written. Apply stays on the card.'
+ACKS-MAGIC.spellDie.title => 'Damage formula: {spell}'
+ACKS-MAGIC.spellDie.label => 'Damage formula'
+ACKS-MAGIC.spellDie.fieldTip => "The damage this cast rolls for the spell's attack (RR ch. 5)."
+ACKS-MAGIC.spellDie.hint => '{spell} states no damage die. What you enter is used for this attack.'
+ACKS-MAGIC.spellDie.hintNone => '{spell} states no damage die. What you enter is used for this attack and is not kept: this seat cannot save it.'
+ACKS-MAGIC.spellDie.invalid => '"{formula}" is not a formula the dice roller reads. Enter dice or a figure.'
+ACKS-MAGIC.spellDie.attack => 'Attack'
+ACKS-MAGIC.spellDie.save => 'Save and attack'
+ACKS-MAGIC.spellDie.attackTip => 'Attack with this formula. Nothing is kept.'
+ACKS-MAGIC.spellDie.attackTipNone => 'Attack with this formula. Nothing is kept: this seat cannot save it.'
+ACKS-MAGIC.spellDie.copyLabel => "Save on this character's copy of the spell"
+ACKS-MAGIC.spellDie.copyHint => "Kept on {name}'s {spell}. The Judge is offered it for every copy."
+ACKS-MAGIC.spellDie.copyTip => "Writes this die on {name}'s copy of {spell}. Their casts then roll it and they are not asked again. The Judge is offered the same die for every copy that has none."
+ACKS-MAGIC.spellDie.copySaveTip => "Save this die on {name}'s copy of {spell}, then attack with it."
+ACKS-MAGIC.spellDie.allLabel => 'Save on every copy of this spell'
+ACKS-MAGIC.spellDie.allHint => "Written to the spell's entry and to each copy that has no die. A copy with a die is left as it is."
+ACKS-MAGIC.spellDie.allTip => "Writes this die on the spell's entry and on each copy of {spell} that has no die. A copy that has one keeps it. {count} are blank now. A token with its own unlinked copy is not changed."
+ACKS-MAGIC.spellDie.allSaveTip => 'Save this die on every blank copy of {spell}, then attack with it.'
+ACKS-MAGIC.spellDie.keepFailed => 'The damage die could not be saved. This attack uses it; the next will ask again.'
+ACKS-MAGIC.spellDie.offer.title => 'Spell damage die offered'
+ACKS-MAGIC.spellDie.offer.body => "{player} saved {die} on {character}'s copy of {spell}. Save it on every copy of {spell} that has no die?"
+ACKS-MAGIC.spellDie.offer.save => 'Save on every blank copy'
+ACKS-MAGIC.spellDie.offer.saveTip => "Writes {die} on the spell's entry and on {count} that have no die. A copy that has one keeps it."
+ACKS-MAGIC.spellDie.offer.ignore => 'Ignoring this changes nothing. {character} keeps its own die.'
+ACKS-MAGIC.spellDie.offer.unlinked => 'A token with its own unlinked copy of the spell is not changed.'
+ACKS-MAGIC.spellDie.offer.sent => 'The Judge has been offered {die} for every copy of {spell}.'
+ACKS-MAGIC.spellDie.offer.saved => 'Every copy of {spell} has a die.'
+ACKS-MAGIC.spellDie.offer.gone => '{spell} is no longer in the world.'
+ACKS-MAGIC.spellDie.offer.done => 'Saved on {written} copies. {kept} copies already had a die and were kept.'
+ACKS-MAGIC.spellDie.offer.entryWritten => "The spell's entry was saved too."
+ACKS-MAGIC.spellDie.offer.entryLocked => "The spell's entry is in a locked compendium and was not written."
+ACKS-MAGIC.spellDie.offer.entryFailed => "The spell's entry could not be written."
+ACKS-MAGIC.spellDie.offer.copiesFailed => '{count} copies could not be written.'
+ACKS-MAGIC.cast.notice.undoKept => '{name} was not restored. Undo stays on the card.'
+ACKS-MAGIC.cast.notice.undoRefused => 'Undo refused: you own neither the caster nor {name}.'
+ACKS-MAGIC.cast.notice.noTargets => 'Target a token first.'
+ACKS-MAGIC.cast.notice.writeNotOwner => 'Throw and Apply to my targets on this card are for an owner of the caster.'
+ACKS-MAGIC.cast.notice.writeStale => "The card changed before the GM's client could write it. Look at it and press again."
+ACKS-MAGIC.cast.dialog.declare => 'Declare'
+ACKS-MAGIC.cast.dialog.castNow => 'Cast now'
+ACKS-MAGIC.cast.dialog.castNowTip => 'Skips the declaration: the cast spends and posts now.'
+ACKS-MAGIC.cast.dialog.declaringIn => "Declared now in {fight}; placed on {name}'s turn. The slot is spent at Declare."
+ACKS-MAGIC.cast.dialog.declaringInCast => "Declared now in {fight}; cast on {name}'s turn. The slot is spent at Declare."
+ACKS-MAGIC.cast.dialog.fightOn => 'the fight on {scene}'
+ACKS-MAGIC.cast.dialog.fightOnRound => 'the fight on {scene}, round {round}'
+ACKS-MAGIC.cast.dialog.fightNoScene => 'a fight with no scene'
+ACKS-MAGIC.cast.dialog.fightNoSceneRound => 'a fight with no scene, round {round}'
+ACKS-MAGIC.cast.dialog.kind => 'Creature kind'
+ACKS-MAGIC.cast.tip.kind => "One of the kinds this spell's rows name. The cast narrows those rows to it."
+ACKS-MAGIC.cast.dialog.noWeapon => 'Carries no weapon.'
+ACKS-MAGIC.cast.dialog.drop => 'Drop an actor or token'
+ACKS-MAGIC.cast.dialog.addMine => 'Add my token'
+ACKS-MAGIC.cast.dialog.remove => 'Remove {name}'
+ACKS-MAGIC.cast.dialog.gap => '{gap} ft'
+ACKS-MAGIC.cast.dialog.gapUnknown => 'Distance not measured'
+ACKS-MAGIC.cast.tip.gap => "{name} is {gap} ft from the caster's token."
+ACKS-MAGIC.cast.dialog.ownSavePending => 'Save modifier pending'
+ACKS-MAGIC.cast.dialog.saveModifier => 'Applies to every target'
+ACKS-MAGIC.cast.tip.saveModifier => "{figure} on each target's saving throw ({cite})"
+ACKS-MAGIC.cast.dialog.count => '{n} of {max}'
+ACKS-MAGIC.cast.dialog.countOnly => '{n}'
+ACKS-MAGIC.cast.notice.drop.noToken => '{name} has no token on the scene you are viewing.'
+ACKS-MAGIC.cast.notice.drop.manyTokens => '{name} has several tokens on the scene you are viewing. Target the one you mean.'
+ACKS-MAGIC.cast.notice.drop.offScene => 'That token is not on the scene you are viewing.'
+ACKS-MAGIC.cast.notice.verdict.concentrating => 'Confirming ends the concentration {name} holds.'
+ACKS-MAGIC.cast.notice.blocked.declarationLost => 'The declared spell was lost.'
+ACKS-MAGIC.cast.notice.verdict.declarationLost => 'The declared spell was lost. Casting anyway.'
+ACKS-MAGIC.cast.notice.blocked.noDeclaration => 'No spell was declared for this turn.'
+ACKS-MAGIC.cast.notice.verdict.noDeclaration => 'No spell was declared for this turn. Casting anyway.'
+ACKS-MAGIC.cast.notice.blocked.declared => 'A spell is already declared.'
+ACKS-MAGIC.cast.notice.verdict.declared => 'A spell is already declared. Declaring anyway, which replaces it.'
+ACKS-MAGIC.cast.notice.verdict.heldByFight => '{name} is held by {fight}. Cast now casts outside it.'
+ACKS-MAGIC.cast.notice.declared => '{name} declared {spell}.'
+ACKS-MAGIC.cast.notice.declarationLost => "{name}'s declared {spell} was lost."
+ACKS-MAGIC.cast.notice.declarationStale => "{name}'s declared {spell} was not cast on its turn."
+ACKS-MAGIC.cast.notice.resolveGone => "{n} of {name}'s declared targets are no longer there. The cast opens on what was declared, less those."
+ACKS-MAGIC.cast.notice.resolveItem => "The weapon declared for {name}'s cast is no longer one of the target's. The cast opens on what was declared."
+ACKS-MAGIC.castHeld.title => 'Concentration ended'
+ACKS-MAGIC.castHeld.byline => '{spell} · {name}'
+ACKS-MAGIC.castHeld.controlLost.stays => 'Control of the creatures is lost'
+ACKS-MAGIC.castHeld.controlLost.gone => 'The creatures are gone'
+ACKS-MAGIC.castHeld.controlLost.hostile => 'The creatures turn hostile'
+ACKS-MAGIC.castHeld.controlLost.control => 'The creatures are under control'
+ACKS-MAGIC.castHeld.leftParty => 'Left the party: {names}. Each stands where it is.'
+ACKS-MAGIC.castHeld.keptInParty => "Still on the party's roster, since no token could be stood on a scene for them: {names}. Take them out by hand: Party sheet → Order tab → Remove from the formation."
+ACKS-MAGIC.castHeld.cause.damage => 'Damage'
+ACKS-MAGIC.castHeld.cause.save => 'A failed saving throw'
+ACKS-MAGIC.castHeld.cause.cast => 'Another cast'
+ACKS-MAGIC.castHeld.cause.time => 'Time ran out'
+ACKS-MAGIC.castHeld.cause.removed => 'Removed'
+ACKS-MAGIC.castHeld.cause.saved => 'A passed saving throw'
+ACKS-MAGIC.castHeld.cause.dismissed => 'Dismissed'
+ACKS-MAGIC.castHeld.ended => 'Ended'
+ACKS-MAGIC.castHeld.retimed => 'Runs on'
+ACKS-MAGIC.castHeld.open => 'Still standing'
+ACKS-MAGIC.castHeld.tip.retimed => '{value} {units} from now ({cite})'
+ACKS-MAGIC.castHeld.button.end => 'End'
+ACKS-MAGIC.castHeld.button.restore => 'Restore'
+ACKS-MAGIC.castHeld.tip.restore => 'Puts back the records this card lists. The creatures on the map are not touched'
+ACKS-MAGIC.castHeld.summons => 'Creatures standing'
+ACKS-MAGIC.castHeld.summonsGone => 'Creatures that went'
+ACKS-MAGIC.castHeld.button.dismiss => 'Dismiss'
+ACKS-MAGIC.castHeld.button.dismissAll => 'Dismiss all'
+ACKS-MAGIC.castHeld.tip.dismiss => 'Asks before removing {name}'
+ACKS-MAGIC.castHeld.tip.dismissAll => 'Asks before removing every creature this cast left standing'
+ACKS-MAGIC.castHeld.aria.dismiss => 'Dismiss {name}'
+ACKS-MAGIC.castHeld.aria.dismissAll => 'Dismiss every creature this cast left standing'
+ACKS-MAGIC.castHeld.restored => 'Restored by {name}'
+ACKS-MAGIC.castHeld.notice.restorePartial => 'Restored {done} record(s). {left} are on characters you do not own; the Judge can restore them from this card.'
+ACKS-MAGIC.castControl.label => 'Outcome'
+ACKS-MAGIC.castControl.aria => 'Outcome for the creatures this card lists'
+ACKS-MAGIC.castControl.tip => "Applies the chosen outcome to the creatures this card lists, at once. Under control puts nothing back on a party's roster."
+ACKS-MAGIC.castControl.option.unrecorded => 'Not recorded'
+ACKS-MAGIC.castControl.option.control => 'Under control'
+ACKS-MAGIC.castControl.option.stays => 'Control lost: they stay'
+ACKS-MAGIC.castControl.option.gone => 'Control lost: they go'
+ACKS-MAGIC.castControl.option.hostile => 'Control lost: they turn hostile'
+ACKS-MAGIC.castControl.hint.control => "Owners and disposition are back and the lost mark is clear. Nobody is put back on a party's roster."
+ACKS-MAGIC.castControl.hint.stays => 'The creatures stand where they are, marked lost, with their owners.'
+ACKS-MAGIC.castControl.hint.gone => 'The creatures are removed and cannot be set back.'
+> build · iceman-free
+[0m$ [0mcat > /tmp/fix_remaining.py << 'PY'
+import json
+
+path_in = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.04.json'
+path_out = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json'
+
+src = json.load(open(path_in,'r',encoding='utf-8'))
+out = json.load(open(path_out,'r',encoding='utf-8'))
+
+# add all remaining
+add = {
+"ACKS-MAGIC.cast.notice.verdict.summonCount": "Запрошено на {over} существ больше, чем указано для этого уровня заклинателя ({max}). Всё равно применяю.",
+"ACKS-MAGIC.cast.tip.lastsRounds": "Длится {count} раундов: брошено {formula}, результат {detail}.",
+"ACKS-MAGIC.cast.tip.lastsRoundsOne": "Длится 1 раунд: брошено {formula}, результат {detail}.",
+"ACKS-MAGIC.cast.tip.lastsNextTurn": "Длится до конца следующего хода носителя.",
+"ACKS-MAGIC.cast.tip.lastsFollowingTurn": "Длится до начала последующего хода носителя.",
+"ACKS-MAGIC.cast.tip.endsTurnStart": "Заканчивается в начале хода носителя, который делает {count}-й ход с момента применения. Если бой закончится или носитель покинет его раньше, мировой таймер завершит эффект после оставшихся ходов, по раунду каждый, не позднее этого.",
+"ACKS-MAGIC.cast.tip.endsTurnStartOne": "Заканчивается в начале хода носителя, который делает 1-й ход с момента применения. Если бой закончится или носитель покинет его раньше, мировой таймер завершит эффект после оставшихся ходов, по раунду каждый, не позднее этого.",
+"ACKS-MAGIC.cast.tip.endsTurnEnd": "Заканчивается в конце следующего хода носителя. Если бой закончится или носитель покинет его раньше, мировой таймер завершит эффект после оставшихся ходов, по раунду каждый, не позднее этого.",
+"ACKS-MAGIC.cast.tip.endsClock": "У носителя нет хода в начатом бою, поэтому эффект завершается только мировым таймером через {count} раундов.",
+"ACKS-MAGIC.cast.tip.endsClockOne": "У носителя нет хода в начатом бою, поэтому эффект завершается только мировым таймером через 1 раунд.",
+"ACKS-MAGIC.cast.tip.range": "Вне дальности: {targets}. Досягаемость {limit} фт = {parts}. {cite}",
+"ACKS-MAGIC.cast.tip.rangeTarget": "{name} на расстоянии {gap} фт",
+"ACKS-MAGIC.cast.tip.rangePart.figure": "дальность {value} фт",
+"ACKS-MAGIC.cast.tip.rangePart.perLevel": "дальность {value} фт за уровень заклинателя",
+"ACKS-MAGIC.cast.tip.rangePart.level": "уровень заклинателя {value}",
+"ACKS-MAGIC.cast.tip.rangePart.reach": "досягаемость области {value} фт",
+"ACKS-MAGIC.cast.tip.rangePart.target": "дальность цели {value} фт",
+"ACKS-MAGIC.cast.tip.rangePart.invocation": "уровень призыва {value}",
+"ACKS-MAGIC.cast.tip.count": "До {count}: {parts}. {cite}",
+"ACKS-MAGIC.cast.tip.countPart.figure": "число {value}",
+"ACKS-MAGIC.cast.tip.countPart.per": "{value} за шаг",
+"ACKS-MAGIC.cast.tip.countPart.every": "шаг — {value} уровней заклинателя",
+"ACKS-MAGIC.cast.tip.countPart.level": "уровень заклинателя {value}",
+"ACKS-MAGIC.cast.tip.countPart.invocation": "уровень призыва {value}",
+"ACKS-MAGIC.cast.notice.noGm": "Нет подключённого мастера, поэтому {name} остаётся с отложенным применением.",
+"ACKS-MAGIC.cast.notice.pendingApply": "{name} не записан. Применение остаётся на карточке.",
+"ACKS-MAGIC.spellDie.title": "Формула урона: {spell}",
+"ACKS-MAGIC.spellDie.label": "Формула урона",
+"ACKS-MAGIC.spellDie.fieldTip": "Урон, который этот бросок наносит при атаке заклинанием (RR гл. 5).",
+"ACKS-MAGIC.spellDie.hint": "В {spell} не указана кость урона. Введённое значение будет использовано для этой атаки.",
+"ACKS-MAGIC.spellDie.hintNone": "В {spell} не указана кость урона. Введённое значение будет использовано для этой атаки и не сохранено: это место не может его сохранить.",
+"ACKS-MAGIC.spellDie.invalid": "«{formula}» — формула, которую бросатель костей не читает. Введите кости или число.",
+"ACKS-MAGIC.spellDie.attack": "Атаковать",
+"ACKS-MAGIC.spellDie.save": "Сохранить и атаковать",
+"ACKS-MAGIC.spellDie.attackTip": "Атаковать по этой формуле. Ничего не сохраняется.",
+"ACKS-MAGIC.spellDie.attackTipNone": "Атаковать по этой формуле. Ничего не сохраняется: это место не может сохранить формулу.",
+"ACKS-MAGIC.spellDie.copyLabel": "Сохранить в копии этого заклинания у персонажа",
+"ACKS-MAGIC.spellDie.copyHint": "Сохранено в {spell} у {name}. Арбитру будет предложено для каждой копии.",
+"ACKS-MAGIC.spellDie.copyTip": "Записывает эту кость в копию {spell} у {name}. Их броски будут использовать её, и спрашивать больше не будут. Арбитру будет предложена та же кость для каждой копии без неё.",
+"ACKS-MAGIC.spellDie.copySaveTip": "Сохранить эту кость в копии {spell} у {name}, затем атаковать ею.",
+"ACKS-MAGIC.spellDie.allLabel": "Сохранить во всех копиях этого заклинания",
+"ACKS-MAGIC.spellDie.allHint": "Записывается в запись заклинания и в каждую копию без кости. Копии с костью не меняются.",
+"ACKS-MAGIC.spellDie.allTip": "Записывает эту кость в запись заклинания и в каждую копию {spell} без кости. Копии с костью остаются как есть. Сейчас без кости: {count}. Токен с собственной несвязанной копией не меняется.",
+"ACKS-MAGIC.spellDie.allSaveTip": "Сохранить эту кость во всех пустых копиях {spell}, затем атаковать ею.",
+"ACKS-MAGIC.spellDie.keepFailed": "Не удалось сохранить кость урона. Эта атака использует её; в следующий раз спросят снова.",
+"ACKS-MAGIC.spellDie.offer.title": "Предложена кость урона заклинания",
+"ACKS-MAGIC.spellDie.offer.body": "{player} сохранил(а) {die} в копии {spell} у {character}. Сохранить её во всех копиях {spell} без кости?",
+"ACKS-MAGIC.spellDie.offer.save": "Сохранить во всех пустых копиях",
+"ACKS-MAGIC.spellDie.offer.saveTip": "Записывает {die} в запись заклинания и в {count} копий без кости. Копии с костью остаются как есть.",
+"ACKS-MAGIC.spellDie.offer.ignore": "Игнорирование ничего не меняет. У {character} остаётся своя кость.",
+"ACKS-MAGIC.spellDie.offer.unlinked": "Токен с собственной несвязанной копией заклинания не меняется.",
+"ACKS-MAGIC.spellDie.offer.sent": "Арбитру предложена кость {die} для всех копий {spell}.",
+"ACKS-MAGIC.spellDie.offer.saved": "Во всех копиях {spell} есть кость.",
+"ACKS-MAGIC.spellDie.offer.gone": "{spell} больше нет в мире.",
+"ACKS-MAGIC.spellDie.offer.done": "Сохранено в {written} копиях. В {kept} копиях кость уже была, они не менялись.",
+"ACKS-MAGIC.spellDie.offer.entryWritten": "Запись заклинания тоже сохранена.",
+"ACKS-MAGIC.spellDie.offer.entryLocked": "Запись заклинания в защищённом компендиуме и не записана.",
+"ACKS-MAGIC.spellDie.offer.entryFailed": "Не удалось записать запись заклинания.",
+"ACKS-MAGIC.spellDie.offer.copiesFailed": "Не удалось записать в {count} копий.",
+"ACKS-MAGIC.cast.notice.undoKept": "{name} не восстановлен. Отмена остаётся на карточке.",
+"ACKS-MAGIC.cast.notice.undoRefused": "Отмена отклонена: вы не владеете ни заклинателем, ни {name}.",
+"ACKS-MAGIC.cast.notice.noTargets": "Сначала выберите токен-цель.",
+"ACKS-MAGIC.cast.notice.writeNotOwner": "Кнопки «Бросок» и «Применить к моим целям» на этой карточке доступны владельцу заклинателя.",
+"ACKS-MAGIC.cast.notice.writeStale": "Карточка изменилась до того, как клиент мастера смог её записать. Посмотрите её и нажмите снова.",
+}
+for k,v in add.items():
+    out[k] = v
+json.dump(out, open(path_out,'w',encoding='utf-8'), ensure_ascii=False, indent=2)
+print('done')
+PY
+python3 /tmp/fix_remaining.py
+done
+> build · iceman-free
+[0m$ [0mpython3 << 'PY'
+import json
+src = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.04.json','r',encoding='utf-8'))
+out = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json','r',encoding='utf-8'))
+remaining = [k for k in src if out[k] == src[k]]
+print(len(remaining))
+PY
+82
+> build · iceman-free
+[0m$ [0mcat > /tmp/fix_remaining2.py << 'PY'
+import json
+
+path_out = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json'
+out = json.load(open(path_out,'r',encoding='utf-8'))
+
+add = {
+"ACKS-MAGIC.cast.dialog.declare": "Объявить",
+"ACKS-MAGIC.cast.dialog.castNow": "Применить сейчас",
+"ACKS-MAGIC.cast.dialog.castNowTip": "Пропускает объявление: заклинание расходуется и публикуется сразу.",
+"ACKS-MAGIC.cast.dialog.declaringIn": "Объявлено сейчас в {fight}; будет применено в ход {name}. Слот расходуется при объявлении.",
+"ACKS-MAGIC.cast.dialog.declaringInCast": "Объявлено сейчас в {fight}; применяется в ход {name}. Слот расходуется при объявлении.",
+"ACKS-MAGIC.cast.dialog.fightOn": "боя на {scene}",
+"ACKS-MAGIC.cast.dialog.fightOnRound": "боя на {scene}, раунд {round}",
+"ACKS-MAGIC.cast.dialog.fightNoScene": "боя без сцены",
+"ACKS-MAGIC.cast.dialog.fightNoSceneRound": "боя без сцены, раунд {round}",
+"ACKS-MAGIC.cast.dialog.kind": "Вид существа",
+"ACKS-MAGIC.cast.tip.kind": "Один из видов, указанных в строках этого заклинания. Применение сужает эти строки до него.",
+"ACKS-MAGIC.cast.dialog.noWeapon": "Оружия нет.",
+"ACKS-MAGIC.cast.dialog.drop": "Перетащите актёра или токен",
+"ACKS-MAGIC.cast.dialog.addMine": "Добавить мой токен",
+"ACKS-MAGIC.cast.dialog.remove": "Убрать {name}",
+"ACKS-MAGIC.cast.dialog.gap": "{gap} фт",
+"ACKS-MAGIC.cast.dialog.gapUnknown": "Расстояние не измерено",
+"ACKS-MAGIC.cast.tip.gap": "{name} находится в {gap} фт от токена заклинателя.",
+"ACKS-MAGIC.cast.dialog.ownSavePending": "Модификатор спасброска ожидается",
+"ACKS-MAGIC.cast.dialog.saveModifier": "Применяется ко всем целям",
+"ACKS-MAGIC.cast.tip.saveModifier": "{figure} к спасброску каждой цели ({cite})",
+"ACKS-MAGIC.cast.dialog.count": "{n} из {max}",
+"ACKS-MAGIC.cast.dialog.countOnly": "{n}",
+"ACKS-MAGIC.cast.notice.drop.noToken": "У {name} нет токена на просматриваемой сцене.",
+"ACKS-MAGIC.cast.notice.drop.manyTokens": "У {name} несколько токенов на просматриваемой сцене. Выберите нужный.",
+"ACKS-MAGIC.cast.notice.drop.offScene": "Этот токен не на просматриваемой сцене.",
+"ACKS-MAGIC.cast.notice.verdict.concentrating": "Подтверждение завершит концентрацию, которую держит {name}.",
+"ACKS-MAGIC.cast.notice.blocked.declarationLost": "Объявленное заклинание утеряно.",
+"ACKS-MAGIC.cast.notice.verdict.declarationLost": "Объявленное заклинание утеряно. Всё равно применяю.",
+"ACKS-MAGIC.cast.notice.blocked.noDeclaration": "Для этого хода заклинание не объявлено.",
+"ACKS-MAGIC.cast.notice.verdict.noDeclaration": "Для этого хода заклинание не объявлено. Всё равно применяю.",
+"ACKS-MAGIC.cast.notice.blocked.declared": "Заклинание уже объявлено.",
+"ACKS-MAGIC.cast.notice.verdict.declared": "Заклинание уже объявлено. Всё равно объявляю — это заменит его.",
+"ACKS-MAGIC.cast.notice.verdict.heldByFight": "{name} удерживается в {fight}. «Применить сейчас» применит вне боя.",
+"ACKS-MAGIC.cast.notice.declared": "{name} объявил(а) {spell}.",
+"ACKS-MAGIC.cast.notice.declarationLost": "Объявленное {spell} у {name} утеряно.",
+"ACKS-MAGIC.cast.notice.declarationStale": "Объявленное {spell} у {name} не было применено в свой ход.",
+"ACKS-MAGIC.cast.notice.resolveGone": "{n} объявленных целей у {name} больше нет. Применение откроется по объявленному, без них.",
+"ACKS-MAGIC.cast.notice.resolveItem": "Оружие, объявленное для применения {name}, больше не есть у цели. Применение откроется по объявленному.",
+}
+for k,v in add.items():
+    out[k] = v
+json.dump(out, open(path_out,'w',encoding='utf-8'), ensure_ascii=False, indent=2)
+print('done')
+PY
+python3 /tmp/fix_remaining2.py
+done
+> build · iceman-free
+[0m$ [0mpython3 << 'PY'
+import json
+src = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.04.json','r',encoding='utf-8'))
+out = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json','r',encoding='utf-8'))
+remaining = [k for k in src if out[k] == src[k]]
+print(len(remaining))
+for k in remaining:
+    print(k)
+PY
+44
+ACKS-MAGIC.cast.dialog.countOnly
+ACKS-MAGIC.castHeld.title
+ACKS-MAGIC.castHeld.byline
+ACKS-MAGIC.castHeld.controlLost.stays
+ACKS-MAGIC.castHeld.controlLost.gone
+ACKS-MAGIC.castHeld.controlLost.hostile
+ACKS-MAGIC.castHeld.controlLost.control
+ACKS-MAGIC.castHeld.leftParty
+ACKS-MAGIC.castHeld.keptInParty
+ACKS-MAGIC.castHeld.cause.damage
+ACKS-MAGIC.castHeld.cause.save
+ACKS-MAGIC.castHeld.cause.cast
+ACKS-MAGIC.castHeld.cause.time
+ACKS-MAGIC.castHeld.cause.removed
+ACKS-MAGIC.castHeld.cause.saved
+ACKS-MAGIC.castHeld.cause.dismissed
+ACKS-MAGIC.castHeld.ended
+ACKS-MAGIC.castHeld.retimed
+ACKS-MAGIC.castHeld.open
+ACKS-MAGIC.castHeld.tip.retimed
+ACKS-MAGIC.castHeld.button.end
+ACKS-MAGIC.castHeld.button.restore
+ACKS-MAGIC.castHeld.tip.restore
+ACKS-MAGIC.castHeld.summons
+ACKS-MAGIC.castHeld.summonsGone
+ACKS-MAGIC.castHeld.button.dismiss
+ACKS-MAGIC.castHeld.button.dismissAll
+ACKS-MAGIC.castHeld.tip.dismiss
+ACKS-MAGIC.castHeld.tip.dismissAll
+ACKS-MAGIC.castHeld.aria.dismiss
+ACKS-MAGIC.castHeld.aria.dismissAll
+ACKS-MAGIC.castHeld.restored
+ACKS-MAGIC.castHeld.notice.restorePartial
+ACKS-MAGIC.castControl.label
+ACKS-MAGIC.castControl.aria
+ACKS-MAGIC.castControl.tip
+ACKS-MAGIC.castControl.option.unrecorded
+ACKS-MAGIC.castControl.option.control
+ACKS-MAGIC.castControl.option.stays
+ACKS-MAGIC.castControl.option.gone
+ACKS-MAGIC.castControl.option.hostile
+ACKS-MAGIC.castControl.hint.control
+ACKS-MAGIC.castControl.hint.stays
+ACKS-MAGIC.castControl.hint.gone
+> build · iceman-free
+[0m$ [0mcat > /tmp/fix_remaining3.py << 'PY'
+import json
+
+path_out = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json'
+out = json.load(open(path_out,'r',encoding='utf-8'))
+
+add = {
+"ACKS-MAGIC.castHeld.title": "Концентрация завершена",
+"ACKS-MAGIC.castHeld.byline": "{spell} · {name}",
+"ACKS-MAGIC.castHeld.controlLost.stays": "Контроль над существами потерян",
+"ACKS-MAGIC.castHeld.controlLost.gone": "Существа исчезли",
+"ACKS-MAGIC.castHeld.controlLost.hostile": "Существа стали враждебными",
+"ACKS-MAGIC.castHeld.controlLost.control": "Существа под контролем",
+"ACKS-MAGIC.castHeld.leftParty": "Покинули группу: {names}. Каждое стоит на месте.",
+"ACKS-MAGIC.castHeld.keptInParty": "Остались в списке группы, так как не удалось поставить токен на сцену для них: {names}. Удалите их вручную: лист группы → вкладка «Порядок» → убрать из строя.",
+"ACKS-MAGIC.castHeld.cause.damage": "Урон",
+"ACKS-MAGIC.castHeld.cause.save": "Проваленный спасбросок",
+"ACKS-MAGIC.castHeld.cause.cast": "Другое применение",
+"ACKS-MAGIC.castHeld.cause.time": "Время истекло",
+"ACKS-MAGIC.castHeld.cause.removed": "Удалено",
+"ACKS-MAGIC.castHeld.cause.saved": "Успешный спасбросок",
+"ACKS-MAGIC.castHeld.cause.dismissed": "Отпущено",
+"ACKS-MAGIC.castHeld.ended": "Завершено",
+"ACKS-MAGIC.castHeld.retimed": "Продолжается",
+"ACKS-MAGIC.castHeld.open": "Всё ещё стоит",
+"ACKS-MAGIC.castHeld.tip.retimed": "{value} {units} с этого момента ({cite})",
+"ACKS-MAGIC.castHeld.button.end": "Завершить",
+"ACKS-MAGIC.castHeld.button.restore": "Восстановить",
+"ACKS-MAGIC.castHeld.tip.restore": "Возвращает записи, перечисленные в этой карточке. Существа на карте не затрагиваются",
+"ACKS-MAGIC.castHeld.summons": "Стоящие существа",
+"ACKS-MAGIC.castHeld.summonsGone": "Исчезнувшие существа",
+"ACKS-MAGIC.castHeld.button.dismiss": "Отпустить",
+"ACKS-MAGIC.castHeld.button.dismissAll": "Отпустить всех",
+"ACKS-MAGIC.castHeld.tip.dismiss": "Запрашивает подтверждение перед удалением {name}",
+"ACKS-MAGIC.castHeld.tip.dismissAll": "Запрашивает подтверждение перед удалением всех существ, оставшихся после этого применения",
+"ACKS-MAGIC.castHeld.aria.dismiss": "Отпустить {name}",
+"ACKS-MAGIC.castHeld.aria.dismissAll": "Отпустить всех существ, оставшихся после этого применения",
+"ACKS-MAGIC.castHeld.restored": "Восстановлено: {name}",
+"ACKS-MAGIC.castHeld.notice.restorePartial": "Восстановлено записей: {done}. {left} принадлежат персонажам, которых вы не контролируете; Арбитр может восстановить их из этой карточки.",
+"ACKS-MAGIC.castControl.label": "Исход",
+"ACKS-MAGIC.castControl.aria": "Исход для существ, перечисленных в этой карточке",
+"ACKS-MAGIC.castControl.tip": "Сразу применяет выбранный исход к существам из этой карточки. «Под контролем» не возвращает никого в список группы.",
+"ACKS-MAGIC.castControl.option.unrecorded": "Не записано",
+"ACKS-MAGIC.castControl.option.control": "Под контролем",
+"ACKS-MAGIC.castControl.option.stays": "Контроль потерян: остаются",
+"ACKS-MAGIC.castControl.option.gone": "Контроль потерян: исчезают",
+"ACKS-MAGIC.castControl.option.hostile": "Контроль потерян: становятся враждебными",
+"ACKS-MAGIC.castControl.hint.control": "Владельцы и отношение восстановлены, отметка о потере снята. Никто не возвращён в список группы.",
+"ACKS-MAGIC.castControl.hint.stays": "Существа остаются на месте, отмечены как потерянные, с владельцами.",
+"ACKS-MAGIC.castControl.hint.gone": "Существа удалены и не могут быть возвращены.",
+}
+for k,v in add.items():
+    out[k] = v
+json.dump(out, open(path_out,'w',encoding='utf-8'), ensure_ascii=False, indent=2)
+print('done')
+PY
+python3 /tmp/fix_remaining3.py
+done
+> build · iceman-free
+[0m$ [0mpython3 << 'PY'
+import json
+src = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.04.json','r',encoding='utf-8'))
+out = json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json','r',encoding='utf-8'))
+remaining = [k for k in src if out[k] == src[k]]
+print(len(remaining))
+for k in remaining:
+    print(k, '=>', repr(src[k]))
+PY
+2
+ACKS-MAGIC.cast.dialog.countOnly => '{n}'
+ACKS-MAGIC.castHeld.byline => '{spell} · {name}'
+> build · iceman-free
+[0m$ [0mpython3 -m json.tool /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.04.json > /dev/null && echo "OK"
+OK
+> build · iceman-free
+[0m$ [0mpython3 tools/check_part.py ACKS-MAGIC.04.json
+ACKS-MAGIC.04.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · iceman-free
+Перевёл файлы:
+- Источник: `work/source/ACKS-MAGIC.04.json`
+- Результат: `work/translated/ACKS-MAGIC.04.json`
+
+Ключей: 250 (все ключи сохранены, порядок исходного объекта сохранён; добавлено/удалено 0 ключей).
+
+Сомнения по терминам/формулировкам:
+- В исходнике встречается `GM` (например, «No GM is connected.»). В переводе использовал «мастер» в общих сообщениях (`ACKS-MAGIC.cast.notice.*NoGm`, «ожидает мастера» и т.п.) и «Арбитр» для `ACKS-MAGIC.castSeal.refused.noGm` («Нет подключённого Арбитра.»), чтобы опираться на глоссарий (Judge → Арбитр); смысл близок, но в исходнике использовалась аббревиатура GM.
+- `Party sheet → Order tab → Remove from the formation.` переведено как «лист группы → вкладка «Порядок» → убрать из строя.» (интерпретация названий UI).
+- Ссылки вида `RR ch. 5`, `RR ch. 8` и `{cite}` оставлены без изменений по правилам; единицы измерения переведены в тексте (`ft` → «фт» в русских строках), как принято в UI-строках.
+- Плейсхолдеры `{...}`, HTML отсутствуют, числа/формулы/коды не менялись.
+
+Проверка:
+- Команда: `python3 tools/check_part.py ACKS-MAGIC.04.json` (в `workdir /home/nikita/Документы/acks-extras-ru/acks-extras-ru`)
+- Результат: `ACKS-MAGIC.04.json: OK (250 keys)`; `All 1 part(s) OK`

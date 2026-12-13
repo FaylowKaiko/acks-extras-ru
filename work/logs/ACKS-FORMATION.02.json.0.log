@@ -1,0 +1,46 @@
+[0m
+> build · hy4-flash-free
+I'll read the two reference files first, then the source file to translate.
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-FORMATION.02.json 
+> build · hy4-flash-free
+I've read both reference files and the source. Now I'll write the translated JSON.
+[0m← [0mWrite work/translated/ACKS-FORMATION.02.json
+Created file successfully: work/translated/ACKS-FORMATION.02.json
+> build · hy4-flash-free
+Now I'll run the check script.
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.02.json
+1 problem(s):
+  - ACKS-FORMATION.02.json: missing 1 keys: ['ACKS-FORMATION.warnings.mapperNoProficiency']
+> build · hy4-flash-free
+I missed one key. Let me add it.
+[0m← [0mEdit work/translated/ACKS-FORMATION.02.json
+Index: work/translated/ACKS-FORMATION.02.json
+===================================================================
+--- work/translated/ACKS-FORMATION.02.json
++++ work/translated/ACKS-FORMATION.02.json
+@@ -243,8 +243,9 @@
+   "ACKS-FORMATION.warnings.inCombat": "Участники перенесены в бой — группа автоматически выстроится, когда бой закончится.",
+   "ACKS-FORMATION.warnings.noMapper": "Картограф не назначен: модуль не ведёт карту для этой группы. Назначьте участнику роль Картографа (RR ch. 6, Marching and Mapping).",
+   "ACKS-FORMATION.warnings.mapperNoLight": "Свет не доходит до {names}: модуль не рисует карту группы, а показания сцены равны «?» (RR ch. 6, Marching and Mapping).",
+   "ACKS-FORMATION.warnings.mapperDown": "{names} не могут работать с набором: модуль не рисует карту группы, а показания сцены равны «?» (RR ch. 6, Marching and Mapping).",
++  "ACKS-FORMATION.warnings.mapperNoProficiency": "Ни у одного картографа, который может работать, нет навыка «Картография»: модуль искажает сохранённую карту и считывает показания сцены приблизительно (RR ch. 6, Marching and Mapping).",
+   "ACKS-FORMATION.warnings.noLight": "Нет зажжённого источника света: никто из группы не несёт горящий свет.",
+   "ACKS-FORMATION.warnings.winded": "Запыхавшиеся: группа удерживает метку «Запыхавшийся», пока не отдохнёт (RR p.271).",
+   "ACKS-FORMATION.warnings.restDue": "Ходов с отдыха: {n}/{max}. Превышение {max} — модуль помечает группу запыхавшейся (RR p.271).",
+   "ACKS-FORMATION.warnings.roleNoKit": "{name} выполняет роль {role} без необходимого снаряжения: {items}."
+
+> build · hy4-flash-free
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.02.json
+ACKS-FORMATION.02.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Перевод завершён.
+
+- **Файл:** `work/translated/ACKS-FORMATION.02.json`
+- **Ключей:** 250 (все ключи исходника сохранены в том же порядке)
+- **Проверка:** `python3 tools/check_part.py ACKS-FORMATION.02.json` → `OK (250 keys)`, `All 1 part(s) OK`
+
+Сомнения: ссылки вида `RR ch. 6, ...` и `App. B` оставлены без перевода как bibliographic references; `WIS` переведено как «МУД», `GM` — как «Арбитр». Замечаний проверки нет.

@@ -1,0 +1,1868 @@
+[0m
+> build · flint-v1.1-free
+I'll start by reading the two files.
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · flint-v1.1-free
+[0m$ [0mcat work/source/ACKS-ABILITIES.01.json
+{
+  "ACKS-ABILITIES.sheet.ability": "ACKS Ability",
+  "ACKS-ABILITIES.companion.pickTitle": "Companion for {ability}",
+  "ACKS-ABILITIES.companion.fromLibrary": "From the creatures this world holds",
+  "ACKS-ABILITIES.companion.eligible": "Eligible animals (RR p.113)",
+  "ACKS-ABILITIES.companion.other": "Other animals — Judge’s discretion",
+  "ACKS-ABILITIES.companion.orName": "Or name one — a blank creature is made for it",
+  "ACKS-ABILITIES.companion.noAnimals": "No animals have been imported yet. Name the companion below and a blank creature is made for it.",
+  "ACKS-ABILITIES.companion.chosen": "{name} is now {actor}’s companion.",
+  "ACKS-ABILITIES.companion.notChosen": "(not yet chosen)",
+  "ACKS-ABILITIES.companion.notLoaded": "(not yet loaded)",
+  "ACKS-ABILITIES.companion.folder": "Companions",
+  "ACKS-ABILITIES.tab.mechanics": "Mechanics",
+  "ACKS-ABILITIES.mech.classification": "Classification",
+  "ACKS-ABILITIES.mech.category": "Category",
+  "ACKS-ABILITIES.mech.categoryUnknown": "Unknown",
+  "ACKS-ABILITIES.mech.general": "General Proficiency",
+  "ACKS-ABILITIES.mech.generalHint": "Marked (G) in the book — available from the general list, not only a class list.",
+  "ACKS-ABILITIES.mech.repeatable": "May Be Selected More Than Once",
+  "ACKS-ABILITIES.mech.qty": "Times Taken",
+  "ACKS-ABILITIES.mech.qtyHint": "How many times this character has taken it — one entry carrying a count, not repeated copies. What the count means depends on the ability: another rank of the same thing, or another pick from its list.",
+  "ACKS-ABILITIES.mech.qtyConflict": "Taken more than once, but this ability is not marked as repeatable — one of the two is wrong.",
+  "ACKS-ABILITIES.mech.powerValue": "Custom Power Value",
+  "ACKS-ABILITIES.mech.powerValueHint": "How many custom powers this counts as when building a class. Blank for proficiencies.",
+  "ACKS-ABILITIES.mech.languageGrant": "Languages granted",
+  "ACKS-ABILITIES.mech.languageGrantTip": "How many languages this ability grants. Blank grants none.",
+  "ACKS-ABILITIES.mech.languageGrantCiteTip": "How many languages this ability grants. Blank grants none. Page: {cite}",
+  "ACKS-ABILITIES.mech.deprecated": "Removed in ACKS II",
+  "ACKS-ABILITIES.mech.provides": "Provides",
+  "ACKS-ABILITIES.mech.providesHint": "What this ability lets you do, named independently of this entry. A prerequisite written against a capability is met by any ability providing it — and holding the same capability twice does not stack.",
+  "ACKS-ABILITIES.mech.effects": "Imported mechanics",
+  "ACKS-ABILITIES.mech.effectsHint": "What this ability does, as read from your book. Each modifier row is marked with what the sheet does with it. An Active Effect of your own under Effects below that writes the same field stands in for the row, so the two never add twice.",
+  "ACKS-ABILITIES.mech.noEffects": "No structured effects. The full text streams from your own book when connected.",
+  "ACKS-ABILITIES.mech.editRow": "Edit this row",
+  "ACKS-ABILITIES.mech.deleteRow": "Delete this row",
+  "ACKS-ABILITIES.mech.addRow": "Add a row",
+  "ACKS-ABILITIES.mech.addRowHint": "A row you add or change here is yours until the ability is repaired from your book, which reads every row again.",
+  "ACKS-ABILITIES.mech.disposition.standing": "applied",
+  "ACKS-ABILITIES.mech.disposition.standingTip": "Written to the character's sheet while the ability is held. The Stats tab's tooltip names it.",
+  "ACKS-ABILITIES.mech.disposition.gated": "applied when met",
+  "ACKS-ABILITIES.mech.disposition.gatedTip": "Written to the sheet only while the character meets the row's gate, checked against the current loadout.",
+  "ACKS-ABILITIES.mech.disposition.atRoll": "at the roll",
+  "ACKS-ABILITIES.mech.disposition.atRollTip": "Narrower than any sheet field (one kind of opponent, one activity), so it is left to the roll it applies to.",
+  "ACKS-ABILITIES.mech.disposition.situational": "situational",
+  "ACKS-ABILITIES.mech.disposition.situationalTip": "Applies only in circumstances the sheet does not track. Not applied; the Judge decides when it counts.",
+  "ACKS-ABILITIES.mech.disposition.consumed": "read elsewhere",
+  "ACKS-ABILITIES.mech.disposition.consumedTip": "Read by the feature that owns this figure (reactions, proficiency throws, hirelings, markets), not written to the sheet.",
+  "ACKS-ABILITIES.mech.disposition.unsupported": "not applied",
+  "ACKS-ABILITIES.mech.disposition.unsupportedTip": "The sheet has no field this row can write, or the row sets or caps a figure rather than adding to it.",
+  "ACKS-ABILITIES.mech.unverified": "unverified",
+  "ACKS-ABILITIES.mech.unverifiedTip": "Read by the generic scan, not by an extraction checked against the page. It applies, so check it against your book.",
+  "ACKS-ABILITIES.mech.appliesToRoll": "{roll} only",
+  "ACKS-ABILITIES.mech.appliesToRollTip": "This row belongs to the {roll} throw on the Rolls tab, and to no other throw.",
+  "ACKS-ABILITIES.quick.start": "Start",
+  "ACKS-ABILITIES.quick.startTip": "Add this row as an Active Effect on this character's copy. While it is on, it takes the row's place, so the figure counts once.",
+  "ACKS-ABILITIES.quick.startOffTip": "Add this row as an Active Effect on this character's copy, turned off. Turn it on under Effects while the circumstance holds.",
+  "ACKS-ABILITIES.quick.refresh": "Refresh",
+  "ACKS-ABILITIES.quick.refreshTip": "Rewrite the effect at the row's figure for the character's current level and rank. Whether it is on is kept.",
+  "ACKS-ABILITIES.quick.on": "effect on",
+  "ACKS-ABILITIES.quick.onTip": "This row's Active Effect is on and writes the figure; the row itself stands aside.",
+  "ACKS-ABILITIES.quick.off": "effect off",
+  "ACKS-ABILITIES.quick.offTip": "This row's Active Effect is off. Turn it on under Effects while the circumstance holds.",
+  "ACKS-ABILITIES.quick.stale": "effect stale",
+  "ACKS-ABILITIES.quick.staleTip": "The level, the rank or the row changed since this row's Active Effect was made, so its figure may be out of date. Refresh rewrites it.",
+  "ACKS-ABILITIES.quick.name": "{name}: {target}",
+  "ACKS-ABILITIES.quick.nameOff": "{name}: {target} (situational)",
+  "ACKS-ABILITIES.quick.target.save": "saving throws",
+  "ACKS-ABILITIES.quick.target.initiative": "initiative",
+  "ACKS-ABILITIES.quick.target.surprise": "avoid surprise",
+  "ACKS-ABILITIES.quick.target.cleaves": "cleaves",
+  "ACKS-ABILITIES.quick.target.attackThrow": "attack throws",
+  "ACKS-ABILITIES.quick.target.damage": "damage",
+  "ACKS-ABILITIES.quick.target.other": "modifier",
+  "ACKS-ABILITIES.mech.defenses": "Immunities & Resistances",
+  "ACKS-ABILITIES.warn.deprecated": "Removed in ACKS II — kept so older or converted sources still resolve.",
+  "ACKS-ABILITIES.warn.replacedBy": "Superseded by",
+  "ACKS-ABILITIES.warn.aliasOf": "Its rules text is printed under",
+  "ACKS-ABILITIES.warn.aliasTip": "A distinct ability that shares another entry's rules text. It does not stack with that entry.",
+  "ACKS-ABILITIES.warn.unaudited": "Machine-classified — not yet chef-audited.",
+  "ACKS-ABILITIES.warn.unauditedTip": "These mechanics were classified from your book by a generic scan and no one has verified them against the printed page. A number's meaning depends on its sentence, so treat values with care — the printed text is authoritative. The notice clears once the cookbook entry passes its audit.",
+  "ACKS-ABILITIES.mech.replacedBy": "Replaced By",
+  "ACKS-ABILITIES.mech.level": "Level",
+  "ACKS-ABILITIES.mech.throw": "Throw",
+  "ACKS-ABILITIES.tab.rolls": "Rolls",
+  "ACKS-ABILITIES.roll.hint": "Each roll this ability offers. A target that changes with level or rank shows its whole progression.",
+  "ACKS-ABILITIES.roll.none": "No rolls. Either this ability makes none, or the rolls come from your own book once it is connected.",
+  "ACKS-ABILITIES.roll.go": "Roll",
+  "ACKS-ABILITIES.roll.unnamed": "Proficiency throw",
+  "ACKS-ABILITIES.roll.unnamedMeasure": "Result",
+  "ACKS-ABILITIES.roll.labelTarget": "{label} {target}",
+  "ACKS-ABILITIES.roll.badFormula": "{name} rolls \"{formula}\", which is not dice. Rolling {fallback} for now; correct the throw's Dice field.",
+  "ACKS-ABILITIES.roll.target": "Target",
+  "ACKS-ABILITIES.roll.noTarget": "No target on a shared item — open the copy on a character",
+  "ACKS-ABILITIES.roll.noRung": "No target at this level — the throw’s table has no rung this character has reached yet.",
+  "ACKS-ABILITIES.roll.autoShort": "auto",
+  "ACKS-ABILITIES.roll.pendingShort": "{name}, left to the Judge",
+  "ACKS-ABILITIES.roll.circumstance.impersonation": "Impersonating",
+  "ACKS-ABILITIES.roll.circumstance.persona": "Persona",
+  "ACKS-ABILITIES.roll.circumstance.otherSex": "Other sex",
+  "ACKS-ABILITIES.roll.circumstance.otherRace": "Other race",
+  "ACKS-ABILITIES.roll.circumstance.otherAge": "Other age",
+  "ACKS-ABILITIES.roll.circumstance.bars": "{name}: the throw cannot be made",
+  "ACKS-ABILITIES.roll.circumstance.line": "{word}: {parts}",
+  "ACKS-ABILITIES.roll.circumstance.refused": "{name} bars this throw. Nothing was rolled.",
+  "ACKS-ABILITIES.roll.circumstance.warned": "Warning: {name} bars this throw.",
+  "ACKS-ABILITIES.roll.circumstance.unticked": "Warning: the worn disguise calls for {word}, but it was left unticked.",
+  "ACKS-ABILITIES.roll.circumstance.against": "Warning: the worn disguise names a real person, but {word} was ticked.",
+  "ACKS-ABILITIES.roll.autoDetail": "Automatic — the table reads “{cell}” here, so no throw is made.",
+  "ACKS-ABILITIES.roll.noneDetail": "Not available — the table reads “{cell}” at this rung.",
+  "ACKS-ABILITIES.roll.borrowedScale": "{cls} Level",
+  "ACKS-ABILITIES.roll.readAt": "Read at {fraction} — {cls} level {at} for this character.",
+  "ACKS-ABILITIES.roll.notAvailable": "{name}: the table reads “{cell}” at this rung, so there is no throw to make yet.",
+  "ACKS-ABILITIES.roll.defaultIs": "Rolls {label}. Click to use the next throw instead.",
+  "ACKS-ABILITIES.roll.failed": "That throw could not be rolled. See the console for what went wrong.",
+  "ACKS-ABILITIES.roll.success": "Success",
+  "ACKS-ABILITIES.roll.failure": "Failure",
+  "ACKS-ABILITIES.roll.belowHint": "Added to the roll. This throw succeeds on a low total, so a positive number makes it harder.",
+  "ACKS-ABILITIES.roll.add": "Add a throw",
+  "ACKS-ABILITIES.roll.addHint": "An ability may make as many throws as the book gives it. Each one is rolled, tagged and targeted on its own.",
+  "ACKS-ABILITIES.roll.edit": "Edit this throw",
+  "ACKS-ABILITIES.roll.delete": "Delete this throw",
+  "ACKS-ABILITIES.roll.deleteTitle": "Delete throw",
+  "ACKS-ABILITIES.roll.deleteConfirm": "Delete \"{name}\"? Its target and level table go with it.",
+  "ACKS-ABILITIES.roll.editorHint": "Changes are saved as you make them.",
+  "ACKS-ABILITIES.roll.preview": "At {scale} {at}: {formula} against {target}.",
+  "ACKS-ABILITIES.roll.previewNoTarget": "At {scale} {at}: {formula}, with no target at that rung.",
+  "ACKS-ABILITIES.roll.previewAuto": "At {scale} {at}: no throw — the table reads “{cell}” at that rung.",
+  "ACKS-ABILITIES.roll.previewNone": "At {scale} {at}: not available — the table reads “{cell}” at that rung.",
+  "ACKS-ABILITIES.roll.previewUnowned": "This is the shared definition, so there is no character to read the target against. Open the copy on a character to see what it comes to.",
+  "ACKS-ABILITIES.roll.section.throw": "The Throw",
+  "ACKS-ABILITIES.roll.section.target": "What It Is Rolled Against",
+  "ACKS-ABILITIES.roll.field.label": "Name",
+  "ACKS-ABILITIES.roll.field.labelPlaceholder": "e.g. Diagnose Illness",
+  "ACKS-ABILITIES.roll.field.labelHint": "What the book calls this particular throw. An ability with several throws is read by these names.",
+  "ACKS-ABILITIES.roll.field.formula": "Dice",
+  "ACKS-ABILITIES.roll.field.rollType": "Succeeds On",
+  "ACKS-ABILITIES.roll.field.score": "Score Modifier",
+  "ACKS-ABILITIES.roll.field.scoreNone": "None — the throw takes no score",
+  "ACKS-ABILITIES.roll.field.scoreTimes": "How many times the modifier counts",
+  "ACKS-ABILITIES.roll.field.scoreHint": "An ability score the character adds to this throw. The box beside it is how many times the modifier counts — leave it at 1 for a plain one. It is folded into the target shown everywhere, so a throw reads differently for two characters.",
+  "ACKS-ABILITIES.roll.scoreTerm": "{score} {mod}",
+  "ACKS-ABILITIES.roll.scoreTermTimes": "{score} {mod} × {times} = {total}",
+  "ACKS-ABILITIES.roll.previewScore": "Includes {term}.",
+  "ACKS-ABILITIES.roll.scoreUnapplied": "{term} — not added to this throw's target (roll type: exact match).",
+  "ACKS-ABILITIES.roll.scoreInResult": "{term} — added to the result, since the throw has no target to move.",
+  "ACKS-ABILITIES.roll.field.rollTypeHint": "Whether the result must reach the target, stay under it, or match it exactly — or “no target”, for a throw that is not scored against anything and whose result is the answer itself.",
+  "ACKS-ABILITIES.roll.field.condition": "Applies When",
+  "ACKS-ABILITIES.roll.field.conditionPlaceholder": "e.g. only on a domesticated animal",
+  "ACKS-ABILITIES.roll.field.conditionHint": "Leave blank when the throw is always available. It shows under the roll and on the chat card.",
+  "ACKS-ABILITIES.roll.field.secrecy": "Who Sees the Result",
+  "ACKS-ABILITIES.roll.field.secrecyDefaultOff": "As the ability: Blind roll is off",
+  "ACKS-ABILITIES.roll.field.secrecyDefaultOn": "As the ability: Blind roll is on",
+  "ACKS-ABILITIES.roll.field.secrecyHint": "Everyone reads the card. The Judges read it alone, and the table sees only that the throw was made. Left as the ability, it follows the ability's Blind roll box.",
+  "ACKS-ABILITIES.roll.field.duration": "Time Taken",
+  "ACKS-ABILITIES.roll.field.durationAmount": "Amount of time",
+  "ACKS-ABILITIES.roll.field.durationUnit": "Unit of time",
+  "ACKS-ABILITIES.roll.field.durationNone": "—",
+  "ACKS-ABILITIES.roll.field.durationHint": "Shown on the chat card. Rolling never moves the world clock. Leave the amount blank when the throw states no time.",
+  "ACKS-ABILITIES.roll.duration": "Time: {time}",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds",
+  "ACKS-ABILITIES.roll.time.turns.one": "{amount} turn",
+  "ACKS-ABILITIES.roll.time.turns.other": "{amount} turns",
+  "ACKS-ABILITIES.roll.time.minutes.one": "{amount} minute",
+  "ACKS-ABILITIES.roll.time.minutes.other": "{amount} minutes",
+  "ACKS-ABILITIES.roll.time.hours.one": "{amount} hour",
+  "ACKS-ABILITIES.roll.time.hours.other": "{amount} hours",
+  "ACKS-ABILITIES.roll.time.days.one": "{amount} day",
+  "ACKS-ABILITIES.roll.time.days.other": "{amount} days",
+  "ACKS-ABILITIES.roll.time.weeks.one": "{amount} week",
+  "ACKS-ABILITIES.roll.time.weeks.other": "{amount} weeks",
+  "ACKS-ABILITIES.roll.time.months.one": "{amount} month",
+  "ACKS-ABILITIES.roll.time.months.other": "{amount} months",
+  "ACKS-ABILITIES.roll.time.years.one": "{amount} year",
+  "ACKS-ABILITIES.roll.time.years.other": "{amount} years",
+  "ACKS-ABILITIES.roll.field.note": "Note",
+  "ACKS-ABILITIES.roll.field.kind": "Target",
+  "ACKS-ABILITIES.roll.field.kindHint": "Flat never changes. Per Level moves by a fixed step. Breakpoints is a level table you type out. Progression follows a class table.",
+  "ACKS-ABILITIES.roll.field.scale": "Read At",
+  "ACKS-ABILITIES.roll.field.scaleHint": "What the target is read against. Class Level for most; Rank for the proficiencies rated by how many times they were taken.",
+  "ACKS-ABILITIES.roll.field.flat": "Target Number",
+  "ACKS-ABILITIES.roll.field.flatHint": "The same number at every level. Leave blank for a throw whose target the book does not give.",
+  "ACKS-ABILITIES.roll.field.base": "At the First Step",
+  "ACKS-ABILITIES.roll.field.baseHint": "The target at the bottom of the scale — 1st level, or one rank.",
+  "ACKS-ABILITIES.roll.field.per": "Change Per Step",
+  "ACKS-ABILITIES.roll.field.perHint": "How much it moves each step after that. A target that gets easier moves down, so write it negative.",
+  "ACKS-ABILITIES.roll.field.as": "Progresses As",
+  "ACKS-ABILITIES.roll.field.atLevel": "Read At (fraction of level)",
+  "ACKS-ABILITIES.roll.field.atLevelNum": "Fraction: top number",
+  "ACKS-ABILITIES.roll.field.atLevelDen": "Fraction: bottom number",
+  "ACKS-ABILITIES.roll.field.asHint": "For a throw rated off another class’s table. Pick the class and which of its tables, then the fraction of your own level to read it at — leave the boxes blank for the whole level.",
+  "ACKS-ABILITIES.roll.field.round": "Rounding",
+  "ACKS-ABILITIES.roll.field.roundNone": "None — the value is exact",
+  "ACKS-ABILITIES.roll.field.roundHint": "Only for a target that lands on a fraction. The book always prints the rounding beside it.",
+  "ACKS-ABILITIES.roll.table.legend": "Level table",
+  "ACKS-ABILITIES.roll.table.add": "Add a step",
+  "ACKS-ABILITIES.roll.table.remove": "Remove this step",
+  "ACKS-ABILITIES.roll.table.at": "At",
+  "ACKS-ABILITIES.roll.table.value": "Target",
+  "ACKS-ABILITIES.roll.table.outcome": "Throw?",
+  "ACKS-ABILITIES.roll.table.outcomeThrow": "Roll against the target",
+  "ACKS-ABILITIES.roll.table.cell": "As Printed",
+  "ACKS-ABILITIES.roll.table.cellPlaceholder": "the cell",
+  "ACKS-ABILITIES.roll.table.empty": "No steps yet. Add one for each point where the printed table changes.",
+  "ACKS-ABILITIES.roll.table.hint": "A step holds from where it starts until the next one begins, so only the points where the number changes need typing.",
+  "ACKS-ABILITIES.mech.selections": "Selections",
+  "ACKS-ABILITIES.mech.selectionsPlaceholder": "e.g. Axes, Sword",
+  "ACKS-ABILITIES.mech.selectionsHint": "What each take chose, comma-separated and order-aligned with Times Taken - the weapon group, style, discipline, or other pick this ability spends its takes on. Leave blank for abilities where a repeat deepens a rank instead of widening a list.",
+  "ACKS-ABILITIES.mech.selectionsBoxHint": "Tick the standard picks;",
+  "ACKS-ABILITIES.mech.selectionsWeaponHint": "A size box covers every melee weapon of that size and the missile box every missile weapon. A single weapon is typed by name in the line and stays as typed: a box is a whole group, so \"sword\" is the one weapon and \"swords\" ticks the group.",
+  "ACKS-ABILITIES.roll.moveUp": "Move up",
+  "ACKS-ABILITIES.roll.moveDown": "Move down",
+  "ACKS-ABILITIES.languages.legend": "Languages",
+  "ACKS-ABILITIES.languages.empty": "— empty slot —",
+  "ACKS-ABILITIES.languages.clear": "Empty this slot",
+  "ACKS-ABILITIES.languages.pick": "Add a language",
+  "ACKS-ABILITIES.languages.pickTitle": "Add a language",
+  "ACKS-ABILITIES.languages.known": "A language this world knows",
+  "ACKS-ABILITIES.languages.orType": "…or name one",
+  "ACKS-ABILITIES.languages.dropHint": "You can also drag a language onto this box.",
+  "ACKS-ABILITIES.languages.refuse.full": "Every slot is filled.",
+  "ACKS-ABILITIES.languages.refuse.duplicate": "This character already speaks that.",
+  "ACKS-ABILITIES.languages.refuse.unnamed": "A language needs a name.",
+  "ACKS-ABILITIES.languages.refuse.notACarrier": "This ability holds no language slots.",
+  "ACKS-ABILITIES.languages.refuse.noActor": "Open this on a character to fill its slots.",
+  "ACKS-ABILITIES.languages.refuse.notALanguage": "Only a language goes in a language slot. This is an ability.",
+  "ACKS-ABILITIES.add.title.class": "Add a class proficiency",
+  "ACKS-ABILITIES.add.title.general": "Add a general proficiency",
+  "ACKS-ABILITIES.add.from.class": "From this class's list",
+  "ACKS-ABILITIES.add.from.general": "From the general list",
+  "ACKS-ABILITIES.add.add": "Add",
+  "ACKS-ABILITIES.add.blank": "Blank",
+  "ACKS-ABILITIES.add.new.class": "New class proficiency",
+  "ACKS-ABILITIES.add.new.general": "New general proficiency",
+  "ACKS-ABILITIES.add.chooseFirst": "Choose a proficiency from the list, or use Blank to make an empty one.",
+  "ACKS-ABILITIES.add.missing": "{name} is no longer in the library, so it could not be added.",
+  "ACKS-ABILITIES.roll.field.table": "Which table",
+  "ACKS-ABILITIES.roll.field.tableAttack": "Attack throws",
+  "ACKS-ABILITIES.roll.field.tableHint": "A class may publish ladders of its own — a thief’s Climb Walls, a house table. Naming one reads that ladder at the level chosen above; leaving it blank reads the attack throws.",
+  "ACKS-ABILITIES.roll.previewMeasure": "Rolls {formula}. The result stands on its own — nothing is scored against it.",
+  "ACKS-ABILITIES.roll.autoRecord": "Automatic through {spell}.",
+  "ACKS-ABILITIES.roll.grantedAt": "Read at level {level}.",
+  "ACKS-ABILITIES.roll.grantLatent": "Castable on yourself, not cast: {detail}"
+}
+[0m$ [0mcat work/TRANSLATION_GUIDE.md
+# Руководство по переводу ACKS Extras
+
+Ты переводишь **только интерфейсные строки** модуля Foundry VTT «ACKS II — Extras» на русский язык. Оригинальный модуль не изменяется. Твоя работа — аккуратный JSON-файл с теми же ключами и переведёнными значениями.
+
+## Вход и выход
+
+- Исходник: `work/source/<part>.json` — плоский объект `{"ключ": "английская строка", ...}`.
+- Результат: `work/translated/<part>.json` — такой же объект, те же ключи, значения по-русски.
+- Не добавляй и не удаляй ключи. Не меняй порядок ключей без необходимости.
+- Только валидный JSON в UTF-8, без комментариев, без Markdown-обёрток.
+- Если значение — не строка, оставь как есть (в исходниках почти всё строки).
+
+## Обязательные правила
+
+1. **Не переводи имена подстановок.** `{name}`, `{count}`, `{cite}`, `{level}` и любые другие `{...}` должны остаться точно такими же. Если в исходнике `{name}` встречается дважды, в переводе тоже должно быть два `{name}`.
+2. **Сохраняй HTML-теги.** `<p>`, `<strong>`, `<em>`, `<br>` и их порядок/количество. Не добавляй новые теги без необходимости.
+3. **Сохраняй числа, формулы, кости и код:** `1d8`, `2d6+1`, `AC 5`, `RR p.267`, `@UUID[...]`, `systems/acks/...`, `ACKS-...`.
+4. **Сохраняй двоеточия, многоточия, восклицательные знаки, ведущие/замыкающие пробелы** там, где они есть. Не добавляй точку в конце, если её не было.
+5. **Не переводи ключи** (левая часть JSON) и технические идентификаторы.
+6. **Не оставляй английский текст без причины.** Латинскими могут оставаться: имена собственные, названия книг/классов из книг, аббревиатуры (`AC`, `HD`, `XP`, `GP`, `SP`, `CP`), коды, формулы, `OK`. Если сомневаешься — переведи.
+7. **Стиль UI:** коротко, по делу, имперсонально/инфинитив. Без «ты» и «вы». Кнопки — с заглавной буквы, подсказки — обычными предложениями.
+8. **Кавычки:** используй русские «ёлочки» для quoted text. Внутри — „лапки“, если нужны вложенные.
+9. **Числа и единицы:** `ft` → `фут`/`футов` по смыслу, `miles` → `мили`, `stone` → `стоун`, `GP` → `зм` (золотые монеты) только если это денежная единица; иначе оставь `GP` для краткости. `XP` → `ОП` (опыт).
+10. **Множественное число.** Модуль выбирает только `.one`/`.other`. В русском это не три формы. Формулируй так, чтобы работало при любом числе: лучше «Раундов: {amount}», «Осталось раундов: {n}», «Количество: {count}», чем «{amount} раундов». Для `.one` — форма для 1, для `.other` — универсальная/родительный падеж.
+11. **Сокращения.** В тесных местах (колонки, чипы) можно использовать: КБ (класс брони), КЗ (кости здоровья), ОЗ (очки здоровья), ОП (опыт), зм/см/мм (монеты), фт (футы) — но в длинных подсказках лучше полные слова.
+12. **Не переводи названия книг и авторские имена.** Например, `Monstrous Manual` можно оставить или дать «Бестиарий (Monstrous Manual)» при первом упоминании; `Revised Rulebook` → «Пересмотренная книга правил (RR)»; `Judges Journal` → «Журнал Арбитра (JJ)»; `Treasure Tome` → «Сокровищница (TT)». Ссылки `RR p.267` не трогай.
+
+## Глоссарий
+
+Полный глоссарий: `work/glossary.tsv` (396 терминов из проекта перевода ACKSII-RU). Сверяйся с ним. Ключевые термины:
+
+| English | Русский |
+|---|---|
+| Judge | Арбитр |
+| Player | игрок |
+| Character | персонаж |
+| Actor | Актёр |
+| Item | Предмет |
+| Token | Токен |
+| Macro | Макрос |
+| Compendium | Компендиум |
+| Sheet | бланк |
+| Proficiencies | Навыки |
+| Class powers | классовые способности |
+| Armor Class (AC) | Класс брони (КБ) |
+| Hit Dice (HD) | Кости Здоровья (КЗ) |
+| Hit Points (HP) | Очки Здоровья (ОЗ) |
+| Experience (XP) | Опыт (ОП) |
+| Saving throw | спасбросок |
+| Proficiency throw | бросок навыка |
+| Attack throw | бросок атаки |
+| Encumbrance | Нагрузка |
+| Domain | Домен |
+| Faction | Фракция |
+| Influence | Влияние |
+| Standing | Положение |
+| Loyalty | Лояльность |
+| Morale | Боевой дух |
+| Henchman | Приспешник |
+| Hireling | Спутник (наёмный работник) |
+| Retainer | Слуга/приспешник по контексту |
+| Vehicle | Транспорт |
+| Market | Рынок |
+| Merchant | Торговец |
+| Treasure | Сокровища |
+| Spell | Заклинание |
+| Spell repertoire | Репертуар заклинаний |
+| Casting tradition | Традиция колдовства |
+| Gnosis | Гнозис |
+| Ritual | Ритуал |
+| Ceremonial | Церемониальная магия |
+| Vancian | ванианская магия |
+| Reaction | Реакция |
+| Wilderness | Дикая местность |
+| Overland travel | Путешествие по местности |
+| Weather | Погода |
+| Encounter | Столкновение/встреча |
+| Round | Раунд |
+| Turn | Ход/тур (по контексту) |
+| Initiative | Инициатива |
+| Surprise | Внезапность |
+| Stronghold | Крепость |
+| Vassal | Вассал |
+| Revenue | Доход |
+| Troop | Отряд |
+| Company | Рота/отряд |
+| Wage | Жалованье |
+| Hire | Нанимать |
+| Recruit | Вербовать |
+| Candidate | Кандидат |
+
+Если термин из глоссария противоречит контексту (например, `Hireling` в конкретном окне — «наёмник»), выбирай контекст, но держись единообразия внутри файла.
+
+## Примеры
+
+Исходник:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Overview",
+  "ACKS-CLASSES.sheet.xpUnread": "Some levels have no experience figure: the import could not read it from your book. Type each level's experience and title on the Progression tab from your copy ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds"
+}
+```
+
+Перевод:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Обзор",
+  "ACKS-CLASSES.sheet.xpUnread": "У некоторых уровней нет значения опыта: импорт не смог прочитать его из вашей книги. Введите опыт и название каждого уровня на вкладке «Прогресс» по вашей копии ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} раунд",
+  "ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}"
+}
+```
+
+## Проверка
+
+После записи файла запусти:
+
+```bash
+python3 tools/check_part.py <part>.json
+```
+
+Исправь все замечания. Если check ругается на «looks untranslated», но строка действительно должна остаться латиницей (код, имя, формула), можно оставить — но отметь это в отчёте.
+
+## Отчёт
+
+В конце ответа напиши:
+- какие файлы перевёл;
+- сколько ключей;
+- какие термины вызвали сомнения;
+- результаты check.
+[0m$ [0mcat work/glossary.tsv
+en	ru	abbr	category
+Judge	Арбитр		Системные термины (несортированных)
+Attributes	Атрибуты		Системные термины (несортированных)
+Proficiencies	Навыки		Системные термины (несортированных)
+Class powers	классовые способности		Системные термины (несортированных)
+Armor Class (AC)	Класс брони	КБ	Системные термины (несортированных)
+Stone	Стоун		Системные термины (несортированных)
+Hit Dice	Кости Здоровья	КЗ	Системные термины (несортированных)
+Hit Points	Очки Здоровья	ОЗ	Системные термины (несортированных)
+PC	ПИ		Системные термины (несортированных)
+NPC	НИП		Системные термины (несортированных)
+Exp	Опыт		Системные термины (несортированных)
+Mercantile Ventures	коммерческая деятельность		Системные термины (несортированных)
+Arcane power	Магическая сила		Системные термины (несортированных)
+Hex	гекс		Системные термины (несортированных)
+Populating	популяция		Системные термины (несортированных)
+Strength (STR)	Сила	СИЛ	Системные термины (несортированных)
+Intellect (INT)	Интеллект	ИНТ	Системные термины (несортированных)
+Will (WIL)	Воля	ВОЛ	Системные термины (несортированных)
+Constitution (CON)	Телосложение	ТЕЛ	Системные термины (несортированных)
+Dexterity (DEX)	Ловкость	ЛОВ	Системные термины (несортированных)
+Charisma (CHA)	Харизма	ХАР	Системные термины (несортированных)
+Longbowman	стрелок		Системные термины (несортированных)
+Equipment	Снаряжение		Системные термины (несортированных)
+equip	снарядить		Системные термины (несортированных)
+party	группа		Системные термины (несортированных)
+adventurers	авантюристы, искатели приключений		Системные термины (несортированных)
+party formation/ marching	Боевой / походный порядок		Системные термины (несортированных)
+secret doors	секретные двери		Системные термины (несортированных)
+Hunting and Foraging	охота и собирательство		Системные термины (несортированных)
+Wild	дикие земли		Системные термины (несортированных)
+Evasion	Избегание		Системные термины (несортированных)
+Simulating / simulation	Симуляция		Системные термины (несортированных)
+Reactions	Реакция		Системные термины (несортированных)
+round	Раунд		Системные термины (несортированных)
+initiative segment	сегмент инициативы		Системные термины (несортированных)
+retreat	отступление		Системные термины (несортированных)
+withdraw	отход		Системные термины (несортированных)
+Readied to Attack/combat action	подготовленная атака / боевое действие		Системные термины (несортированных)
+initiative number	номер инициативы		Системные термины (несортированных)
+March	маршировать		Системные термины (несортированных)
+take cover	укрыться		Системные термины (несортированных)
+Escape	побег		Системные термины (несортированных)
+To hit	бросок атаки		Системные термины (несортированных)
+attack sequence	последовательность атак		Системные термины (несортированных)
+missile	дальнобойный		Системные термины (несортированных)
+line of sight	линия видимости		Системные термины (несортированных)
+range	радиус действия		Системные термины (несортированных)
+Unholy, Holy	Проклятая, Святая		Системные термины (несортированных)
+extraordinary (damage)	Особый		Системные термины (несортированных)
+Resistance	устойчивость		Системные термины (несортированных)
+enchanted	заколдованный, зачарованный		Системные термины (несортированных)
+Fear	страх		Системные термины (несортированных)
+Halt	остановка		Системные термины (несортированных)
+Spell-like	подобный заклинанию		Системные термины (несортированных)
+concentration	концентрация		Системные термины (несортированных)
+a second-rank combatant’s	боец второго ряда		Системные термины (несортированных)
+Lance	кавалерийское копье		Системные термины (несортированных)
+noiseleness	бесшумный		Системные термины (несортированных)
+Staff	посох		Системные термины (несортированных)
+Rod	жезл		Системные термины (несортированных)
+Wand	волшебная палочка		Системные термины (несортированных)
+flail	цеп		Системные термины (несортированных)
+Polearm	древковое		Системные термины (несортированных)
+Hide	прятаться		Системные термины (несортированных)
+optional	опциональное правило		Системные термины (несортированных)
+Full Round Actions	действие полного раунда		Системные термины (несортированных)
+Movement Actions	действие движения		Системные термины (несортированных)
+Combat Actions	боевое действие		Системные термины (несортированных)
+Cast a spell	Произносить заклинание		Системные термины (несортированных)
+Ready or loosen a shield	поднять или опустить щит		Системные термины (несортированных)
+Ready Action	подготовить действие		Системные термины (несортированных)
+vehicle	транспортные средства, Транспорт		Системные термины (несортированных)
+mount	ездовое животное		Системные термины (несортированных)
+Mortal Wounds	смертельные раны		Системные термины (несортированных)
+permanent wound	необратимые раны		Системные термины (несортированных)
+Tampering with Mortality	игра со смертью		Системные термины (несортированных)
+nonlethal	Нелетальный		Системные термины (несортированных)
+lay on hands	возложение рук		Системные термины (несортированных)
+Countercharge	противодействие натиску		Системные термины (несортированных)
+Horsetail	Хвощ		Системные термины (несортированных)
+proselytizing	проповедование		Системные термины (несортированных)
+Caster	заклинатель		Системные термины (несортированных)
+Encumbrance	Нагрузка		Системные термины (несортированных)
+alignment	Мировоззрение		Системные термины (несортированных)
+Order, lawful	порядочное		Системные термины (несортированных)
+Chaos	хаотичное		Системные термины (несортированных)
+Hijinks	Происки		Системные термины (несортированных)
+DELVES	Вылазки		Авантюрные предприятия
+EXPEDITIONS	Экспедиции		Авантюрные предприятия
+VOYAGES	Плавания		Авантюрные предприятия
+ENCOUNTERS	Столкновения		Авантюрные предприятия
+Youth	Юность		Возрасты
+Adult	Взрослый		Возрасты
+Middle Aged	Средний возраст		Возрасты
+Old	Старый		Возрасты
+Ancient	Древний		Возрасты
+dedicated activities	Целенаправленная деятельность		Типы (активности) деятельности
+ancillary activities	Вспомогательная деятельность		Типы (активности) деятельности
+incidental activities	Несущественная деятельность		Типы (активности) деятельности
+strenuous activities	Утомительная деятельность		Типы (активности) деятельности
+mercantile activity	Коммерческая активность		Типы (активности) деятельности
+Assassin	Ассасин		Классы
+Barbarian	Варвар		Классы
+Bard	Бард		Классы
+Bladedancer	Дева клинков		Классы
+Crusader	Крестоносец		Классы
+Explorer	Исследователь		Классы
+Fighter	Воин		Классы
+Mage	Маг		Классы
+Paladin	Паладин		Классы
+Priestess	Жрица		Классы
+Thief	Вор		Классы
+Shaman	Шаман		Классы
+Venturer	Торговец		Классы
+Warlock	Колдун		Классы
+Witch	Ведьма		Классы
+Dwarven Vaultguard	Дварфийский страж убежищ		Классы
+Dwarven Craftpriest	Дварфийский мастер-жрец		Классы
+Elven nightblade	Эльфийский ночной клинок		Классы
+Elven spellswords	Эльфийский мечник-чародей		Классы
+Nobiran wonderworker	Нобирийский чудотворцец		Классы
+Zaharan ruinguard	Захарийский страж руин		Классы
+Searching	поиск		Class Power Способности класса (стартовые и дополнительные)
+Lockpicking	взлом		Class Power Способности класса (стартовые и дополнительные)
+Listening	подслушивание		Class Power Способности класса (стартовые и дополнительные)
+Avoid surprise	раунд внезапности		Class Power Способности класса (стартовые и дополнительные)
+Graceful Fighting	грациозный бой		Class Power Способности класса (стартовые и дополнительные)
+Paralysis	от паралича		Saving throw - Спасбросок
+Death	от смерти		Saving throw - Спасбросок
+Blast	от разрушений		Saving throw - Спасбросок
+Implements	от артефактов		Saving throw - Спасбросок
+Spells	от заклинаний		Saving throw - Спасбросок
+Realm	Владение		Места
+Domain	Домен		Места
+Hideout	Укрытие		Крепости
+Vault	Убежище		Крепости
+Lair	Логово		Крепости
+Fastness	Оплот		Крепости
+Sanctum	Санктум		Крепости
+Dungeon	Подземелья		Крепости
+Cloister	Монастырь		Крепости
+Castle	Замок		Крепости
+Chieftain Hall	Зал вождей		Крепости
+Great Hall	Большой зал		Крепости
+Fortress	Крепость		Крепости
+Medicine Lodge	Капище		Крепости
+Cottage	Изба		Крепости
+Guildhouse	Торговый дом		Крепости
+Dark Fortress	Тёмная крепость		Крепости
+Border Fort	Пограничный форт		Крепости
+Fortified Church	Укреплённая церковь		Крепости
+Auran (Empire)	Ауранская		Топонимы
+Jutland (coast)	Ютландское		Топонимы
+Skysos	Скизия		Топонимы
+Ivory Kingdoms	Королевства слоновой кости		Топонимы
+Clear	Равнины		Terrain types Типы местности 
+Grass	Поля		Terrain types Типы местности 
+Scrub	Саванна		Terrain types Типы местности 
+Hills	Холмы		Terrain types Типы местности 
+Barren	Степь		Terrain types Типы местности 
+Desert	Пустыня		Terrain types Типы местности 
+Mountains	Горы		Terrain types Типы местности 
+Woods	Лес		Terrain types Типы местности 
+Swamp	Болота		Terrain types Типы местности 
+Jugnle	Джунгли		Terrain types Типы местности 
+Apprentice	ученик		Наёмники и прочие типы
+Companion	компаньон		Наёмники и прочие типы
+Military troops	военные		Наёмники и прочие типы
+Syndicate Members	члены синдиката		Наёмники и прочие типы
+Cleave	рассечение		Особенности
+Backstab	Удар в спину		Особенности
+Traversing	прорывание		Особенности
+Shadowy senses	теневое чутье		Особенности
+Lightless vision	тёмное зрение		Особенности
+Rebuke undead	Изгнание нежити		Особенности
+Manual of Arms	военная подготовка		Особенности
+Adventuring	Авантюризм		Особенности
+Ambushing	Засада		Особенности
+Battlefield Prowess	Боевая доблесть		Особенности
+Animal Reflexes	Животные инстинкты		Особенности
+small	малый		Размер
+tiny	крошечный		Размер
+Large	Большие		Размер
+huge	Огромные		Размер
+gigantic	Гигантский		Размер
+colossal	Колоссальные		Размер
+Venturers	Купцы		НПС
+Hireling	Спутник		НПС
+Henchmen	Приспешник		НПС
+Mercenary	Наемник		НПС
+Specialist	специалист		НПС
+Studious Spellcasters	Учёные заклинатели		НПС
+Sell-sword / Man-at-arms	Наёмник		НПС
+Swordmaster	Мастер меча		НПС
+Oozes	слизь		Название существ
+Incarnations	воплощения		Название существ
+Vermin	вредители		Название существ
+Ravila	Равила		Имена
+Augilar	Огилар		Имена
+Skandara	Скандара		Имена
+Orm	Орм		Имена
+Quintus	Квинт		Имена
+Norden	Норден		Имена
+Athelstan	Этельстан		Имена
+Marcus	Маркус		Имена
+Balbus	Бальбус		Имена
+Acrobatics	Акробатика		▶ Навыки
+Alchemy	Алхимия		▶ Навыки
+Alertness	Внимательность		▶ Навыки
+Animal Husbandry	Уход за животными		▶ Навыки
+Animal Training	Дрессировка		▶ Навыки
+Arcane Dabbling	Основы магии		▶ Навыки
+Armor Training	Тренировка в доспехах		▶ Навыки
+Art/Craft	Искусство/Ремесло		▶ Навыки
+Backstabbing	Удар в спину		▶ Навыки
+Bargaining	Торг		▶ Навыки
+Battle Magic	Боевая магия		▶ Навыки
+Beast Friendship	Дружба с животными		▶ Навыки
+Berserkergang	Берсерк		▶ Навыки
+Black Lore of Zahar	Темные знания Захарийцев		▶ Навыки
+Blind Fighting	Бой вслепую		▶ Навыки
+Bribery	Подкуп		▶ Навыки
+Bright Lore of Aura	Светлые знания Ауры		▶ Навыки
+Cat Burglary	Кошачья грация		▶ Навыки
+Caving	Исследователь подземелий		▶ Навыки
+Climbing	Лазание		▶ Навыки
+Collegiate Wizardry	Школа магии		▶ Навыки
+Combat Ferocity	Боевая свирепость		▶ Навыки
+Combat Reflexes	Боевые рефлексы		▶ Навыки
+Combat Trickery	Боевая хитрость		▶ Навыки
+Command	Командование		▶ Навыки
+Contemplation	Созерцание		▶ Навыки
+Contortionism	Гибкость		▶ Навыки
+Counterspelling	Рассеивание магии		▶ Навыки
+Craft (locksmithing)	Изготовление отмычек		▶ Навыки
+Deciphering	Дешифрирование		▶ Навыки
+Diplomacy	Дипломатия		▶ Навыки
+Disguise	Маскировка		▶ Навыки
+Divine Blessing	Божественное благословение		▶ Навыки
+Divine Health	Божественное здоровье		▶ Навыки
+Driving	Возничий		▶ Навыки
+Dungeonbashing Expertise	Эксперт выбивания дверей		▶ Навыки
+Dwarven Brewing	Дварфийское пивоварение		▶ Навыки
+Eavesdropping	Чутье		▶ Навыки
+Elementalism	Элементализм		▶ Навыки
+Elven Bloodline	Эльфийская кровь		▶ Навыки
+Endurance	Стойкость		▶ Навыки
+Engineering	Инженерное дело		▶ Навыки
+Expanded Repertoire	Расширенный репертуар		▶ Навыки
+Experimenting	Экспериментаторство		▶ Навыки
+Expert Bargaining	Торговый эксперт		▶ Навыки
+Expert Traveling	Эксперт путешествий		▶ Навыки
+Familiar	Фамильяр		▶ Навыки
+Fighting Style Specialization	Специализация на боевом стиле		▶ Навыки
+Folkways	Фольклор		▶ Навыки
+Gambling	Азартные игры		▶ Навыки
+Goblin-Slaying	Убийца гоблинов		▶ Навыки
+Healing	Целительство		▶ Навыки
+Illusion Resistance	Устойчивость к иллюзиям		▶ Навыки
+Intimidation	Запугивание		▶ Навыки
+Kin-Slaying	Убийца родичей		▶ Навыки
+Knowledge	Знания		▶ Навыки
+Labor	Труд		▶ Навыки
+Land Surveying	Геодезия		▶ Навыки
+Language	Язык		▶ Навыки
+Laying on Hands	Возложение рук		▶ Навыки
+Leadership	Лидерство		▶ Навыки
+Lip Reading	Чтение по губам		▶ Навыки
+Lockpicking Expertise	Мастерство взлома		▶ Навыки
+Loremastery	Мифография		▶ Навыки
+Magical Engineering	Магическая Инженерия		▶ Навыки
+Magical Music	Волшебное музицирование		▶ Навыки
+Mapping	Картография		▶ Навыки
+Martial Training	Боевая подготовка		▶ Навыки
+Mastery of Conjuration & Summoning	Мастерство колдовства и призыва		▶ Навыки
+Mastery of Enchantments & Illusions	Мастерство зачарования и иллюзий		▶ Навыки
+Mercantile Network	Торговая сеть		▶ Навыки
+Military Strategy	Военная стратегия		▶ Навыки
+Mimicry	Мимикрия		▶ Навыки
+Mountaineering	Альпинизм		▶ Навыки
+Mounted Combat	Бой верхом		▶ Навыки
+Multilingual	Полиглот		▶ Навыки
+Mystic Aura	Мистическая аура		▶ Навыки
+Natural Stealth	Природная скрытность		▶ Навыки
+Naturalism	Природоведение		▶ Навыки
+Navigation	Навигация		▶ Навыки
+Overrun	Пробиться		▶ Навыки
+Pathfinding	Поиск пути		▶ Навыки
+Passing Without Trace	Проход без следа		▶ Навыки
+Performance	Выступление		▶ Навыки
+Pickpocketing	Карманные кражи		▶ Навыки
+Poisoning	Знание ядов		▶ Навыки
+Precise Shooting	Точная стрельба		▶ Навыки
+Prestidigitation	Фокусничество		▶ Навыки
+Profession	Профессия		▶ Навыки
+Prophecy	Пророчество		▶ Навыки
+Prospecting	Геолог		▶ Навыки
+Quiet Magic	Тихая магия		▶ Навыки
+Reliquarianism	Реликварианизм		▶ Навыки
+Revelry	Гуляка		▶ Навыки
+Riding	Верховая езда		▶ Навыки
+Righteous Rebuke	Праведное изгнание		▶ Навыки
+Running	Бегун		▶ Навыки
+Rowing	Гребля		▶ Навыки
+Rumormongering	Распускание слухов		▶ Навыки
+Sailing	Хождение под парусом		▶ Навыки
+Scrollreading	Чтение свитков		▶ Навыки
+Seafaring	Мореплавание		▶ Навыки
+Seduction	Соблазнение		▶ Навыки
+Sensing Evil	Чувство зла		▶ Навыки
+Sensing Good	Чувство добра		▶ Навыки
+Sensing Power	Чувство силы		▶ Навыки
+Siege Engineering	Осадное дело		▶ Навыки
+Signaling	Сигналы		▶ Навыки
+Skirmishing	Бей и беги		▶ Навыки
+Skulking	Поиск укрытий		▶ Навыки
+Sneaking	Подкрадывание		▶ Навыки
+Sniping	Подготовка снайпера		▶ Навыки
+Soothsaying	Гадание		▶ Навыки
+Streetwise	Знание улиц		▶ Навыки
+Sunder	Разделение		▶ Навыки
+Survival	Выживание		▶ Навыки
+Swashbuckling	Бравада		▶ Навыки
+Swimming	Плавание		▶ Навыки
+Syncretism	Синкретизм		▶ Навыки
+Theology	Теология		▶ Навыки
+Tracking	Выслеживание		▶ Навыки
+Transmogrification	Трансмогрификация		▶ Навыки
+Trapfinding	Поиск ловушек		▶ Навыки
+Trapping	Создание ловушек		▶ Навыки
+Treachery	Вероломство		▶ Навыки
+Unarmed Fighting	Рукопашный бой		▶ Навыки
+Unflappable Casting	Непоколебимый заклинатель		▶ Навыки
+Vermin-Slaying	Убийца вредителей		▶ Навыки
+Wakefulness	Транс		▶ Навыки
+Weapon Finesse	Изящное владение оружием		▶ Навыки
+Weapon Focus	Любимое оружие		▶ Навыки
+Beholding	Наблюдающий		◈ Состояния
+Berserk	Берсерк		◈ Состояния
+Bewitched	Околдованный		◈ Состояния
+Blessed/Inspired	Благословленный/Воодушевленный		◈ Состояния
+Blinded	Ослепленный		◈ Состояния
+Burning	Горящий		◈ Состояния
+Charging	В натиске		◈ Состояния
+Choking / Vomiting	Удушение/Рвота		◈ Состояния
+Clambering	Карабкающийся		◈ Состояния
+Concentrating	Концентрирующийся		◈ Состояния
+Concentrating and Stationary	Концентрирующийся и Неподвижно		◈ Состояния
+Cowering	Трясущийся		◈ Состояния
+Deafened	Глухой		◈ Состояния
+Dehydrated	Обезвоженный		◈ Состояния
+Disfavored	Неугодный		◈ Состояния
+Disordered	В беспорядке		◈ Состояния
+Dominated	ЗАДОМИНИРОВАННЫЙ		◈ Состояния
+Drowning	Утопающий		◈ Состояния
+Enervated	Обессиленный		◈ Состояния
+Engaged	Вплотную		◈ Состояния
+Enlarged	Увеличенный		◈ Состояния
+Enslaved	Порабощенный		◈ Состояния
+Enthralled	Одурманенный		◈ Состояния
+Faltering	Нерешительный		◈ Состояния
+Fatigued	Истощённый		◈ Состояния
+Flanked	Фланкированный		◈ Состояния
+Forgetful	Забывчивый		◈ Состояния
+Frightened	Устрашенный		◈ Состояния
+Grabbed	Схваченный		◈ Состояния
+Helpless	Беспомощный		◈ Состояния
+Hidden	Спрятанный		◈ Состояния
+Hungry	Голодный		◈ Состояния
+Hypothermic	переохлажденный		◈ Состояния
+Immune	Неуязвимый		◈ Состояния
+Incapacitated	Недееспособный		◈ Состояния
+Infuriated	Разъяренный		◈ Состояния
+Mesmerized	Загипнотизированный		◈ Состояния
+Mad	Безумный		◈ Состояния
+Mute	Немой		◈ Состояния
+Paralyzed	Парализованный		◈ Состояния
+Petrified	Окаменевший		◈ Состояния
+Prone	Опрокинутый		◈ Состояния
+Queasy	Недомогание		◈ Состояния
+Resistant	Устойчивый		◈ Состояния
+Restrained	Скованный		◈ Состояния
+Shaken	Трясущийся		◈ Состояния
+Shrunk	Сжатый		◈ Состояния
+Slumbering	Дремлющий		◈ Состояния
+Starving	Оголодавший		◈ Состояния
+Stuck	Застрявшая		◈ Состояния
+Subjacent	Нижестоящий		◈ Состояния
+Surprised	Ошарашен		◈ Состояния
+Unconscious	Бессознательный		◈ Состояния
+Underfed	Недокормленный		◈ Состояния
+Vexed	Раздраженный		◈ Состояния
+Vulnerable	Уязвимый		◈ Состояния
+Webbed	Опутанный		◈ Состояния
+Winded	Запыхавшийся		◈ Состояния
+Wrestled	Скрученный		◈ Состояния
+> build · flint-v1.1-free
+[0m$ [0mcat tools/check_part.py
+#!/usr/bin/env python3
+"""Check one translated part against its English source.
+
+Usage:
+    python3 tools/check_part.py ACKS-LIB.01.json
+    python3 tools/check_part.py --all
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "work" / "source"
+DST = ROOT / "work" / "translated"
+
+PLACEHOLDER = re.compile(r"\{[^{}]+\}")
+HTML_TAG = re.compile(r"<[^>]+>")
+CJK = re.compile(r"[\u3000-\u9fff\uff00-\uffef]")
+CYRILLIC = re.compile(r"[А-Яа-яЁё]")
+LATIN_WORD = re.compile(r"[A-Za-z]{4,}")
+
+
+def placeholder_counts(text: str) -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for token in PLACEHOLDER.findall(text):
+        counts[token] = counts.get(token, 0) + 1
+    return counts
+
+
+def flatten(value, prefix=""):
+    if isinstance(value, dict):
+        for key, item in value.items():
+            yield from flatten(item, f"{prefix}.{key}" if prefix else key)
+    else:
+        yield prefix, value
+
+
+def check_part(part: str, verbose: bool = True) -> list[str]:
+    src_path = SRC / part
+    dst_path = DST / part
+    problems: list[str] = []
+    if not dst_path.exists():
+        return [f"{part}: missing translated file"]
+
+    try:
+        src = json.loads(src_path.read_text(encoding="utf-8"))
+        dst = json.loads(dst_path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        return [f"{part}: invalid JSON: {exc}"]
+
+    src_flat = dict(flatten(src))
+    dst_flat = dict(flatten(dst))
+
+    missing = [k for k in src_flat if k not in dst_flat]
+    extra = [k for k in dst_flat if k not in src_flat]
+    if missing:
+        problems.append(f"{part}: missing {len(missing)} keys: {missing[:8]}")
+    if extra:
+        problems.append(f"{part}: extra {len(extra)} keys: {extra[:8]}")
+
+    for key in src_flat:
+        if key not in dst_flat:
+            continue
+        source = str(src_flat[key])
+        target = dst_flat[key]
+        if not isinstance(target, str):
+            problems.append(f"{part}: {key}: value is not a string")
+            continue
+        if not target.strip():
+            problems.append(f"{part}: {key}: empty translation")
+            continue
+        if placeholder_counts(source) != placeholder_counts(target):
+            problems.append(
+                f"{part}: {key}: placeholders differ: "
+                f"{placeholder_counts(source)} != "
+                f"{placeholder_counts(target)}"
+            )
+        if sorted(HTML_TAG.findall(source)) != sorted(HTML_TAG.findall(target)):
+            problems.append(f"{part}: {key}: HTML tags differ")
+        if CJK.search(target):
+            problems.append(f"{part}: {key}: CJK characters in translation")
+        # Flag a fully untranslated sentence, but allow proper nouns, dice, code.
+        if (
+            CYRILLIC.search(source) is None
+            and CYRILLIC.search(target) is None
+            and len(LATIN_WORD.findall(target)) >= 2
+            and target.strip() == source.strip()
+        ):
+            problems.append(f"{part}: {key}: looks untranslated")
+    if verbose and not problems:
+        print(f"{part}: OK ({len(src_flat)} keys)")
+    return problems
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("part", nargs="?")
+    parser.add_argument("--all", action="store_true")
+    args = parser.parse_args()
+
+    if args.all:
+        parts = sorted(p.name for p in SRC.glob("*.json"))
+    elif args.part:
+        parts = [args.part]
+    else:
+        parser.error("give a part name or --all")
+
+    all_problems: list[str] = []
+    for part in parts:
+        all_problems.extend(check_part(part, verbose=not args.all))
+    if all_problems:
+        print(f"\n{len(all_problems)} problem(s):")
+        for problem in all_problems:
+            print("  -", problem)
+        sys.exit(1)
+    print(f"\nAll {len(parts)} part(s) OK")
+
+
+if __name__ == "__main__":
+    main()
+> build · flint-v1.1-free
+[0m$ [0mls work work/translated work/source 2>/dev/null
+work:
+batch_report.json
+en.snapshot.json
+glossary.tsv
+literal-candidates.json
+logs
+manifest.json
+reports
+source
+translated
+TRANSLATION_GUIDE.md
+
+work/source:
+ACKS-ABILITIES.01.json
+ACKS-BATTLEMAP.01.json
+ACKS-BATTLEMAP.02.json
+ACKS-CHARACTER.01.json
+ACKS-CHARACTER.02.json
+ACKS-CHARACTER.03.json
+ACKS-CHARACTER.04.json
+ACKS-CLASSES.01.json
+ACKS-CLASSES.02.json
+ACKS-CLASSES.03.json
+ACKS-DOMAINS.01.json
+ACKS-EQUIPMENT.01.json
+ACKS-EQUIPMENT.02.json
+ACKS-EQUIPMENT.03.json
+ACKS-EQUIPMENT.04.json
+ACKS-EQUIPMENT.05.json
+ACKS-FACTIONS.01.json
+ACKS-FORMATION.01.json
+ACKS-FORMATION.02.json
+ACKS-FORMATION.03.json
+ACKS-FORMATION.04.json
+ACKS-FORMATION.05.json
+ACKS-FORMATION.06.json
+ACKS-FORMATION.07.json
+ACKS-FORMATION.08.json
+ACKS-FORMATION.09.json
+ACKS-FORMATION.10.json
+ACKS-FORMATION.11.json
+ACKS-FORMATION.12.json
+ACKS-HENCHMEN.01.json
+ACKS-HENCHMEN.02.json
+ACKS-HENCHMEN.03.json
+ACKS-HENCHMEN.04.json
+ACKS-HENCHMEN.05.json
+ACKS-IMPORTER.01.json
+ACKS-IMPORTER.02.json
+ACKS-IMPORTER.03.json
+ACKS-IMPORTER.04.json
+ACKS-INFLUENCE.01.json
+ACKS-LIB.01.json
+ACKS-LIB.02.json
+ACKS-LIB.03.json
+ACKS-LIB.04.json
+ACKS-LIB.05.json
+ACKS-LIB.06.json
+ACKS-LIB.07.json
+ACKS-LIB.08.json
+ACKS-LOCATION.01.json
+ACKS-LOCATION.02.json
+ACKS-LOCATION.03.json
+ACKS-MAGIC.01.json
+ACKS-MAGIC.02.json
+ACKS-MAGIC.03.json
+ACKS-MAGIC.04.json
+ACKS-MAGIC.05.json
+ACKS-MAGICITEMS.01.json
+ACKS-MARKETS.01.json
+ACKS-MARKETS.02.json
+ACKS-MARKETS.03.json
+ACKS-MONSTERS.01.json
+ACKS-MONSTERS.02.json
+ACKS-MONSTERS.03.json
+ACKS-TREASURE.01.json
+ACKS-TREASURE.02.json
+ACKS-VEHICLES.01.json
+ACKS-VEHICLES.02.json
+TYPES.01.json
+
+work/translated:
+ACKS-CHARACTER.01.json
+ACKS-CHARACTER.02.json
+ACKS-DOMAINS.01.json
+ACKS-FACTIONS.01.json
+ACKS-FORMATION.05.json
+ACKS-FORMATION.06.json
+ACKS-HENCHMEN.01.json
+ACKS-INFLUENCE.01.json
+ACKS-LIB.01.json
+ACKS-LIB.05.json
+ACKS-MAGICITEMS.01.json
+ACKS-MONSTERS.01.json
+ACKS-TREASURE.01.json
+ACKS-VEHICLES.01.json
+TYPES.01.json
+> build · flint-v1.1-free
+[0m$ [0mhead -c 3000 work/translated/ACKS-TREASURE.01.json; echo; echo ====; head -c 1500 work/translated/ACKS-LIB.01.json
+{
+  "ACKS-TREASURE.sheet.name": "Котёл сокровищ",
+  "ACKS-TREASURE.control.title": "Новый котёл сокровищ",
+  "ACKS-TREASURE.control.failed": "Не удалось создать котёл сокровищ. Причина указана в консоли.",
+  "ACKS-TREASURE.cite.deal": "JJ ch. 4",
+  "ACKS-TREASURE.deal.monster": "{name} ×{count}",
+  "ACKS-TREASURE.deal.noLetter": "Нет типа сокровищ",
+  "ACKS-TREASURE.deal.hoardsTitle": "Клады для раздачи",
+  "ACKS-TREASURE.deal.hoardsTotal": "Кладов: {n}",
+  "ACKS-TREASURE.deal.hoardsTotalOne": "{n} клад",
+  "ACKS-TREASURE.deal.hoardCount": "×{n}",
+  "ACKS-TREASURE.deal.less": "На один клад меньше: {what}",
+  "ACKS-TREASURE.deal.more": "На один клад больше: {what}",
+  "ACKS-TREASURE.deal.removeRow": "Убрать из списка: {what}",
+  "ACKS-TREASURE.deal.dropZone": "Перетащите сюда монстра, чтобы добавить его тип сокровищ",
+  "ACKS-TREASURE.deal.dropHint": "Из боковой панели «Актёры» или компендиума",
+  "ACKS-TREASURE.deal.dropKind": "Сюда можно перетащить только монстра.",
+  "ACKS-TREASURE.deal.addType": "+ Добавить тип сокровищ",
+  "ACKS-TREASURE.deal.pickGroup": "Типы сокровищ",
+  "ACKS-TREASURE.deal.pickLabel": "Добавить один клад типа {letter}",
+  "ACKS-TREASURE.deal.pickDone": "Готово",
+  "ACKS-TREASURE.deal.styleTitle": "Стиль таблицы",
+  "ACKS-TREASURE.deal.style.classic": "Классический",
+  "ACKS-TREASURE.deal.style.heroic": "Героический",
+  "ACKS-TREASURE.deal.style.gritty": "Суровый",
+  "ACKS-TREASURE.deal.special": "Особые сокровища",
+  "ACKS-TREASURE.deal.specialHint": "Также бросает каждую партию по её особому списку.",
+  "ACKS-TREASURE.deal.lair": "Встречены в их логове",
+  "ACKS-TREASURE.deal.lairHint": "Раздаёт без предупреждения о логове.",
+  "ACKS-TREASURE.deal.run": "Раздать",
+  "ACKS-TREASURE.deal.runOne": "Раздать {n} клад",
+  "ACKS-TREASURE.deal.runN": "Раздать кладов: {n}",
+  "ACKS-TREASURE.deal.warn.label": "Сокровища в логове",
+  "ACKS-TREASURE.deal.warn.body": "{toggle} выключен.",
+  "ACKS-TREASURE.deal.warn.confirm": "Всё равно раздать",
+  "ACKS-TREASURE.deal.done": "Раздано {n} предметов в котёл: тип {letters}.",
+  "ACKS-TREASURE.deal.nothing": "Ничего не раздано.",
+  "ACKS-TREASURE.deal.refuse.empty": "Сначала добавьте в список монстра или тип сокровищ.",
+  "ACKS-TREASURE.deal.refuse.phase": "Этот котёл больше не находится в режиме подготовки.",
+  "AC
+====
+{
+  "ACKS-LIB.disguise.title": "Маскировка",
+  "ACKS-LIB.disguise.cite": "RR p. 109",
+  "ACKS-LIB.disguise.who.label": "Кто",
+  "ACKS-LIB.disguise.who.persona": "Вымышленная личность",
+  "ACKS-LIB.disguise.who.individual": "Настоящий человек",
+  "ACKS-LIB.disguise.whoHint": "Является ли маска вымышленной личностью или конкретным человеком.",
+  "ACKS-LIB.disguise.name": "Имя",
+  "ACKS-LIB.disguise.namePlaceholder": "Видимое имя",
+  "ACKS-LIB.disguise.nameHint": "Имя, под которым персонаж известен, пока маска надета. Если оставить пустым, останется настоящее имя.",
+  "ACKS-LIB.disguise.art": "Выбрать изображение",
+  "ACKS-LIB.disguise.artHint": "Изображение, показываемое, пока маска надета. Открывает выбор файла.",
+  "ACKS-LIB.disguise.artNoPickerHint": "Изображение, показываемое, пока маска надета. Это место не может просматривать файлы; перетащите актёра, чтобы взять его изображение.",
+  "ACKS-LIB.disguise.drop": "Перетащите актёра, чтобы выдать себя за него",
+  "ACKS-LIB.disguise.dropped": "Выдаёт себя за {name}",
+  "ACKS-LIB.disguise.dropHint": "
+> build · flint-v1.1-free
+[0m$ [0mgrep -l "специалист\|Judge" work/translated/*.json | head; grep -rn "Other animals\|диспетчер\|диспетчерские\|discretion" work/translated/*.json | head -5; grep -rn "без структурированн" work/translated/*.json | head -5
+work/translated/ACKS-CHARACTER.01.json
+work/translated/ACKS-CHARACTER.02.json
+work/translated/ACKS-FORMATION.05.json
+work/translated/ACKS-HENCHMEN.01.json
+work/translated/ACKS-LIB.05.json
+work/translated/ACKS-TREASURE.01.json
+[0m$ [0mcat work/literal-candidates.json | head -c 2000
+[
+  {
+    "value": "Special",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 6
+  },
+  {
+    "value": "Paralysis",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 4
+  },
+  {
+    "value": "Class proficiency",
+    "files": [
+      "scripts/importer/books/bta/class-updates.mjs",
+      "scripts/importer/importing/classes.mjs",
+      "scripts/importer/importing/post-class-parts.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Death",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Illusion",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Standard",
+    "files": [
+      "scripts/importer/leader-roles.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Wall",
+    "files": [
+      "scripts/lib/magic-vocab.mjs",
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 3
+  },
+  {
+    "value": "Acute Vision",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Axes",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Blast",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Body",
+    "files": [
+      "scripts/lib/vocab.mjs",
+      "scripts/monsters/config.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Bows & Crossbows",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Ceremonial",
+    "files": [
+      "scripts/classes/constants.mjs",
+      "scripts/importer/importing/builder-values.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Concentration",
+    "files": [
+      "scripts/lib/magic-vocab.mjs"
+    ],
+    "count": 2
+  },
+  {
+    "value": "Damage",
+    "files": [
+      "scripts/lib/vocab.mjs"
+    ],
+    "count": 2
+  },
+> build · flint-v1.1-free
+[0m$ [0mgrep -rn "раунд\b.*раунда\|раундов:" work/translated/*.json | head -20
+work/translated/ACKS-VEHICLES.01.json:54:  "ACKS-VEHICLES.sea.sinkStarted": "{name}: до затопления — раундов: {rounds}.",
+work/translated/ACKS-VEHICLES.01.json:55:  "ACKS-VEHICLES.sea.roundsLeft": "Осталось раундов: {rounds}",
+[0m$ [0mgrep -rho '"[^"]*Effect[^"]*"' work/translated/*.json | sort | uniq -c | sort -rn | head -40
+1 "ACKS-LIB.repair.check.wornEffects.noChanges"
+      1 "ACKS-LIB.repair.check.wornEffects.label"
+      1 "ACKS-LIB.repair.check.wornEffects.hint"
+      1 "ACKS-LIB.managedEffect.refused"
+      1 "ACKS-LIB.managedEffect.ownerLoadout"
+      1 "ACKS-LIB.managedEffect.ownerClass"
+      1 "ACKS-LIB.managedEffect.locked"
+      1 "ACKS-FORMATION.traps.legendEffect"
+> build · flint-v1.1-free
+[0m$ [0mgrep -rhn "строка таблицы\|Сколько раз\|Эффект\b\|Активное\|брош" work/translated/ACKS-CHARACTER.01.json | head -30; echo ===; grep -rhn "\"[^\"]*tab[^\"]*\": \"[^\"]*\"" work/translated/*.json | grep -iv roll | head -40
+229:  "ACKS-CHARACTER.oldAge.card.verdict": "Выброшено {total} против {target}+: {result}.",
+===
+3:  "ACKS-CHARACTER.tabsLabel": "Вкладки бланка персонажа",
+5:  "ACKS-CHARACTER.tab.abilities": "Способности",
+6:  "ACKS-CHARACTER.tab.equipment": "Снаряжение",
+7:  "ACKS-CHARACTER.tab.stats": "Характеристики",
+8:  "ACKS-CHARACTER.tab.class": "Класс",
+9:  "ACKS-CHARACTER.tab.magic": "Магия",
+10:  "ACKS-CHARACTER.tab.trade": "Торговля",
+11:  "ACKS-CHARACTER.tab.service": "Служба",
+12:  "ACKS-CHARACTER.tab.followers": "Свита",
+13:  "ACKS-CHARACTER.tab.notes": "Заметки",
+14:  "ACKS-CHARACTER.tab.effects": "Эффекты",
+15:  "ACKS-CHARACTER.tab.pending": "Ждут выбора: {n}",
+4:  "ACKS-DOMAINS.sheet.tab.overview": "Обзор",
+5:  "ACKS-DOMAINS.sheet.tab.territory": "Территория",
+6:  "ACKS-DOMAINS.sheet.tab.holdings": "Помещения",
+7:  "ACKS-DOMAINS.sheet.tab.ledger": "Записи",
+8:  "ACKS-DOMAINS.sheet.tab.realm": "Владение",
+9:  "ACKS-DOMAINS.sheet.tab.notes": "Заметки",
+191:  "ACKS-DOMAINS.frame.tabsLabel": "Разделы домена"
+4:  "ACKS-FACTIONS.sheet.tab.overview": "Обзор",
+5:  "ACKS-FACTIONS.sheet.tab.orgChart": "Структура",
+6:  "ACKS-FACTIONS.sheet.tab.locations": "Местоположения",
+7:  "ACKS-FACTIONS.sheet.tab.members": "Участники",
+8:  "ACKS-FACTIONS.sheet.tab.relations": "Отношения",
+9:  "ACKS-FACTIONS.sheet.tab.standing": "Положение",
+10:  "ACKS-FACTIONS.sheet.tab.notes": "Заметки",
+102:  "ACKS-HENCHMEN.location.tab.recruitment": "Найм",
+103:  "ACKS-HENCHMEN.location.tab.henchmen": "Приспешники",
+104:  "ACKS-HENCHMEN.location.tab.mercenaries": "Наёмники",
+105:  "ACKS-HENCHMEN.location.tab.specialists": "Специалисты",
+106:  "ACKS-HENCHMEN.location.tab.storage": "Хранилище",
+107:  "ACKS-HENCHMEN.location.tab.things": "Предметы здесь",
+108:  "ACKS-HENCHMEN.location.tab.gmSettings": "Настройки",
+109:  "ACKS-HENCHMEN.location.tab.gmView": "Вид Арбитра",
+91:  "ACKS-LIB.tables.partialDoc": "{doc} ({have} из {total} таблиц; не импортировано: {missing})",
+92:  "ACKS-LIB.tables.partialRows": "{doc} ({count} строк не прочитано в {tables})",
+142:  "ACKS-MONSTERS.tab.statblock": "Блок характеристик",
+143:  "ACKS-MONSTERS.tab.classification": "Классификация",
+144:  "ACKS-MONSTERS.tab.attacks": "Атаки",
+145:  "ACKS-MONSTERS.tab.abilities": "Способности",
+> build · flint-v1.1-free
+[0m$ [0mgrep -rho '"[^"]*\(Dice\|Score\|Target Number\|Time Taken\|Who Sees\|Read At\|Progressions\|rung\|Rounding\|Succeeds On\|throw on\|throw\.' work/translated/*.json | sort -u | head -60
+grep: Непарная ( или \(
+> build · flint-v1.1-free
+[0m$ [0mgrep -rh '": "[^"]*' work/translated/*.json | grep -E 'Дай|бросок|Кости|Модификатор|цель|Рунд|раунд|Таблиц|формуле' | sort -u | head -80
+"ACKS-CHARACTER.aging.field.oldAgeDue": "Следующий спасбросок от старости",
+  "ACKS-CHARACTER.aging.oldAgeDue.hintSet": "Задано Арбитром; действует, пока на этот спасбросок не ответят. Окно выдавало {was}; пустой месяц возвращает к этой дате.",
+  "ACKS-CHARACTER.aging.oldAgeDue.hint": "Дата следующего спасброска от старости, назначенная Арбитром; читается как первый такой день начиная с сегодняшнего. Действует, пока на этот спасбросок не ответят; пустой месяц возвращает к дате, которую выдаёт окно.",
+  "ACKS-CHARACTER.band.inServicePending": "На службе у {name} · просрочен бросок лояльности из-за бедствия",
+  "ACKS-CHARACTER.equipment.tip.damageParts": "Модификаторы урона: {parts}.",
+  "ACKS-CHARACTER.oldAge.tip.nextLast": "следующий спасбросок от старости в возрасте {age}: последний указанный возраст, затем каждый день рождения",
+  "ACKS-CHARACTER.oldAge.tip.nextOpen": "следующий спасбросок от старости: {category} с {first} + ТЕЛ при входе в него",
+  "ACKS-CHARACTER.oldAge.tip.next": "следующий спасбросок от старости в возрасте {age}: {category} с {first} + ТЕЛ {con}",
+  "ACKS-CHARACTER.oldAge.tip.owedSet": "Просрочен спасбросок от смерти, срок {date}, задан Арбитром вместо {was} (бросается через {months} мес. после достижения возраста {age}) · {cite}",
+  "ACKS-CHARACTER.oldAge.tip.owedUndated": "Просрочен спасбросок от смерти (бросается через {months} мес. после достижения возраста {age}) · {cite}",
+  "ACKS-CHARACTER.oldAge.tip.owed": "Просрочен спасбросок от смерти, срок {date} (бросается через {months} мес. после достижения возраста {age}) · {cite}",
+  "ACKS-CHARACTER.oldAge.title": "Старость · Спасбросок от смерти",
+  "ACKS-CHARACTER.rail.ac.defendSave": "Спасбросок {save}: {figure}",
+  "ACKS-CHARACTER.rail.save": "Спасбросок {name} · {target}+",
+  "ACKS-CHARACTER.rolls.intro": "Каждый бросок на бланке с его целью и каждая способность, не делающая броска, которая публикует свою карточку. Строка сама по себе — кнопка; булавка оставляет её на свёрнутой карточке. Обведено то, что в руках.",
+  "ACKS-CHARACTER.rolls.note.throwBonus": "бросок · бонус",
+  "ACKS-CHARACTER.stats.modifiers": "Модификаторы бросков",
+  "ACKS-CHARACTER.stats.saveMod": "Модификатор спасброска",
+  "ACKS-CHARACTER.unit.perRound": "фт / раунд",
+  "ACKS-CHARACTER.vitals.reroll": "Бросить Кости Здоровья и записать результат как полный итог",
+  "ACKS-FORMATION.forageRun.automatic": "{kind}: здесь берётся свободно, бросок не нужен.",
+  "ACKS-FORMATION.hexStock.dice": "Кости: {dice}",
+  "ACKS-FORMATION.searchRun.searchHint": "Потратить один из отведённых за день часов на поиск. Независимо от результата положен бросок столкновения.",
+  "ACKS-FORMATION.searchRun.watched": "За этот час всё ещё положен бросок столкновения — осматриваясь, вас замечают.",
+  "ACKS-FORMATION.settlement.card.entryNoDie": "Требуется бросок {target}+, но {die} не импортирована.",
+  "ACKS-FORMATION.settlement.card.incidentUnmatched": "ни одна строка не покрывает этот бросок — проверьте импортированную таблицу.",
+  "ACKS-FORMATION.settlement.card.noIncidentTable": "Таблицы происшествий пока нет. Импортируйте «Журнал Арбитра», назовите городскую таблицу в настройках сцены или создайте свою в обозревателе правил.",
+  "ACKS-FORMATION.settlement.lists.source.district": "Таблица района",
+  "ACKS-FORMATION.settlement.lists.source.wanted": "Таблица охоты",
+  "ACKS-FORMATION.settlement.lists.source.zone": "Таблица зоны",
+  "ACKS-FORMATION.settlement.noThrowPace": "При блуждании читаются уличные указатели; бросок не нужен.",
+  "ACKS-FORMATION.settlement.noThrowRoute": "Маршрут известен; бросок не нужен.",
+  "ACKS-FORMATION.settlement.noThrowStationary": "Группа остаётся на месте; бросок за пребывание делается по дням, а не по ходам.",
+  "ACKS-FORMATION.traps.field.onSuccess": "Успешный спасбросок даёт",
+  "ACKS-FORMATION.traps.field.saveKey": "Спасбросок",
+  "ACKS-FORMATION.traps.hint.onSuccess": "Что именно избегает жертва, прошедшая бросок.",
+  "ACKS-FORMATION.traps.hint.rider": "Опрокинутый, скованный, застрявший, горящий, бросок по смертельным ранам — выводится на карточке для применения вручную.",
+  "ACKS-FORMATION.traps.pit.spikes": "Кости шипов: ({count})d{faces}",
+  "ACKS-FORMATION.traps.resolution.save": "Спасбросок",
+  "ACKS-FORMATION.traps.saveDetailCrude": "Спасбросок: {save}, +{bonus} (грубая)",
+  "ACKS-FORMATION.traps.saveDetail": "Спасбросок: {save}",
+  "ACKS-FORMATION.traps.saved": "Спасбросок пройден",
+  "ACKS-FORMATION.traps.strip.summaryTip": "Считается по строкам этой ловушки: уровень заполнен, если заданы его текст, урон, бросок атаки или глубина ямы.",
+  "ACKS-HENCHMEN.mod.employerCha": "Модификатор Харизмы работодателя",
+  "ACKS-HENCHMEN.posting.presentedLevelHint": "Уровень, который объявление показывает кандидатам вместо собственного уровня работодателя. По нему читается предел уровня, а приспешник, нанятый по объявлению, сохраняет его в своей записи, чтобы бросок лояльности сравнил его с истинным уровнем (RR 168).",
+  "ACKS-HENCHMEN.posting.renew": "Продлить на следующий месяц (новый бросок доступности)",
+  "ACKS-INFLUENCE.chat.noModifiers": "Модификаторы не применены.",
+  "ACKS-INFLUENCE.field.opposedHint": "Броски делают обе стороны: цель отвечает своей харизмой и эффектами реакции. Состязание показывает, кто победил и с каким перевесом; отношение при этом не меняется, потому что ACKS не приводит диапазонов для противоборства реакций.",
+  "ACKS-INFLUENCE.hidden.noGm": "Нет Арбитра в сети, чтобы разрешить бросок против этой скрытой цели.",
+  "ACKS-INFLUENCE.mod.charisma": "Модификатор ХАР",
+  "ACKS-INFLUENCE.mode.irrefusable.monsterMorale": "Модификатор боевого духа монстра",
+  "ACKS-INFLUENCE.mode.morale.circumstances": "Модификаторы (RR 307)",
+  "ACKS-INFLUENCE.mode.obedience.circumstances": "Модификаторы (RR 167)",
+  "ACKS-INFLUENCE.mod.seduction.personalRisk": "Связь подвергнет цель личному риску (JJ 87)",
+  "ACKS-INFLUENCE.mod.seduction.tookAdvantageTarget": "В прошлом пользовался целью (JJ 87)",
+  "ACKS-INFLUENCE.mod.targetWill": "Модификатор ВОЛ цели (−/＋ВОЛ) (JJ 85-87)",
+  "ACKS-INFLUENCE.opt.outYou": "Численное превосходство над целью, шаг {n}",
+  "ACKS-INFLUENCE.tracker.relationship": "Модификатор отношений",
+  "ACKS-LIB.attackSide.line.by.targetBlinded": "цель ослеплена",
+  "ACKS-LIB.attackSide.line.by.targetDeafened": "цель оглушена",
+  "ACKS-LIB.attackSide.line.downSuffix": "; не отмечено: цель уязвима",
+  "ACKS-LIB.attackSide.line.front": "Фронт: цель обращена на {facing}",
+  "ACKS-LIB.attackSide.line.held": "{side}: цель обращена на {facing}, {how}",
+  "ACKS-LIB.attackSide.line.open": "Фронт: рядом с целью нет другого противника, обращённого к ней (вы у неё с {where} по повороту токена)",
+  "ACKS-LIB.attackSide.tip.stoodDown": "Не отмечено: цель уязвима (RR прил. B).",
+  "ACKS-LIB.conditionRoll.term.target": "{name} (цель)",
+  "ACKS-LIB.disguise.noTarget": "Импорт книги правил задаёт этой проверке её цель.",
+  "ACKS-LIB.frame.fold.noPins": "Отметьте бросок, таймер или счётчик звёздочкой, чтобы закрепить его здесь.",
+  "ACKS-LIB.frame.rollFailed": "Не удалось выполнить этот бросок.",
+  "ACKS-LIB.itemRun.card.blankLine.round": "Не удалось посчитать раунды фитиля.",
+  "ACKS-LIB.itemRun.card.blankRow.fuseDice": "Кости фитиля",
+  "ACKS-LIB.itemRun.card.earlyTip": "Спасбросок сейчас, до наступления момента этого тела. Арбитрам сообщается, что он был запрошен досрочно.",
+  "ACKS-LIB.itemRun.card.earlyWarn": "{item}: у {name} запрошен спасбросок до его момента, по нажатию Арбитра.",
+  "ACKS-LIB.itemRun.card.engagedHoldsTip": "Неуязвим {turns} ходов: окно, которое строка {item} даёт телу, выдержавшему спасбросок, считается по мировому времени.",
+  "ACKS-LIB.itemRun.card.engagedSubtitleRound": "{name} · {at}, раунд {round}",
+  "ACKS-LIB.itemRun.card.fuseHint": "Таблица того, кто в области, появится здесь, когда фитиль догорит.",
+  "ACKS-LIB.itemRun.card.notTarget": "Не цель",
+  "ACKS-LIB.itemRun.card.rollSave": "Бросить спасбросок",
+  "ACKS-LIB.itemRun.card.saveTip": "Бросить спасбросок этого тела. Результат записывается в эту карточку и в шёпот.",
+  "ACKS-LIB.itemRun.card.save": "Спасбросок",
+> build · flint-v1.1-free
+Теперь я получу полный список ключей, чтобы построить перевод по порядку.
+[0m$ [0mpython3 -c "
+import json
+d=json.load(open('work/source/ACKS-ABILITIES.01.json'))
+print(len(d))
+for k in d: print(k)
+"
+242
+ACKS-ABILITIES.sheet.ability
+ACKS-ABILITIES.companion.pickTitle
+ACKS-ABILITIES.companion.fromLibrary
+ACKS-ABILITIES.companion.eligible
+ACKS-ABILITIES.companion.other
+ACKS-ABILITIES.companion.orName
+ACKS-ABILITIES.companion.noAnimals
+ACKS-ABILITIES.companion.chosen
+ACKS-ABILITIES.companion.notChosen
+ACKS-ABILITIES.companion.notLoaded
+ACKS-ABILITIES.companion.folder
+ACKS-ABILITIES.tab.mechanics
+ACKS-ABILITIES.mech.classification
+ACKS-ABILITIES.mech.category
+ACKS-ABILITIES.mech.categoryUnknown
+ACKS-ABILITIES.mech.general
+ACKS-ABILITIES.mech.generalHint
+ACKS-ABILITIES.mech.repeatable
+ACKS-ABILITIES.mech.qty
+ACKS-ABILITIES.mech.qtyHint
+ACKS-ABILITIES.mech.qtyConflict
+ACKS-ABILITIES.mech.powerValue
+ACKS-ABILITIES.mech.powerValueHint
+ACKS-ABILITIES.mech.languageGrant
+ACKS-ABILITIES.mech.languageGrantTip
+ACKS-ABILITIES.mech.languageGrantCiteTip
+ACKS-ABILITIES.mech.deprecated
+ACKS-ABILITIES.mech.provides
+ACKS-ABILITIES.mech.providesHint
+ACKS-ABILITIES.mech.effects
+ACKS-ABILITIES.mech.effectsHint
+ACKS-ABILITIES.mech.noEffects
+ACKS-ABILITIES.mech.editRow
+ACKS-ABILITIES.mech.deleteRow
+ACKS-ABILITIES.mech.addRow
+ACKS-ABILITIES.mech.addRowHint
+ACKS-ABILITIES.mech.disposition.standing
+ACKS-ABILITIES.mech.disposition.standingTip
+ACKS-ABILITIES.mech.disposition.gated
+ACKS-ABILITIES.mech.disposition.gatedTip
+ACKS-ABILITIES.mech.disposition.atRoll
+ACKS-ABILITIES.mech.disposition.atRollTip
+ACKS-ABILITIES.mech.disposition.situational
+ACKS-ABILITIES.mech.disposition.situationalTip
+ACKS-ABILITIES.mech.disposition.consumed
+ACKS-ABILITIES.mech.disposition.consumedTip
+ACKS-ABILITIES.mech.disposition.unsupported
+ACKS-ABILITIES.mech.disposition.unsupportedTip
+ACKS-ABILITIES.mech.unverified
+ACKS-ABILITIES.mech.unverifiedTip
+ACKS-ABILITIES.mech.appliesToRoll
+ACKS-ABILITIES.mech.appliesToRollTip
+ACKS-ABILITIES.quick.start
+ACKS-ABILITIES.quick.startTip
+ACKS-ABILITIES.quick.startOffTip
+ACKS-ABILITIES.quick.refresh
+ACKS-ABILITIES.quick.refreshTip
+ACKS-ABILITIES.quick.on
+ACKS-ABILITIES.quick.onTip
+ACKS-ABILITIES.quick.off
+ACKS-ABILITIES.quick.offTip
+ACKS-ABILITIES.quick.stale
+ACKS-ABILITIES.quick.staleTip
+ACKS-ABILITIES.quick.name
+ACKS-ABILITIES.quick.nameOff
+ACKS-ABILITIES.quick.target.save
+ACKS-ABILITIES.quick.target.initiative
+ACKS-ABILITIES.quick.target.surprise
+ACKS-ABILITIES.quick.target.cleaves
+ACKS-ABILITIES.quick.target.attackThrow
+ACKS-ABILITIES.quick.target.damage
+ACKS-ABILITIES.quick.target.other
+ACKS-ABILITIES.mech.defenses
+ACKS-ABILITIES.warn.deprecated
+ACKS-ABILITIES.warn.replacedBy
+ACKS-ABILITIES.warn.aliasOf
+ACKS-ABILITIES.warn.aliasTip
+ACKS-ABILITIES.warn.unaudited
+ACKS-ABILITIES.warn.unauditedTip
+ACKS-ABILITIES.mech.replacedBy
+ACKS-ABILITIES.mech.level
+ACKS-ABILITIES.mech.throw
+ACKS-ABILITIES.tab.rolls
+ACKS-ABILITIES.roll.hint
+ACKS-ABILITIES.roll.none
+ACKS-ABILITIES.roll.go
+ACKS-ABILITIES.roll.unnamed
+ACKS-ABILITIES.roll.unnamedMeasure
+ACKS-ABILITIES.roll.labelTarget
+ACKS-ABILITIES.roll.badFormula
+ACKS-ABILITIES.roll.target
+ACKS-ABILITIES.roll.noTarget
+ACKS-ABILITIES.roll.noRung
+ACKS-ABILITIES.roll.autoShort
+ACKS-ABILITIES.roll.pendingShort
+ACKS-ABILITIES.roll.circumstance.impersonation
+ACKS-ABILITIES.roll.circumstance.persona
+ACKS-ABILITIES.roll.circumstance.otherSex
+ACKS-ABILITIES.roll.circumstance.otherRace
+ACKS-ABILITIES.roll.circumstance.otherAge
+ACKS-ABILITIES.roll.circumstance.bars
+ACKS-ABILITIES.roll.circumstance.line
+ACKS-ABILITIES.roll.circumstance.refused
+ACKS-ABILITIES.roll.circumstance.warned
+ACKS-ABILITIES.roll.circumstance.unticked
+ACKS-ABILITIES.roll.circumstance.against
+ACKS-ABILITIES.roll.autoDetail
+ACKS-ABILITIES.roll.noneDetail
+ACKS-ABILITIES.roll.borrowedScale
+ACKS-ABILITIES.roll.readAt
+ACKS-ABILITIES.roll.notAvailable
+ACKS-ABILITIES.roll.defaultIs
+ACKS-ABILITIES.roll.failed
+ACKS-ABILITIES.roll.success
+ACKS-ABILITIES.roll.failure
+ACKS-ABILITIES.roll.belowHint
+ACKS-ABILITIES.roll.add
+ACKS-ABILITIES.roll.addHint
+ACKS-ABILITIES.roll.edit
+ACKS-ABILITIES.roll.delete
+ACKS-ABILITIES.roll.deleteTitle
+ACKS-ABILITIES.roll.deleteConfirm
+ACKS-ABILITIES.roll.editorHint
+ACKS-ABILITIES.roll.preview
+ACKS-ABILITIES.roll.previewNoTarget
+ACKS-ABILITIES.roll.previewAuto
+ACKS-ABILITIES.roll.previewNone
+ACKS-ABILITIES.roll.previewUnowned
+ACKS-ABILITIES.roll.section.throw
+ACKS-ABILITIES.roll.section.target
+ACKS-ABILITIES.roll.field.label
+ACKS-ABILITIES.roll.field.labelPlaceholder
+ACKS-ABILITIES.roll.field.labelHint
+ACKS-ABILITIES.roll.field.formula
+ACKS-ABILITIES.roll.field.rollType
+ACKS-ABILITIES.roll.field.score
+ACKS-ABILITIES.roll.field.scoreNone
+ACKS-ABILITIES.roll.field.scoreTimes
+ACKS-ABILITIES.roll.field.scoreHint
+ACKS-ABILITIES.roll.scoreTerm
+ACKS-ABILITIES.roll.scoreTermTimes
+ACKS-ABILITIES.roll.previewScore
+ACKS-ABILITIES.roll.scoreUnapplied
+ACKS-ABILITIES.roll.scoreInResult
+ACKS-ABILITIES.roll.field.rollTypeHint
+ACKS-ABILITIES.roll.field.condition
+ACKS-ABILITIES.roll.field.conditionPlaceholder
+ACKS-ABILITIES.roll.field.conditionHint
+ACKS-ABILITIES.roll.field.secrecy
+ACKS-ABILITIES.roll.field.secrecyDefaultOff
+ACKS-ABILITIES.roll.field.secrecyDefaultOn
+ACKS-ABILITIES.roll.field.secrecyHint
+ACKS-ABILITIES.roll.field.duration
+ACKS-ABILITIES.roll.field.durationAmount
+ACKS-ABILITIES.roll.field.durationUnit
+ACKS-ABILITIES.roll.field.durationNone
+ACKS-ABILITIES.roll.field.durationHint
+ACKS-ABILITIES.roll.duration
+ACKS-ABILITIES.roll.time.rounds.one
+ACKS-ABILITIES.roll.time.rounds.other
+ACKS-ABILITIES.roll.time.turns.one
+ACKS-ABILITIES.roll.time.turns.other
+ACKS-ABILITIES.roll.time.minutes.one
+ACKS-ABILITIES.roll.time.minutes.other
+ACKS-ABILITIES.roll.time.hours.one
+ACKS-ABILITIES.roll.time.hours.other
+ACKS-ABILITIES.roll.time.days.one
+ACKS-ABILITIES.roll.time.days.other
+ACKS-ABILITIES.roll.time.weeks.one
+ACKS-ABILITIES.roll.time.weeks.other
+ACKS-ABILITIES.roll.time.months.one
+ACKS-ABILITIES.roll.time.months.other
+ACKS-ABILITIES.roll.time.years.one
+ACKS-ABILITIES.roll.time.years.other
+ACKS-ABILITIES.roll.field.note
+ACKS-ABILITIES.roll.field.kind
+ACKS-ABILITIES.roll.field.kindHint
+ACKS-ABILITIES.roll.field.scale
+ACKS-ABILITIES.roll.field.scaleHint
+ACKS-ABILITIES.roll.field.flat
+ACKS-ABILITIES.roll.field.flatHint
+ACKS-ABILITIES.roll.field.base
+ACKS-ABILITIES.roll.field.baseHint
+ACKS-ABILITIES.roll.field.per
+ACKS-ABILITIES.roll.field.perHint
+ACKS-ABILITIES.roll.field.as
+ACKS-ABILITIES.roll.field.atLevel
+ACKS-ABILITIES.roll.field.atLevelNum
+ACKS-ABILITIES.roll.field.atLevelDen
+ACKS-ABILITIES.roll.field.asHint
+ACKS-ABILITIES.roll.field.round
+ACKS-ABILITIES.roll.field.roundNone
+ACKS-ABILITIES.roll.field.roundHint
+ACKS-ABILITIES.roll.table.legend
+ACKS-ABILITIES.roll.table.add
+ACKS-ABILITIES.roll.table.remove
+ACKS-ABILITIES.roll.table.at
+ACKS-ABILITIES.roll.table.value
+ACKS-ABILITIES.roll.table.outcome
+ACKS-ABILITIES.roll.table.outcomeThrow
+ACKS-ABILITIES.roll.table.cell
+ACKS-ABILITIES.roll.table.cellPlaceholder
+ACKS-ABILITIES.roll.table.empty
+ACKS-ABILITIES.roll.table.hint
+ACKS-ABILITIES.mech.selections
+ACKS-ABILITIES.mech.selectionsPlaceholder
+ACKS-ABILITIES.mech.selectionsHint
+ACKS-ABILITIES.mech.selectionsBoxHint
+ACKS-ABILITIES.mech.selectionsWeaponHint
+ACKS-ABILITIES.roll.moveUp
+ACKS-ABILITIES.roll.moveDown
+ACKS-ABILITIES.languages.legend
+ACKS-ABILITIES.languages.empty
+ACKS-ABILITIES.languages.clear
+ACKS-ABILITIES.languages.pick
+ACKS-ABILITIES.languages.pickTitle
+ACKS-ABILITIES.languages.known
+ACKS-ABILITIES.languages.orType
+ACKS-ABILITIES.languages.dropHint
+ACKS-ABILITIES.languages.refuse.full
+ACKS-ABILITIES.languages.refuse.duplicate
+ACKS-ABILITIES.languages.refuse.unnamed
+ACKS-ABILITIES.languages.refuse.notACarrier
+ACKS-ABILITIES.languages.refuse.noActor
+ACKS-ABILITIES.languages.refuse.notALanguage
+ACKS-ABILITIES.add.title.class
+ACKS-ABILITIES.add.title.general
+ACKS-ABILITIES.add.from.class
+ACKS-ABILITIES.add.from.general
+ACKS-ABILITIES.add.add
+ACKS-ABILITIES.add.blank
+ACKS-ABILITIES.add.new.class
+ACKS-ABILITIES.add.new.general
+ACKS-ABILITIES.add.chooseFirst
+ACKS-ABILITIES.add.missing
+ACKS-ABILITIES.roll.field.table
+ACKS-ABILITIES.roll.field.tableAttack
+ACKS-ABILITIES.roll.field.tableHint
+ACKS-ABILITIES.roll.previewMeasure
+ACKS-ABILITIES.roll.autoRecord
+ACKS-ABILITIES.roll.grantedAt
+ACKS-ABILITIES.roll.grantLatent
+> build · flint-v1.1-free
+Now I'll write a script that builds the translated file from a key→translation mapping (same keys and order as the source).
+[0m$ [0mmkdir -p /tmp/opencode && cat > /tmp/opencode/tr.py << 'PYEOF'
+import json
+from pathlib import Path
+
+src = json.loads(Path('work/source/ACKS-ABILITIES.01.json').read_text(encoding='utf-8'))
+
+TRANS = {
+"ACKS-ABILITIES.sheet.ability": "Способность (ACKS)",
+"ACKS-ABILITIES.companion.pickTitle": "Компаньон для {ability}",
+"ACKS-ABILITIES.companion.fromLibrary": "Из существ, которых этот мир содержит",
+"ACKS-ABILITIES.companion.eligible": "Подходящие животные (RR p.113)",
+"ACKS-ABILITIES.companion.other": "Другие животные — по усмотрению Арбитра",
+"ACKS-ABILITIES.companion.orName": "Или назовите одно — для него создаётся пустое существо",
+"ACKS-ABILITIES.companion.noAnimals": "Животные ещё не импортированы. Назовите компаньона ниже, и для него создаётся пустое существо.",
+"ACKS-ABILITIES.companion.chosen": "{name} теперь компаньон для {actor}.",
+"ACKS-ABILITIES.companion.notChosen": "(ещё не выбран)",
+"ACKS-ABILITIES.companion.notLoaded": "(ещё не загружено)",
+"ACKS-ABILITIES.companion.folder": "Компаньоны",
+"ACKS-ABILITIES.tab.mechanics": "Механика",
+"ACKS-ABILITIES.mech.classification": "Классификация",
+"ACKS-ABILITIES.mech.category": "Категория",
+"ACKS-ABILITIES.mech.categoryUnknown": "Неизвестно",
+"ACKS-ABILITIES.mech.general": "Общие навыки",
+"ACKS-ABILITIES.mech.generalHint": "Помечено (G) в книге — доступно из общего списка, не только из списка класса.",
+"ACKS-ABILITIES.mech.repeatable": "Может быть выбрано более одного раза",
+"ACKS-ABILITIES.mech.qty": "Количество",
+"ACKS-ABILITIES.mech.qtyHint": "Сколько раз этот персонаж его взял — одна запись с количеством, а не повторяющиеся копии. Что количество означает, зависит от способности: ещё один ранг того же или ещё один выбор из её списка.",
+"ACKS-ABILITIES.mech.qtyConflict": "Взят более одного раза, но эта способность не помечена как многократная — одно из двух неверно.",
+"ACKS-ABILITIES.mech.powerValue": "Пользовательское значение силы",
+"ACKS-ABILITIES.mech.powerValueHint": "Сколько пользовательских сил это учитывает при построении класса. Для навыков — пусто.",
+"ACKS-ABILITIES.mech.languageGrant": "Полученные языки",
+"ACKS-ABILITIES.mech.languageGrantTip": "Сколько языков эта способность даёт. Пусто — ни одного.",
+"ACKS-ABILITIES.mech.languageGrantCiteTip": "Сколько языков эта способность даёт. Пусто — ни одного. Страница: {cite}",
+"ACKS-ABILITIES.mech.deprecated": "Удалена в ACKS II",
+"ACKS-ABILITIES.mech.provides": "Предоставляет",
+"ACKS-ABILITIES.mech.providesHint": "Что эта способность позволяет делать, названное независимо от этой записи. Требование, написанное против возможности, выполняется любой способностью, которая её предоставляет — и дублирование одной и той же возможности не суммируется.",
+"ACKS-ABILITIES.mech.effects": "Импортированные механики",
+"ACKS-ABILITIES.mech.effectsHint": "Что делает эта способность, как читается в вашей книге. Каждая строка-модификатор отмечена тем, что бланк с ней делает. Активное действие своей собственной в разделе «Эффекты» ниже, которое пишет в то же поле, заменяет строку, так что они не суммируются дважды.",
+"ACKS-ABILITIES.mech.noEffects": "Нет структурированных эффектов. Полный текст берётся из вашей книги, когда она подключена.",
+"ACKS-ABILITIES.mech.editRow": "Изменить эту строку",
+"ACKS-ABILITIES.mech.deleteRow": "Удалить эту строку",
+"ACKS-ABILITIES.mech.addRow": "Добавить строку",
+"ACKS-ABILITIES.mech.addRowHint": "Строка, добавленная или изменённая здесь, принадлежит вам, пока способность не будет исправлена из вашей книги, которая считывает каждую строку заново.",
+"ACKS-ABILITIES.mech.disposition.standing": "применяется",
+"ACKS-ABILITIES.mech.disposition.standingTip": "Записывается на бланк персонажа, пока способность удерживается. Подсказка вкладки «Атрибуты» называет это.",
+"ACKS-ABILITIES.mech.disposition.gated": "применяется, если выполнено",
+"ACKS-ABILITIES.mech.disposition.gatedTip": "Записывается на бланк только пока персонаж выполняет условие строки, проверяясь по текущему составу.",
+"ACKS-ABILITIES.mech.disposition.atRoll": "только на броске",
+"ACKS-ABILITIES.mech.disposition.atRollTip": "Ниже, чем любое поле бланка (один вид противника, одна активность), поэтому остаётся на броске, к которому применяется.",
+"ACKS-ABILITIES.mech.disposition.situational": "ситуационно",
+"ACKS-ABILITIES.mech.disposition.situationalTip": "Применяется только в обстоятельствах, которые бланк не отслеживает. Не применяется; решение принимает Арбитр.",
+"ACKS-ABILITIES.mech.disposition.consumed": "читается в другом месте",
+"ACKS-ABILITIES.mech.disposition.consumedTip": "Читается той фигурой, которая ей принадлежит (реакции, броски навыков, спутники, рынки), а не записывается на бланк.",
+"ACKS-ABILITIES.mech.disposition.unsupported": "не применяется",
+"ACKS-ABILITIES.mech.disposition.unsupportedTip": "На бланке нет поля, в которое эта строка может быть записана, или строка задаёт или ограничивает фигуру, а не прибавляет к ней.",
+"ACKS-ABILITIES.mech.unverified": "не проверено",
+"ACKS-ABILITIES.mech.unverifiedTip": "Читается общим сканом, не проверкой по странице. Она применяется, поэтому сверьте её с вашей книгой.",
+"ACKS-ABILITIES.mech.appliesToRoll": "{roll} только",
+"ACKS-ABILITIES.mech.appliesToRollTip": "Эта строка относится к броску {roll} на вкладке «Броски» и к другим броскам не относится.",
+"ACKS-ABILITIES.quick.start": "Начать",
+"ACKS-ABILITIES.quick.startTip": "Добавьте эту строку как Активное действие на копии персонажа. Пока оно есть, оно занимает место строки, так что фигура учитывается один раз.",
+"ACKS-ABILITIES.quick.startOffTip": "Добавьте эту строку как Активное действие на копии персонажа, выключенное. Включите его в разделе «Эффекты», пока обстоятельство выполняется.",
+"ACKS-ABILITIES.quick.refresh": "Обновить",
+"ACKS-ABILITIES.quick.refreshTip": "Перепишет эффект в фигуре строки для текущего уровня и ранга персонажа. Его включённое состояние сохраняется.",
+"ACKS-ABILITIES.quick.on": "эффект включён",
+"ACKS-ABILITIES.quick.onTip": "Активное действие этой строки включено и пишет фигуру; сама строка отстаёт.",
+"ACKS-ABILITIES.quick.off": "эффект выключен",
+"ACKS-ABILITIES.quick.offTip": "Активное действие этой строки выключено. Включите его в разделе «Эффекты», пока обстоятельство выполняется.",
+"ACKS-ABILITIES.quick.stale": "эффект устарел",
+"ACKS-ABILITIES.quick.staleTip": "Уровень, ранг или строка изменились после создания Активного действия этой строки, поэтому её фигура может устареть. Обновление перезаписывает её.",
+"ACKS-ABILITIES.quick.name": "{name}: {target}",
+"ACKS-ABILITIES.quick.nameOff": "{name}: {target} (ситуационно)",
+"ACKS-ABILITIES.quick.target.save": "спасброски",
+"ACKS-ABILITIES.quick.target.initiative": "инициатива",
+"ACKS-ABILITIES.quick.target.surprise": "избегать внезапности",
+"ACKS-ABILITIES.quick.target.cleaves": "разрезает",
+"ACKS-ABILITIES.quick.target.attackThrow": "броски атаки",
+"ACKS-ABILITIES.quick.target.damage": "урон",
+"ACKS-ABILITIES.quick.target.other": "модификатор",
+"ACKS-ABILITIES.mech.defenses": "Иммунитет и устойчивость",
+"ACKS-ABILITIES.warn.deprecated": "Удалена в ACKS II — сохранена, чтобы старые или преобразованные источники ещё разрешались.",
+"ACKS-ABILITIES.warn.replacedBy": "Заменено на",
+"ACKS-ABILITIES.warn.aliasOf": "Её текст правил выведен в",
+"ACKS-ABILITIES.warn.aliasTip": "Отдельная способность, использующая текст правил другого входа. Она не суммируется с этим входом.",
+"ACKS-ABILITIES.warn.unaudited": "Классифицировано автоматически — пока не проверено по книге.",
+"ACKS-ABILITIES.warn.unauditedTip": "Эти механики были классифицированы из вашей книги общим сканом, и никто не проверил их по печатной странице. Значение числа зависит от его предложения, поэтому относитесь к значениям осторожно — печатный текст авторитетен. Уведомление снимается, когда запись в книге проходит проверку.",
+"ACKS-ABILITIES.mech.replacedBy": "Заменяет",
+"ACKS-ABILITIES.mech.level": "Уровень",
+"ACKS-ABILITIES.mech.throw": "Бросок",
+"ACKS-ABILITIES.tab.rolls": "Броски",
+"ACKS-ABILITIES.roll.hint": "Каждый бросок, который предлагает эта способность. Цель, меняющаяся с уровнем или рангом, показывает всю её прогрессию.",
+"ACKS-ABILITIES.roll.none": "Броски нет. Или эта способность не делает броски, или броски берутся из вашей книги, когда она подключена.",
+"ACKS-ABILITIES.roll.go": "Бросить",
+"ACKS-ABILITIES.roll.unnamed": "Бросок навыка",
+"ACKS-ABILITIES.roll.unnamedMeasure": "Результат",
+"ACKS-ABILITIES.roll.labelTarget": "{label} {target}",
+"ACKS-ABILITIES.roll.badFormula": "{name} бросает «{formula}», что не кости. Пока бросается {fallback}; исправьте поле «Кости» броска.",
+"ACKS-ABILITIES.roll.target": "Цель",
+"ACKS-ABILITIES.roll.noTarget": "На общем предмете цели нет — откройте копию на персонаже",
+"ACKS-ABILITIES.roll.noRung": "Цели нет на этом уровне — таблица броска не имеет шага, который этот персонаж достиг.",
+"ACKS-ABILITIES.roll.autoShort": "автоматически",
+"ACKS-ABILITIES.roll.pendingShort": "{name}, оставлено Арбитру",
+"ACKS-ABILITIES.roll.circumstance.impersonation": "Имитация",
+"ACKS-ABILITIES.roll.circumstance.persona": "Вымышленная личность",
+"ACKS-ABILITIES.roll.circumstance.otherSex": "Другой пол",
+"ACKS-ABILITIES.roll.circumstance.otherRace": "Другая раса",
+"ACKS-ABILITIES.roll.circumstance.otherAge": "Другой возраст",
+"ACKS-ABILITIES.roll.circumstance.bars": "{name}: бросок невозможен",
+"ACKS-ABILITIES.roll.circumstance.line": "{word}: {parts}",
+"ACKS-ABILITIES.roll.circumstance.refused": "{name} блокирует этот бросок. Ничего не брошено.",
+"ACKS-ABILITIES.roll.circumstance.warned": "Внимание: {name} блокирует этот бросок.",
+"ACKS-ABILITIES.roll.circumstance.unticked": "Внимание: надетая маска требует {word}, но она не отмечена.",
+"ACKS-ABILITIES.roll.circumstance.against": "Внимание: надетая маска называет реального человека, но {word} отмечен.",
+"ACKS-ABILITIES.roll.autoDetail": "Автоматически — таблица читает «{cell}» здесь, поэтому бросок не делается.",
+"ACKS-ABILITIES.roll.noneDetail": "Недоступно — таблица читает «{cell}» на этом шаге.",
+"ACKS-ABILITIES.roll.borrowedScale": "{cls} уровень",
+"ACKS-ABILITIES.roll.readAt": "Читается при {fraction} — уровень {cls} {at} для этого персонажа.",
+"ACKS-ABILITIES.roll.notAvailable": "{name}: таблица читает «{cell}» на этом шаге, поэтому бросок пока невозможен.",
+"ACKS-ABILITIES.roll.defaultIs": "Бросает {label}. Нажмите, чтобы использовать следующий бросок вместо этого.",
+"ACKS-ABILITIES.roll.failed": "Этот бросок не удалось выполнить. Подробности в консоли.",
+"ACKS-ABILITIES.roll.success": "Успех",
+"ACKS-ABILITIES.roll.failure": "Провал",
+"ACKS-ABILITIES.roll.belowHint": "Прибавлено к броску. Этот бросок успешен при низкой сумме, поэтому положительное число делает его сложнее.",
+"ACKS-ABILITIES.roll.add": "Добавить бросок",
+"ACKS-ABILITIES.roll.addHint": "Способность может совершать сколько бросков даёт книга. Каждый отдельно брошен, отмечен и направлен по-своему.",
+"ACKS-ABILITIES.roll.edit": "Изменить этот бросок",
+"ACKS-ABILITIES.roll.delete": "Удалить этот бросок",
+"ACKS-ABILITIES.roll.deleteTitle": "Удалить бросок",
+"ACKS-ABILITIES.roll.deleteConfirm": "Удалить «{name}»? Его цель и таблица уровня удаляются вместе.",
+"ACKS-ABILITIES.roll.editorHint": "Изменения сохраняются по мере их ввода.",
+"ACKS-ABILITIES.roll.preview": "При {scale} {at}: {formula} против {target}.",
+"ACKS-ABILITIES.roll.previewNoTarget": "При {scale} {at}: {formula}, без цели на этом шаге.",
+"ACKS-ABILITIES.roll.previewAuto": "При {scale} {at}: бросок не делается — таблица читает «{cell}» на этом шаге.",
+"ACKS-ABILITIES.roll.previewNone": "При {scale} {at}: недоступно — таблица читает «{cell}» на этом шаге.",
+"ACKS-ABILITIES.roll.previewUnowned": "Это общая определение, поэтому нет персонажа, против которого читается цель. Откройте копию на персонаже, чтобы увидеть, чем она завершается.",
+"ACKS-ABILITIES.roll.section.throw": "Бросок",
+"ACKS-ABILITIES.roll.section.target": "Против чего бросается",
+"ACKS-ABILITIES.roll.field.label": "Имя",
+"ACKS-ABILITIES.roll.field.labelPlaceholder": "например: Диагностика болезни",
+"ACKS-ABILITIES.roll.field.labelHint": "Как книга называет этот конкретный бросок. Способность с несколькими бросками читается по этим именам.",
+"ACKS-ABILITIES.roll.field.formula": "Кости",
+"ACKS-ABILITIES.roll.field.rollType": "Достигает",
+"ACKS-ABILITIES.roll.field.score": "Модификатор",
+"ACKS-ABILITIES.roll.field.scoreNone": "Нет — бросок не имеет счёта",
+"ACKS-ABILITIES.roll.field.scoreTimes": "Сколько раз модификатор учитывается",
+"ACKS-ABILITIES.roll.field.scoreHint": "Счёт способности, который персонаж прибавляет к этому броску. Бокс рядом показывает, сколько раз модификатор учитывается — оставьте его 1 для простого. Он входит в цель, показанную везде, поэтому бросок читается по-разному для двух персонажей.",
+"ACKS-ABILITIES.roll.scoreTerm": "{score} {mod}",
+"ACKS-ABILITIES.roll.scoreTermTimes": "{score} {mod} × {times} = {total}",
+"ACKS-ABILITIES.roll.previewScore": "Включает {term}.",
+"ACKS-ABILITIES.roll.scoreUnapplied": "{term} — не прибавлено к цели этого броска (тип броска: точное совпадение).",
+"ACKS-ABILITIES.roll.scoreInResult": "{term} — прибавлено к результату, так как у броска нет цели, с которой двигаться.",
+"ACKS-ABILITIES.roll.field.rollTypeHint": "Должен ли результат достичь цель, остаться под ней или совпасть с ней точно — или «нет цели», для броска, который не оценивается против ничего и чей результат и есть ответ.",
+"ACKS-ABILITIES.roll.field.condition": "Применяется, когда",
+"ACKS-ABILITIES.roll.field.conditionPlaceholder": "например: только на домашнем животном",
+"ACKS-ABILITIES.roll.field.conditionHint": "Оставьте пустым, когда бросок всегда доступен. Он показывается под броском и на карточке чата.",
+"ACKS-ABILITIES.roll.field.secrecy": "Кто видит результат",
+"ACKS-ABILITIES.roll.field.secrecyDefaultOff": "Как в способности: бросок без видимости выключен",
+"ACKS-ABILITIES.roll.field.secrecyDefaultOn": "Как в способности: бросок без видимости включён",
+"ACKS-ABILITIES.roll.field.secrecyHint": "Каждый читает карточку. Арбитры читают её в одиночку, а таблица видит только, что бросок был сделан. Оставлено как в способности, следует коробке «Бросок без видимости» способности.",
+"ACKS-ABILITIES.roll.field.duration": "Время, затраченное",
+"ACKS-ABILITIES.roll.field.durationAmount": "Количество времени",
+"ACKS-ABILITIES.roll.field.durationUnit": "Единица времени",
+"ACKS-ABILITIES.roll.field.durationNone": "—",
+"ACKS-ABILITIES.roll.field.durationHint": "Показано на карточке чата. Бросок не двигает мировое время. Оставьте количество пустым, если бросок не указывает время.",
+"ACKS-ABILITIES.roll.duration": "Время: {time}",
+"ACKS-ABILITIES.roll.time.rounds.one": "Раунд: {amount}",
+"ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}",
+"ACKS-ABILITIES.roll.time.turns.one": "Ход: {amount}",
+"ACKS-ABILITIES.roll.time.turns.other": "Ходов: {amount}",
+"ACKS-ABILITIES.roll.time.minutes.one": "Минута: {amount}",
+"ACKS-ABILITIES.roll.time.minutes.other": "Минут: {amount}",
+"ACKS-ABILITIES.roll.time.hours.one": "Час: {amount}",
+"ACKS-ABILITIES.roll.time.hours.other": "Часов: {amount}",
+"ACKS-ABILITIES.roll.time.days.one": "День: {amount}",
+"ACKS-ABILITIES.roll.time.days.other": "Дней: {amount}",
+"ACKS-ABILITIES.roll.time.weeks.one": "Неделя: {amount}",
+"ACKS-ABILITIES.roll.time.weeks.other": "Недель: {amount}",
+"ACKS-ABILITIES.roll.time.months.one": "Месяц: {amount}",
+"ACKS-ABILITIES.roll.time.months.other": "Месяцев: {amount}",
+"ACKS-ABILITIES.roll.time.years.one": "Год: {amount}",
+"ACKS-ABILITIES.roll.time.years.other": "Лет: {amount}",
+"ACKS-ABILITIES.roll.field.note": "Заметка",
+"ACKS-ABILITIES.roll.field.kind": "Цель",
+"ACKS-ABILITIES.roll.field.kindHint": "Плоский никогда не меняется. «С шага» двигается фиксированным шагом. «Разрывы» — таблица уровней, которую вы вводите. Прогрессия следует таблице класса.",
+"ACKS-ABILITIES.roll.field.scale": "Читается при",
+"ACKS-ABILITIES.roll.field.scaleHint": "По чему читается цель. Уровень класса для большинства; ранг — для навыков, оцениваемых по сколько раз их взяли.",
+"ACKS-ABILITIES.roll.field.flat": "Число цели",
+"ACKS-ABILITIES.roll.field.flatHint": "Одно и то же число на каждом уровне. Оставьте пустым для броска, целевая для которого книга не даёт.",
+"ACKS-ABILITIES.roll.field.base": "На первом шаге",
+"ACKS-ABILITIES.roll.field.baseHint": "Цель внизу шкалы — 1-й уровень или один ранг.",
+"ACKS-ABILITIES.roll.field.per": "Изменение за шаг",
+"ACKS-ABILITIES.roll.field.perHint": "На сколько меняется на каждом шаге после этого. Цель, которая становится легче, движется вниз, поэтому запишите отрицательно.",
+"ACKS-ABILITIES.roll.field.as": "Прогрессия как",
+"ACKS-ABILITIES.roll.field.atLevel": "Читается при (доля уровня)",
+"ACKS-ABILITIES.roll.field.atLevelNum": "Доля: верхнее число",
+"ACKS-ABILITIES.roll.field.atLevelDen": "Доля: нижнее число",
+"ACKS-ABILITIES.roll.field.asHint": "Для броска, оцененного по таблице другого класса. Выберите класс и одну из его таблиц, затем долю своего уровня для чтения — оставьте коробки пустыми на весь уровень.",
+"ACKS-ABILITIES.roll.field.round": "Округление",
+"ACKS-ABILITIES.roll.field.roundNone": "Нет — значение точное",
+"ACKS-ABILITIES.roll.field.roundHint": "Только для цели, попадающей на дробь. Книга всегда печатает округление рядом.",
+"ACKS-ABILITIES.roll.table.legend": "Таблица уровней",
+"ACKS-ABILITIES.roll.table.add": "Добавить шаг",
+"ACKS-ABILITIES.roll.table.remove": "Удалить этот шаг",
+"ACKS-ABILITIES.roll.table.at": "При",
+"ACKS-ABILITIES.roll.table.value": "Цель",
+"ACKS-ABILITIES.roll.table.outcome": "Бросок?",
+"ACKS-ABILITIES.roll.table.outcomeThrow": "Бросок против цели",
+"ACKS-ABILITIES.roll.table.cell": "Как печаталось",
+"ACKS-ABILITIES.roll.table.cellPlaceholder": "ячейка",
+"ACKS-ABILITIES.roll.table.empty": "Шагов пока нет. Добавьте по одному для каждого места, где таблица меняется.",
+"ACKS-ABILITIES.roll.table.hint": "Шаг держит от его начала до начала следующего, поэтому нужно вводить только точки, где число меняется.",
+"ACKS-ABILITIES.mech.selections": "Выборы",
+"ACKS-ABILITIES.mech.selectionsPlaceholder": "например: Оси, Меч",
+"ACKS-ABILITIES.mech.selectionsHint": "Что выбрал каждый из них, через запятую, в порядке совпадения с «Количество» — группа оружия, стиль, дисциплина или другой выбор, на который способность тратит свои приёмы. Оставьте пустым для способностей, где повтор углубляет ранг, а не расширяет список.",
+"ACKS-ABILITIES.mech.selectionsBoxHint": "Отметьте стандартные варианты;",
+"ACKS-ABILITIES.mech.selectionsWeaponHint": "Коробка размера покрывает все оружие ближнего боя этого размера, а коробка дальнобойного — все дальнобойное оружие. Одно оружие указывается по имени в строке и остаётся как ввёл: коробка — это целая группа, так что «меч» — это одно оружие, а «мечи» отмечает группу.",
+"ACKS-ABILITIES.roll.moveUp": "Поднять",
+"ACKS-ABILITIES.roll.moveDown": "Опустить",
+"ACKS-ABILITIES.languages.legend": "Языки",
+"ACKS-ABILITIES.languages.empty": "— пустая ячейка —",
+"ACKS-ABILITIES.languages.clear": "Очистить эту ячейку",
+"ACKS-ABILITIES.languages.pick": "Добавить язык",
+"ACKS-ABILITIES.languages.pickTitle": "Добавить язык",
+"ACKS-ABILITIES.languages.known": "Язык, который этот мир знает",
+"ACKS-ABILITIES.languages.orType": "…или назовите одно",
+"ACKS-ABILITIES.languages.dropHint": "Также можно перетащить язык на эту коробку.",
+"ACKS-ABILITIES.languages.refuse.full": "Все ячейки заполнены.",
+"ACKS-ABILITIES.languages.refuse.duplicate": "Этот персонаж уже говорит на этом.",
+"ACKS-ABILITIES.languages.refuse.unnamed": "У языка должен быть имя.",
+"ACKS-ABILITIES.languages.refuse.notACarrier": "У этой способности нет ячеек языков.",
+"ACKS-ABILITIES.languages.refuse.noActor": "Откройте это на персонаже, чтобы заполнить его ячейки.",
+"ACKS-ABILITIES.languages.refuse.notALanguage": "В языковой ячейке только язык. Это способность.",
+"ACKS-ABILITIES.add.title.class": "Добавить навык класса",
+"ACKS-ABILITIES.add.title.general": "Добавить общий навык",
+"ACKS-ABILITIES.add.from.class": "Из списка этого класса",
+"ACKS-ABILITIES.add.from.general": "Из общего списка",
+"ACKS-ABILITIES.add.add": "Добавить",
+"ACKS-ABILITIES.add.blank": "Пусто",
+"ACKS-ABILITIES.add.new.class": "Новый навык класса",
+"ACKS-ABILITIES.add.new.general": "Новый общий навык",
+"ACKS-ABILITIES.add.chooseFirst": "Выберите навык из списка или используйте «Пусто», чтобы создать пустой.",
+"ACKS-ABILITIES.add.missing": "{name} больше нет в библиотеке, поэтому его не удалось добавить.",
+"ACKS-ABILITIES.roll.field.table": "Какую таблицу",
+"ACKS-ABILITIES.roll.field.tableAttack": "Броски атаки",
+"ACKS-ABILITIES.roll.field.tableHint": "Класс может опубликовать собственные лестницы — лестницу «Поднимание по стенам» воров, таблицу дома. Назвав одну, читается эта лестница на выбранном выше уровне; оставив пустым, читаются броски атаки.",
+"ACKS-ABILITIES.roll.previewMeasure": "Бросает {formula}. Результат сам по себе — ничего на него не оценивается.",
+"ACKS-ABILITIES.roll.autoRecord": "Автоматически через {spell}.",
+"ACKS-ABILITIES.roll.grantedAt": "Читается на уровне {level}.",
+"ACKS-ABILITIES.roll.grantLatent": "Можно применять на себя, но не применять: {detail}",
+}
+
+missing = [k for k in src if k not in TRANS]
+extra = [k for k in TRANS if k not in src]
+if missing:
+    print("MISSING:", missing)
+if extra:
+    print("EXTRA:", extra)
+
+out = {k: TRANS[k] for k in src}
+Path('work/translated/ACKS-ABILITIES.01.json').write_text(
+    json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+print("written", len(out))
+PYEOF
+python3 /tmp/opencode/tr.py
+written 242
+> build · flint-v1.1-free
+[0m$ [0mpython3 tools/check_part.py ACKS-ABILITIES.01.json
+ACKS-ABILITIES.01.json: OK (242 keys)
+
+All 1 part(s) OK
+> build · flint-v1.1-free
+Готово. Итог:
+
+- **Файлы переведённые:** `work/source/ACKS-ABILITIES.01.json` → `work/translated/ACKS-ABILITIES.01.json` (тот же порядок ключей, 242 ключа, валидный JSON, UTF-8).
+- **Результат check:** `python3 tools/check_part.py ACKS-ABILITIES.01.json` → `OK (242 keys)`, замечаний нет.
+- **Термины с сомнениями (названия оставлены русские, но могли быть иначе):**
+  - «cleaves» → «разрезает» (альтернатива: «проникает»);
+  - «Judge's discretion» → «по усмотрению Арбитра»;
+  - «Machine-classified — not yet chef-audited» → «пока не проверено по книге» («chef-audited» — вероятно опечатка в оригинале);
+  - «Impersonating» → «Имитация», «Persona» → «Вымышленная личность»;
+  - «Immunities & Resistances» → «Иммунитет и устойчивости» (согласовано с глоссарием: устойчивость);
+  - подстановки (`{name}`, `{actor}`, `{ability}`, `{cite}`, `{roll}`, `{cell}`, `{formula}` и т.д.), HTML-теги, числа, формулы и ссылки (`RR p.113`) сохранены без изменений.

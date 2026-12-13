@@ -1,0 +1,42 @@
+[0m
+> build · hy4-flash-free
+I'll start by reading the two required files and the source file.
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/source/ACKS-FORMATION.03.json 
+> build · hy4-flash-free
+I've read the guide, glossary, and source. Now I'll write the full translation.
+[0m← [0mWrite work/translated/ACKS-FORMATION.03.json
+Created file successfully: work/translated/ACKS-FORMATION.03.json
+> build · hy4-flash-free
+Now I'll verify key fidelity and run the required check.
+[0m$ [0mpython3 -c "
+import json,re
+s=json.load(open('work/source/ACKS-FORMATION.03.json'))
+t=json.load(open('work/translated/ACKS-FORMATION.03.json'))
+print('source keys:',len(s),'translated keys:',len(t))
+print('same order:',list(s)==list(t))
+bad=[]
+for k,v in s.items():
+    tv=t[k]
+    if re.findall(r'{[^}]*}',v)!=re.findall(r'{[^}]*}',tv): bad.append(('placeholder',k,re.findall(r'{[^}]*}',v),re.findall(r'{[^}]*}',tv)))
+    if re.findall(r'<[^>]+>',v)!=re.findall(r'<[^>]+>',tv): bad.append(('tag',k))
+    if (v[0].isspace(),v[-1].isspace())!=(tv[0].isspace(),tv[-1].isspace()): bad.append(('space',k))
+print('mismatches:',len(bad))
+for b in bad[:20]: print(b)
+"
+source keys: 250 translated keys: 250
+same order: True
+mismatches: 0
+> build · hy4-flash-free
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.03.json
+ACKS-FORMATION.03.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Перевод записан в `work/translated/ACKS-FORMATION.03.json`.
+
+- Ключей: 250 (порядок и состав полностью совпадают с исходником; подстановки, ссылки `RR/JJ`, числа и знаки сохранены).
+- Проверка: `python3 tools/check_part.py ACKS-FORMATION.03.json` → **OK (250 keys)**, замечаний нет.
+
+Сомнения по терминам: `Carrier` переведён как «Носильщик», `turn` (временной) — как «тур», `formation` — как «формация», `frontage` — как «ширина строя».

@@ -1,0 +1,2505 @@
+[0m
+> build · flint-v1.1-free
+[0m→ [0mRead work/source/ACKS-EQUIPMENT.04.json 
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · flint-v1.1-free
+I'll continue. First, re-read the guide, glossary, and the full source file.
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/source/ACKS-EQUIPMENT.04.json 
+> build · flint-v1.1-free
+[0m→ [0mRead work/source/ACKS-EQUIPMENT.04.json 
+[0m$ [0mls work/translated 2>/dev/null; ls tools
+ACKS-ABILITIES.01.json
+ACKS-BATTLEMAP.01.json
+ACKS-BATTLEMAP.02.json
+ACKS-CHARACTER.01.json
+ACKS-CHARACTER.02.json
+ACKS-CHARACTER.03.json
+ACKS-CHARACTER.04.json
+ACKS-CLASSES.01.json
+ACKS-CLASSES.02.json
+ACKS-CLASSES.03.json
+ACKS-DOMAINS.01.json
+ACKS-EQUIPMENT.01.json
+ACKS-EQUIPMENT.02.json
+ACKS-EQUIPMENT.05.json
+ACKS-FACTIONS.01.json
+ACKS-FORMATION.04.json
+ACKS-FORMATION.05.json
+ACKS-FORMATION.06.json
+ACKS-FORMATION.07.json
+ACKS-FORMATION.09.json
+ACKS-HENCHMEN.01.json
+ACKS-IMPORTER.01.json
+ACKS-IMPORTER.02.json
+ACKS-IMPORTER.03.json
+ACKS-IMPORTER.04.json
+ACKS-INFLUENCE.01.json
+ACKS-LIB.01.json
+ACKS-LIB.05.json
+ACKS-LOCATION.01.json
+ACKS-LOCATION.02.json
+ACKS-LOCATION.03.json
+ACKS-MAGIC.01.json
+ACKS-MAGIC.02.json
+ACKS-MAGIC.03.json
+ACKS-MAGIC.04.json
+ACKS-MAGIC.05.json
+ACKS-MAGICITEMS.01.json
+ACKS-MARKETS.01.json
+ACKS-MARKETS.02.json
+ACKS-MARKETS.03.json
+ACKS-MONSTERS.01.json
+ACKS-MONSTERS.02.json
+ACKS-MONSTERS.03.json
+ACKS-TREASURE.01.json
+ACKS-TREASURE.02.json
+ACKS-VEHICLES.01.json
+ACKS-VEHICLES.02.json
+TYPES.01.json
+batch_translate.py
+build_zip.py
+check_all.py
+check_literals.py
+check_overlay.py
+check_part.py
+extract_literals.py
+merge.py
+report.py
+review.py
+split.py
+sync_upstream.py
+test_expand.py
+validate.py
+> build · flint-v1.1-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · flint-v1.1-free
+I'll output the full source now.
+[0m$ [0mpython3 -c "import json;d=json.load(open('work/source/ACKS-EQUIPMENT.04.json'));print(json.dumps(d,ensure_ascii=False,indent=1))"
+{
+ "ACKS-EQUIPMENT.itemSheet.named.unlocked": "{n} of {max} points unlocked",
+ "ACKS-EQUIPMENT.itemSheet.named.givenLine": "The given name (JJ p.399)",
+ "ACKS-EQUIPMENT.itemSheet.named.noTrueName": "No true name set",
+ "ACKS-EQUIPMENT.itemSheet.named.trueLine": "True name, Judge only · spoken aloud it unlocks every point",
+ "ACKS-EQUIPMENT.itemSheet.named.revealed": "Revealed",
+ "ACKS-EQUIPMENT.itemSheet.named.unrevealed": "Unrevealed",
+ "ACKS-EQUIPMENT.itemSheet.named.guessHint": "Speak a guess at the true name (JJ p.399).",
+ "ACKS-EQUIPMENT.itemSheet.named.cat.hit": "To hit",
+ "ACKS-EQUIPMENT.itemSheet.named.cat.damage": "Damage",
+ "ACKS-EQUIPMENT.itemSheet.named.cat.ac": "Armor class",
+ "ACKS-EQUIPMENT.itemSheet.named.cat.encumbrance": "Encumbrance",
+ "ACKS-EQUIPMENT.itemSheet.named.cat.power": "Power or spell",
+ "ACKS-EQUIPMENT.itemSheet.tag.named": "Named",
+ "ACKS-EQUIPMENT.itemSheet.contents.capacity": "Capacity",
+ "ACKS-EQUIPMENT.itemSheet.contents.stone": "stone",
+ "ACKS-EQUIPMENT.itemSheet.contents.dropAny": "Drop To Store",
+ "ACKS-EQUIPMENT.itemSheet.contents.dropKinds": "Drop Accepted Kinds",
+ "ACKS-EQUIPMENT.itemSheet.contents.dropHint": "Drag items here. Locked containers refuse drops from players.",
+ "ACKS-EQUIPMENT.itemSheet.contents.refusedWith": "Anything else is refused: “{message}”",
+ "ACKS-EQUIPMENT.itemSheet.contents.needsActor": "Open this container from a character to store gear in it.",
+ "ACKS-EQUIPMENT.itemSheet.contents.locked": "Locked",
+ "ACKS-EQUIPMENT.itemSheet.contents.accepts": "Accepts",
+ "ACKS-EQUIPMENT.itemSheet.contents.anything": "Anything that fits",
+ "ACKS-EQUIPMENT.itemSheet.contents.editInDetails": "Edit In Details",
+ "ACKS-EQUIPMENT.itemSheet.kind.weapons": "Weapons",
+ "ACKS-EQUIPMENT.itemSheet.kind.armor": "Armor",
+ "ACKS-EQUIPMENT.itemSheet.kind.clothing": "Clothing",
+ "ACKS-EQUIPMENT.itemSheet.kind.spellPages": "Spell Pages",
+ "ACKS-EQUIPMENT.itemSheet.kind.scrolls": "Scrolls",
+ "ACKS-EQUIPMENT.itemSheet.kind.maps": "Maps",
+ "ACKS-EQUIPMENT.itemSheet.kind.keys": "Keys",
+ "ACKS-EQUIPMENT.itemSheet.kind.liquids": "Liquids",
+ "ACKS-EQUIPMENT.itemSheet.kind.coin": "Coin",
+ "ACKS-EQUIPMENT.itemSheet.kind.gems": "Gems",
+ "ACKS-EQUIPMENT.itemSheet.kind.rations": "Rations",
+ "ACKS-EQUIPMENT.itemSheet.kind.ammunition": "Ammunition",
+ "ACKS-EQUIPMENT.itemSheet.kind.tools": "Tools",
+ "ACKS-EQUIPMENT.itemSheet.spellbook.pages": "Pages",
+ "ACKS-EQUIPMENT.itemSheet.know.title": "What The Players Know",
+ "ACKS-EQUIPMENT.itemSheet.know.detected": "Detected",
+ "ACKS-EQUIPMENT.itemSheet.know.detectedHint": "Judge's mark: the players are told this item is magic only once it is detected. Identification marks it detected (JJ ch. 4, Identifying Magic Items).",
+ "ACKS-EQUIPMENT.itemSheet.know.detectedAria": "Mark this item's magic as detected by the players",
+ "ACKS-EQUIPMENT.itemSheet.know.cursed": "Cursed",
+ "ACKS-EQUIPMENT.itemSheet.know.cursedHint": "Judge's mark: this item is cursed. The players see nothing of it until the curse is known; the mark applies no effect (JJ ch. 4, Identifying Magic Items).",
+ "ACKS-EQUIPMENT.itemSheet.know.cursedAria": "Mark this item as cursed",
+ "ACKS-EQUIPMENT.itemSheet.know.curseKnown": "Curse known",
+ "ACKS-EQUIPMENT.itemSheet.know.curseKnownHint": "Judge's mark: the players are told the item is cursed without a full identification. A full identification sets it (JJ ch. 4, Identifying Magic Items).",
+ "ACKS-EQUIPMENT.itemSheet.know.curseKnownAria": "Tell the players this item is cursed",
+ "ACKS-EQUIPMENT.itemSheet.know.hint.none": "Held and handled; nothing magical is apparent.",
+ "ACKS-EQUIPMENT.itemSheet.know.hint.partial": "Its nature is known, not its effect or worth.",
+ "ACKS-EQUIPMENT.itemSheet.know.hint.full": "The effect and the worth are known.",
+ "ACKS-EQUIPMENT.itemSheet.know.note.1": "Players see no aura, no effects and only the apparent value.",
+ "ACKS-EQUIPMENT.itemSheet.know.note.2": "Players see the aura and its school; the effects and the value stay hidden.",
+ "ACKS-EQUIPMENT.itemSheet.know.note.3": "Players see everything the sheet holds.",
+ "ACKS-EQUIPMENT.itemSheet.disguise.title": "Disguise",
+ "ACKS-EQUIPMENT.itemSheet.disguise.judgeOnly": "Judge only",
+ "ACKS-EQUIPMENT.itemSheet.disguise.explain": "Drop an item here, or type below what players should see, and they see its name, art, description, stats and price in its place — the real effects keep working underneath. The aura is not masked.",
+ "ACKS-EQUIPMENT.itemSheet.disguise.preview": "Preview As Player",
+ "ACKS-EQUIPMENT.itemSheet.disguise.remove": "Remove Disguise",
+ "ACKS-EQUIPMENT.itemSheet.disguise.none": "No Disguise",
+ "ACKS-EQUIPMENT.itemSheet.disguise.noneHint": "Drag an item from a compendium or a sheet onto this panel.",
+ "ACKS-EQUIPMENT.itemSheet.disguise.field.name": "Apparent name",
+ "ACKS-EQUIPMENT.itemSheet.disguise.field.cost": "Apparent value (gp)",
+ "ACKS-EQUIPMENT.itemSheet.disguise.field.damage": "Apparent damage",
+ "ACKS-EQUIPMENT.itemSheet.disguise.field.ac": "Apparent AC",
+ "ACKS-EQUIPMENT.itemSheet.disguise.fieldHint": "What players see in place of the true figure. Left blank, the true figure shows, and the grey text is that figure. A typed disguise has no description: players see none.",
+ "ACKS-EQUIPMENT.itemSheet.disguise.art": "Apparent picture",
+ "ACKS-EQUIPMENT.itemSheet.disguise.artHint": "Pick the picture players see. Until one is picked, players see the item's own.",
+ "ACKS-EQUIPMENT.itemSheet.options.title": "Options",
+ "ACKS-EQUIPMENT.itemSheet.options.holds": "Holds other items",
+ "ACKS-EQUIPMENT.itemSheet.options.holdsHint": "Adds the Contents tab — a chest, a backpack, a quiver, a map case.",
+ "ACKS-EQUIPMENT.itemSheet.options.capacity": "Capacity, st",
+ "ACKS-EQUIPMENT.itemSheet.options.disguisable": "Can be disguised",
+ "ACKS-EQUIPMENT.itemSheet.options.accept": "Will Accept",
+ "ACKS-EQUIPMENT.itemSheet.options.acceptHint": "Nothing selected means the container takes anything that fits; a wrong drop is refused with the message below.",
+ "ACKS-EQUIPMENT.itemSheet.options.acceptCount": "{n} kinds",
+ "ACKS-EQUIPMENT.itemSheet.options.acceptAny": "Unrestricted",
+ "ACKS-EQUIPMENT.itemSheet.options.refusal": "Refusal message",
+ "ACKS-EQUIPMENT.itemSheet.options.refusalHint": "What the container says to a wrong drop.",
+ "ACKS-EQUIPMENT.itemSheet.options.refusalDefault": "It will not fit.",
+ "ACKS-EQUIPMENT.itemSheet.options.magicHint": "Judge only — adds the Appearance tab, where identification and the aura live.",
+ "ACKS-EQUIPMENT.itemSheet.options.disguisableHint": "Judge only — adds the Appearance tab's disguise drop target.",
+ "ACKS-EQUIPMENT.itemSheet.provision.title": "Provision",
+ "ACKS-EQUIPMENT.itemSheet.provision.provides.label": "Provides",
+ "ACKS-EQUIPMENT.itemSheet.provision.provides.reads": "As it reads",
+ "ACKS-EQUIPMENT.itemSheet.provision.provides.food": "Food",
+ "ACKS-EQUIPMENT.itemSheet.provision.provides.water": "Water",
+ "ACKS-EQUIPMENT.itemSheet.provision.provides.hunt": "Game",
+ "ACKS-EQUIPMENT.itemSheet.provision.provides.none": "Nothing",
+ "ACKS-EQUIPMENT.itemSheet.provision.providesHint": "Which supply this item counts toward. As it reads follows the import, then the name.",
+ "ACKS-EQUIPMENT.itemSheet.provision.perUnit": "Days per unit",
+ "ACKS-EQUIPMENT.itemSheet.provision.perUnitHint": "Days one unit lasts. Blank follows the import, then the name.",
+ "ACKS-EQUIPMENT.itemSheet.provision.left": "Left, days",
+ "ACKS-EQUIPMENT.itemSheet.provision.leftHint": "Days of water left across the stack. Blank is a full stack.",
+ "ACKS-EQUIPMENT.itemSheet.provision.eaten": "Eaten, days",
+ "ACKS-EQUIPMENT.itemSheet.provision.eatenHint": "Days eaten from the opened unit.",
+ "ACKS-EQUIPMENT.itemSheet.provision.fromName": "Read from the name of {name}.",
+ "ACKS-EQUIPMENT.itemSheet.provision.fromForage": "Set by foraging: one unit counts as one person-day.",
+ "ACKS-EQUIPMENT.itemSheet.provision.sizeOne": "1 day a unit",
+ "ACKS-EQUIPMENT.itemSheet.provision.sizeMany": "{n} days a unit",
+ "ACKS-EQUIPMENT.itemSheet.provision.sourceHand": "set by hand",
+ "ACKS-EQUIPMENT.itemSheet.provision.sourcePage": "imported ({cite})",
+ "ACKS-EQUIPMENT.itemSheet.provision.sourceName": "from its name",
+ "ACKS-EQUIPMENT.itemSheet.provision.sourceForaged": "foraged",
+ "ACKS-EQUIPMENT.itemSheet.provision.readsSized": "Reads as: {kind}, {size}, {source}",
+ "ACKS-EQUIPMENT.itemSheet.provision.readsUnsized": "Reads as: {kind} ({cite})",
+ "ACKS-EQUIPMENT.itemSheet.provision.readsBare": "Reads as: {kind}",
+ "ACKS-EQUIPMENT.itemSheet.provision.readsNot": "Reads as: not a provision",
+ "ACKS-EQUIPMENT.itemSheet.provision.kind.food": "food",
+ "ACKS-EQUIPMENT.itemSheet.provision.kind.water": "water",
+ "ACKS-EQUIPMENT.itemSheet.provision.kind.hunt": "game",
+ "ACKS-EQUIPMENT.itemSheet.provision.cite.food": "RR p.129",
+ "ACKS-EQUIPMENT.itemSheet.provision.cite.water": "RR p.146",
+ "ACKS-EQUIPMENT.itemSheet.charges.title": "Charges",
+ "ACKS-EQUIPMENT.itemSheet.charges.left": "Left",
+ "ACKS-EQUIPMENT.itemSheet.charges.of": "of",
+ "ACKS-EQUIPMENT.itemSheet.charges.hint": "The charges the item has left, and the most it holds.",
+ "ACKS-EQUIPMENT.itemSheet.charges.judgeHint": "The charges the item has left, and the most it holds. Players see them once the item is identified (JJ ch. 4).",
+ "ACKS-EQUIPMENT.itemSheet.charges.leftHint": "Charges left. Use… on the Equipment tab spends from it.",
+ "ACKS-EQUIPMENT.itemSheet.charges.ofHint": "The most charges the item holds. At none its charges are not counted.",
+ "ACKS-EQUIPMENT.itemSheet.weather.title": "Weather",
+ "ACKS-EQUIPMENT.itemSheet.weather.label": "Keeps out the cold",
+ "ACKS-EQUIPMENT.itemSheet.weather.choice.reads": "As it reads",
+ "ACKS-EQUIPMENT.itemSheet.weather.choice.yes": "Yes",
+ "ACKS-EQUIPMENT.itemSheet.weather.choice.no": "No",
+ "ACKS-EQUIPMENT.itemSheet.weather.tip": "As it reads follows a whole word of the item's name from this list: {words}. Yes or No stands over the name. (RR 277–279)",
+ "ACKS-EQUIPMENT.itemSheet.weather.readsName": "Reads as: keeps out the cold, from its name (\"{word}\")",
+ "ACKS-EQUIPMENT.itemSheet.weather.readsHand": "Reads as: keeps out the cold, set by hand",
+ "ACKS-EQUIPMENT.itemSheet.weather.readsNotHand": "Reads as: does not keep out the cold, set by hand",
+ "ACKS-EQUIPMENT.itemSheet.weather.readsNot": "Reads as: does not keep out the cold",
+ "ACKS-EQUIPMENT.itemSheet.price.title": "Price",
+ "ACKS-EQUIPMENT.itemSheet.price.final": "Final price",
+ "ACKS-EQUIPMENT.itemSheet.ledger.listed": "Listed price",
+ "ACKS-EQUIPMENT.itemSheet.ledger.coin": "Count at its value",
+ "ACKS-EQUIPMENT.itemSheet.ledger.condition": "Condition",
+ "ACKS-EQUIPMENT.itemSheet.ledger.set": "Set by hand",
+ "ACKS-EQUIPMENT.itemSheet.variations.title": "Variations",
+ "ACKS-EQUIPMENT.itemSheet.variations.add": "Add",
+ "ACKS-EQUIPMENT.itemSheet.variations.addHint": "Make a variation by hand — published ones are dragged on.",
+ "ACKS-EQUIPMENT.itemSheet.variations.none": "None applied",
+ "ACKS-EQUIPMENT.itemSheet.variations.newName": "New variation",
+ "ACKS-EQUIPMENT.itemSheet.grant.attackMelee": "melee attack throw",
+ "ACKS-EQUIPMENT.itemSheet.grant.damageMelee": "melee damage",
+ "ACKS-EQUIPMENT.itemSheet.grant.attackMissile": "missile attack throw",
+ "ACKS-EQUIPMENT.itemSheet.grant.ac": "armor class",
+ "ACKS-EQUIPMENT.itemSheet.grant.strength": "Strength {n}",
+ "ACKS-EQUIPMENT.itemSheet.grant.dexterity": "Dexterity {n}",
+ "ACKS-EQUIPMENT.itemSheet.grant.finessePage": "RR p.121",
+ "ACKS-EQUIPMENT.itemSheet.grant.attribute": "{attr} {n}",
+ "ACKS-EQUIPMENT.itemSheet.grant.style": "Fighting style: {style}",
+ "ACKS-EQUIPMENT.itemSheet.grant.styleTrained": "Trained",
+ "ACKS-EQUIPMENT.itemSheet.grant.styleUntrained": "Untrained",
+ "ACKS-EQUIPMENT.itemSheet.src.ability": "Ability",
+ "ACKS-EQUIPMENT.itemSheet.src.proficiency": "Proficiency",
+ "ACKS-EQUIPMENT.itemSheet.src.attribute": "Attribute",
+ "ACKS-EQUIPMENT.itemSheet.src.class": "Class",
+ "ACKS-EQUIPMENT.itemSheet.src.noClass": "No class grants it",
+ "ACKS-EQUIPMENT.itemSheet.slot.wornAt": "Worn at {slot}",
+ "ACKS-EQUIPMENT.itemSheet.slot.wouldWear": "Would be worn at {slot}",
+ "ACKS-EQUIPMENT.itemSheet.slot.carried": "Carried",
+ "ACKS-EQUIPMENT.itemSheet.type.title": "{type} · {base}",
+ "ACKS-EQUIPMENT.itemSheet.equip.noSlot": "This item declares nowhere to be worn.",
+ "ACKS-EQUIPMENT.itemSheet.equip.splitDone": "{name} split from the stack and equipped.",
+ "ACKS-EQUIPMENT.itemSheet.source.from": "From {source}",
+ "ACKS-EQUIPMENT.itemSheet.source.none": "Not from a compendium.",
+ "ACKS-EQUIPMENT.itemSheet.locked": "Unlock the sheet with the pencil to change it.",
+ "ACKS-EQUIPMENT.container.expand": "Show contents",
+ "ACKS-EQUIPMENT.container.collapse": "Hide contents",
+ "ACKS-EQUIPMENT.part.rule": "an equipment rule",
+ "ACKS-EQUIPMENT.part.styleSpec": "fighting style specialization",
+ "ACKS-EQUIPMENT.part.dualWield": "two-weapon fighting",
+ "ACKS-EQUIPMENT.part.nonProficient": "non-proficient armour",
+ "ACKS-EQUIPMENT.part.shield": "a shield that grants nothing",
+ "ACKS-EQUIPMENT.part.helm": "an enclosing helmet",
+ "ACKS-EQUIPMENT.container.lock": "Lock",
+ "ACKS-EQUIPMENT.container.unlock": "Unlock",
+ "ACKS-EQUIPMENT.container.pick": "Pick the lock",
+ "ACKS-EQUIPMENT.container.bash": "Break it open",
+ "ACKS-EQUIPMENT.container.bashConfirm": "Break open {name}? The container is destroyed; its contents spill out.",
+ "ACKS-EQUIPMENT.container.bashConfirmFragile": "Break open {name}? It is fragile — the container AND everything inside it are destroyed.",
+ "ACKS-EQUIPMENT.container.annotateAll": "Annotate carrying gear from the RAW capacity table, and coin from the weight its own text states",
+ "ACKS-EQUIPMENT.container.lockedHint": "Locked. You cannot see what is inside.",
+ "ACKS-EQUIPMENT.lock.gloved": "You cannot pick a lock wearing gloves.",
+ "ACKS-EQUIPMENT.lock.noPickProficiency": "{name} has no lockpicking proficiency.",
+ "ACKS-EQUIPMENT.lock.bashNoThrow": "{name} has no Dungeonbashing throw, so nothing is rolled.",
+ "ACKS-EQUIPMENT.lock.bashMissing": "A bash is not rolled until the Revised Rulebook's Dungeonbashing figures are imported.",
+ "ACKS-EQUIPMENT.lock.picked": "The lock on {name} opens.",
+ "ACKS-EQUIPMENT.lock.pickFailed": "The lock on {name} holds.",
+ "ACKS-EQUIPMENT.lock.pickJams": "The lock on {name} holds. It is jammed.",
+ "ACKS-EQUIPMENT.lock.pickJammed": "The lock on {name} is jammed.",
+ "ACKS-EQUIPMENT.lock.pickCard": "Pick the lock: {name}",
+ "ACKS-EQUIPMENT.lock.mod": "Lock",
+ "ACKS-EQUIPMENT.lock.method.title": "Pick the lock",
+ "ACKS-EQUIPMENT.lock.method.hint": "How does the character pick the lock on {name}?",
+ "ACKS-EQUIPMENT.lock.method.hasty": "Hastily",
+ "ACKS-EQUIPMENT.lock.method.methodical": "Methodically",
+ "ACKS-EQUIPMENT.escape.option.slip": "Slip free",
+ "ACKS-EQUIPMENT.escape.option.break": "Break free",
+ "ACKS-EQUIPMENT.escape.press.slip": "Slip",
+ "ACKS-EQUIPMENT.escape.press.break": "Break",
+ "ACKS-EQUIPMENT.escape.button": "Escape",
+ "ACKS-EQUIPMENT.escape.heading": "Held: ways out",
+ "ACKS-EQUIPMENT.escape.buttonTip": "The ways out of {condition} (RR p.507, RR p.514): a throw is rolled for this creature.",
+ "ACKS-EQUIPMENT.escape.row": "{option} · {cause}",
+ "ACKS-EQUIPMENT.escape.cause.many": "{condition}, {n} of {of}",
+ "ACKS-EQUIPMENT.escape.cause.manyWeb": "{condition}, web {n}",
+ "ACKS-EQUIPMENT.escape.title.many": "{condition} · {n} of {of}",
+ "ACKS-EQUIPMENT.escape.title.manyWeb": "{condition} · web {n} of {of}",
+ "ACKS-EQUIPMENT.escape.holder.held": "held by {name}",
+ "ACKS-EQUIPMENT.escape.holder.none": "no holder",
+ "ACKS-EQUIPMENT.escape.holder.pending": "holder pending: target it, then press",
+ "ACKS-EQUIPMENT.escape.menu.slip": "Paralysis save",
+ "ACKS-EQUIPMENT.escape.menu.break": "Dungeonbashing",
+ "ACKS-EQUIPMENT.escape.menu.breakNoFigure": "{option} · no figure: type the target",
+ "ACKS-EQUIPMENT.escape.tip.slip": "Paralysis save, needs {target}: {parts}",
+ "ACKS-EQUIPMENT.escape.tip.break": "Dungeonbashing, needs {target}: {parts}",
+ "ACKS-EQUIPMENT.escape.part.sheetSlip": "Paralysis save, sheet",
+ "ACKS-EQUIPMENT.escape.part.sheetBreak": "Dungeonbashing, sheet",
+ "ACKS-EQUIPMENT.escape.part.typed": "Target typed by the Judge",
+ "ACKS-EQUIPMENT.escape.part.size": "Size: {escaper} against {holder}",
+ "ACKS-EQUIPMENT.escape.part.sizeHolder": "Size: holder not known",
+ "ACKS-EQUIPMENT.escape.part.sizeUnknown": "Size: a size or the step is not known",
+ "ACKS-EQUIPMENT.escape.part.contortionism": "Contortionism",
+ "ACKS-EQUIPMENT.escape.part.breakPenalty": "Webbed",
+ "ACKS-EQUIPMENT.escape.part.sizeBonus": "Size: {size}",
+ "ACKS-EQUIPMENT.escape.part.sizeBonusUnknown": "Size: not known",
+ "ACKS-EQUIPMENT.escape.part.judge": "Judge's modifier",
+ "ACKS-EQUIPMENT.escape.part.none": "none",
+ "ACKS-EQUIPMENT.escape.part.pending": "pending",
+ "ACKS-EQUIPMENT.escape.page.size": "RR p.303",
+ "ACKS-EQUIPMENT.escape.page.contortionism": "RR ch. 3",
+ "ACKS-EQUIPMENT.escape.page.escape": "RR p.507",
+ "ACKS-EQUIPMENT.escape.page.web": "RR p.514",
+ "ACKS-EQUIPMENT.escape.card.title": "{option} · {cause}",
+ "ACKS-EQUIPMENT.escape.card.colPart": "Part",
+ "ACKS-EQUIPMENT.escape.card.colFigure": "Figure",
+ "ACKS-EQUIPMENT.escape.card.colNeeds": "Needs",
+ "ACKS-EQUIPMENT.escape.card.colResult": "Result",
+ "ACKS-EQUIPMENT.escape.card.roll": "1d20 = {n}",
+ "ACKS-EQUIPMENT.escape.card.auto": "Automatic, no die",
+ "ACKS-EQUIPMENT.escape.card.rolled": "Rolled",
+ "ACKS-EQUIPMENT.escape.card.pendingNote": "A part marked pending is not imported or not known; the throw is made on the figures that are.",
+ "ACKS-EQUIPMENT.escape.outcome.ended": "Success · {cause} ended",
+ "ACKS-EQUIPMENT.escape.outcome.helpless": "Failure · now Helpless ({page})",
+ "ACKS-EQUIPMENT.escape.outcome.still": "Failure · still {condition}",
+ "ACKS-EQUIPMENT.escape.outcome.undecided": "No figure on the sheet to decide it",
+ "ACKS-EQUIPMENT.escape.notify.notOwner": "{name} is not yours to roll for.",
+ "ACKS-EQUIPMENT.escape.notify.gone": "That hold on {name} is gone.",
+ "ACKS-EQUIPMENT.escape.notify.goneUnnamed": "That hold is gone.",
+ "ACKS-EQUIPMENT.escape.notify.barred": "{name} is {conditions}, which rules its attack out (RR 507-515). The web on {held} is left as it is."
+}
+> build · flint-v1.1-free
+Now I need the glossary for terminology decisions.
+[0m$ [0mcat work/glossary.tsv; echo ====; cat work/TRANSLATION_GUIDE.md
+en	ru	abbr	category
+Judge	Арбитр		Системные термины (несортированных)
+Attributes	Атрибуты		Системные термины (несортированных)
+Proficiencies	Навыки		Системные термины (несортированных)
+Class powers	классовые способности		Системные термины (несортированных)
+Armor Class (AC)	Класс брони	КБ	Системные термины (несортированных)
+Stone	Стоун		Системные термины (несортированных)
+Hit Dice	Кости Здоровья	КЗ	Системные термины (несортированных)
+Hit Points	Очки Здоровья	ОЗ	Системные термины (несортированных)
+PC	ПИ		Системные термины (несортированных)
+NPC	НИП		Системные термины (несортированных)
+Exp	Опыт		Системные термины (несортированных)
+Mercantile Ventures	коммерческая деятельность		Системные термины (несортированных)
+Arcane power	Магическая сила		Системные термины (несортированных)
+Hex	гекс		Системные термины (несортированных)
+Populating	популяция		Системные термины (несортированных)
+Strength (STR)	Сила	СИЛ	Системные термины (несортированных)
+Intellect (INT)	Интеллект	ИНТ	Системные термины (несортированных)
+Will (WIL)	Воля	ВОЛ	Системные термины (несортированных)
+Constitution (CON)	Телосложение	ТЕЛ	Системные термины (несортированных)
+Dexterity (DEX)	Ловкость	ЛОВ	Системные термины (несортированных)
+Charisma (CHA)	Харизма	ХАР	Системные термины (несортированных)
+Longbowman	стрелок		Системные термины (несортированных)
+Equipment	Снаряжение		Системные термины (несортированных)
+equip	снарядить		Системные термины (несортированных)
+party	группа		Системные термины (несортированных)
+adventurers	авантюристы, искатели приключений		Системные термины (несортированных)
+party formation/ marching	Боевой / походный порядок		Системные термины (несортированных)
+secret doors	секретные двери		Системные термины (несортированных)
+Hunting and Foraging	охота и собирательство		Системные термины (несортированных)
+Wild	дикие земли		Системные термины (несортированных)
+Evasion	Избегание		Системные термины (несортированных)
+Simulating / simulation	Симуляция		Системные термины (несортированных)
+Reactions	Реакция		Системные термины (несортированных)
+round	Раунд		Системные термины (несортированных)
+initiative segment	сегмент инициативы		Системные термины (несортированных)
+retreat	отступление		Системные термины (несортированных)
+withdraw	отход		Системные термины (несортированных)
+Readied to Attack/combat action	подготовленная атака / боевое действие		Системные термины (несортированных)
+initiative number	номер инициативы		Системные термины (несортированных)
+March	маршировать		Системные термины (несортированных)
+take cover	укрыться		Системные термины (несортированных)
+Escape	побег		Системные термины (несортированных)
+To hit	бросок атаки		Системные термины (несортированных)
+attack sequence	последовательность атак		Системные термины (несортированных)
+missile	дальнобойный		Системные термины (несортированных)
+line of sight	линия видимости		Системные термины (несортированных)
+range	радиус действия		Системные термины (несортированных)
+Unholy, Holy	Проклятая, Святая		Системные термины (несортированных)
+extraordinary (damage)	Особый		Системные термины (несортированных)
+Resistance	устойчивость		Системные термины (несортированных)
+enchanted	заколдованный, зачарованный		Системные термины (несортированных)
+Fear	страх		Системные термины (несортированных)
+Halt	остановка		Системные термины (несортированных)
+Spell-like	подобный заклинанию		Системные термины (несортированных)
+concentration	концентрация		Системные термины (несортированных)
+a second-rank combatant’s	боец второго ряда		Системные термины (несортированных)
+Lance	кавалерийское копье		Системные термины (несортированных)
+noiseleness	бесшумный		Системные термины (несортированных)
+Staff	посох		Системные термины (несортированных)
+Rod	жезл		Системные термины (несортированных)
+Wand	волшебная палочка		Системные термины (несортированных)
+flail	цеп		Системные термины (несортированных)
+Polearm	древковое		Системные термины (несортированных)
+Hide	прятаться		Системные термины (несортированных)
+optional	опциональное правило		Системные термины (несортированных)
+Full Round Actions	действие полного раунда		Системные термины (несортированных)
+Movement Actions	действие движения		Системные термины (несортированных)
+Combat Actions	боевое действие		Системные термины (несортированных)
+Cast a spell	Произносить заклинание		Системные термины (несортированных)
+Ready or loosen a shield	поднять или опустить щит		Системные термины (несортированных)
+Ready Action	подготовить действие		Системные термины (несортированных)
+vehicle	транспортные средства, Транспорт		Системные термины (несортированных)
+mount	ездовое животное		Системные термины (несортированных)
+Mortal Wounds	смертельные раны		Системные термины (несортированных)
+permanent wound	необратимые раны		Системные термины (несортированных)
+Tampering with Mortality	игра со смертью		Системные термины (несортированных)
+nonlethal	Нелетальный		Системные термины (несортированных)
+lay on hands	возложение рук		Системные термины (несортированных)
+Countercharge	противодействие натиску		Системные термины (несортированных)
+Horsetail	Хвощ		Системные термины (несортированных)
+proselytizing	проповедование		Системные термины (несортированных)
+Caster	заклинатель		Системные термины (несортированных)
+Encumbrance	Нагрузка		Системные термины (несортированных)
+alignment	Мировоззрение		Системные термины (несортированных)
+Order, lawful	порядочное		Системные термины (несортированных)
+Chaos	хаотичное		Системные термины (несортированных)
+Hijinks	Происки		Системные термины (несортированных)
+DELVES	Вылазки		Авантюрные предприятия
+EXPEDITIONS	Экспедиции		Авантюрные предприятия
+VOYAGES	Плавания		Авантюрные предприятия
+ENCOUNTERS	Столкновения		Авантюрные предприятия
+Youth	Юность		Возрасты
+Adult	Взрослый		Возрасты
+Middle Aged	Средний возраст		Возрасты
+Old	Старый		Возрасты
+Ancient	Древний		Возрасты
+dedicated activities	Целенаправленная деятельность		Типы (активности) деятельности
+ancillary activities	Вспомогательная деятельность		Типы (активности) деятельности
+incidental activities	Несущественная деятельность		Типы (активности) деятельности
+strenuous activities	Утомительная деятельность		Типы (активности) деятельности
+mercantile activity	Коммерческая активность		Типы (активности) деятельности
+Assassin	Ассасин		Классы
+Barbarian	Варвар		Классы
+Bard	Бард		Классы
+Bladedancer	Дева клинков		Классы
+Crusader	Крестоносец		Классы
+Explorer	Исследователь		Классы
+Fighter	Воин		Классы
+Mage	Маг		Классы
+Paladin	Паладин		Классы
+Priestess	Жрица		Классы
+Thief	Вор		Классы
+Shaman	Шаман		Классы
+Venturer	Торговец		Классы
+Warlock	Колдун		Классы
+Witch	Ведьма		Классы
+Dwarven Vaultguard	Дварфийский страж убежищ		Классы
+Dwarven Craftpriest	Дварфийский мастер-жрец		Классы
+Elven nightblade	Эльфийский ночной клинок		Классы
+Elven spellswords	Эльфийский мечник-чародей		Классы
+Nobiran wonderworker	Нобирийский чудотворцец		Классы
+Zaharan ruinguard	Захарийский страж руин		Классы
+Searching	поиск		Class Power Способности класса (стартовые и дополнительные)
+Lockpicking	взлом		Class Power Способности класса (стартовые и дополнительные)
+Listening	подслушивание		Class Power Способности класса (стартовые и дополнительные)
+Avoid surprise	раунд внезапности		Class Power Способности класса (стартовые и дополнительные)
+Graceful Fighting	грациозный бой		Class Power Способности класса (стартовые и дополнительные)
+Paralysis	от паралича		Saving throw - Спасбросок
+Death	от смерти		Saving throw - Спасбросок
+Blast	от разрушений		Saving throw - Спасбросок
+Implements	от артефактов		Saving throw - Спасбросок
+Spells	от заклинаний		Saving throw - Спасбросок
+Realm	Владение		Места
+Domain	Домен		Места
+Hideout	Укрытие		Крепости
+Vault	Убежище		Крепости
+Lair	Логово		Крепости
+Fastness	Оплот		Крепости
+Sanctum	Санктум		Крепости
+Dungeon	Подземелья		Крепости
+Cloister	Монастырь		Крепости
+Castle	Замок		Крепости
+Chieftain Hall	Зал вождей		Крепости
+Great Hall	Большой зал		Крепости
+Fortress	Крепость		Крепости
+Medicine Lodge	Капище		Крепости
+Cottage	Изба		Крепости
+Guildhouse	Торговый дом		Крепости
+Dark Fortress	Тёмная крепость		Крепости
+Border Fort	Пограничный форт		Крепости
+Fortified Church	Укреплённая церковь		Крепости
+Auran (Empire)	Ауранская		Топонимы
+Jutland (coast)	Ютландское		Топонимы
+Skysos	Скизия		Топонимы
+Ivory Kingdoms	Королевства слоновой кости		Топонимы
+Clear	Равнины		Terrain types Типы местности 
+Grass	Поля		Terrain types Типы местности 
+Scrub	Саванна		Terrain types Типы местности 
+Hills	Холмы		Terrain types Типы местности 
+Barren	Степь		Terrain types Типы местности 
+Desert	Пустыня		Terrain types Типы местности 
+Mountains	Горы		Terrain types Типы местности 
+Woods	Лес		Terrain types Типы местности 
+Swamp	Болота		Terrain types Типы местности 
+Jugnle	Джунгли		Terrain types Типы местности 
+Apprentice	ученик		Наёмники и прочие типы
+Companion	компаньон		Наёмники и прочие типы
+Military troops	военные		Наёмники и прочие типы
+Syndicate Members	члены синдиката		Наёмники и прочие типы
+Cleave	рассечение		Особенности
+Backstab	Удар в спину		Особенности
+Traversing	прорывание		Особенности
+Shadowy senses	теневое чутье		Особенности
+Lightless vision	тёмное зрение		Особенности
+Rebuke undead	Изгнание нежити		Особенности
+Manual of Arms	военная подготовка		Особенности
+Adventuring	Авантюризм		Особенности
+Ambushing	Засада		Особенности
+Battlefield Prowess	Боевая доблесть		Особенности
+Animal Reflexes	Животные инстинкты		Особенности
+small	малый		Размер
+tiny	крошечный		Размер
+Large	Большие		Размер
+huge	Огромные		Размер
+gigantic	Гигантский		Размер
+colossal	Колоссальные		Размер
+Venturers	Купцы		НПС
+Hireling	Спутник		НПС
+Henchmen	Приспешник		НПС
+Mercenary	Наемник		НПС
+Specialist	специалист		НПС
+Studious Spellcasters	Учёные заклинатели		НПС
+Sell-sword / Man-at-arms	Наёмник		НПС
+Swordmaster	Мастер меча		НПС
+Oozes	слизь		Название существ
+Incarnations	воплощения		Название существ
+Vermin	вредители		Название существ
+Ravila	Равила		Имена
+Augilar	Огилар		Имена
+Skandara	Скандара		Имена
+Orm	Орм		Имена
+Quintus	Квинт		Имена
+Norden	Норден		Имена
+Athelstan	Этельстан		Имена
+Marcus	Маркус		Имена
+Balbus	Бальбус		Имена
+Acrobatics	Акробатика		▶ Навыки
+Alchemy	Алхимия		▶ Навыки
+Alertness	Внимательность		▶ Навыки
+Animal Husbandry	Уход за животными		▶ Навыки
+Animal Training	Дрессировка		▶ Навыки
+Arcane Dabbling	Основы магии		▶ Навыки
+Armor Training	Тренировка в доспехах		▶ Навыки
+Art/Craft	Искусство/Ремесло		▶ Навыки
+Backstabbing	Удар в спину		▶ Навыки
+Bargaining	Торг		▶ Навыки
+Battle Magic	Боевая магия		▶ Навыки
+Beast Friendship	Дружба с животными		▶ Навыки
+Berserkergang	Берсерк		▶ Навыки
+Black Lore of Zahar	Темные знания Захарийцев		▶ Навыки
+Blind Fighting	Бой вслепую		▶ Навыки
+Bribery	Подкуп		▶ Навыки
+Bright Lore of Aura	Светлые знания Ауры		▶ Навыки
+Cat Burglary	Кошачья грация		▶ Навыки
+Caving	Исследователь подземелий		▶ Навыки
+Climbing	Лазание		▶ Навыки
+Collegiate Wizardry	Школа магии		▶ Навыки
+Combat Ferocity	Боевая свирепость		▶ Навыки
+Combat Reflexes	Боевые рефлексы		▶ Навыки
+Combat Trickery	Боевая хитрость		▶ Навыки
+Command	Командование		▶ Навыки
+Contemplation	Созерцание		▶ Навыки
+Contortionism	Гибкость		▶ Навыки
+Counterspelling	Рассеивание магии		▶ Навыки
+Craft (locksmithing)	Изготовление отмычек		▶ Навыки
+Deciphering	Дешифрирование		▶ Навыки
+Diplomacy	Дипломатия		▶ Навыки
+Disguise	Маскировка		▶ Навыки
+Divine Blessing	Божественное благословение		▶ Навыки
+Divine Health	Божественное здоровье		▶ Навыки
+Driving	Возничий		▶ Навыки
+Dungeonbashing Expertise	Эксперт выбивания дверей		▶ Навыки
+Dwarven Brewing	Дварфийское пивоварение		▶ Навыки
+Eavesdropping	Чутье		▶ Навыки
+Elementalism	Элементализм		▶ Навыки
+Elven Bloodline	Эльфийская кровь		▶ Навыки
+Endurance	Стойкость		▶ Навыки
+Engineering	Инженерное дело		▶ Навыки
+Expanded Repertoire	Расширенный репертуар		▶ Навыки
+Experimenting	Экспериментаторство		▶ Навыки
+Expert Bargaining	Торговый эксперт		▶ Навыки
+Expert Traveling	Эксперт путешествий		▶ Навыки
+Familiar	Фамильяр		▶ Навыки
+Fighting Style Specialization	Специализация на боевом стиле		▶ Навыки
+Folkways	Фольклор		▶ Навыки
+Gambling	Азартные игры		▶ Навыки
+Goblin-Slaying	Убийца гоблинов		▶ Навыки
+Healing	Целительство		▶ Навыки
+Illusion Resistance	Устойчивость к иллюзиям		▶ Навыки
+Intimidation	Запугивание		▶ Навыки
+Kin-Slaying	Убийца родичей		▶ Навыки
+Knowledge	Знания		▶ Навыки
+Labor	Труд		▶ Навыки
+Land Surveying	Геодезия		▶ Навыки
+Language	Язык		▶ Навыки
+Laying on Hands	Возложение рук		▶ Навыки
+Leadership	Лидерство		▶ Навыки
+Lip Reading	Чтение по губам		▶ Навыки
+Lockpicking Expertise	Мастерство взлома		▶ Навыки
+Loremastery	Мифография		▶ Навыки
+Magical Engineering	Магическая Инженерия		▶ Навыки
+Magical Music	Волшебное музицирование		▶ Навыки
+Mapping	Картография		▶ Навыки
+Martial Training	Боевая подготовка		▶ Навыки
+Mastery of Conjuration & Summoning	Мастерство колдовства и призыва		▶ Навыки
+Mastery of Enchantments & Illusions	Мастерство зачарования и иллюзий		▶ Навыки
+Mercantile Network	Торговая сеть		▶ Навыки
+Military Strategy	Военная стратегия		▶ Навыки
+Mimicry	Мимикрия		▶ Навыки
+Mountaineering	Альпинизм		▶ Навыки
+Mounted Combat	Бой верхом		▶ Навыки
+Multilingual	Полиглот		▶ Навыки
+Mystic Aura	Мистическая аура		▶ Навыки
+Natural Stealth	Природная скрытность		▶ Навыки
+Naturalism	Природоведение		▶ Навыки
+Navigation	Навигация		▶ Навыки
+Overrun	Пробиться		▶ Навыки
+Pathfinding	Поиск пути		▶ Навыки
+Passing Without Trace	Проход без следа		▶ Навыки
+Performance	Выступление		▶ Навыки
+Pickpocketing	Карманные кражи		▶ Навыки
+Poisoning	Знание ядов		▶ Навыки
+Precise Shooting	Точная стрельба		▶ Навыки
+Prestidigitation	Фокусничество		▶ Навыки
+Profession	Профессия		▶ Навыки
+Prophecy	Пророчество		▶ Навыки
+Prospecting	Геолог		▶ Навыки
+Quiet Magic	Тихая магия		▶ Навыки
+Reliquarianism	Реликварианизм		▶ Навыки
+Revelry	Гуляка		▶ Навыки
+Riding	Верховая езда		▶ Навыки
+Righteous Rebuke	Праведное изгнание		▶ Навыки
+Running	Бегун		▶ Навыки
+Rowing	Гребля		▶ Навыки
+Rumormongering	Распускание слухов		▶ Навыки
+Sailing	Хождение под парусом		▶ Навыки
+Scrollreading	Чтение свитков		▶ Навыки
+Seafaring	Мореплавание		▶ Навыки
+Seduction	Соблазнение		▶ Навыки
+Sensing Evil	Чувство зла		▶ Навыки
+Sensing Good	Чувство добра		▶ Навыки
+Sensing Power	Чувство силы		▶ Навыки
+Siege Engineering	Осадное дело		▶ Навыки
+Signaling	Сигналы		▶ Навыки
+Skirmishing	Бей и беги		▶ Навыки
+Skulking	Поиск укрытий		▶ Навыки
+Sneaking	Подкрадывание		▶ Навыки
+Sniping	Подготовка снайпера		▶ Навыки
+Soothsaying	Гадание		▶ Навыки
+Streetwise	Знание улиц		▶ Навыки
+Sunder	Разделение		▶ Навыки
+Survival	Выживание		▶ Навыки
+Swashbuckling	Бравада		▶ Навыки
+Swimming	Плавание		▶ Навыки
+Syncretism	Синкретизм		▶ Навыки
+Theology	Теология		▶ Навыки
+Tracking	Выслеживание		▶ Навыки
+Transmogrification	Трансмогрификация		▶ Навыки
+Trapfinding	Поиск ловушек		▶ Навыки
+Trapping	Создание ловушек		▶ Навыки
+Treachery	Вероломство		▶ Навыки
+Unarmed Fighting	Рукопашный бой		▶ Навыки
+Unflappable Casting	Непоколебимый заклинатель		▶ Навыки
+Vermin-Slaying	Убийца вредителей		▶ Навыки
+Wakefulness	Транс		▶ Навыки
+Weapon Finesse	Изящное владение оружием		▶ Навыки
+Weapon Focus	Любимое оружие		▶ Навыки
+Beholding	Наблюдающий		◈ Состояния
+Berserk	Берсерк		◈ Состояния
+Bewitched	Околдованный		◈ Состояния
+Blessed/Inspired	Благословленный/Воодушевленный		◈ Состояния
+Blinded	Ослепленный		◈ Состояния
+Burning	Горящий		◈ Состояния
+Charging	В натиске		◈ Состояния
+Choking / Vomiting	Удушение/Рвота		◈ Состояния
+Clambering	Карабкающийся		◈ Состояния
+Concentrating	Концентрирующийся		◈ Состояния
+Concentrating and Stationary	Концентрирующийся и Неподвижно		◈ Состояния
+Cowering	Трясущийся		◈ Состояния
+Deafened	Глухой		◈ Состояния
+Dehydrated	Обезвоженный		◈ Состояния
+Disfavored	Неугодный		◈ Состояния
+Disordered	В беспорядке		◈ Состояния
+Dominated	ЗАДОМИНИРОВАННЫЙ		◈ Состояния
+Drowning	Утопающий		◈ Состояния
+Enervated	Обессиленный		◈ Состояния
+Engaged	Вплотную		◈ Состояния
+Enlarged	Увеличенный		◈ Состояния
+Enslaved	Порабощенный		◈ Состояния
+Enthralled	Одурманенный		◈ Состояния
+Faltering	Нерешительный		◈ Состояния
+Fatigued	Истощённый		◈ Состояния
+Flanked	Фланкированный		◈ Состояния
+Forgetful	Забывчивый		◈ Состояния
+Frightened	Устрашенный		◈ Состояния
+Grabbed	Схваченный		◈ Состояния
+Helpless	Беспомощный		◈ Состояния
+Hidden	Спрятанный		◈ Состояния
+Hungry	Голодный		◈ Состояния
+Hypothermic	переохлажденный		◈ Состояния
+Immune	Неуязвимый		◈ Состояния
+Incapacitated	Недееспособный		◈ Состояния
+Infuriated	Разъяренный		◈ Состояния
+Mesmerized	Загипнотизированный		◈ Состояния
+Mad	Безумный		◈ Состояния
+Mute	Немой		◈ Состояния
+Paralyzed	Парализованный		◈ Состояния
+Petrified	Окаменевший		◈ Состояния
+Prone	Опрокинутый		◈ Состояния
+Queasy	Недомогание		◈ Состояния
+Resistant	Устойчивый		◈ Состояния
+Restrained	Скованный		◈ Состояния
+Shaken	Трясущийся		◈ Состояния
+Shrunk	Сжатый		◈ Состояния
+Slumbering	Дремлющий		◈ Состояния
+Starving	Оголодавший		◈ Состояния
+Stuck	Застрявшая		◈ Состояния
+Subjacent	Нижестоящий		◈ Состояния
+Surprised	Ошарашен		◈ Состояния
+Unconscious	Бессознательный		◈ Состояния
+Underfed	Недокормленный		◈ Состояния
+Vexed	Раздраженный		◈ Состояния
+Vulnerable	Уязвимый		◈ Состояния
+Webbed	Опутанный		◈ Состояния
+Winded	Запыхавшийся		◈ Состояния
+Wrestled	Скрученный		◈ Состояния
+====
+# Руководство по переводу ACKS Extras
+
+Ты переводишь **только интерфейсные строки** модуля Foundry VTT «ACKS II — Extras» на русский язык. Оригинальный модуль не изменяется. Твоя работа — аккуратный JSON-файл с теми же ключами и переведёнными значениями.
+
+## Вход и выход
+
+- Исходник: `work/source/<part>.json` — плоский объект `{"ключ": "английская строка", ...}`.
+- Результат: `work/translated/<part>.json` — такой же объект, те же ключи, значения по-русски.
+- Не добавляй и не удаляй ключи. Не меняй порядок ключей без необходимости.
+- Только валидный JSON в UTF-8, без комментариев, без Markdown-обёрток.
+- Если значение — не строка, оставь как есть (в исходниках почти всё строки).
+
+## Обязательные правила
+
+1. **Не переводи имена подстановок.** `{name}`, `{count}`, `{cite}`, `{level}` и любые другие `{...}` должны остаться точно такими же. Если в исходнике `{name}` встречается дважды, в переводе тоже должно быть два `{name}`.
+2. **Сохраняй HTML-теги.** `<p>`, `<strong>`, `<em>`, `<br>` и их порядок/количество. Не добавляй новые теги без необходимости.
+3. **Сохраняй числа, формулы, кости и код:** `1d8`, `2d6+1`, `AC 5`, `RR p.267`, `@UUID[...]`, `systems/acks/...`, `ACKS-...`.
+4. **Сохраняй двоеточия, многоточия, восклицательные знаки, ведущие/замыкающие пробелы** там, где они есть. Не добавляй точку в конце, если её не было.
+5. **Не переводи ключи** (левая часть JSON) и технические идентификаторы.
+6. **Не оставляй английский текст без причины.** Латинскими могут оставаться: имена собственные, названия книг/классов из книг, аббревиатуры (`AC`, `HD`, `XP`, `GP`, `SP`, `CP`), коды, формулы, `OK`. Если сомневаешься — переведи.
+7. **Стиль UI:** коротко, по делу, имперсонально/инфинитив. Без «ты» и «вы». Кнопки — с заглавной буквы, подсказки — обычными предложениями.
+8. **Кавычки:** используй русские «ёлочки» для quoted text. Внутри — „лапки“, если нужны вложенные.
+9. **Числа и единицы:** `ft` → `фут`/`футов` по смыслу, `miles` → `мили`, `stone` → `стоун`, `GP` → `зм` (золотые монеты) только если это денежная единица; иначе оставь `GP` для краткости. `XP` → `ОП` (опыт).
+10. **Множественное число.** Модуль выбирает только `.one`/`.other`. В русском это не три формы. Формулируй так, чтобы работало при любом числе: лучше «Раундов: {amount}», «Осталось раундов: {n}», «Количество: {count}», чем «{amount} раундов». Для `.one` — форма для 1, для `.other` — универсальная/родительный падеж.
+    - Исключение: если у ключа `.other` **нет парного** `.one`, то `other` — это не множественное число, а категория «Other». Переводи как «Прочее», «Другое», «Остальные…» по смыслу (например, `ACKS-DOMAINS.role.other` → «Прочее», `ACKS-CHARACTER.magic.other` → «Другие заклинания», `ACKS-LIB.enum.saveKind.other` → «Что-то ещё»).
+11. **Сокращения.** В тесных местах (колонки, чипы) можно использовать: КБ (класс брони), КЗ (кости здоровья), ОЗ (очки здоровья), ОП (опыт), зм/см/мм (монеты), фт (футы) — но в длинных подсказках лучше полные слова.
+12. **Не переводи названия книг и авторские имена.** Например, `Monstrous Manual` можно оставить или дать «Бестиарий (Monstrous Manual)» при первом упоминании; `Revised Rulebook` → «Пересмотренная книга правил (RR)»; `Judges Journal` → «Журнал Арбитра (JJ)»; `Treasure Tome` → «Сокровищница (TT)». Ссылки `RR p.267` не трогай.
+
+## Глоссарий
+
+Полный глоссарий: `work/glossary.tsv` (396 терминов из проекта перевода ACKSII-RU). Сверяйся с ним. Ключевые термины:
+
+| English | Русский |
+|---|---|
+| Judge | Арбитр |
+| Player | игрок |
+| Character | персонаж |
+| Actor | Актёр |
+| Item | Предмет |
+| Token | Токен |
+| Macro | Макрос |
+| Compendium | Компендиум |
+| Sheet | бланк |
+| Proficiencies | Навыки |
+| Class powers | классовые способности |
+| Armor Class (AC) | Класс брони (КБ) |
+| Hit Dice (HD) | Кости Здоровья (КЗ) |
+| Hit Points (HP) | Очки Здоровья (ОЗ) |
+| Experience (XP) | Опыт (ОП) |
+| Saving throw | спасбросок |
+| Proficiency throw | бросок навыка |
+| Attack throw | бросок атаки |
+| Encumbrance | Нагрузка |
+| Domain | Домен |
+| Faction | Фракция |
+| Influence | Влияние |
+| Standing | Положение |
+| Loyalty | Лояльность |
+| Morale | Боевой дух |
+| Henchman | Приспешник |
+| Hireling | Спутник (наёмный работник) |
+| Retainer | Слуга/приспешник по контексту |
+| Vehicle | Транспорт |
+| Market | Рынок |
+| Merchant | Торговец |
+| Treasure | Сокровища |
+| Spell | Заклинание |
+| Spell repertoire | Репертуар заклинаний |
+| Casting tradition | Традиция колдовства |
+| Gnosis | Гнозис |
+| Ritual | Ритуал |
+| Ceremonial | Церемониальная магия |
+| Vancian | ванианская магия |
+| Reaction | Реакция |
+| Wilderness | Дикая местность |
+| Overland travel | Путешествие по местности |
+| Weather | Погода |
+| Encounter | Столкновение/встреча |
+| Round | Раунд |
+| Turn | Ход/тур (по контексту) |
+| Initiative | Инициатива |
+| Surprise | Внезапность |
+| Stronghold | Крепость |
+| Vassal | Вассал |
+| Revenue | Доход |
+| Troop | Отряд |
+| Company | Рота/отряд |
+| Wage | Жалованье |
+| Hire | Нанимать |
+| Recruit | Вербовать |
+| Candidate | Кандидат |
+
+Если термин из глоссария противоречит контексту (например, `Hireling` в конкретном окне — «наёмник»), выбирай контекст, но держись единообразия внутри файла.
+
+## Примеры
+
+Исходник:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Overview",
+  "ACKS-CLASSES.sheet.xpUnread": "Some levels have no experience figure: the import could not read it from your book. Type each level's experience and title on the Progression tab from your copy ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds"
+}
+```
+
+Перевод:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Обзор",
+  "ACKS-CLASSES.sheet.xpUnread": "У некоторых уровней нет значения опыта: импорт не смог прочитать его из вашей книги. Введите опыт и название каждого уровня на вкладке «Прогресс» по вашей копии ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} раунд",
+  "ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}"
+}
+```
+
+## Проверка
+
+После записи файла запусти:
+
+```bash
+python3 tools/check_part.py <part>.json
+```
+
+Исправь все замечания. Если check ругается на «looks untranslated», но строка действительно должна остаться латиницей (код, имя, формула), можно оставить — но отметь это в отчёте.
+
+## Отчёт
+
+В конце ответа напиши:
+- какие файлы перевёл;
+- сколько ключей;
+- какие термины вызвали сомнения;
+- результаты check.
+> build · flint-v1.1-free
+Let me check style in existing translated files for consistency.
+[0m$ [0mls work/translated/; echo ====; python3 -c "
+import json,glob
+for f in sorted(glob.glob('work/translated/*.json')):
+    d=json.load(open(f))
+    print('==',f,len(d))
+"
+ACKS-ABILITIES.01.json
+ACKS-BATTLEMAP.01.json
+ACKS-BATTLEMAP.02.json
+ACKS-CHARACTER.01.json
+ACKS-CHARACTER.02.json
+ACKS-CHARACTER.03.json
+ACKS-CHARACTER.04.json
+ACKS-CLASSES.01.json
+ACKS-CLASSES.02.json
+ACKS-CLASSES.03.json
+ACKS-DOMAINS.01.json
+ACKS-EQUIPMENT.01.json
+ACKS-EQUIPMENT.02.json
+ACKS-EQUIPMENT.05.json
+ACKS-FACTIONS.01.json
+ACKS-FORMATION.04.json
+ACKS-FORMATION.05.json
+ACKS-FORMATION.06.json
+ACKS-FORMATION.07.json
+ACKS-FORMATION.09.json
+ACKS-HENCHMEN.01.json
+ACKS-IMPORTER.01.json
+ACKS-IMPORTER.02.json
+ACKS-IMPORTER.03.json
+ACKS-IMPORTER.04.json
+ACKS-INFLUENCE.01.json
+ACKS-LIB.01.json
+ACKS-LIB.05.json
+ACKS-LOCATION.01.json
+ACKS-LOCATION.02.json
+ACKS-LOCATION.03.json
+ACKS-MAGIC.01.json
+ACKS-MAGIC.02.json
+ACKS-MAGIC.03.json
+ACKS-MAGIC.04.json
+ACKS-MAGIC.05.json
+ACKS-MAGICITEMS.01.json
+ACKS-MARKETS.01.json
+ACKS-MARKETS.02.json
+ACKS-MARKETS.03.json
+ACKS-MONSTERS.01.json
+ACKS-MONSTERS.02.json
+ACKS-MONSTERS.03.json
+ACKS-TREASURE.01.json
+ACKS-TREASURE.02.json
+ACKS-VEHICLES.01.json
+ACKS-VEHICLES.02.json
+TYPES.01.json
+====
+== work/translated/ACKS-ABILITIES.01.json 242
+== work/translated/ACKS-BATTLEMAP.01.json 250
+== work/translated/ACKS-BATTLEMAP.02.json 103
+== work/translated/ACKS-CHARACTER.01.json 250
+== work/translated/ACKS-CHARACTER.02.json 250
+== work/translated/ACKS-CHARACTER.03.json 250
+== work/translated/ACKS-CHARACTER.04.json 243
+== work/translated/ACKS-CLASSES.01.json 250
+== work/translated/ACKS-CLASSES.02.json 250
+== work/translated/ACKS-CLASSES.03.json 38
+== work/translated/ACKS-DOMAINS.01.json 190
+== work/translated/ACKS-EQUIPMENT.01.json 250
+== work/translated/ACKS-EQUIPMENT.02.json 250
+== work/translated/ACKS-EQUIPMENT.05.json 108
+== work/translated/ACKS-FACTIONS.01.json 124
+== work/translated/ACKS-FORMATION.04.json 250
+== work/translated/ACKS-FORMATION.05.json 250
+== work/translated/ACKS-FORMATION.06.json 250
+== work/translated/ACKS-FORMATION.07.json 250
+== work/translated/ACKS-FORMATION.09.json 250
+== work/translated/ACKS-HENCHMEN.01.json 250
+== work/translated/ACKS-IMPORTER.01.json 250
+== work/translated/ACKS-IMPORTER.02.json 250
+== work/translated/ACKS-IMPORTER.03.json 250
+== work/translated/ACKS-IMPORTER.04.json 74
+== work/translated/ACKS-INFLUENCE.01.json 238
+== work/translated/ACKS-LIB.01.json 250
+== work/translated/ACKS-LIB.05.json 250
+== work/translated/ACKS-LOCATION.01.json 250
+== work/translated/ACKS-LOCATION.02.json 250
+== work/translated/ACKS-LOCATION.03.json 21
+== work/translated/ACKS-MAGIC.01.json 250
+== work/translated/ACKS-MAGIC.02.json 250
+== work/translated/ACKS-MAGIC.03.json 250
+== work/translated/ACKS-MAGIC.04.json 250
+== work/translated/ACKS-MAGIC.05.json 95
+== work/translated/ACKS-MAGICITEMS.01.json 33
+== work/translated/ACKS-MARKETS.01.json 250
+== work/translated/ACKS-MARKETS.02.json 250
+== work/translated/ACKS-MARKETS.03.json 193
+== work/translated/ACKS-MONSTERS.01.json 250
+== work/translated/ACKS-MONSTERS.02.json 250
+== work/translated/ACKS-MONSTERS.03.json 196
+== work/translated/ACKS-TREASURE.01.json 250
+== work/translated/ACKS-TREASURE.02.json 26
+== work/translated/ACKS-VEHICLES.01.json 250
+== work/translated/ACKS-VEHICLES.02.json 61
+== work/translated/TYPES.01.json 20
+> build · flint-v1.1-free
+[0m$ [0mcat tools/check_part.py
+#!/usr/bin/env python3
+"""Check one translated part against its English source.
+
+Usage:
+    python3 tools/check_part.py ACKS-LIB.01.json
+    python3 tools/check_part.py --all
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "work" / "source"
+DST = ROOT / "work" / "translated"
+
+PLACEHOLDER = re.compile(r"\{[^{}]+\}")
+HTML_TAG = re.compile(r"<[^>]+>")
+CJK = re.compile(r"[\u3000-\u9fff\uff00-\uffef]")
+CYRILLIC = re.compile(r"[А-Яа-яЁё]")
+LATIN_WORD = re.compile(r"[A-Za-z]{4,}")
+
+
+def placeholder_counts(text: str) -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for token in PLACEHOLDER.findall(text):
+        counts[token] = counts.get(token, 0) + 1
+    return counts
+
+
+def flatten(value, prefix=""):
+    if isinstance(value, dict):
+        for key, item in value.items():
+            yield from flatten(item, f"{prefix}.{key}" if prefix else key)
+    else:
+        yield prefix, value
+
+
+def check_part(part: str, verbose: bool = True) -> list[str]:
+    src_path = SRC / part
+    dst_path = DST / part
+    problems: list[str] = []
+    if not dst_path.exists():
+        return [f"{part}: missing translated file"]
+
+    try:
+        src = json.loads(src_path.read_text(encoding="utf-8"))
+        dst = json.loads(dst_path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        return [f"{part}: invalid JSON: {exc}"]
+
+    src_flat = dict(flatten(src))
+    dst_flat = dict(flatten(dst))
+
+    missing = [k for k in src_flat if k not in dst_flat]
+    extra = [k for k in dst_flat if k not in src_flat]
+    if missing:
+        problems.append(f"{part}: missing {len(missing)} keys: {missing[:8]}")
+    if extra:
+        problems.append(f"{part}: extra {len(extra)} keys: {extra[:8]}")
+
+    for key in src_flat:
+        if key not in dst_flat:
+            continue
+        source = str(src_flat[key])
+        target = dst_flat[key]
+        if not isinstance(target, str):
+            problems.append(f"{part}: {key}: value is not a string")
+            continue
+        if not target.strip():
+            problems.append(f"{part}: {key}: empty translation")
+            continue
+        if placeholder_counts(source) != placeholder_counts(target):
+            problems.append(
+                f"{part}: {key}: placeholders differ: "
+                f"{placeholder_counts(source)} != "
+                f"{placeholder_counts(target)}"
+            )
+        if sorted(HTML_TAG.findall(source)) != sorted(HTML_TAG.findall(target)):
+            problems.append(f"{part}: {key}: HTML tags differ")
+        # Flag CJK characters the translator introduced.  Source strings may
+        # legitimately contain fullwidth punctuation (＋, －), so ignore any
+        # character that is already present in the English string.
+        cjk_target = {ch for ch in target if CJK.match(ch)}
+        cjk_source = {ch for ch in source if CJK.match(ch)}
+        if cjk_target - cjk_source:
+            problems.append(
+                f"{part}: {key}: CJK characters in translation: "
+                f"{''.join(sorted(cjk_target - cjk_source))}"
+            )
+        # Flag a fully untranslated sentence, but allow proper nouns, dice, code.
+        # Ignore placeholders and tags: "{label} {value}" has nothing to translate.
+        target_words = LATIN_WORD.findall(PLACEHOLDER.sub(" ", HTML_TAG.sub(" ", target)))
+        if (
+            CYRILLIC.search(source) is None
+            and CYRILLIC.search(target) is None
+            and len(target_words) >= 2
+            and target.strip() == source.strip()
+        ):
+            problems.append(f"{part}: {key}: looks untranslated")
+    if verbose and not problems:
+        print(f"{part}: OK ({len(src_flat)} keys)")
+    return problems
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("part", nargs="?")
+    parser.add_argument("--all", action="store_true")
+    args = parser.parse_args()
+
+    if args.all:
+        parts = sorted(p.name for p in SRC.glob("*.json"))
+    elif args.part:
+        parts = [args.part]
+    else:
+        parser.error("give a part name or --all")
+
+    all_problems: list[str] = []
+    for part in parts:
+        all_problems.extend(check_part(part, verbose=not args.all))
+    if all_problems:
+        print(f"\n{len(all_problems)} problem(s):")
+        for problem in all_problems:
+            print("  -", problem)
+        sys.exit(1)
+    print(f"\nAll {len(parts)} part(s) OK")
+
+
+if __name__ == "__main__":
+    main()
+> build · flint-v1.1-free
+To keep terminology consistent with the rest of the project, I'll check how established terms are rendered in already-translated files.
+[0m$ [0mcd work/translated && grep -l -i "dungeonbashing\|paralysis save\|contingency" *.json | head; echo ---; grep -o '"[^"]*Dungeonbashing[^"]*"' *.json | sort -u | head -20
+---
+> build · flint-v1.1-free
+[0m$ [0mcd work/translated && grep -o '"[^"]*\(Helpless\|Webbed\|Contortionism\|Refusal\|Appearance\|Compendium\|Curse\|Detecting\|Disguise\|Lockpicking\|Charges\|Apparent\)[^"]*"' *.json | sort -u | head -60
+ACKS-FORMATION.09.json:"ACKS-FORMATION.crossing.card.overRefusal"
+ACKS-FORMATION.09.json:"ACKS-FORMATION.crossing.card.overRefusalBare"
+ACKS-HENCHMEN.01.json:"ACKS-HENCHMEN.mod.previousRefusals"
+ACKS-HENCHMEN.01.json:"ACKS-HENCHMEN.mod.previousRefusalsHint"
+ACKS-INFLUENCE.01.json:"ACKS-INFLUENCE.mode.hiring.previousRefusals"
+ACKS-MAGIC.05.json:"ACKS-MAGIC.sacrifice.finding.notHelpless"
+ACKS-MAGIC.05.json:"ACKS-MAGIC.sacrifice.wait.notHelpless"
+ACKS-TREASURE.01.json:"ACKS-TREASURE.audit.forceCursed"
+ACKS-TREASURE.01.json:"ACKS-TREASURE.toggle.forceCursed"
+ACKS-TREASURE.01.json:"ACKS-TREASURE.toggle.forceCursedHint"
+> build · flint-v1.1-free
+[0m$ [0mcd work/translated && python3 - <<'EOF'
+import json,glob,re
+pat=re.compile(r'helpless|web|contortion|refus|appearance|compendium|curse|disguise|lockpick|charge|apparent|judge|paralysis|dungeonbash|held|capacity|prohibit|aura|spellbook|roll|slot|weather|provision|escape|disguised|jammed|pick',re.I)
+seen=set()
+for f in glob.glob('*.json'):
+    d=json.load(open(f))
+    for k,v in d.items():
+        if pat.search(k) or (isinstance(v,str) and pat.search(v)):
+            s=f"{k} => {v}"
+            if s not in seen:
+                seen.add(s); print(s)
+EOF
+ACKS-FORMATION.traps.judgeAdjudicates => Арбитр решает сам
+ACKS-FORMATION.traps.chooseDischarge => Разрядить
+ACKS-FORMATION.traps.dischargedAfter => {name} активирует ловушку.
+ACKS-FORMATION.traps.refuse.noZone => Группа не стоит у ловушки.
+ACKS-FORMATION.traps.refuse.noTrap => К этой ловушке не привязан предмет-ловушка.
+ACKS-FORMATION.traps.refuse.alreadyDischarged => Эта ловушка уже сработала.
+ACKS-FORMATION.traps.refuse.alreadyDisarmed => Эта ловушка уже обезврежена.
+ACKS-FORMATION.traps.refuse.noTools => У {name} нет воровских инструментов.
+ACKS-FORMATION.traps.refuse.cannotTry => {name} не может работать с ловушкой.
+ACKS-FORMATION.traps.refuse.hastyNeedsSkill => У {name} нет навыка «Взлом ловушек» (RR p.267).
+ACKS-FORMATION.traps.refuse.alreadyFailedHasty => На этой ловушке уже записана неудачная поспешная попытка {name} (RR p.267).
+ACKS-FORMATION.traps.refuse.notDisarmed => Эта ловушка не обезврежена.
+ACKS-FORMATION.traps.refuse.rearmNeedsSkill => У {name} нет навыка «Взлом ловушек».
+ACKS-FORMATION.traps.refuse.notFound => Эту ловушку ещё никто не нашёл.
+ACKS-FORMATION.traps.state.discharged => разряжена
+ACKS-FORMATION.traps.damageMitigated => {formula}: выпало {rolled}
+ACKS-FORMATION.traps.breakJudgeHint => Только Арбитр: ненайденные ловушки показываются, чтобы их можно было отметить найденными.
+ACKS-FORMATION.traps.tipJudge => Поправка Арбитра {value}
+ACKS-FORMATION.settlement.poi.travelPick => Куда
+ACKS-FORMATION.settlement.poi.refused.noTarget => Этого места больше нет на карте.
+ACKS-FORMATION.settlement.poi.refused.far => Эти районы не соприкасаются. Переместите токен вручную.
+ACKS-FORMATION.settlement.poi.refused.outside => Один конец пути вне любого района. Сначала нарисуйте районы или переместите токен.
+ACKS-MAGICITEMS.roller.title => Бросить магический предмет
+ACKS-MAGICITEMS.roller.style => Стиль
+ACKS-MAGICITEMS.roller.category => Категория
+ACKS-MAGICITEMS.roller.rarity => Редкость
+ACKS-MAGICITEMS.roller.categoryHint => Используется для классического стиля.
+ACKS-MAGICITEMS.roller.rarityHint => Используется для героического и жёсткого стилей.
+ACKS-MAGICITEMS.roller.whisperHint => Карточка отправляется Арбитру шёпотом.
+ACKS-MAGICITEMS.roller.roll => Бросить
+ACKS-MAGICITEMS.option.rollType => Бросить тип
+ACKS-MAGICITEMS.card.error.roll-failed => Бросок по {list} не удался.
+ACKS-MAGICITEMS.card.error.roll-out-of-range => Бросок по {list} вышел за пределы его строк.
+ACKS-MAGICITEMS.refused.gm-only => Только Арбитр может бросить магический предмет.
+ACKS-MAGICITEMS.refused.not-imported => Таблицы магических предметов не импортированы. Осталось импортировать:
+ACKS-MAGICITEMS.refused.rarity-required => Выбрать редкость для героического или жёсткого броска.
+ACKS-MAGICITEMS.refused.unknown-style => Выбрать стиль для броска.
+ACKS-MAGICITEMS.refused.post-failed => Магический предмет был разыгран, но его карточку не удалось опубликовать.
+ACKS-CHARACTER.tab.rolls => Броски
+ACKS-CHARACTER.rolls.intro => Каждый бросок на бланке с его целью и каждая способность, не делающая броска, которая публикует свою карточку. Строка сама по себе — кнопка; булавка оставляет её на свёрнутой карточке. Обведено то, что в руках.
+ACKS-CHARACTER.rolls.group.saves => Спасброски
+ACKS-CHARACTER.rolls.group.initiative => Инициатива и внезапность
+ACKS-CHARACTER.rolls.group.attack => Атака
+ACKS-CHARACTER.rolls.group.escape => Побег
+ACKS-CHARACTER.rolls.group.recovery => Восстановление
+ACKS-CHARACTER.rolls.group.adventuring => Авантюризм
+ACKS-CHARACTER.rolls.group.proficiencies => Навыки и способности
+ACKS-CHARACTER.rolls.group.post => Публикация в чат
+ACKS-CHARACTER.rolls.group.retainer => Как приспешник
+ACKS-CHARACTER.rolls.note.throwBonus => бросок · бонус
+ACKS-CHARACTER.rolls.noAttackThrow => У этого персонажа пока нет значения броска атаки — сначала задайте его на вкладке «Характеристики».
+ACKS-CHARACTER.rolls.mode.twoHanded => двуручное
+ACKS-CHARACTER.rolls.mode.thrown => метательное
+ACKS-CHARACTER.rolls.state.wielded => в руках
+ACKS-CHARACTER.rolls.state.carried => несётся
+ACKS-CHARACTER.rolls.state.stowed => уложено в {name}
+ACKS-CHARACTER.rolls.state.unarmed => в руках ничего
+ACKS-CHARACTER.rolls.state.natural => естественная атака
+ACKS-CHARACTER.rolls.adv.fromSkill => {target}+ по навыку {skill}{cite}, лучшее из двух. Значение, записанное на бланке: {other}+.
+ACKS-CHARACTER.rolls.adv.fromSkillOnly => {target}+ по навыку {skill}{cite}. На бланке ничего не записано.
+ACKS-CHARACTER.rolls.adv.fromStored => {target}+, значение, записанное на бланке. Изменить его можно на вкладке «Характеристики».
+ACKS-CHARACTER.rolls.adv.fromStoredBetter => {target}+, записанное на бланке значение, лучшее из двух. {skill}{cite}: {other}+.
+ACKS-CHARACTER.rolls.adv.fromStandIn => {target}+ по навыку {skill}{cite}, вместо записанного значения, которое равно {other}+.
+ACKS-CHARACTER.rolls.adv.fromStandInOnly => {target}+ по навыку {skill}{cite}. На бланке ничего не записано.
+ACKS-CHARACTER.rolls.adv.parts => В том числе {parts}.
+ACKS-CHARACTER.vitals.tip.judge => задано Арбитром
+ACKS-CHARACTER.vitals.tip.languageJudge => задано Арбитром
+ACKS-CHARACTER.aging.roll.tip => Бросить начальный возраст ({formula})
+ACKS-CHARACTER.aging.roll.none => У класса «{class}» нет начального возраста; задайте его на бланке класса (RR p. 19).
+ACKS-CHARACTER.aging.effect.allHeld => все характеристики зафиксированы
+ACKS-CHARACTER.aging.effect.tip.heldClass => {score} удержана на {at} — требование класса «{class}»
+ACKS-CHARACTER.aging.effect.tip.heldFloor => {score} удержана на {at} импортированным минимумом
+ACKS-CHARACTER.aging.roll.noClass => Класс не задан, поэтому бросить начальный возраст нельзя; задайте класс на бланке класса (RR p. 19).
+ACKS-CHARACTER.oldAge.markDead.refused => Только Арбитр может отметить персонажа умершим.
+ACKS-CHARACTER.oldAge.tip.deadUnrolled => Арбитр отметил смерть {date} ({cite})
+ACKS-VEHICLES.sea.roll => Бросок
+ACKS-VEHICLES.cargo.capacity => Грузоподъёмность (стоуны)
+ACKS-FORMATION.settlement.card.met => Выпало {rolled} на {die} против {target}+ — их кто-то находит.
+ACKS-FORMATION.settlement.card.quiet => Выпало {rolled} на {die} против {target}+ — улица их пропускает.
+ACKS-FORMATION.settlement.card.incident => Выпало {roll} ({total} затемно): {text}
+ACKS-FORMATION.settlement.card.incidentPlain => Выпало {roll}: {text}
+ACKS-FORMATION.settlement.card.incidentDrawn => Выпало {roll} по таблице {table}: {text}
+ACKS-FORMATION.settlement.card.incidentBanded => Выпало {roll} по таблице {table} ({total} затемно): {text}
+ACKS-FORMATION.settlement.card.incidentDeferred => Выпало {roll} по таблице {table} (итог {total}): отвечает особая таблица района.
+ACKS-FORMATION.settlement.district.refused => Не удалось создать область района.
+ACKS-FORMATION.lost.askRoll => Бросить
+ACKS-FORMATION.provisions.policy.even => Недостаток делят все
+ACKS-FORMATION.provisions.policy.triage => Кормить тех, кого можно
+ACKS-FORMATION.nav.weather => Погода: {value}
+ACKS-FORMATION.nav.judgeChooses => Начните, когда будете на месте: тень появляется на гексе группы, а истину вы сдвигаете на вкладке Арбитра, пока они идут.
+ACKS-FORMATION.camp.searchThrow => {target}+, на это отведено часов: {held}
+ACKS-FORMATION.searchRun.weather => Погода: {value}
+ACKS-FORMATION.searchRun.weatherTracking => Погода на тропе: {value}
+ACKS-MONSTERS.kits.how.roll => выбран случайно
+ACKS-MONSTERS.kits.row.held.label => Стопка без блока характеристик не может носить набор.
+ACKS-MONSTERS.kits.row.held.out => Сначала отозвать особей этой стопки с карты.
+ACKS-MONSTERS.kits.result.held.one => Задержана {n} стопка: особи на карте, нет блока характеристик или существо, которое этот пользователь не может изменить.
+ACKS-MONSTERS.kits.result.held.other => Задержано стопок: {n} — особи на карте, нет блока характеристик, или существо, которое этот пользователь не может изменить.
+ACKS-MONSTERS.kits.refused.out => У {label} есть особи на карте: сначала отозвать их.
+ACKS-MONSTERS.kits.refused.label => У {label} нет блока характеристик — набора не будет.
+ACKS-MONSTERS.kits.refused.notOwner => Этот пользователь не может изменить {label}.
+ACKS-MONSTERS.kits.refused.noBase => У {label} нет существа для копирования.
+ACKS-MONSTERS.kits.refused.base => {label} основан на существе, которое этот пользователь не может изменить.
+ACKS-MONSTERS.kits.refused.gone => Стопка или набор исчезли.
+ACKS-MONSTERS.kits.refused.noBody => У {label} нет особи, чтобы её выдать.
+ACKS-MONSTERS.kits.refused.none => У {label} нет набора, чтобы его снять.
+ACKS-MONSTERS.kits.suit.dropHeld => Этот пользователь не может изменить этот набор.
+ACKS-MONSTERS.field.loadCapacity => Макс. нагрузка (ст)
+ACKS-LIB.disguise.title => Маскировка
+ACKS-LIB.disguise.cite => RR p. 109
+ACKS-LIB.disguise.who.label => Кто
+ACKS-LIB.disguise.who.persona => Вымышленная личность
+ACKS-LIB.disguise.who.individual => Настоящий человек
+ACKS-LIB.disguise.whoHint => Является ли маска вымышленной личностью или конкретным человеком.
+ACKS-LIB.disguise.name => Имя
+ACKS-LIB.disguise.namePlaceholder => Видимое имя
+ACKS-LIB.disguise.nameHint => Имя, под которым персонаж известен, пока маска надета. Если оставить пустым, останется настоящее имя.
+ACKS-LIB.disguise.art => Выбрать изображение
+ACKS-LIB.disguise.artHint => Изображение, показываемое, пока маска надета. Открывает выбор файла.
+ACKS-LIB.disguise.artNoPickerHint => Изображение, показываемое, пока маска надета. Это место не может просматривать файлы; перетащите актёра, чтобы взять его изображение.
+ACKS-LIB.disguise.drop => Перетащите актёра, чтобы выдать себя за него
+ACKS-LIB.disguise.dropped => Выдаёт себя за {name}
+ACKS-LIB.disguise.dropHint => Берёт имя и изображение этого актёра и помечает маску как принадлежащую настоящему человеку.
+ACKS-LIB.disguise.putOn => Надеть
+ACKS-LIB.disguise.putOnHint => Записывает имя и изображение этому персонажу, его прототипу токена и каждому связанному с ним токену.
+ACKS-LIB.disguise.takeOff => Снять
+ACKS-LIB.disguise.takeOffHint => Возвращает настоящее имя и изображение.
+ACKS-LIB.disguise.impersonating => Выдаёт себя за
+ACKS-LIB.disguise.impersonatingHint => Маска указывает на настоящего человека.
+ACKS-LIB.disguise.chip.off => Маскировка
+ACKS-LIB.disguise.chip.offTitle => Открыть раздел «Маскировка»
+ACKS-LIB.disguise.chip.on => Как {name}
+ACKS-LIB.disguise.chip.onTitle => Маска надета. Открыть раздел «Маскировка».
+ACKS-LIB.disguise.failed => Не удалось записать маскировку.
+ACKS-LIB.disguise.make => Сделать маскировку
+ACKS-LIB.disguise.makeHint => Бросает проверку Маскировки этого персонажа. Результат отправляется Арбитрам и владельцам этого персонажа, а метка рядом с лицом сохраняет его, пока маска не будет снята.
+ACKS-LIB.disguise.audience => владельцам носящего и Арбитрам
+ACKS-LIB.disguise.status.convinces => Убеждает
+ACKS-LIB.disguise.status.convincesHint => Маскировка сделана, и проверка убедила.
+ACKS-LIB.disguise.status.unconvincing => Неубедительно
+ACKS-LIB.disguise.status.unconvincingHint => Маскировка сделана, но проверка не убедила.
+ACKS-LIB.disguise.status.notMade => Не сделана
+ACKS-LIB.disguise.status.notMadeHint => Маскировка ещё не сделана: нажмите «Сделать маскировку».
+ACKS-LIB.disguise.status.made => Сделана
+ACKS-LIB.disguise.status.madeHint => Маскировка сделана. Результат у Арбитра.
+ACKS-LIB.disguise.noAbility => У этого персонажа нет навыка «Маскировка».
+ACKS-LIB.disguise.noThrow => Импорт Пересмотренной книги правил задаёт Маскировке её проверку.
+ACKS-LIB.disguise.convinces => Маскировка {true} под {apparent} убеждает.
+ACKS-LIB.disguise.unconvinces => Маскировка {true} под {apparent} не убеждает.
+ACKS-LIB.disguise.noTarget => Импорт книги правил задаёт этой проверке её цель.
+ACKS-LIB.disguise.will => Воля
+ACKS-LIB.disguise.test => Проверить наблюдателя
+ACKS-LIB.disguise.testHint => Бросает проверку наблюдателя, чтобы разоблачить эту маску, скрыто от игроков. Успех снимает маску.
+ACKS-LIB.disguise.observer.row => Арбитр
+ACKS-LIB.disguise.observer.rowHint => Показывается только Арбитрам.
+ACKS-LIB.disguise.observer.drop => Наблюдатель: управляемый токен или перетащите актёра
+ACKS-LIB.disguise.observer.named => Наблюдатель: {name}
+ACKS-LIB.disguise.observer.dropHint => Актёр, пытающийся разоблачить маску. Если оставить пустым, используется единственный управляемый токен.
+ACKS-LIB.disguise.observer.pick => Возьмите под управление один токен или перетащите актёра в качестве наблюдателя.
+ACKS-LIB.disguise.seenTitle => Разоблачён
+ACKS-LIB.disguise.notSeenTitle => Не разоблачён
+ACKS-LIB.disguise.seeThroughTitle => Проверка на разоблачение
+ACKS-LIB.disguise.seen => {observer} разоблачает {apparent}: это {true}.
+ACKS-LIB.disguise.seenOff => {observer} разоблачает {apparent}: это {true}. Маскировка снята.
+ACKS-LIB.disguise.notSeen => {observer} обманут: перед ним {apparent}.
+ACKS-LIB.disguise.makeFailedLine => Создание не удалось: проверка не бросается.
+ACKS-LIB.disguise.notMadeLine => Маскировка не сделана.
+ACKS-LIB.managedEffect.refused => {name} обслуживается {owner} и не может быть удалён. Откройте его и очистите изменения, если хотите, чтобы он ничего не делал, или отключите его.
+ACKS-LIB.conditionRoll.term.target => {name} (цель)
+ACKS-LIB.delayedDamage.refused => Отложенный урон от {source} не применён к {name}: {why}.
+ACKS-LIB.AURA.FIELDS.sourceUuid.label => Предмет-источник
+ACKS-LIB.AURA.FIELDS.sourceUuid.hint => Предмет, чью строку выполняет эта зона досягаемости. Записывается при поднятии предмета; поведение, созданное вручную, не содержит его и ничего не делает.
+ACKS-LIB.AURA.FIELDS.bearerUuid.label => Носитель
+ACKS-LIB.AURA.FIELDS.activationId.label => Активация
+ACKS-LIB.AURA.FIELDS.rowKey.label => Строка
+ACKS-LIB.aura.refused.unsupported => В этой версии Foundry нет того, из чего состоит зона досягаемости, поэтому она не была поднята.
+ACKS-LIB.aura.refused.gone => Не удалось найти токен или предмет для этой зоны досягаемости.
+ACKS-LIB.aura.refused.notOwner => У вас нет прав владельца на токен, на котором поднимается эта зона досягаемости.
+ACKS-LIB.aura.refused.notCarried => Предмет не носится токеном, на котором он был поднят.
+ACKS-LIB.aura.refused.noRange => У зоны досягаемости нет радиуса. Для неё ничего не импортировано, и радиус не задан.
+ACKS-LIB.aura.refused.down => Носитель повержен, поэтому его зона досягаемости не была поднята.
+ACKS-LIB.aura.refused.downWarn => Носитель повержен. Зона досягаемости всё равно была поднята.
+ACKS-LIB.aura.engaged.scale => Зона досягаемости в бою рисуется шириной в одну клетку боевой карты (RR p.288). Клетка сетки этой сцены другого размера, поэтому кольцо не совпадает с её клетками.
+ACKS-LIB.aura.engaged.noToken => {name} имеет зону досягаемости в бою, но у него нет токена на сцене, поэтому кольцо не создано (RR p.291).
+ACKS-LIB.aura.engaged.denied => Foundry отклонил область зоны досягаемости в бою для {name}, поэтому кольцо не создано (RR p.291).
+ACKS-LIB.itemRun.card.roll => Бросок
+ACKS-LIB.itemRun.card.rollSave => Бросить спасбросок
+ACKS-LIB.itemRun.card.tip.held => {item} удерживает {part} на этом теле, пока оно внутри зоны досягаемости. Спасбросок не требуется, и часть снимается, когда тело покидает зону.
+ACKS-LIB.itemRun.card.judgeDecides => Решает Арбитр
+ACKS-LIB.itemRun.card.judgeLine => Ничего не записано. Решает Арбитр.
+ACKS-LIB.itemRun.card.proficiencyHeld => {proficiency}: носитель владеет им
+ACKS-LIB.stack.face.charges => {left}/{of}
+ACKS-LIB.stack.leftOf.charges => Осталось зарядов: {left} из {of}
+ACKS-LIB.stack.useLabel.charges => Заряды (осталось {left})
+ACKS-LIB.stack.useLabelBlind.charges => Заряды
+ACKS-LIB.stack.useRefused => Ничего не использовано: у {name} осталось {left}.
+ACKS-LIB.stack.useRefusedBlind => Ничего не использовано: это больше, чем вмещает {name}.
+ACKS-LIB.followerCard.slotsUsed => Использовано ячеек заклинаний / максимум, по уровням. Запоминание, произнесение и сброс — на полном бланке.
+ACKS-LIB.followerCard.casterNoSlots => заклинатель — страница заклинаний на полном бланке
+ACKS-LIB.followerCard.roll => Бросок
+ACKS-LIB.frame.roll => Бросок
+ACKS-LIB.frame.rollFailed => Не удалось выполнить этот бросок.
+ACKS-LIB.frame.rollUnknown => На бланке нет ничего, что соответствует этому броску.
+ACKS-LIB.repair.pickAll => Выбрать все исправимые находки
+ACKS-LIB.repair.picked => Выбрано: {count}
+ACKS-LIB.repair.failure.refused => Не удалось применить исправление.
+ACKS-LIB.hp.roll => Бросок
+ACKS-LIB.hp.rollOnce => Один раз для всех
+ACKS-LIB.hp.rollEach => Один раз для каждого
+ACKS-LIB.hp.picked => Отмечено {count} из {total}
+ACKS-LIB.hp.why.noJudge => Для изменения участника, хранящегося в группе, должен быть подключён Арбитр.
+ACKS-LIB.rollCard.colName => Имя
+ACKS-LIB.rollCard.colAside => Детали
+ACKS-LIB.rollCard.colTotal => Итог
+ACKS-LIB.rollCard.colTarget => Цель
+ACKS-LIB.rollCard.colResult => Результат
+ACKS-LIB.rollCard.colActions => Действия
+ACKS-LIB.rollAudience.toJudges => Бросок для Арбитров.
+ACKS-LIB.settings.attackSidePick.name => Отмечать «Фланг» / «Тыл» за меня в диалоге атаки
+ACKS-LIB.settings.attackSidePick.hint => Ваша личная настройка. Вкл.: диалог атаки отмечает «Фланг» / «Тыл» за вас, когда на карте известно направление цели. Выкл.: диалог всё равно сообщает, что определено, но ничего не отмечается; ваш собственный выбор никогда не меняется. Тот же флажок находится под рядом «Направление». Требует включённой настройки «Определять сторону атаки по карте».
+ACKS-LIB.attackSide.line.held => {side}: цель обращена на {facing}, {how}
+ACKS-LIB.attackSide.pick.label => Отметить за меня
+ACKS-LIB.attackSide.pick.tip => Отмечать «Фланг» / «Тыл» за вас, когда известно направление. Ваша личная настройка: вкладка «Настройки» → «Настройки игры» → ACKS II — Extras → «Отмечать „Фланг“ / „Тыл“ за меня в диалоге атаки».
+ACKS-HENCHMEN.posting.error.fee-refused => Плату за поиск здесь не удалось внести, поэтому ничего не размещено.
+ACKS-HENCHMEN.posting.feeRefused => Поиск {name} в {location} завершён: плату за эту неделю не удалось внести.
+ACKS-HENCHMEN.location.mixDropHint => Перетащите сюда таблицу RollTable культур, чтобы задать смесь культур этого города (текст результата = культура, вес = доля).
+
+[lines 227-868 of 1111 cut (74 KB); full output saved to /home/nikita/.local/share/opencode/shell/4b432cf4a6e9d1b519b5c6d5faab832d6914f1f0/sh_26e66c561001OUuDv1dcUiwMkl.out]
+
+ACKS-MAGIC.research.refused.intUnread => Бонус Интеллекта не прочитан, поэтому бросок не сделан.
+ACKS-MAGIC.research.refused.throwUnread => По этому проекту не прочитан бросок.
+ACKS-MAGIC.research.refused.bonusUnread => Бонус объекта не прочитан, поэтому бросок не сделан.
+ACKS-MAGIC.research.refused.penaltyUnread => Штраф подстановок не прочитан, поэтому бросок не сделан.
+ACKS-MAGIC.research.refused.subject => Предмет не является предметом или заклинанием, которое может использовать этот проект.
+ACKS-MAGIC.research.refused.bucketOwner => Компонент в ведре не принадлежит владельцу исследователя.
+ACKS-MAGIC.research.refused.subjectOwner => Предмет для идентификации не принадлежит владельцу исследователя.
+ACKS-MAGIC.research.refused.power => Сила не добавлена: нет ни одной силы в ведре, или весь объём уже в ведре.
+ACKS-MAGIC.research.card.spellHeld => {actor} уже имеет {name}.
+ACKS-MAGIC.research.place.scroll => На новом свитке
+ACKS-MAGIC.research.place.charge => Как единица в предмете
+ACKS-MAGIC.research.placeTip.scroll => Создать свиток, содержащий эффект
+ACKS-MAGIC.research.placeTip.charge => Хранить эффект как единицу в предмете, который исследователь держит
+ACKS-MAGIC.research.scrollName => Свиток {name}
+ACKS-MAGIC.research.card.placed.scroll => {name} сохранено на новом свитке для {actor}.
+ACKS-MAGIC.research.card.placed.charge => {name} сохранено как единица в {item}.
+ACKS-MAGIC.research.refused.needItem => Выбросьте предмет, который принимает эту единицу.
+ACKS-MAGIC.research.refused.chargeItem => Это не предмет.
+ACKS-MAGIC.research.refused.chargeKind => Этот предмет не может принять единицу.
+ACKS-MAGIC.research.refused.chargeHeld => Ни один персонаж не держит этот предмет.
+ACKS-MAGIC.research.refused.itemOwner => Только предмет, который вы держите, может принять единицу.
+ACKS-MAGIC.research.refused.notAwaiting => Этот Ритуал не ждёт, куда идёт эффект.
+ACKS-MAGIC.research.refused.placement => Это не место, куда идёт эффект.
+ACKS-MAGIC.research.refused.placeFailed => Эффект не удалось сохранить, поэтому Ритуал всё ещё ждёт.
+ACKS-MAGIC.research.refused.spellGone => Исследователь больше не держит это заклинание, поэтому эффект нельзя применить сейчас.
+ACKS-MAGIC.research.refused.noLocation => Место не найдено.
+ACKS-MAGIC.research.refused.op => Это не изменение, которое делает исследование.
+ACKS-MAGIC.research.refused.facility => Объект этого проекта ниже минимума.
+ACKS-MAGIC.research.refused.amount => Значение должно быть числом не меньше нуля.
+ACKS-MAGIC.research.refused.kind => Это не вид проекта.
+ACKS-MAGIC.research.refused.researcher => Исследователь должен быть персонажем, связанным с этим местом.
+ACKS-MAGIC.research.refused.assistant => Помощник должен быть персонажем, связанным с этим местом.
+ACKS-MAGIC.research.refused.owner => Изменить это может только владелец места или исследователя.
+ACKS-MAGIC.research.refused.noProject => Этот проект не открыт.
+ACKS-MAGIC.research.refused.field => Это не поле, изменяющее проект.
+ACKS-MAGIC.research.refused.noGm => Нет Арбитра, подключённого, чтобы сделать это изменение.
+ACKS-MAGIC.research.refused.drop.noDrop => Это нельзя выбросить здесь.
+ACKS-MAGIC.research.refused.drop.gone => Этот документ не найден.
+ACKS-MAGIC.research.refused.drop.kind => {name} не является видом компонента.
+ACKS-MAGIC.research.refused.drop.duplicate => Это уже в ведре.
+ACKS-MAGIC.research.refused.drop.subject => Выбросьте предмет, чтобы указать предмет.
+ACKS-MAGIC.research.dueJudge => остаток, введённый вручную
+ACKS-MAGIC.research.refused.pace => Это не темп дня работы.
+ACKS-MAGIC.research.refused.day => День должен быть календарным днём.
+ACKS-MAGIC.research.refused.duplicate => Этот день уже опубликован или начислен.
+ACKS-MAGIC.research.refused.assistantLevel => Помощник ниже уровня помощника.
+ACKS-MAGIC.research.refused.assistantCount => Исследователь управляет меньшим числом помощников, чем это.
+ACKS-MAGIC.research.refused.noClock => Часы мира не прочитаны.
+ACKS-MAGIC.research.refused.range => Диапазон — целое число дней, минимум один и максимум один пост.
+ACKS-MAGIC.research.refused.credited => Начисленный день нельзя отменить.
+ACKS-MAGIC.research.refused.notPosted => Этот день не опубликован.
+ACKS-MAGIC.cast.detail.reason.held => хранится для функции
+ACKS-MAGIC.cast.line.unheldWeapons => Оружие, которым никто не держит, — дело Арбитра.
+ACKS-MAGIC.cast.line.pickKind => Вид существа: {kind}
+ACKS-MAGIC.cast.line.pickKindDefault => Вид существа: {kind} (первый в списке; выбор пока не предлагается)
+ACKS-MAGIC.cast.tip.rolled => Бросок: {rolled}
+ACKS-MAGIC.cast.line.summonRefused => Существа не призваны: {reason}
+ACKS-MAGIC.cast.line.sealRefused => Дверь не запечатана: {reason}
+ACKS-MAGIC.castSeal.pick.banner => Выберите дверь для запечатывания · Enter: без двери · ПКМ: отмена
+ACKS-MAGIC.castSeal.pick.tip => Запечатать эту дверь ({cite})
+ACKS-MAGIC.castSeal.pick.tipBare => Запечатать эту дверь
+ACKS-MAGIC.castSeal.pick.far => Эта дверь вне дальности. Запечатываю всё равно.
+ACKS-MAGIC.castSeal.refused.noSealRow => Это заклинание не запечатывает.
+ACKS-MAGIC.castSeal.refused.notOwner => Вы не владеете заклинателем.
+ACKS-MAGIC.castSeal.refused.noWall => Этой стены больше нет.
+ACKS-MAGIC.castSeal.refused.notADoor => Это не дверь.
+ACKS-MAGIC.castSeal.refused.secretDoor => Это дверь, которую вы не видите.
+ACKS-MAGIC.castSeal.refused.otherScene => Дверь находится на другой сцене.
+ACKS-MAGIC.castSeal.refused.outOfRange => Дверь вне дальности.
+ACKS-MAGIC.castSeal.refused.noGm => Нет подключённого Арбитра.
+ACKS-MAGIC.castSeal.refused.noToken => У заклинателя нет токена на этой сцене.
+ACKS-MAGIC.castSeal.refused.failed => Не удалось запечатать дверь.
+ACKS-MAGIC.cast.notice.undoRefused => Отмена отклонена: вы не владеете ни заклинателем, ни {name}.
+ACKS-MAGIC.cast.notice.verdict.heldByFight => {name} удерживается в {fight}. «Применить сейчас» применит вне боя.
+ACKS-MAGIC.castHeld.title => Концентрация завершена
+ACKS-MAGIC.castHeld.byline => {spell} · {name}
+ACKS-MAGIC.castHeld.controlLost.stays => Контроль над существами потерян
+ACKS-MAGIC.castHeld.controlLost.gone => Существа исчезли
+ACKS-MAGIC.castHeld.controlLost.hostile => Существа стали враждебными
+ACKS-MAGIC.castHeld.controlLost.control => Существа под контролем
+ACKS-MAGIC.castHeld.leftParty => Покинули группу: {names}. Каждое стоит на месте.
+ACKS-MAGIC.castHeld.keptInParty => Остались в списке группы, так как не удалось поставить токен на сцену для них: {names}. Удалите их вручную: лист группы → вкладка «Порядок» → убрать из строя.
+ACKS-MAGIC.castHeld.cause.damage => Урон
+ACKS-MAGIC.castHeld.cause.save => Проваленный спасбросок
+ACKS-MAGIC.castHeld.cause.cast => Другое применение
+ACKS-MAGIC.castHeld.cause.time => Время истекло
+ACKS-MAGIC.castHeld.cause.removed => Удалено
+ACKS-MAGIC.castHeld.cause.saved => Успешный спасбросок
+ACKS-MAGIC.castHeld.cause.dismissed => Отпущено
+ACKS-MAGIC.castHeld.ended => Завершено
+ACKS-MAGIC.castHeld.retimed => Продолжается
+ACKS-MAGIC.castHeld.open => Всё ещё стоит
+ACKS-MAGIC.castHeld.tip.retimed => {value} {units} с этого момента ({cite})
+ACKS-MAGIC.castHeld.button.end => Завершить
+ACKS-MAGIC.castHeld.button.restore => Восстановить
+ACKS-MAGIC.castHeld.tip.restore => Возвращает записи, перечисленные в этой карточке. Существа на карте не затрагиваются
+ACKS-MAGIC.castHeld.summons => Стоящие существа
+ACKS-MAGIC.castHeld.summonsGone => Исчезнувшие существа
+ACKS-MAGIC.castHeld.button.dismiss => Отпустить
+ACKS-MAGIC.castHeld.button.dismissAll => Отпустить всех
+ACKS-MAGIC.castHeld.tip.dismiss => Запрашивает подтверждение перед удалением {name}
+ACKS-MAGIC.castHeld.tip.dismissAll => Запрашивает подтверждение перед удалением всех существ, оставшихся после этого применения
+ACKS-MAGIC.castHeld.aria.dismiss => Отпустить {name}
+ACKS-MAGIC.castHeld.aria.dismissAll => Отпустить всех существ, оставшихся после этого применения
+ACKS-MAGIC.castHeld.restored => Восстановлено: {name}
+ACKS-MAGIC.castHeld.notice.restorePartial => Восстановлено записей: {done}. {left} принадлежат персонажам, которых вы не контролируете; Арбитр может восстановить их из этой карточки.
+ACKS-MAGIC.castControl.refused.gone => Эти существа ушли, так что осталось ничего установить.
+ACKS-MAGIC.castControl.refused.notOwner => Недостаточно владельцев для всех существ этой карты.
+ACKS-MAGIC.castControl.refused.noCard => Эта карта больше не существует в мире.
+ACKS-MAGIC.castControl.refused.badOutcome => Это не одно из исходов.
+ACKS-MAGIC.castControl.refused.noUser => Клиент Арбитра не знает это место.
+ACKS-MAGIC.castControl.refused.notGm => Только клиент Арбитра может установить это.
+ACKS-MAGIC.castControl.refused.noCast => В этой карте не указано заклинание.
+ACKS-MAGIC.castControl.refused.refused => Существа не удалось установить.
+ACKS-MAGIC.sacrifice.helpless => Беспомощный
+ACKS-MAGIC.sacrifice.helplessTip => Установлено владельцем заклинателя: беспомощна ли эта жертва ({cite})
+ACKS-MAGIC.sacrifice.finding.notHelpless => {name} не является беспомощным.
+ACKS-MAGIC.sacrifice.finding.sapientRefused => {name}: отказано из-за мировоззрения заклинателя.
+ACKS-MAGIC.sacrifice.wait.notHelpless => {name} не отмечена беспомощной
+ACKS-MAGIC.sacrifice.refused.self => Заклинатель не может быть своей собственной жертвой.
+ACKS-MAGIC.sacrifice.refused.kind => {name} не является существом, которое приношение принимает.
+ACKS-MAGIC.sacrifice.refused.duplicate => Эта жертва уже здесь.
+ACKS-MAGIC.sacrifice.refused.gone => Эта жертва не найдена.
+ACKS-MAGIC.sacrifice.refused.act => Приношение не было сделано: {why}
+ACKS-MAGIC.sacrifice.refused.failed => Приношение не удалось сделать. Смотрите консоль.
+ACKS-MAGIC.sacrifice.refused.noGm => Нет Арбитра, подключённого для отметки жертв.
+ACKS-MAGIC.sacrifice.refused.owner => Только владелец заклинателя или Арбитр может это сделать.
+ACKS-MAGIC.sacrifice.refused.noCaster => Заклинатель не найден.
+ACKS-MAGIC.sacrifice.refused.noVictims => Нет жертв для отметки.
+ACKS-MAGIC.sacrifice.refused.victim => Это не существо, которое приношение может отметить.
+ACKS-MAGIC.sacrifice.refused.dead => Эта жертва уже мёртва.
+ACKS-MAGIC.sacrifice.refused.op => Это изменение не входит в то, что принимает приношение.
+ACKS-FORMATION.travel.enc.sub.curse => Проклятие
+ACKS-FORMATION.travel.enc.draw.rerolled => Бросок повторён
+ACKS-FORMATION.travel.slotHint => Один вспомогательный час дня.
+ACKS-FORMATION.travel.movement.refused => {factor} не применяется, когда {mode}.
+ACKS-FORMATION.audit.rollLabel => Бросить {name} для группы
+ACKS-FORMATION.audit.rollHint => Бросить эту способность для каждого участника группы, у которого она есть: используется бросок групповой проверки, если она задействована, иначе — собственный бросок по умолчанию способности. Одна карточка отправляется Арбитрам; ничего больше не продвигается.
+ACKS-FORMATION.audit.rollNote => Бросок аудита навыков: каждый обладатель бросил один раз.
+ACKS-FORMATION.audit.rollVia => Бросок выполнен как групповая проверка: {checks}.
+ACKS-FORMATION.audit.rollNobody => Никто не бросал {name}.
+ACKS-FORMATION.audit.rollCannot => Нет броска, групповая проверка невозможна: {names}.
+ACKS-FORMATION.audit.rollLacking => Нет броска, способности нет: {names}.
+ACKS-FORMATION.audit.rollNoThrow => Нет броска, способность не даёт броска: {names}.
+ACKS-FORMATION.audit.rollDown => Нет броска, недееспособны: {names}.
+ACKS-FORMATION.audit.rollFailed => Нет броска, не удалось совершить бросок: {names}.
+ACKS-FORMATION.HAZARD_ENTRY.warn.refused => Прохождение не начато.
+ACKS-MARKETS.ventures.vehicleCapacity => Грузоподъёмность: {stone} ст.
+ACKS-MARKETS.report.heldHere => Отчёты здесь
+ACKS-MARKETS.report.tip.judgeSet => Задано Арбитром; спрос на рынке — {truth}
+ACKS-MARKETS.report.error.noPicks => В этом отчёте не осталось товаров для выбора.
+ACKS-MARKETS.availability.held => {remaining} удерживается на этом рынке
+ACKS-MARKETS.trade.error.payoutRefused => Этот рынок не может оплатить это. Ничего не продано.
+ACKS-MARKETS.sale.basis.apparent => Оценка по виду (неопознанный)
+ACKS-MARKETS.trade.stage.apparent => Оценка по виду
+ACKS-MARKETS.magic.kinds.scroll => Свиток
+ACKS-MARKETS.magic.apparentValue => Оценка по виду (зм)
+ACKS-FORMATION.hexStock.weather => Погода: {value}
+ACKS-FORMATION.hexStock.survey.askJudge => Укажите количество для сообщения группе.
+ACKS-FORMATION.tab.judge => Арбитр
+ACKS-FORMATION.frame.saveShort.paralysis => PAR
+ACKS-FORMATION.frame.head.judge => Арбитр
+ACKS-FORMATION.frame.head.judgeSub => Эта вкладка отображается только на месте Арбитра.
+ACKS-FORMATION.frame.judge.closed => Нет открытого эпизода
+ACKS-FORMATION.frame.judge.offJourney => Эпизод открывается в путешествии; в этом режиме его нет.
+ACKS-FORMATION.where.roll => Слепой бросок грани
+ACKS-FORMATION.where.rolled => Истина сдвинулась к грани {face}.
+ACKS-MONSTERS.desc.appearance => Внешность
+ACKS-MONSTERS.action.rollHitPointsHint => Бросьте очки здоровья по рейтингу костей здоровья; задаёт текущее и максимальное.
+ACKS-MONSTERS.action.rollHitPoints => Бросок ОЗ
+ACKS-MONSTERS.hint.treasureDrop => Перетащите таблицу RollTable на этот бланк, чтобы связать таблицу сокровищ монстра.
+ACKS-MONSTERS.bodyForm.judge => {label} (таблица самого Арбитра)
+ACKS-MONSTERS.statblock.row.rollHp => Очки Здоровья
+ACKS-MONSTERS.statblock.row.rollHpLine => бросаются по рейтингу костей здоровья; задают текущее и максимальное
+ACKS-MONSTERS.statblock.row.slot => L{level} {used}/{max}
+ACKS-MONSTERS.organisation.card.finding.gap => {table} бросок {roll} не попадает ни в одну полосу для {unit}
+ACKS-MONSTERS.organisation.badge.rolled => {axis}: {label}, брошено
+ACKS-MARKETS.trader.pickTwo => Выберите два рынка, чтобы сравнить предполагаемый спрос в них.
+ACKS-MARKETS.ventures.negotiation.refusal => Категорический отказ — рыночная цена остаётся прежней.
+ACKS-MARKETS.ventures.labelCarrying => {label} (в наличии {held} ст.)
+ACKS-MARKETS.trade.error.heldGone => Этот предмет больше не числится в запасах этого рынка.
+ACKS-MARKETS.trade.error.heldShort => На рынке есть только {remaining} этого товара.
+ACKS-MARKETS.demand.legend.rolls => Шаг A: броски
+ACKS-MARKETS.demand.rollsHint => Бросает одну оценку на товар; любую ячейку можно изменить в предпросмотре
+ACKS-MARKETS.demand.rollA => Бросок шага A
+ACKS-MARKETS.demand.rollPicks => Выбрать случайно
+ACKS-MARKETS.demand.clearPicks => Очистить выбор
+ACKS-MARKETS.demand.removePick => Убрать выбор
+ACKS-MARKETS.demand.pickGood => Товар
+ACKS-MARKETS.demand.pickDelta => Изменение (со знаком)
+ACKS-MARKETS.demand.addPick => Добавить выбор
+ACKS-MARKETS.demand.pickNeeds => Выберите товар и введите ненулевое изменение.
+ACKS-TREASURE.grab.why.noCapacity => грузоподъёмность не указана
+ACKS-TREASURE.refuse.noParty => У этой кучи нет группы для дележа.
+ACKS-TREASURE.refuse.nothingToGrab => Нет перевёрнутых предметов, которые можно взять.
+ACKS-TREASURE.refuse.notAuthorized => Только Арбитр или пользователь, владеющий всеми участниками группы, может разделить эту кучу.
+ACKS-TREASURE.refuse.noGm => Нет подключённого Арбитра, чтобы переместить карты кучи.
+ACKS-TREASURE.refuse.lairUnmet => Не отмечена встреча в логове, поэтому только Арбитр может раздать этот список.
+ACKS-VEHICLES.place.refused.notOwner => Вы не владеете этим транспортом.
+ACKS-VEHICLES.place.refused.notAVehicle => Так можно развернуть только транспорт.
+ACKS-MONSTERS.organisation.choiceOption.loneSplit.roll => Бросок по долям
+ACKS-MONSTERS.generator.dropRefused => Это не шаблон семьи и не монстр.
+ACKS-MONSTERS.generator.rolling => Генерация…
+ACKS-MONSTERS.generator.refused.side => Строка столкновений не даёт ничего для этого места и состояния, поэтому ничего не создано.
+ACKS-MONSTERS.generator.refused.noChance => Строка столкновений не даёт шанс логова, поэтому ничего не создано.
+ACKS-MONSTERS.generator.refused.other => Ничего не создано.
+ACKS-MONSTERS.generator.placeRefused => Это не место, принадлежащее этому столу.
+ACKS-MONSTERS.generator.unitRolled => Брошено
+ACKS-FORMATION.crossing.judgeMod => Модификатор Арбитра
+ACKS-FORMATION.crossing.judgeModBy => Задано {name}
+ACKS-FORMATION.crossing.judgeModByJudge => Задано Арбитром
+ACKS-FORMATION.crossing.endRefused.stuck => Переход остаётся открытым: {names} всё ещё застряли.
+ACKS-FORMATION.crossing.endRefused.drowning => Переход остаётся открытым: {names} всё ещё тонут.
+ACKS-FORMATION.crossing.refused => Нет
+ACKS-FORMATION.crossing.leftForJudge => Осталось Арбитру нажать: {count}.
+ACKS-FORMATION.crossing.tip.judgeSet => Задано Арбитром
+ACKS-FORMATION.crossing.refusal.down => {name} повержен
+ACKS-FORMATION.crossing.refusal.leftBehind => {name} остался позади
+ACKS-FORMATION.crossing.refusal.detached => {name} действует самостоятельно
+ACKS-FORMATION.crossing.refusal.stalled => {name} застопорен
+ACKS-FORMATION.crossing.refusal.notPermitted => {name} не может попробовать это
+ACKS-FORMATION.crossing.refusal.overCap => {name} превышает лимит, который может вести альпинист
+ACKS-FORMATION.crossing.refusal.impossible => {name} не может дотянуться
+ACKS-FORMATION.crossing.refusal.closed => Нет открытого перехода.
+ACKS-FORMATION.crossing.refusal.busy => Этот бросок ещё выполняется.
+ACKS-FORMATION.crossing.refusal.stale => Переход изменился во время броска; ничего не записано.
+ACKS-FORMATION.crossing.refusal.jump => Для прыжка здесь нет броска.
+ACKS-FORMATION.crossing.refusal.noSave => Для этого приземления спасбросок не требуется.
+ACKS-FORMATION.crossing.refusal.notJump => Нет открытого прыжка.
+ACKS-FORMATION.crossing.refusal.footing => Это не опора.
+ACKS-FORMATION.crossing.refusal.cancelled => Спасбросок не сделан.
+ACKS-FORMATION.crossing.refusal.notDrowning => Этот участник не тонет.
+ACKS-FORMATION.crossing.refusal.noCell => Для этого участника нет записанного спасброска.
+ACKS-FORMATION.crossing.card.overRefusal => Бросок сделан вопреки отказу: {reason}
+ACKS-FORMATION.crossing.card.overRefusalBare => Бросок сделан вопреки отказу
+ACKS-FORMATION.crossing.landing.roll => Бросить
+ACKS-FORMATION.crossing.landing.rollAnyway => Бросить всё равно
+ACKS-FORMATION.crossing.landing.rollFor => Бросить спасбросок приземления за {name}
+ACKS-FORMATION.crossing.tip.held => {condition}: удерживается этим переходом, пока участник на препятствии
+ACKS-FORMATION.crossing.heldDescription => Удерживается модулем, пока этот персонаж на переходе группы (RR ch. 6, Spelunking).
+ACKS-FORMATION.crossing.result.rolled => Выпало {distance} фт
+ACKS-FORMATION.crossing.refusal.noGap => Разрыв не задан.
+ACKS-FORMATION.rewards.heldBy => У {name}: указано, не учитывается
+> build · flint-v1.1-free
+[0m$ [0mcd work/translated && python3 - <<'EOF'
+import json,glob
+need=['Judge\'s mark','Curse known','Detecting','true name','compendium','Dungeonbashing','Webbed','Contortionism','Refusal message','Apparent name','Compendium','Curse','Held and handled','Unrestricted','Refusal','jammed','paralysis','Paralysis','Slip free','Break free','Dungeonbashing','Webbed','Contortionism','Judge only','Edit In Details','Drop To Store','Keeps out','Automatic','Automatic, no die','No figure','is not yours','A bash is','Pick the lock','Break it open','Held: ways out','held by','Size:','Pending','not a provision','Days per unit','Provides','Reads as','As it reads','Keeps out the cold','Count at its value','Will Accept','Unrestricted','Refusal message','Nothing selected','Apparent picture','Final price','Listed price','Condition','Set by hand','Will Accept','Drag an item','Drag an item from','Locked containers','Refused','refused with']
+seen=set()
+for f in glob.glob('*.json'):
+    d=json.load(open(f))
+    for k,v in d.items():
+        for n in need:
+            if n in v or n in k:
+                s=f"{k} => {v}"
+                if s not in seen: seen.add(s); print(s)
+EOF
+ACKS-CHARACTER.band.inServicePending => На службе у {name} · просрочен бросок лояльности из-за бедствия
+ACKS-LIB.stack.useRefused => Ничего не использовано: у {name} осталось {left}.
+ACKS-LIB.stack.useRefusedBlind => Ничего не использовано: это больше, чем вмещает {name}.
+ACKS-HENCHMEN.posting.feeRefused => Поиск {name} в {location} завершён: плату за эту неделю не удалось внести.
+ACKS-HENCHMEN.mod.previousRefusals => Прежние отказы (эта группа)
+ACKS-HENCHMEN.mod.previousRefusalsHint => Предложения, от которых этот кандидат уже отказался этой группе (RR 162)
+ACKS-INFLUENCE.mode.hiring.previousRefusals => Прежние отказы этой группы (RR 162)
+ACKS-TREASURE.toggle.forceCursed => Помечать как проклятые
+ACKS-TREASURE.toggle.forceCursedHint => При открытии помечает все магические предметы как проклятые, поэтому предмет, взятый из котла, создаётся проклятым.
+ACKS-TREASURE.audit.forceCursed => Помечено проклятыми {n} магических предметов:
+ACKS-IMPORTER.ui.textCountRefused => Отклонено: {count}
+ACKS-IMPORTER.ui.textCountRefusedTip => Книги, файл которых проверка в этом сеансе не приняла. Из них ничего не читается.
+ACKS-IMPORTER.ui.textChipRefused => Отклонено
+ACKS-IMPORTER.ui.textLineRefused => Файл на сервере — не тот, что был размещён; из него ничего не читается. Удалите его, затем добавьте правильный файл из строки книги ниже.
+ACKS-IMPORTER.ui.textLineRefusedGone => Файл больше не находится на сервере; из него ничего не читается. Удалите его, затем снова добавьте из строки книги ниже.
+ACKS-IMPORTER.ui.textLineRefusedOther => Файл на сервере не удалось проверить; из него ничего не читается. Удалите его, затем снова добавьте из строки книги ниже.
+ACKS-IMPORTER.ui.textTipRefusedSize => Проверено в этом сеансе: сервер сообщает {length} байт для {name}; книга была размещена с размером {bytes}.
+ACKS-IMPORTER.ui.textTipRefusedGone => Проверено в этом сеансе: сервер ответил {status} для {name}.
+ACKS-IMPORTER.ui.textTipRefusedWrong => Проверено в этом сеансе: {name} открывается как другая книга.
+ACKS-IMPORTER.ui.textTipRefusedOther => Проверено в этом сеансе: {name} не удалось подтвердить как размещённую книгу.
+ACKS-IMPORTER.ui.readRefused => {book}: файл на сервере — не тот, что был размещён; ничего не сохранено.
+ACKS-IMPORTER.ui.readRefusedGone => {book}: файл больше не находится на сервере; ничего не сохранено.
+ACKS-IMPORTER.ui.repairRefusedHint => Оставленное не было записано: в этом мире нет текста его книги и её PDF отсутствует на этом клиенте, страница больше не совпадает или запись не удалась (подробности в консоли). Подключите книгу и выполните исправление снова.
+ACKS-EQUIPMENT.weaponSwitch.pickUpRefused => {name} не смог поднять {item}.
+ACKS-CHARACTER.wounds.deleteRefused => {name} — записанная рана, она остаётся: удалить её из строки через «Бланк персонажа» → вкладка «Эффекты» → «Раны и шрамы» или подавить её там.
+ACKS-CHARACTER.save.paralysis => от паралича
+ACKS-IMPORTER.ui.repairMergedOrgsRefused => пропущено (страница не совпала с шаблоном): {n}
+ACKS-IMPORTER.posts.noticeRefused => {post}: часть публикации изменилась, поэтому строки {rows} не были прочитаны.
+ACKS-IMPORTER.ui.adventuresMapsRefused => {n} карт(ы) не перестроено для их Приключения (смотри консоль)
+ACKS-IMPORTER.ui.scenesZonesRefused => {n} зон(ов) встреч отклонены (страница не совпала с кулинарным набором или ни одна ячейка карты не лежит внутри контура)
+ACKS-IMPORTER.ui.scenesLinksRefused => {n} связей между картами отклонены (карта, которую они назвать, отсутствует в кулинарном наборе)
+ACKS-MAGIC.cast.tip.savePending => Не учтено в этом числе: {defense} ({cite})
+ACKS-MAGIC.cast.tip.savePartPending => Не учтено в этом числе, ещё не решено: {label} {value}
+ACKS-MAGIC.cast.notice.recurRefused => Подсказка не применена: {reason}.
+ACKS-MAGIC.cast.line.summonRefused => Существа не призваны: {reason}
+ACKS-MAGIC.cast.line.sealRefused => Дверь не запечатана: {reason}
+ACKS-MAGIC.cast.notice.undoRefused => Отмена отклонена: вы не владеете ни заклинателем, ни {name}.
+ACKS-MAGIC.cast.dialog.ownSavePending => Модификатор спасброска ожидается
+ACKS-MAGIC.sacrifice.finding.sapientRefused => {name}: отказано из-за мировоззрения заклинателя.
+ACKS-MARKETS.trade.error.duplicatePending => Этот день уже ожидает в очереди — для этого торговца или, при поиске покупателей, для того же товара в этом предприятии. Сначала отмените его или дождитесь завершения.
+ACKS-MARKETS.trade.error.notPending => Этот день уже завершён или отменён.
+ACKS-MARKETS.report.error.nonePending => В этом отчёте нет товаров, ожидающих ответа.
+ACKS-MARKETS.trade.error.payoutRefused => Этот рынок не может оплатить это. Ничего не продано.
+ACKS-FORMATION.frame.saveShort.paralysis => PAR
+ACKS-MONSTERS.frame.inServicePending => В службе · долг сейса лояльности бедствия — откройте вкладку «Служба»
+ACKS-MONSTERS.generator.dropRefused => Это не шаблон семьи и не монстр.
+ACKS-MONSTERS.generator.placeRefused => Это не место, принадлежащее этому столу.
+ACKS-FORMATION.crossing.endRefused.stuck => Переход остаётся открытым: {names} всё ещё застряли.
+ACKS-FORMATION.crossing.endRefused.drowning => Переход остаётся открытым: {names} всё ещё тонут.
+ACKS-FORMATION.crossing.card.overRefusal => Бросок сделан вопреки отказу: {reason}
+ACKS-FORMATION.crossing.card.overRefusalBare => Бросок сделан вопреки отказу
+> build · flint-v1.1-free
+[0m$ [0mhead -c 400 work/translated/ACKS-EQUIPMENT.01.json; echo; echo ---; head -c 300 work/source/ACKS-EQUIPMENT.01.json
+{
+  "ACKS-EQUIPMENT.attack.nonProficient": "Не обучен",
+  "ACKS-EQUIPMENT.attack.finesse": "Изящное владение оружием",
+  "ACKS-EQUIPMENT.attack.substitute": "{attribute} вместо Силы",
+  "ACKS-EQUIPMENT.attackElection.title": "Атака: {name}",
+  "ACKS-EQUIPMENT.attackElection.legend": "Применить к этой атаке",
+  "ACKS-EQUIPMENT.attackEl
+---
+{
+  "ACKS-EQUIPMENT.attack.nonProficient": "Non-proficient",
+  "ACKS-EQUIPMENT.attack.finesse": "Weapon Finesse",
+  "ACKS-EQUIPMENT.attack.substitute": "{attribute} for Strength",
+  "ACKS-EQUIPMENT.attackElection.title": "Attack: {name}",
+  "ACKS-EQUIPMENT.attackElection.legend": "Apply to this atta
+> build · flint-v1.1-free
+[0m$ [0mcd work/translated && python3 - <<'EOF'
+import json,glob
+need=['Paralysis save','Contortionism','Webbed','Dungeonbashing','Slip free','Break free','no figure','held by','Size:','Web','дверей','выбив','контроль','замок','замок на','Блок']
+seen=set()
+for f in glob.glob('*.json'):
+    d=json.load(open(f))
+    for k,v in d.items():
+        for n in need:
+            if n in v or n in k:
+                s=f"{k} => {v}"
+                if s not in seen: seen.add(s); print(s)
+EOF
+ACKS-MONSTERS.tab.statblock => Блок характеристик
+ACKS-FACTIONS.sheet.releaseHint => Снять контроль с этого квартала
+ACKS-EQUIPMENT.escape.dialog.noFigure => На этом существе нет значения «Выбивание дверей» ({page}).
+ACKS-EQUIPMENT.escape.option.cutWeb => Разрезать паутину
+ACKS-EQUIPMENT.escape.press.cutWeb => Разрезать
+ACKS-EQUIPMENT.escape.menu.cutWeb => Бросок атаки
+ACKS-EQUIPMENT.escape.tip.cutWeb => Бросок атаки оружием, требуется {target}: {parts}
+ACKS-FORMATION.frame.figure.blocksReading => Блоков за ход: {n}
+> build · flint-v1.1-free
+[0m$ [0mcd work/translated && python3 - <<'EOF'
+import json,glob
+for f in sorted(glob.glob('*.json')):
+    d=json.load(open(f))
+    for k,v in d.items():
+        if 'escape' in k or 'lock.' in k or 'container.' in k:
+            print(k,'=>',v)
+EOF
+ACKS-CHARACTER.rolls.group.escape => Побег
+ACKS-EQUIPMENT.container.title => Контейнеры
+ACKS-EQUIPMENT.container.encumbrance => Общая нагрузка:
+ACKS-EQUIPMENT.container.carried => Несётся отдельно
+ACKS-EQUIPMENT.container.annotate => Отметить переносную тару
+ACKS-EQUIPMENT.container.annotateHint => Проставить стандартные вместимости для рюкзаков, мешков, седельных сумок, колчанов и походной упряжи, которые уже есть у этого персонажа.
+ACKS-EQUIPMENT.container.annotated => Отмечено предметов: {n}.
+ACKS-EQUIPMENT.container.noneYet => У этого персонажа пока нет контейнеров. Используйте «Отметить переносную тару», чтобы пометить рюкзаки и мешки, которые уже есть у персонажа, или элемент управления с иконкой коробки рядом с предметом, чтобы сделать контейнером любой предмет.
+ACKS-EQUIPMENT.container.emptyHint => пусто — перетащите сюда снаряжение, чтобы уложить его
+ACKS-EQUIPMENT.container.allStowed => Ничего не несётся отдельно.
+ACKS-EQUIPMENT.container.takeOut => Достать из контейнера
+ACKS-EQUIPMENT.container.empty => Опустошить контейнер (содержимое останется у персонажа)
+ACKS-EQUIPMENT.container.emptied => Достано предметов из {name}: {n}.
+ACKS-EQUIPMENT.container.setDown => Поставить этот контейнер и всё его содержимое на землю
+ACKS-EQUIPMENT.container.make => Сделать контейнером
+ACKS-EQUIPMENT.container.makeTitle => Вместимость контейнера — {name}
+ACKS-EQUIPMENT.container.makeConfirm => Сделать контейнером
+ACKS-EQUIPMENT.container.capacityPrompt => Вместимость в стоунах (0 — без ограничений).
+ACKS-EQUIPMENT.container.unmake => Больше не считать контейнером
+ACKS-EQUIPMENT.container.wornHint => Надето или в руках — перед укладкой будет снято.
+ACKS-EQUIPMENT.container.correction => Применены поправки по правилам: {stone} ст {direction} (походная упряжь / колчан для лука).
+ACKS-EQUIPMENT.container.ignored => не учтено
+ACKS-EQUIPMENT.container.added => добавлено
+ACKS-EQUIPMENT.container.noActor => Сначала выберите токен или назначьте персонажа.
+ACKS-EQUIPMENT.container.foreignItem => Уложить можно только снаряжение, которое уже есть у этого персонажа.
+ACKS-EQUIPMENT.container.overCapacity => {container} превышает свою вместимость в {capacity} стоунов.
+ACKS-EQUIPMENT.container.storeFailed.notAContainer => {container} не является контейнером.
+ACKS-EQUIPMENT.container.storeFailed.selfContained => Нельзя поместить предмет сам в себя.
+ACKS-EQUIPMENT.container.storeFailed.notStowable => {item} нельзя уложить в контейнер.
+ACKS-EQUIPMENT.container.storeFailed.cycle => {container} уже находится внутри {item} — это создаст вложение по кругу.
+ACKS-EQUIPMENT.container.storeFailed.locked => {container} заперт — сначала откройте его.
+ACKS-EQUIPMENT.container.storeFailed.refused => {container} не принимает {item}: {message}
+ACKS-EQUIPMENT.escape.notify.burnRelay => Данные об уроне от огня не импортированы, поэтому Арбитр поджигает паутину на {name}.
+ACKS-EQUIPMENT.escape.dialog.target => Цель
+ACKS-EQUIPMENT.escape.dialog.noFigure => На этом существе нет значения «Выбивание дверей» ({page}).
+ACKS-EQUIPMENT.escape.option.cutFree => Рассечь путы
+ACKS-EQUIPMENT.escape.option.cutWeb => Разрезать паутину
+ACKS-EQUIPMENT.escape.option.burn => Поджечь паутину
+ACKS-EQUIPMENT.escape.press.cutFree => Рассечь путы
+ACKS-EQUIPMENT.escape.press.cutFreeCount => Рассечь путы {dealt} / {needed}
+ACKS-EQUIPMENT.escape.press.cutWeb => Разрезать
+ACKS-EQUIPMENT.escape.press.burn => Поджечь
+ACKS-EQUIPMENT.escape.menu.cutFree => Нанесённый урон
+ACKS-EQUIPMENT.escape.menu.cutWeb => Бросок атаки
+ACKS-EQUIPMENT.escape.menu.burn => Бросок атаки
+ACKS-EQUIPMENT.escape.tip.cutFree => Нанесённый урон тому, что удерживает, засчитывается к необходимому значению ({target}): {parts}
+ACKS-EQUIPMENT.escape.tip.cutWeb => Бросок атаки оружием, требуется {target}: {parts}
+ACKS-EQUIPMENT.escape.tip.burn => Бросок атаки в ближнем или дальнем бою, требуется {target}: {parts}
+ACKS-EQUIPMENT.escape.figure.ac => КБ {ac}
+ACKS-EQUIPMENT.escape.part.ac => Против КБ
+ACKS-EQUIPMENT.escape.part.acTyped => Против КБ, введённого при нажатии
+ACKS-EQUIPMENT.escape.part.needed => Необходимый урон
+ACKS-EQUIPMENT.escape.part.neededTyped => Необходимый урон, как введён
+ACKS-EQUIPMENT.escape.part.dealtRow => Нанесено ранее · сейчас
+ACKS-EQUIPMENT.escape.part.attackWith => Бросок атаки, {weapon}
+ACKS-EQUIPMENT.escape.part.attackBare => Бросок атаки, собственная атака существа
+ACKS-EQUIPMENT.escape.part.sheetAttack => Бросок атаки, с бланка
+ACKS-EQUIPMENT.escape.holder.ablaze.one => горит, остался {n} раунд
+ACKS-EQUIPMENT.escape.holder.ablaze.other => горит, раундов осталось: {n}
+ACKS-EQUIPMENT.escape.holder.ablazeBare => горит
+ACKS-EQUIPMENT.escape.holder.webs => опутано паутиной
+ACKS-EQUIPMENT.escape.card.weaponWarn => {weapon} не содержит указания на особый рубящий урон; Арбитр решает, перережет ли оно ({page}).
+ACKS-EQUIPMENT.escape.card.ownAttack => Собственная атака существа
+ACKS-EQUIPMENT.escape.outcome.freed => {dealt} из {needed} · {condition} снято
+ACKS-EQUIPMENT.escape.outcome.cutting => {dealt} из {needed} · по-прежнему {condition}
+ACKS-EQUIPMENT.escape.outcome.cutAway => Попадание · {cause} разрезано
+ACKS-EQUIPMENT.escape.outcome.cutMissed => Промах · {cause} держится
+ACKS-EQUIPMENT.escape.outcome.ablaze => Попадание · {cause} горит
+ACKS-EQUIPMENT.escape.outcome.burnMissed => Промах · {cause} не загорается
+ACKS-EQUIPMENT.escape.notify.figure => Необходимое значение отсутствует или непригодно; бросок не выполнен.
+ACKS-EQUIPMENT.escape.notify.noClock => Не удалось создать таймер горения, поэтому паутина не горит.
+ACKS-EQUIPMENT.escape.dialog.weapon => Оружие
+ACKS-EQUIPMENT.escape.dialog.weaponHint => Оружие, у которого указан особый рубящий урон; можно выбрать любое другое, Арбитр решает ({page}).
+ACKS-EQUIPMENT.escape.dialog.qualifies => {name} · указан особый рубящий урон
+ACKS-EQUIPMENT.escape.dialog.none => Нет
+ACKS-EQUIPMENT.escape.dialog.attackKind => Атака
+ACKS-EQUIPMENT.escape.dialog.melee => Ближний бой
+ACKS-EQUIPMENT.escape.dialog.missile => Дальний бой
+ACKS-EQUIPMENT.escape.dialog.item => Оружие для бонуса (необязательно)
+ACKS-EQUIPMENT.escape.dialog.ac => Класс брони
+ACKS-EQUIPMENT.escape.dialog.noAc => Для этого не импортирован класс брони ({page}).
+ACKS-EQUIPMENT.escape.dialog.fireDamage => Урон от огня за раунд
+ACKS-EQUIPMENT.escape.dialog.noFireDamage => Урон от огня не импортирован ({page}). Кости в формате NdM.
+ACKS-EQUIPMENT.escape.dialog.fireRounds => Раундов горения
+ACKS-EQUIPMENT.escape.dialog.noFireRounds => Количество раундов не импортировано ({page}).
+ACKS-EQUIPMENT.escape.dialog.dealt => Урон, нанесённый сейчас
+ACKS-EQUIPMENT.escape.dialog.dealtHint => Урон, нанесённый тому, что удерживает это существо ({page}).
+ACKS-EQUIPMENT.escape.dialog.needed => Необходимый урон
+ACKS-EQUIPMENT.escape.dialog.neededHint => Сохраняется для этого ограничения и предлагается снова ({page}).
+ACKS-EQUIPMENT.escape.dialog.cut => Разрезать
+ACKS-EQUIPMENT.escape.fire.source => Горящая паутина
+ACKS-EQUIPMENT.escape.free.chip => Освободить
+ACKS-EQUIPMENT.escape.free.chipTip => Разрезать или поджечь паутину на {names}, существе, выбранном целью ({page}): атаку совершает это существо.
+ACKS-EQUIPMENT.escape.free.row => {option} · {cause} на {held}
+ACKS-EQUIPMENT.escape.free.none => Ни одно выбранное целью существо не опутано паутиной.
+ACKS-EQUIPMENT.escape.card.freer => {freer} освобождает {held}
+ACKS-EQUIPMENT.escape.card.gone => К моменту записи результата удержание уже исчезло или паутина уже горит; ничего не изменилось.
+ACKS-EQUIPMENT.escape.card.barred => {name} находится в состоянии {conditions}, что исключает его атаку {kind} (RR 507-515). Нажатие выполнено от Арбитра.
+ACKS-EQUIPMENT.escape.card.refused => Не записано: {why}; ничего не изменилось.
+ACKS-EQUIPMENT.escape.card.inFlight => Другое нажатие на эту паутину уже записывается; ничего не изменилось.
+ACKS-EQUIPMENT.escape.card.notWritten => Не записано: {why}. Арбитр применяет это вручную.
+ACKS-EQUIPMENT.escape.why.noGm => арбитр не подключён
+ACKS-EQUIPMENT.escape.why.relay => клиент Арбитра не ответил
+ACKS-EQUIPMENT.escape.why.notOwner => это существо не ваше
+ACKS-EQUIPMENT.escape.why.barred => состояния освобождающего существа исключают его атаку
+ACKS-EQUIPMENT.escape.why.verdict => бросок не соответствует значениям
+ACKS-EQUIPMENT.escape.why.fire => данные об огне не импортированы
+ACKS-EQUIPMENT.escape.why.write => запись не удалась
+ACKS-EQUIPMENT.lock.bashCard => Вскрытие {name} силой
+ACKS-EQUIPMENT.lock.bashBreaks => Это ломается и открывается.
+ACKS-EQUIPMENT.lock.bashed => {name}: вскрыто силой.
+ACKS-EQUIPMENT.lock.bashedSpilled => {name}: вскрыто силой; выпадает предметов: {n}.
+ACKS-EQUIPMENT.lock.bashedFragile => {name}: разбито вдребезги; уничтожено предметов внутри: {n}.
+ACKS-EQUIPMENT.lock.notLocked => Это не заперто.
+ACKS-EQUIPMENT.lock.bypassWarn => {name} заперто, а {actor} не носит ни одного его ключа. Игрок не мог бы {action}; действие выполняется от имени Арбитра.
+ACKS-EQUIPMENT.lock.bypassBlocked => {name} заперто, а {actor} не носит ни одного его ключа, поэтому невозможно {action}.
+ACKS-EQUIPMENT.lock.bypassAction.unlock => отпереть его
+ACKS-EQUIPMENT.lock.bypassAction.empty => опустошить его
+ACKS-EQUIPMENT.lock.bypassAction.unmake => перестать считать его контейнером
+ACKS-EQUIPMENT.lock.bypassAction.consolidate => взять из него
+ACKS-EQUIPMENT.lock.manual.noAbilitiesModule => Совершить бросок {ability} самостоятельно — бросатель способностей недоступен, поэтому автоматический бросок невозможен.
+ACKS-EQUIPMENT.lock.manual.noThrow => Для {ability} нет броска на этом месте. Подключить свою книгу или совершить бросок самостоятельно.
+ACKS-EQUIPMENT.lock.manual.unresolved => Бросок совершён — цель не удалось определить здесь, поэтому Арбитр решает, откроется ли {name}.
+ACKS-FORMATION.settlement.clock.day => Часы показывают {time}: день, свет с {dawn} до {dusk}.
+ACKS-FORMATION.settlement.clock.night => Часы показывают {time}: затемно, свет с {dawn} до {dusk}.
+ACKS-FORMATION.settlement.clock.unread => Мировые часы не имеют календаря, чтобы определить час, поэтому считается, что сейчас день. Выберите «Днём» или «Затемно».
+ACKS-FORMATION.settlement.clock.overridden => Задано вручную; часы показывают {time}.
+ACKS-HENCHMEN.outcome.escape => Побег
+ACKS-INFLUENCE.mode.irrefusable.escape => Побег ({cite})
+ACKS-MONSTERS.statblock.intro => Каждый бросок с целевым и составом. Строка сама по себе — кнопка; закрепление держит её на сложенной карточке. Значения задаются на вкладках «Классификация» и «Экология».
+ACKS-MONSTERS.statblock.group.saves => Спасброски
+ACKS-MONSTERS.statblock.group.reactions => Реакции
+ACKS-MONSTERS.statblock.group.encounter => Встреча
+ACKS-MONSTERS.statblock.group.attacks => Атаки
+ACKS-MONSTERS.statblock.group.hitPoints => Очки Здоровья
+ACKS-MONSTERS.statblock.group.abilities => Способности
+ACKS-MONSTERS.statblock.group.movement => Движение
+ACKS-MONSTERS.statblock.group.senses => Чувства
+ACKS-MONSTERS.statblock.group.load => Нагрузка
+ACKS-MONSTERS.statblock.group.defences => Обороны
+ACKS-MONSTERS.statblock.group.spells => Заклинания
+ACKS-MONSTERS.statblock.defence.immune => Неуязвимый
+ACKS-MONSTERS.statblock.defence.resist => Устойчивый
+ACKS-MONSTERS.statblock.defence.susceptible => Уязвимый
+ACKS-MONSTERS.statblock.note.savesAs => как {cls} {level}
+ACKS-MONSTERS.statblock.note.ecologyPen => задаётся на вкладке «Экология»
+ACKS-MONSTERS.statblock.note.attacks => бросок {n}+
+ACKS-MONSTERS.statblock.note.attacksNoThrow => бросок
+ACKS-MONSTERS.statblock.note.abilities => с броском навыка; остальные строки выводятся
+ACKS-MONSTERS.statblock.note.movement => бой / бег, в футах
+ACKS-MONSTERS.statblock.note.senses => радиус в футах
+ACKS-MONSTERS.statblock.note.load => {stone} из {normal} ст · макс {max}
+ACKS-MONSTERS.statblock.note.loadNoMax => {stone} из {normal} ст
+ACKS-MONSTERS.statblock.note.loadUnset => задайте обычную нагрузку на вкладке «Классификация»
+ACKS-MONSTERS.statblock.note.defencesPen => задаётся на вкладках «Обороны» и «Магия»
+ACKS-MONSTERS.statblock.note.casts => как {cls} {level}
+ACKS-MONSTERS.statblock.row.reaction => Реакция
+ACKS-MONSTERS.statblock.row.surpriseOthers => Внезапность у остальных
+ACKS-MONSTERS.statblock.row.avoidSurprise => Избегать внезапности
+ACKS-MONSTERS.statblock.row.dungeon => Подземелья
+ACKS-MONSTERS.statblock.row.wilderness => Дикая местность
+ACKS-MONSTERS.statblock.row.lair => В логове
+ACKS-MONSTERS.statblock.row.treasure => Сокровища
+ACKS-MONSTERS.statblock.row.wandering => блуждание {n}
+ACKS-MONSTERS.statblock.row.inLair => в логове {n}
+ACKS-MONSTERS.statblock.row.inUnits => В отрядах, не телах, поэтому эта строка не бросает.
+ACKS-MONSTERS.statblock.row.treasureLinked => тип {type} — берите из связанной таблицы
+ACKS-MONSTERS.statblock.row.treasureType => тип {type} — таблица не связана
+ACKS-MONSTERS.statblock.row.treasureNone => значений нет
+ACKS-MONSTERS.statblock.row.noAttacks => Атаки ещё нет — добавьте оружейные элементы на вкладке «Атаки».
+ACKS-MONSTERS.statblock.row.natural => естественное
+ACKS-MONSTERS.statblock.row.extraordinary => особый
+ACKS-MONSTERS.statblock.row.damageWithMod => {formula} из атаки, {mod} из собственного модификатора урона существа, который система прибавляет к каждому броску боя и дальнобоя
+ACKS-MONSTERS.statblock.row.damageWithBonus => {bonus} из собственного бонуса урона этого атаки
+ACKS-MONSTERS.statblock.row.rollHp => Очки Здоровья
+ACKS-MONSTERS.statblock.row.rollHpLine => бросаются по рейтингу костей здоровья; задают текущее и максимальное
+ACKS-MONSTERS.statblock.row.noAbilities => Способности ещё нет — добавьте их на вкладке «Способности».
+ACKS-MONSTERS.statblock.row.noSpeeds => Скорости не записаны.
+ACKS-MONSTERS.statblock.row.hover => парит
+ACKS-MONSTERS.statblock.row.noSenses => Чувства не записаны.
+ACKS-MONSTERS.statblock.row.rider => Носитель
+ACKS-MONSTERS.statblock.row.riderLine => {name} — тело и снаряжение
+ACKS-MONSTERS.statblock.row.slot => L{level} {used}/{max}
+ACKS-MONSTERS.statblock.row.spellsTab => Заклинания
+ACKS-MONSTERS.statblock.row.lairFlavor => В логове? ({n}%)
+ACKS-MONSTERS.statblock.tip.throwMoved => Бросок {value}+: {base}+ этого члена {baseHd} КЗ, сдвинут до {hd} КЗ за счёт добавлений броска атаки к {rows} строкам ({cite})
+ACKS-MONSTERS.statblock.tip.throwLadder => Бросок {value}+: строка {hd} КЗ лестницы броска атаки ({cite})
+ACKS-MONSTERS.statblock.tip.throwMissing => RR ch. 6
+ACKS-MONSTERS.statblock.tip.ladderOverride => лестница самого Арбитра
+ACKS-MONSTERS.statblock.tip.savesMoved => Сейсы как {cls} {level}: уровень {baseLevel} члена {baseHd} КЗ, сдвинут за счёт уровней сейсов между {baseHd} и {hd} КЗ (MM ch. 4, Тип монстра)
+ACKS-MONSTERS.statblock.tip.leaderPrinted => Фигуры лидера как напечатано ({cite})
+ACKS-MONSTERS.statblock.tip.leaderDerived => Фигуры лидера из процедуры лидера AXIOMS ({cite}): {hd} КЗ, {rows} шагов лестницы лидера от {baseHd}{carried}; КБ {ac}, {baseAc} {acAdd} члена; урон {damage}, {baseDamage} {damageAdd} члена; очки здоровья, брошенные по рейтингу костей здоровья
+ACKS-MONSTERS.statblock.tip.leaderCarried => , бонус очков здоровья перенесён
+ACKS-MONSTERS.statblock.tip.leaderMultiplied => , его бонус очков здоровья умножен на {factor}
+ACKS-MONSTERS.statblock.tip.leaderDerivedEdited => Лидер построен по процедуре лидера AXIOMS ({cite}); его класс брони или урон изменён с тех пор
+ACKS-MONSTERS.statblock.tip.acPrinted => Класс брони {ac}, у лидера как напечатано ({cite})
+ACKS-MONSTERS.statblock.tip.acDerived => Класс брони {ac}: {baseAc} {acAdd} члена для его ранга, по процедуре лидера AXIOMS ({cite})
+ACKS-MONSTERS.statblock.tip.acKit => Класс брони {ac}, строка отряда {label} как напечатано ({cite})
+ACKS-MONSTERS.statblock.tip.acKitLeader => Класс брони {ac}: {base} строки отряда {label} ({cite}) {step} для класса брони лидера {leaderAc} относительно {memberAc} воина, вычислено при генерации
+ACKS-MONSTERS.statblock.tip.acKitNatural => Класс брони {ac}: естественный класс брони вида, без брони ({cite}), вычислено при генерации
+ACKS-MONSTERS.statblock.tip.acKitNaturalLeader => Класс брони {ac}: естественный класс брони вида {base}, без брони ({cite}), {step} для класса брони лидера {leaderAc} относительно {memberAc} воина, вычислено при генерации
+ACKS-MONSTERS.statblock.tip.kitFigure => Из строки отряда {label} ({cite})
+ACKS-MONSTERS.statblock.tip.damageKitLeader => Модификатор урона {damage}: {base} строки отряда {label} ({cite}) {step} для модификатора урона лидера {leaderDamage} относительно {memberDamage} воина, вычислено при генерации
+ACKS-MONSTERS.statblock.tip.dieConverted => Как каток: {die} ({cite})
+ACKS-MONSTERS.statblock.tip.dieTable => Урон {die}: строка {row} таблицы лидера ({cite}). Модификатор урона с оружием существа {mod} прибавляется к каждому броску, а собственный бонус урона этого атаки {takeBack} отнимается
+ACKS-MONSTERS.statblock.tip.orgFigure => {value}: {base} {parts} ({cite})
+ACKS-MONSTERS.statblock.tip.leaderTable => Фигуры лидера из таблицы лидера ({cite}): {hd} КЗ, класс брони {ac} ({armour})
+ACKS-MONSTERS.statblock.tip.leaderTableEdited => Фигуры лидера из таблицы лидера ({cite}), так как отредактировано
+ACKS-MONSTERS.statblock.tip.acTable => Класс брони {ac}, таблица лидера ({armour}, {cite})
+> build · flint-v1.1-free
+[0m$ [0mcd work && python3 - <<'EOF'
+import json
+src=json.load(open('source/ACKS-EQUIPMENT.04.json'))
+print('src keys',len(src))
+import glob
+for f in sorted(glob.glob('translated/ACKS-EQUIPMENT.*.json')):
+    d=json.load(open(f))
+    common=[k for k in src if k in d]
+    print(f,len(d),'common with .04:',len(common))
+    if common:
+        for k in common[:5]: print('   ',k,'=>',d[k])
+EOF
+src keys 250
+translated/ACKS-EQUIPMENT.01.json 250 common with .04: 0
+translated/ACKS-EQUIPMENT.02.json 250 common with .04: 0
+translated/ACKS-EQUIPMENT.03.json 250 common with .04: 0
+translated/ACKS-EQUIPMENT.05.json 108 common with .04: 0
+> build · flint-v1.1-free
+[0m$ [0mcd work/translated && python3 - <<'EOF'
+import json,glob
+need=['Judge only','Curse known','Detecting','true name','compendium','Dungeonbashing','Webbed','Refusal message','Apparent name','Automatic, no die','No figure','held by','Paralysis save','Contortionism','Keeps out','Drop To Store','Unrestricted','Refusal message','Curse known','Locked containers','Refused','refused with','A bash is','Pick the lock','Break it open','Held: ways out','held by','Is not yours','is jammed','jammed','Curse known','Curse','Detected','Revealed','Unrevealed','No true name','Given name','trueLine','what it is cursed','Judge\'s mark']
+seen=set()
+for f in glob.glob('*.json'):
+    d=json.load(open(f))
+    for k,v in d.items():
+        for n in need:
+            if n in v or n in k:
+                s=f"{k} => {v}"
+                if s not in seen: seen.add(s); print(s)
+EOF
+ACKS-FORMATION.traps.markerRevealed => Теперь группа видит эту ловушку.
+ACKS-LIB.stack.useRefused => Ничего не использовано: у {name} осталось {left}.
+ACKS-LIB.stack.useRefusedBlind => Ничего не использовано: это больше, чем вмещает {name}.
+ACKS-HENCHMEN.posting.feeRefused => Поиск {name} в {location} завершён: плату за эту неделю не удалось внести.
+ACKS-TREASURE.toggle.forceCursed => Помечать как проклятые
+ACKS-TREASURE.toggle.forceCursedHint => При открытии помечает все магические предметы как проклятые, поэтому предмет, взятый из котла, создаётся проклятым.
+ACKS-TREASURE.audit.forceCursed => Помечено проклятыми {n} магических предметов:
+ACKS-IMPORTER.ui.textCountRefused => Отклонено: {count}
+ACKS-IMPORTER.ui.textCountRefusedTip => Книги, файл которых проверка в этом сеансе не приняла. Из них ничего не читается.
+ACKS-IMPORTER.ui.textChipRefused => Отклонено
+ACKS-IMPORTER.ui.textLineRefused => Файл на сервере — не тот, что был размещён; из него ничего не читается. Удалите его, затем добавьте правильный файл из строки книги ниже.
+ACKS-IMPORTER.ui.textLineRefusedGone => Файл больше не находится на сервере; из него ничего не читается. Удалите его, затем снова добавьте из строки книги ниже.
+ACKS-IMPORTER.ui.textLineRefusedOther => Файл на сервере не удалось проверить; из него ничего не читается. Удалите его, затем снова добавьте из строки книги ниже.
+ACKS-IMPORTER.ui.textTipRefusedSize => Проверено в этом сеансе: сервер сообщает {length} байт для {name}; книга была размещена с размером {bytes}.
+ACKS-IMPORTER.ui.textTipRefusedGone => Проверено в этом сеансе: сервер ответил {status} для {name}.
+ACKS-IMPORTER.ui.textTipRefusedWrong => Проверено в этом сеансе: {name} открывается как другая книга.
+ACKS-IMPORTER.ui.textTipRefusedOther => Проверено в этом сеансе: {name} не удалось подтвердить как размещённую книгу.
+ACKS-IMPORTER.ui.readRefused => {book}: файл на сервере — не тот, что был размещён; ничего не сохранено.
+ACKS-IMPORTER.ui.readRefusedGone => {book}: файл больше не находится на сервере; ничего не сохранено.
+ACKS-IMPORTER.ui.repairRefusedHint => Оставленное не было записано: в этом мире нет текста его книги и её PDF отсутствует на этом клиенте, страница больше не совпадает или запись не удалась (подробности в консоли). Подключите книгу и выполните исправление снова.
+ACKS-EQUIPMENT.notify.namedRevealed => {item} откликается на своё истинное имя — его полные силы пробуждаются.
+ACKS-EQUIPMENT.weaponSwitch.pickUpRefused => {name} не смог поднять {item}.
+ACKS-CHARACTER.wounds.deleteRefused => {name} — записанная рана, она остаётся: удалить её из строки через «Бланк персонажа» → вкладка «Эффекты» → «Раны и шрамы» или подавить её там.
+ACKS-IMPORTER.ui.repairMergedOrgsRefused => пропущено (страница не совпала с шаблоном): {n}
+ACKS-IMPORTER.posts.noticeRefused => {post}: часть публикации изменилась, поэтому строки {rows} не были прочитаны.
+ACKS-IMPORTER.ui.adventuresMapsRefused => {n} карт(ы) не перестроено для их Приключения (смотри консоль)
+ACKS-IMPORTER.ui.scenesZonesRefused => {n} зон(ов) встреч отклонены (страница не совпала с кулинарным набором или ни одна ячейка карты не лежит внутри контура)
+ACKS-IMPORTER.ui.scenesLinksRefused => {n} связей между картами отклонены (карта, которую они назвать, отсутствует в кулинарном наборе)
+ACKS-MAGIC.cast.notice.recurRefused => Подсказка не применена: {reason}.
+ACKS-MAGIC.cast.line.summonRefused => Существа не призваны: {reason}
+ACKS-MAGIC.cast.line.sealRefused => Дверь не запечатана: {reason}
+ACKS-MAGIC.cast.notice.undoRefused => Отмена отклонена: вы не владеете ни заклинателем, ни {name}.
+ACKS-MAGIC.sacrifice.finding.sapientRefused => {name}: отказано из-за мировоззрения заклинателя.
+ACKS-MARKETS.trade.error.payoutRefused => Этот рынок не может оплатить это. Ничего не продано.
+ACKS-MONSTERS.generator.dropRefused => Это не шаблон семьи и не монстр.
+ACKS-MONSTERS.generator.placeRefused => Это не место, принадлежащее этому столу.
+ACKS-FORMATION.crossing.endRefused.stuck => Переход остаётся открытым: {names} всё ещё застряли.
+ACKS-FORMATION.crossing.endRefused.drowning => Переход остаётся открытым: {names} всё ещё тонут.
+ACKS-EQUIPMENT.itemSheet.lock.jammed => Заклинен
+ACKS-EQUIPMENT.itemSheet.lock.jammedHint => В замке сломалась отмычка.
+> build · flint-v1.1-free
+[0m$ [0mcd work/translated && python3 - <<'EOF'
+import json,glob
+need=['парализ','паутин','замок','закрыт','вскрытие','взлом','блок','вместимость','нагрузк','стоун','ст.','компендиум','выбивание']
+seen=set()
+for f in glob.glob('*.json'):
+    d=json.load(open(f))
+    for k,v in d.items():
+        for n in need:
+            if n in v or n in k:
+                s=f"{k} => {v}"
+                if s not in seen: seen.add(s)
+print('\n'.join(sorted(seen)))
+EOF
+ACKS-ABILITIES.roll.circumstance.refused => {name} блокирует этот бросок. Ничего не брошено.
+ACKS-ABILITIES.roll.circumstance.warned => Внимание: {name} блокирует этот бросок.
+ACKS-BATTLEMAP.apply.tokensTip => Подгоняет размер каждого токена на этой сцене под его габарит при ячейке сцены. Токены группы, маркеры, заблокированные токены и токены, чей габарит не импортируется, сохраняют свой размер.
+ACKS-CHARACTER.effects.shutterClosed => Заслонка фонаря закрыта
+ACKS-CHARACTER.pdf.export.done => Данные {name} записаны в лист.
+ACKS-CHARACTER.pdf.field.encumbrance => Нагрузка (стоун)
+ACKS-CHARACTER.source.none => Создано в этом мире; источник в компендиуме не записан.
+ACKS-CHARACTER.vitals.band.weight => {range} стоун
+ACKS-CHARACTER.vitals.outside => {n} стоун выходит за диапазон размера «{size}» ({cite}).
+ACKS-CHARACTER.vitals.stone => {n} стоун
+ACKS-CHARACTER.vitals.unit => стоун
+ACKS-CHARACTER.wounds.label.load => Нагрузка +{stone} стоун
+ACKS-CLASSES.sheet.dropHere => Перетащите предмет «Навык» (способность) с вкладки «Предметы» или из компендиума на этот список.
+ACKS-CLASSES.sheet.templates.enc => Примечание о нагрузке
+ACKS-DOMAINS.hint.revealed => Показывать значение земли игрокам, которые могут читать этот лист.
+ACKS-DOMAINS.sheet.holdingsEmpty => Нет занятых мест.
+ACKS-EQUIPMENT.container.capacityPrompt => Вместимость в стоунах (0 — без ограничений).
+ACKS-EQUIPMENT.container.encumbrance => Общая нагрузка:
+ACKS-EQUIPMENT.container.overCapacity => {container} превышает свою вместимость в {capacity} стоунов.
+ACKS-EQUIPMENT.escape.card.gone => К моменту записи результата удержание уже исчезло или паутина уже горит; ничего не изменилось.
+ACKS-EQUIPMENT.escape.card.inFlight => Другое нажатие на эту паутину уже записывается; ничего не изменилось.
+ACKS-EQUIPMENT.escape.fire.source => Горящая паутина
+ACKS-EQUIPMENT.escape.free.chipTip => Разрезать или поджечь паутину на {names}, существе, выбранном целью ({page}): атаку совершает это существо.
+ACKS-EQUIPMENT.escape.free.none => Ни одно выбранное целью существо не опутано паутиной.
+ACKS-EQUIPMENT.escape.holder.webs => опутано паутиной
+ACKS-EQUIPMENT.escape.notify.burnRelay => Данные об уроне от огня не импортированы, поэтому Арбитр поджигает паутину на {name}.
+ACKS-EQUIPMENT.escape.notify.noClock => Не удалось создать таймер горения, поэтому паутина не горит.
+ACKS-EQUIPMENT.escape.option.burn => Поджечь паутину
+ACKS-EQUIPMENT.escape.option.cutWeb => Разрезать паутину
+ACKS-EQUIPMENT.helm.cycle => Тип шлема — нажмите, чтобы сделать его тяжёлым (закрытым).
+ACKS-EQUIPMENT.helm.heavy => Тяжёлый (закрытый)
+ACKS-EQUIPMENT.itemLoss.acTip => {stones} полных стоунов урона по {per} AC за стоун. {cite}
+ACKS-EQUIPMENT.itemLoss.atRisk => стоунов снаряжения под угрозой ({type}{rear}).
+ACKS-EQUIPMENT.itemLoss.damageTip => {weight} стоун; тяжёлый предмет начинается с {heavy} стоунов и выше. {cite}
+ACKS-EQUIPMENT.itemLoss.damagedLine => получает {stones} стоунов урона
+ACKS-EQUIPMENT.itemLoss.destroyTip => {weight} стоун — в пределах {light} стоунов, до которых доходит лёгкий предмет. {cite}
+ACKS-EQUIPMENT.itemLoss.factTip => {weight} стоун. Лёгкий — до {light} стоунов, тяжёлый — от {heavy} стоунов. {cite}
+ACKS-EQUIPMENT.itemLoss.marredTip => {weight} стоун — в пределах {light} стоунов лёгкого предмета, но когда предел был достигнут, оставалось лишь {left} стоун урона. {cite}
+ACKS-EQUIPMENT.itemLoss.state.damaged => Повреждён стоуном
+ACKS-EQUIPMENT.itemLoss.unplacedTip => {weight} стоун — между {light} и {heavy} стоунами. Для такого веса в импорте нет правила, поэтому решение принимает Арбитр. {cite}
+ACKS-EQUIPMENT.itemSheet.band.perStone => На стоун
+ACKS-EQUIPMENT.itemSheet.band.perStoneHint => Сколько таких предметов весит один стоун. Пустое значение — вес считается как у монет в системе.
+ACKS-EQUIPMENT.itemSheet.band.weightHint => Вес в шестых стоуна. Шесть на стоун. Если у предмета указан размер связки, это вес одной связки.
+ACKS-EQUIPMENT.itemSheet.editor.source => Источник из компендиума и опознание
+ACKS-EQUIPMENT.itemSheet.field.perStone => На стоун
+ACKS-EQUIPMENT.itemSheet.field.perStoneHint => Сколько таких предметов весит один стоун. Пустое значение — вес считается как у монет в системе.
+ACKS-EQUIPMENT.itemSheet.lock.pick => Бросок взлома
+ACKS-EQUIPMENT.itemSheet.lock.pickHint => Модификатор к броску взлома.
+ACKS-EQUIPMENT.itemSheet.rolls.row.pick => Вскрыть замок
+ACKS-EQUIPMENT.itemSheet.rolls.row.pickLine => Бросок взлома
+ACKS-EQUIPMENT.light.shutter => Открыть / закрыть заслонку фонаря
+ACKS-EQUIPMENT.props.relief => Удерживает (стоун)
+ACKS-EQUIPMENT.settings.overlayEnclosingHelm.hint => Применяет модификаторы закрытого шлема к его носителю (RR p.140).
+ACKS-EQUIPMENT.settings.overlayEnclosingHelm.name => Оверлей: закрытый шлем
+ACKS-EQUIPMENT.settings.proficiencyEnforcement.hint => Применять ли штрафы за отсутствие навыков владения оружием, доспехами и боевыми стилями (неумелое использование). Положительные эффекты персонажей ACKS Abilities — «Изящное владение оружием», стиль специализации, выборы «Боевой подготовки»/«Тренировки в доспехах», «Любимое оружие» — всегда применяются через мост независимо от этой настройки. «Всегда применять» берёт владения каждого персонажа из его класса (бланк персонажа → вкладка «Характеристики» → блок «Владения») и из импортированных способностей-навыков. «Автоматически» оставляет штрафы выключенными, пока загружена функция ACKS Abilities этого модуля, а эта функция загружена всегда, поэтому «Автоматически» действует как «Никогда не применять».
+ACKS-EQUIPMENT.settings.proficiencyEnforcement.on => Всегда применять — владения берутся из класса (бланк персонажа → вкладка «Характеристики» → блок «Владения») и импортированных способностей-навыков (по умолчанию)
+ACKS-EQUIPMENT.variant.prompt => Выберите, какой это щит. Его бонус AC, нагрузка и варианты носки определяются выбранным вариантом.
+ACKS-EQUIPMENT.variations.hint.weight6 => Шесть на стоун. Отрицательное значение делает предмет легче.
+ACKS-EQUIPMENT.weaponSwitch.away.note => Не учитывается в нагрузке и в руках
+ACKS-FACTIONS.sheet.holdingAdded => {name} — одно из её мест.
+ACKS-FORMATION.app.orderTip.enc => Нагрузка: {enc} из {max} стоунов, как считает бланк
+ACKS-FORMATION.app.orderTip.encCarried => Нагрузка: {base} стоунов собственного имущества и доля поваленного {share} стоунов, которую несут, {eff} из {max} стоунов
+ACKS-FORMATION.app.orderTip.speedShare => включает долю поваленного в {share} стоунов, которую несут
+ACKS-FORMATION.app.orderTip.trainPaceLoad => {name}: {feet}' за ход при нагрузке {load} стоунов, по собственным уровням нагрузки и скорости ({cite})
+ACKS-FORMATION.app.shieldHint => Закрыть или открыть заслонку этого фонаря. Пока она закрыта, модуль считает, что света нет, но время горения продолжает идти. Для карты группы нужен открытый источник света (RR equipment).
+ACKS-FORMATION.app.shieldedBadge => закрыт
+ACKS-FORMATION.forageRun.foundStone => {kind}: найдено {amount} стоунов, за попыток: {throws}.
+ACKS-FORMATION.traps.disarmHastyTitle => Поспешный взлом ловушки
+ACKS-FORMATION.traps.disarmMethodicalTitle => Методичный взлом ловушки
+ACKS-FORMATION.traps.hint.triggerOn => Ловушка срабатывает при выпадении на тайной кости значения не выше этого числа (RR гл. 6, «Ловушки и взлом ловушек»). Оставьте пустым, чтобы использовать импортированное значение; 0 — никогда.
+ACKS-FORMATION.traps.ref.trap => RR гл. 6, «Ловушки и взлом ловушек»
+ACKS-FORMATION.traps.tipReach => Досягаемость взлома ({page})
+ACKS-FORMATION.traps.wallTrapHint => Перетащите предмет-ловушку в эту строку, чтобы заложить её на стене. Сама по себе ловушка ничего не блокирует; она останавливает группу, когда её находят или когда она срабатывает.
+ACKS-HENCHMEN.location.mixExported => Смесь культур экспортирована как «{name}» — настройте и перетащите обратно на лист.
+ACKS-HENCHMEN.location.mixTableHint => Смесь культур для поселения. Настройте записи/веса, затем перетащите эту таблицу в блок демографии листа локации, чтобы применить.
+ACKS-HENCHMEN.posting.board.onTip => Плата за поиск: {gp} зм за {weeks} нед. (RR 162). Нажмите, чтобы закрыть это объявление.
+ACKS-IMPORTER.manager.tokenArt.applyTip => Назначить изображения токенов импортированным чудовищам из этого компендиума. Сначала запрашивает подтверждение с подсчётом.
+ACKS-IMPORTER.ui.applyStatsBookClosed => {book} не открыта в этом сеансе — подключите её (PoC 2 / разблокировка), чтобы заполнить {name}.
+ACKS-IMPORTER.ui.applyStatsNoStats => у этого объекта нет блока характеристик для повторного чтения — оставлены без изменений: {names}.
+ACKS-IMPORTER.ui.browseBookClosed => {book} не открыта в этом сеансе — сначала подключите её (PoC 2 / диалог разблокировки).
+ACKS-IMPORTER.ui.cookbookAllConfirm => Импортировать {n} монстр. из {book} в компендиум «{pack}»? Каждый читается из подключённого PDF, поэтому это займёт несколько минут.
+ACKS-IMPORTER.ui.cookbookDone => Импортировано в компендиум «{pack}»: {done}/{picked} (подробности в консоли).
+ACKS-IMPORTER.ui.forgetConfirm => Сбросить запомненные этим браузером расположения книг и закрыть открытые им книги? Книги на сервере и текст, сохранённый этим миром, не затрагиваются, поэтому эти книги останутся доступными, а уже импортированное в мир не удаляется.
+ACKS-IMPORTER.ui.packFailed => Не удалось открыть компендиум {type} — эти документы созданы на боковой панели. См. консоль.
+ACKS-IMPORTER.ui.reconnectFolderDenied => Разрешение не было выдано — папка останется закрытой.
+ACKS-IMPORTER.ui.reconnectGo => Разблокировать
+ACKS-IMPORTER.ui.reconnectHandle => запомнена как {where} — один клик разблокирует её.
+ACKS-IMPORTER.ui.shelfRemoved => больше не читается с сервера: её журнал и сохранённый с ним текст удалены для всех клиентов. Сам файл остаётся на месте: {path}. Клиент Арбитра, который снова откроет PDF этой книги, снова сохранит её текст.
+ACKS-INFLUENCE.settings.btaCaste.hint => Включает эффекты каст из компендиума — модификаторы реакции дварфийских каст (By This Axe). Когда выключено, они ничего не добавляют к броскам.
+ACKS-INFLUENCE.unaudited.badge => Не проверено: эти механики классифицированы автоматически по тексту книги, сверка со страницей не проводилась. Знак или условия могут быть неверны — опция предлагается снятой, а главенствует напечатанный текст.
+ACKS-LIB.library.gmOnly => Только Арбитр может перестраивать библиотеку компендиумов.
+ACKS-LIB.library.restoreBody => Вернуть {packs} компендиум(ов) в {folders} папок, объявленных игровой системой и этим модулем: наборы системы — на собственные полки системы, наборы этого модуля и всё импортированное — на его полки.
+ACKS-LIB.library.restoreCost => Любое ваше расположение будет перезаписано: папки, в которые вы перемещали наборы, пользовательский порядок, блокировки и видимость для игроков вернутся к значениям по умолчанию. Содержимое компендиумов не затрагивается, и ничего не удаляется.
+ACKS-LIB.library.restoreDone => Библиотека восстановлена: {packs} компендиум(ов) разложено по {folders} папкам; удалено пустых папок: {removed}.
+ACKS-LIB.library.restoreTitle => Восстановить библиотеку компендиумов
+ACKS-LIB.settings.attackSide.hint => Для всех мест. Определять сторону атакующего относительно цели по расположению двух токенов и повороту цели, писать строку под рядом «Направление» в диалоге атаки с пояснением, как получена сторона, и отмечать «Фланг» / «Тыл» для рукопашной атаки, когда известно направление цели. Каждый пользователь может отключить выбор для себя флажком в диалоге. Гекс-сетка не читается. Выкл.: нет определения, строки и выбора ни для кого.
+ACKS-LIB.uiPreset.prompt.acksExtras => Оформление ACKS и бланки этого модуля повсюду: бланк персонажа, бланк предмета, полный блок монстра и карточка спутника.
+ACKS-LOCATION.out.shelved => Это место находится в компендиуме. Импортируйте его в мир, чтобы разместить его обитателей.
+ACKS-LOCATION.sceneSearch.keying.tools.tip => Предметы, которые член должен нести, чтобы сделать этот бросок. Перетащите предмет из боковой панели, компендиума или бланка.
+ACKS-LOCATION.storage.dropNeedsOwner => Перетаскивайте вещи с бланка персонажа — предмет из компендиума пока никому не принадлежит.
+ACKS-MAGIC.cast.dialog.summonDrop => Перетащите существо или семейство из вкладки «Актёры», из компендиума или с карты
+ACKS-MAGIC.research.closedOn => закрыто на день {day}
+ACKS-MAGIC.research.refused.range => Диапазон — целое число дней, минимум один и максимум один пост.
+ACKS-MAGIC.spellDie.offer.entryLocked => Запись заклинания в защищённом компендиуме и не записана.
+ACKS-MARKETS.catalog.menuHint => Какие компендиумы и собственные предметы мира пополняют магазин каждого рынка на вкладке «Торговля».
+ACKS-MARKETS.merchandise.field.pricePerStoneGp => Цена за стоун (зм)
+ACKS-MARKETS.merchandise.field.priceStepGp => Шаг цены за стоун (зм)
+ACKS-MARKETS.merchandise.hint.pricePerStoneGp => Базовая цена за стоун, в зм (RR 374).
+ACKS-MARKETS.merchandise.hint.priceStepGp => Цена одного шага спроса за стоун, в зм (RR 374).
+ACKS-MARKETS.parties.ventureLine => {state} — воздействие {impact}, грузовместимость {cargo} ст., эффективный класс {marketClass}, сбор у ворот {toll} зм, тариф {tariff} зм
+ACKS-MARKETS.parties.ventureLineCity => {state} — воздействие {impact}, грузовместимость {cargo} ст., эффективный класс {marketClass}, сбор у ворот {toll} зм, пошлина {tariff} зм
+ACKS-MARKETS.trade.error.noLoads => Недостаточно перевозимых грузов — в наличии {remaining} ст.
+ACKS-MARKETS.trade.error.noRoom => В {hold} есть место только для {remaining} ст.
+ACKS-MARKETS.trade.error.noSource => Предмета с таким названием нет ни в мире, ни в компендиуме.
+ACKS-MARKETS.trade.error.notSolicited => Недостаточно запрошенного товара — доступно {remaining} ст. Потратьте день на поиск поставщиков.
+ACKS-MARKETS.ventures.buyReason => покупка {stones} ст. товара «{label}»
+ACKS-MARKETS.ventures.enterHint => Грузоподъёмность вне перечисленного выше транспорта, в стоунах: носильщики и вьючные животные. Она учитывается при расчёте у ворот (RR §VIII.6).
+ACKS-MARKETS.ventures.holdVehicle => {name}: свободно {free} ст.
+ACKS-MARKETS.ventures.labelCarrying => {label} (в наличии {held} ст.)
+ACKS-MARKETS.ventures.loadDescription => Груз товара «{label}», купленный в {location}. Одна единица — один стоун.
+ACKS-MARKETS.ventures.otherCargo => Прочая грузоподъёмность (стоуны)
+ACKS-MARKETS.ventures.quote.cityLineLoadTip => {stones} ст. по рыночной цене этого месяца, {price} зм за стоун
+ACKS-MARKETS.ventures.quote.cityTollTip => {units} × {dice} за {stones} ст. товаров, единица за {per} ст.
+ACKS-MARKETS.ventures.quote.load => {label}, {stones} ст. по {pct}%: {gp} зм
+ACKS-MARKETS.ventures.quote.loadExempt => {label}, {stones} ст.: не облагается
+ACKS-MARKETS.ventures.quote.loadThrown => {label}, {stones} ст.
+ACKS-MARKETS.ventures.quote.toll => Пошлина: {gp} зм за {stone} ст. грузоподъёмности
+ACKS-MARKETS.ventures.solicitHint => Целый день на поиск торговцев для выбранных товаров: открывает к торговле объём «базовые стоуны × влияние на рынок» и раскрывает цену.
+ACKS-MARKETS.ventures.solicitedDetail => Теперь доступно к торговле: {stones} ст. по {price} зм/ст.
+ACKS-MARKETS.ventures.tradeLine.buy => {name} купил {stones} ст. товара «{label}» в {location}
+ACKS-MARKETS.ventures.tradeLine.sell => {name} продал {stones} ст. товара «{label}» в {location}
+ACKS-MARKETS.ventures.traded => Обменяно {stones} ст. на {total} зм.
+ACKS-MARKETS.ventures.vehicleCapacity => Грузоподъёмность: {stone} ст.
+ACKS-MONSTERS.enc.barTip => Несомый вес относительно максимальной нагрузки; отметка показывает обычную нагрузку (MM p.13).
+ACKS-MONSTERS.enc.encumbered => Нагружен — сверх обычной нагрузки (MM p.13)
+ACKS-MONSTERS.enc.setLoad => задать обычную нагрузку в «Классификации»
+ACKS-MONSTERS.enc.unencumbered => Без нагрузки — полная скорость
+ACKS-MONSTERS.enc.unknown => Задать обычную нагрузку для отслеживания нагрузки
+ACKS-MONSTERS.field.loadCapacity => Макс. нагрузка (ст)
+ACKS-MONSTERS.field.loadNormal => Обычная нагрузка (ст)
+ACKS-MONSTERS.field.massStone => Масса (стоуны)
+ACKS-MONSTERS.kits.list.empty => В библиотеке нет наборов для показа. Наборы берутся из боковой панели «Предметы» и компендиумов наборов.
+ACKS-MONSTERS.kits.random.label => нет блока характеристик
+ACKS-MONSTERS.kits.refused.label => У {label} нет блока характеристик — набора не будет.
+ACKS-MONSTERS.kits.result.held.one => Задержана {n} стопка: особи на карте, нет блока характеристик или существо, которое этот пользователь не может изменить.
+ACKS-MONSTERS.kits.result.held.other => Задержано стопок: {n} — особи на карте, нет блока характеристик, или существо, которое этот пользователь не может изменить.
+ACKS-MONSTERS.kits.row.held.label => Стопка без блока характеристик не может носить набор.
+ACKS-MONSTERS.kits.row.label => Нет блока характеристик — нет набора.
+ACKS-MONSTERS.kits.tip.none => Набор не выдан. Стопка использует собственный блок характеристик своего существа.
+ACKS-MONSTERS.statblock.note.loadUnset => задайте обычную нагрузку на вкладке «Классификация»
+ACKS-TREASURE.card.weight => {n} стоун
+ACKS-TREASURE.cite.pace => RR гл. 1, Скорость и нагрузка
+ACKS-TREASURE.deal.dropHint => Из боковой панели «Актёры» или компендиума
+ACKS-TREASURE.grab.why.noLoad => нагрузка не указана
+ACKS-TREASURE.party.load => {load} из {cap} стоун · предметов: {items}
+ACKS-TREASURE.tip.memberLoad => Переносится {load} ст. из {cap} ст. грузоподъёмности: нагрузка {name} относительно максимума ({cite})
+ACKS-TREASURE.tip.memberSpeed => {name} перемещается на {n} фт. с текущей нагрузкой: темп этого участника в списке группы ({cite})
+ACKS-TREASURE.tip.partyMoves => Самый медленный из учитываемых участников при текущей нагрузке каждого ({cite})
+ACKS-VEHICLES.cargo.capacity => Грузоподъёмность (стоуны)
+ACKS-VEHICLES.cargo.free => Свободно: {free} ст.
+ACKS-VEHICLES.cargo.part.cargoActors => Перевозится как груз: {stone} ст.
+ACKS-VEHICLES.cargo.part.freight => Груз: {stone} ст.
+ACKS-VEHICLES.cargo.part.marineGear => Снаряжение неходовой команды: {stone} ст.
+ACKS-VEHICLES.cargo.part.passengers => Пассажиры: {stone} ст.
+ACKS-VEHICLES.cargo.stone => стоун
+ACKS-VEHICLES.crew.gearStoneHint => Сколько несёт один безымянный член экипажа немашинной роли, в стоунах, — относится на трюм. Из вашей книги; пустое значение ничего не начисляет.
+ACKS-VEHICLES.reason.noTier => Нет строки нагрузки, которую эта упряжка может тянуть
+ACKS-VEHICLES.tiers.hint => Одна строка на каждую указанную в книге нагрузку и скорость (RR гл. 4). Транспорт движется по самой быстрой строке, в которую ещё помещается весь его груз.
+ACKS-VEHICLES.tiers.upTo => До (стоунов)
+> build · flint-v1.1-free
+Now I'll write the translation script with all 250 keys.
+[0m$ [0mmkdir -p /tmp/opencode && cat > /tmp/opencode/tr.py <<'PYEOF'
+import json, re, sys
+from pathlib import Path
+
+src_path = Path('work/source/ACKS-EQUIPMENT.04.json')
+src = json.loads(src_path.read_text(encoding='utf-8'))
+
+T = {
+"ACKS-EQUIPMENT.itemSheet.named.unlocked": "Открыто {n} из {max} точек",
+"ACKS-EQUIPMENT.itemSheet.named.givenLine": "Дано имя (JJ p.399)",
+"ACKS-EQUIPMENT.itemSheet.named.noTrueName": "Истинное имя не задано",
+"ACKS-EQUIPMENT.itemSheet.named.trueLine": "Истинное имя, только Арбитр · проговорив, открывает каждую точку",
+"ACKS-EQUIPMENT.itemSheet.named.revealed": "Показано",
+"ACKS-EQUIPMENT.itemSheet.named.unrevealed": "Не показано",
+"ACKS-EQUIPMENT.itemSheet.named.guessHint": "Скажи догадку об истинном имени (JJ p.399).",
+"ACKS-EQUIPMENT.itemSheet.named.cat.hit": "Бросок атаки",
+"ACKS-EQUIPMENT.itemSheet.named.cat.damage": "Урон",
+"ACKS-EQUIPMENT.itemSheet.named.cat.ac": "Класс брони",
+"ACKS-EQUIPMENT.itemSheet.named.cat.encumbrance": "Нагрузка",
+"ACKS-EQUIPMENT.itemSheet.named.cat.power": "Сила или заклинание",
+"ACKS-EQUIPMENT.itemSheet.tag.named": "С именем",
+"ACKS-EQUIPMENT.itemSheet.contents.capacity": "Вместимость",
+"ACKS-EQUIPMENT.itemSheet.contents.stone": "стоун",
+"ACKS-EQUIPMENT.itemSheet.contents.dropAny": "Сбросить в хранилище",
+"ACKS-EQUIPMENT.itemSheet.contents.dropKinds": "Сброс: принимаемые типы",
+"ACKS-EQUIPMENT.itemSheet.contents.dropHint": "Перетащите предметы сюда. Закрытые контейнеры не принимают сбросы от игроков.",
+"ACKS-EQUIPMENT.itemSheet.contents.refusedWith": "Что-то другое отклоняется: „{message}“",
+"ACKS-EQUIPMENT.itemSheet.contents.needsActor": "Откройте этот контейнер с персонажа, чтобы сложить в него снаряжение.",
+"ACKS-EQUIPMENT.itemSheet.contents.locked": "Закрыт",
+"ACKS-EQUIPMENT.itemSheet.contents.accepts": "Принимает",
+"ACKS-EQUIPMENT.itemSheet.contents.anything": "Любое подходящее",
+"ACKS-EQUIPMENT.itemSheet.contents.editInDetails": "Изменить в деталях",
+"ACKS-EQUIPMENT.itemSheet.kind.weapons": "Оружие",
+"ACKS-EQUIPMENT.itemSheet.kind.armor": "Броня",
+"ACKS-EQUIPMENT.itemSheet.kind.clothing": "Одежда",
+"ACKS-EQUIPMENT.itemSheet.kind.spellPages": "Страницы заклинаний",
+"ACKS-EQUIPMENT.itemSheet.kind.scrolls": "Свитки",
+"ACKS-EQUIPMENT.itemSheet.kind.maps": "Карты",
+"ACKS-EQUIPMENT.itemSheet.kind.keys": "Ключи",
+"ACKS-EQUIPMENT.itemSheet.kind.liquids": "Жидкости",
+"ACKS-EQUIPMENT.itemSheet.kind.coin": "Монеты",
+"ACKS-EQUIPMENT.itemSheet.kind.gems": "Драгоценности",
+"ACKS-EQUIPMENT.itemSheet.kind.rations": "Пайки",
+"ACKS-EQUIPMENT.itemSheet.kind.ammunition": "Снаряд",
+"ACKS-EQUIPMENT.itemSheet.kind.tools": "Инструменты",
+"ACKS-EQUIPMENT.itemSheet.spellbook.pages": "Страницы",
+"ACKS-EQUIPMENT.itemSheet.know.title": "Что знают игроки",
+"ACKS-EQUIPMENT.itemSheet.know.detected": "Выявлено",
+"ACKS-EQUIPMENT.itemSheet.know.detectedHint": "Марка Арбитра: игрокам сообщают, что этот предмет волшебный, только после его выявления. Определение помечает предмет как выявленный (JJ ch. 4, Identifying Magic Items).",
+"ACKS-EQUIPMENT.itemSheet.know.detectedAria": "Пометить магию этого предмета как выявленную для игроков",
+"ACKS-EQUIPMENT.itemSheet.know.cursed": "Проклятый",
+"ACKS-EQUIPMENT.itemSheet.know.cursedHint": "Марка Арбитра: этот предмет проклят. Игроки не видят его, пока проклятие не станет известным; марка не даёт эффект (JJ ch. 4, Identifying Magic Items).",
+"ACKS-EQUIPMENT.itemSheet.know.cursedAria": "Пометить этот предмет как проклятый",
+"ACKS-EQUIPMENT.itemSheet.know.curseKnown": "Проклятие известно",
+"ACKS-EQUIPMENT.itemSheet.know.curseKnownHint": "Марка Арбитра: игрокам сообщают, что предмет проклят, без полного выявления. Полное выявление помечает его (JJ ch. 4, Identifying Magic Items).",
+"ACKS-EQUIPMENT.itemSheet.know.curseKnownAria": "Сообщить игрокам, что этот предмет проклят",
+"ACKS-EQUIPMENT.itemSheet.know.hint.none": "Держится и обрабатывается; не видно ничего магического.",
+"ACKS-EQUIPMENT.itemSheet.know.hint.partial": "Его природа известна, эффект и ценность неизвестны.",
+"ACKS-EQUIPMENT.itemSheet.know.hint.full": "Эффект и ценность известны.",
+"ACKS-EQUIPMENT.itemSheet.know.note.1": "Игроки не видят ауру, эффекты и только очевидную ценность.",
+"ACKS-EQUIPMENT.itemSheet.know.note.2": "Игроки видят ауру и её школу; эффекты и цена остаются скрытыми.",
+"ACKS-EQUIPMENT.itemSheet.know.note.3": "Игроки видят всё, что содержит бланк.",
+"ACKS-EQUIPMENT.itemSheet.disguise.title": "Маскировка",
+"ACKS-EQUIPMENT.itemSheet.disguise.judgeOnly": "Только Арбитр",
+"ACKS-EQUIPMENT.itemSheet.disguise.explain": "Перетащите предмет сюда или введите ниже то, что игроки должны видеть, и они увидят его имя, изображение, описание, характеристики и цену вместо реального — реальные эффекты продолжают работать под ними. Ауру не скрывают.",
+"ACKS-EQUIPMENT.itemSheet.disguise.preview": "Предпросмотр как игрок",
+"ACKS-EQUIPMENT.itemSheet.disguise.remove": "Убрать маскировку",
+"ACKS-EQUIPMENT.itemSheet.disguise.none": "Нет маскировки",
+"ACKS-EQUIPMENT.itemSheet.disguise.noneHint": "Перетащите предмет из компендиума или бланка на эту панель.",
+"ACKS-EQUIPMENT.itemSheet.disguise.field.name": "Очевидное имя",
+"ACKS-EQUIPMENT.itemSheet.disguise.field.cost": "Очевидная цена (зм)",
+"ACKS-EQUIPMENT.itemSheet.disguise.field.damage": "Очевидный урон",
+"ACKS-EQUIPMENT.itemSheet.disguise.field.ac": "Очевидный КБ",
+"ACKS-EQUIPMENT.itemSheet.disguise.fieldHint": "Что видят игроки вместо истинного значения. Если пусто, показывается истинное значение, а серая текст — это значение. Типовая маскировка без описания: игроки ничего не видят.",
+"ACKS-EQUIPMENT.itemSheet.disguise.art": "Очевидное изображение",
+"ACKS-EQUIPMENT.itemSheet.disguise.artHint": "Выберите изображение, которое видят игроки. Пока не выбрано, они видят собственное изображение предмета.",
+"ACKS-EQUIPMENT.itemSheet.options.title": "Параметры",
+"ACKS-EQUIPMENT.itemSheet.options.holds": "Хранит другие предметы",
+"ACKS-EQUIPMENT.itemSheet.options.holdsHint": "Добавляет вкладку «Содержимое» — сундук, рюкзак, колчан, карман для карт.",
+"ACKS-EQUIPMENT.itemSheet.options.capacity": "Вместимость, ст",
+"ACKS-EQUIPMENT.itemSheet.options.disguisable": "Можно скрывать",
+"ACKS-EQUIPMENT.itemSheet.options.accept": "Принимает",
+"ACKS-EQUIPMENT.itemSheet.options.acceptHint": "Ничего не выбрано — контейнер принимает любое подходящее; неверный сброс отклоняется сообщением ниже.",
+"ACKS-EQUIPMENT.itemSheet.options.acceptCount": "{n} типов",
+"ACKS-EQUIPMENT.itemSheet.options.acceptAny": "Без ограничений",
+"ACKS-EQUIPMENT.itemSheet.options.refusal": "Сообщение отказа",
+"ACKS-EQUIPMENT.itemSheet.options.refusalHint": "Что говорит контейнер при неверном сбросе.",
+"ACKS-EQUIPMENT.itemSheet.options.refusalDefault": "Не подходит.",
+"ACKS-EQUIPMENT.itemSheet.options.magicHint": "Только Арбитр — добавляет вкладку «Внешность», где живут выявление и аура.",
+"ACKS-EQUIPMENT.itemSheet.options.disguisableHint": "Только Арбитр — добавляет цель сброса маскировки на вкладке «Внешность».",
+"ACKS-EQUIPMENT.itemSheet.provision.title": "Снабжение",
+"ACKS-EQUIPMENT.itemSheet.provision.provides.label": "Предоставляет",
+"ACKS-EQUIPMENT.itemSheet.provision.provides.reads": "По значению",
+"ACKS-EQUIPMENT.itemSheet.provision.provides.food": "Пища",
+"ACKS-EQUIPMENT.itemSheet.provision.provides.water": "Вода",
+"ACKS-EQUIPMENT.itemSheet.provision.provides.hunt": "Дичь",
+"ACKS-EQUIPMENT.itemSheet.provision.provides.none": "Ничего",
+"ACKS-EQUIPMENT.itemSheet.provision.providesHint": "К какому снабжению относится этот предмет. «По значению» следует импорту, затем имени.",
+"ACKS-EQUIPMENT.itemSheet.provision.perUnit": "Дни на единицу",
+"ACKS-EQUIPMENT.itemSheet.provision.perUnitHint": "Дней длится одна единица. Пусто следует импорту, затем имени.",
+"ACKS-EQUIPMENT.itemSheet.provision.left": "Осталось, дней",
+"ACKS-EQUIPMENT.itemSheet.provision.leftHint": "Дней воды осталось в ряду. Пусто — полный ряд.",
+"ACKS-EQUIPMENT.itemSheet.provision.eaten": "Съедено, дней",
+"ACKS-EQUIPMENT.itemSheet.provision.eatenHint": "Дней, съеденных из открытой единицы.",
+"ACKS-EQUIPMENT.itemSheet.provision.fromName": "Считать из имени {name}.",
+"ACKS-EQUIPMENT.itemSheet.provision.fromForage": "Задано сбором: одна единица считается как один день работы персонажа.",
+"ACKS-EQUIPMENT.itemSheet.provision.sizeOne": "1 день на единицу",
+"ACKS-EQUIPMENT.itemSheet.provision.sizeMany": "{n} дней на единицу",
+"ACKS-EQUIPMENT.itemSheet.provision.sourceHand": "задано вручную",
+"ACKS-EQUIPMENT.itemSheet.provision.sourcePage": "импортировано ({cite})",
+"ACKS-EQUIPMENT.itemSheet.provision.sourceName": "из его имени",
+"ACKS-EQUIPMENT.itemSheet.provision.sourceForaged": "добыто сбором",
+"ACKS-EQUIPMENT.itemSheet.provision.readsSized": "Читается как: {kind}, {size}, {source}",
+"ACKS-EQUIPMENT.itemSheet.provision.readsUnsized": "Читается как: {kind} ({cite})",
+"ACKS-EQUIPMENT.itemSheet.provision.readsBare": "Читается как: {kind}",
+"ACKS-EQUIPMENT.itemSheet.provision.readsNot": "Читается как: не снабжение",
+"ACKS-EQUIPMENT.itemSheet.provision.kind.food": "пища",
+"ACKS-EQUIPMENT.itemSheet.provision.kind.water": "вода",
+"ACKS-EQUIPMENT.itemSheet.provision.kind.hunt": "дичь",
+"ACKS-EQUIPMENT.itemSheet.provision.cite.food": "RR p.129",
+"ACKS-EQUIPMENT.itemSheet.provision.cite.water": "RR p.146",
+"ACKS-EQUIPMENT.itemSheet.charges.title": "Зарядки",
+"ACKS-EQUIPMENT.itemSheet.charges.left": "Осталось",
+"ACKS-EQUIPMENT.itemSheet.charges.of": "из",
+"ACKS-EQUIPMENT.itemSheet.charges.hint": "Зарядки, оставшиеся у предмета, и максимум, который он держит.",
+"ACKS-EQUIPMENT.itemSheet.charges.judgeHint": "Зарядки, оставшиеся у предмета, и максимум, который он держит. Игроки видят их после выявления предмета (JJ ch. 4).",
+"ACKS-EQUIPMENT.itemSheet.charges.leftHint": "Осталось зарядок. «Использовать…» на вкладке «Снаряжение» тратит их.",
+"ACKS-EQUIPMENT.itemSheet.charges.ofHint": "Максимум зарядок, который держит предмет. При нуле — его зарядки не считаются.",
+"ACKS-EQUIPMENT.itemSheet.weather.title": "Погода",
+"ACKS-EQUIPMENT.itemSheet.weather.label": "Отводит от мороза",
+"ACKS-EQUIPMENT.itemSheet.weather.choice.reads": "По значению",
+"ACKS-EQUIPMENT.itemSheet.weather.choice.yes": "Да",
+"ACKS-EQUIPMENT.itemSheet.weather.choice.no": "Нет",
+"ACKS-EQUIPMENT.itemSheet.weather.tip": "«По значению» следует одно слово из имени предмета из этого списка: {words}. Да или Нет стоит поверх имени. (RR 277–279)",
+"ACKS-EQUIPMENT.itemSheet.weather.readsName": "Читается как: отводит от мороза, из имени („{word}“)",
+"ACKS-EQUIPMENT.itemSheet.weather.readsHand": "Читается как: отводит от мороза, задано вручную",
+"ACKS-EQUIPMENT.itemSheet.weather.readsNotHand": "Читается как: не отводит от мороза, задано вручную",
+"ACKS-EQUIPMENT.itemSheet.weather.readsNot": "Читается как: не отводит от мороза",
+"ACKS-EQUIPMENT.itemSheet.price.title": "Цена",
+"ACKS-EQUIPMENT.itemSheet.price.final": "Итоговая цена",
+"ACKS-EQUIPMENT.itemSheet.ledger.listed": "Цена в бланке",
+"ACKS-EQUIPMENT.itemSheet.ledger.coin": "Количество по его ценности",
+"ACKS-EQUIPMENT.itemSheet.ledger.condition": "Состояние",
+"ACKS-EQUIPMENT.itemSheet.ledger.set": "Задано вручную",
+"ACKS-EQUIPMENT.itemSheet.variations.title": "Вариации",
+"ACKS-EQUIPMENT.itemSheet.variations.add": "Добавить",
+"ACKS-EQUIPMENT.itemSheet.variations.addHint": "Создайте вариацию вручную — опубликованные перетаскиваются.",
+"ACKS-EQUIPMENT.itemSheet.variations.none": "Ничего применено",
+"ACKS-EQUIPMENT.itemSheet.variations.newName": "Новая вариация",
+"ACKS-EQUIPMENT.itemSheet.grant.attackMelee": "бросок атаки ближнего боя",
+"ACKS-EQUIPMENT.itemSheet.grant.damageMelee": "урон ближнего боя",
+"ACKS-EQUIPMENT.itemSheet.grant.attackMissile": "бросок атаки дальнобойный",
+"ACKS-EQUIPMENT.itemSheet.grant.ac": "класс брони",
+"ACKS-EQUIPMENT.itemSheet.grant.strength": "Сила {n}",
+"ACKS-EQUIPMENT.itemSheet.grant.dexterity": "Ловкость {n}",
+"ACKS-EQUIPMENT.itemSheet.grant.finessePage": "RR p.121",
+"ACKS-EQUIPMENT.itemSheet.grant.attribute": "{attr} {n}",
+"ACKS-EQUIPMENT.itemSheet.grant.style": "Боевой стиль: {style}",
+"ACKS-EQUIPMENT.itemSheet.grant.styleTrained": "Обучен",
+"ACKS-EQUIPMENT.itemSheet.grant.styleUntrained": "Не обучен",
+"ACKS-EQUIPMENT.itemSheet.src.ability": "Абилитет",
+"ACKS-EQUIPMENT.itemSheet.src.proficiency": "Навык",
+"ACKS-EQUIPMENT.itemSheet.src.attribute": "Атрибут",
+"ACKS-EQUIPMENT.itemSheet.src.class": "Класс",
+"ACKS-EQUIPMENT.itemSheet.src.noClass": "Ни один класс не даёт это",
+"ACKS-EQUIPMENT.itemSheet.slot.wornAt": "Надето в слот {slot}",
+"ACKS-EQUIPMENT.itemSheet.slot.wouldWear": "Будет надето в слот {slot}",
+"ACKS-EQUIPMENT.itemSheet.slot.carried": "Носится",
+"ACKS-EQUIPMENT.itemSheet.type.title": "{type} · {base}",
+"ACKS-EQUIPMENT.itemSheet.equip.noSlot": "Этот предмет нигде не указано, где его носить.",
+"ACKS-EQUIPMENT.itemSheet.equip.splitDone": "{name} разделён из стека и надет.",
+"ACKS-EQUIPMENT.itemSheet.source.from": "Из {source}",
+"ACKS-EQUIPMENT.itemSheet.source.none": "Не из компендиума.",
+"ACKS-EQUIPMENT.itemSheet.locked": "Разблокируйте бланк карандашом, чтобы изменить его.",
+"ACKS-EQUIPMENT.container.expand": "Показать содержимое",
+"ACKS-EQUIPMENT.container.collapse": "Скрыть содержимое",
+"ACKS-EQUIPMENT.part.rule": "правило снаряжения",
+"ACKS-EQUIPMENT.part.styleSpec": "специализация боевого стиля",
+"ACKS-EQUIPMENT.part.dualWield": "бой с двумя оружиями",
+"ACKS-EQUIPMENT.part.nonProficient": "броня без навыка",
+"ACKS-EQUIPMENT.part.shield": "щит, который ничего не даёт",
+"ACKS-EQUIPMENT.part.helm": "шлем, который полностью закрывает голову",
+"ACKS-EQUIPMENT.container.lock": "Закрыть",
+"ACKS-EQUIPMENT.container.unlock": "Разблокировать",
+"ACKS-EQUIPMENT.container.pick": "Взлом замка",
+"ACKS-EQUIPMENT.container.bash": "Разбить его",
+"ACKS-EQUIPMENT.container.bashConfirm": "Разбить {name}? Контейнер уничтожается; его содержимое высыпается.",
+"ACKS-EQUIPMENT.container.bashConfirmFragile": "Разбить {name}? Он хрупкий — контейнер и всё внутри него разрушены.",
+"ACKS-EQUIPMENT.container.annotateAll": "Отметить снаряжение из таблицы вместимости RAW и монеты по весу, указанному в его собственном тексте",
+"ACKS-EQUIPMENT.container.lockedHint": "Закрыт. Не видно, что внутри.",
+"ACKS-EQUIPMENT.lock.gloved": "Нельзя взломать замок в перчатках.",
+"ACKS-EQUIPMENT.lock.noPickProficiency": "{name} не имеет навыка взлома.",
+"ACKS-EQUIPMENT.lock.bashNoThrow": "{name} не имеет броска «Выбивание дверей», поэтому ничего не бросается.",
+"ACKS-EQUIPMENT.lock.bashMissing": "Выбивание не бросается, пока фигуры «Выбивание дверей» из Пересмотренной книги правил (RR) не импортированы.",
+"ACKS-EQUIPMENT.lock.picked": "Замок на {name} открывается.",
+"ACKS-EQUIPMENT.lock.pickFailed": "Замок на {name} держится.",
+"ACKS-EQUIPMENT.lock.pickJams": "Замок на {name} держится. Он застрял.",
+"ACKS-EQUIPMENT.lock.pickJammed": "Замок на {name} застрял.",
+"ACKS-EQUIPMENT.lock.pickCard": "Взлом замка: {name}",
+"ACKS-EQUIPMENT.lock.mod": "Замок",
+"ACKS-EQUIPMENT.lock.method.title": "Взлом замка",
+"ACKS-EQUIPMENT.lock.method.hint": "Как персонаж взломывает замок на {name}?",
+"ACKS-EQUIPMENT.lock.method.hasty": "Спеша",
+"ACKS-EQUIPMENT.lock.method.methodical": "Обдуманно",
+"ACKS-EQUIPMENT.escape.option.slip": "Отпустить в сторону",
+"ACKS-EQUIPMENT.escape.option.break": "Сбросить оцеп",
+"ACKS-EQUIPMENT.escape.press.slip": "Отступить",
+"ACKS-EQUIPMENT.escape.press.break": "Сбросить оцеп",
+"ACKS-EQUIPMENT.escape.button": "Побег",
+"ACKS-EQUIPMENT.escape.heading": "Удержан: способы выбраться",
+"ACKS-EQUIPMENT.escape.buttonTip": "Способы выбраться из {condition} (RR p.507, RR p.514): для этого существа бросается бросок.",
+"ACKS-EQUIPMENT.escape.row": "{option} · {cause}",
+"ACKS-EQUIPMENT.escape.cause.many": "{condition}, {n} из {of}",
+"ACKS-EQUIPMENT.escape.cause.manyWeb": "{condition}, паутина {n}",
+"ACKS-EQUIPMENT.escape.title.many": "{condition} · {n} из {of}",
+"ACKS-EQUIPMENT.escape.title.manyWeb": "{condition} · паутина {n} из {of}",
+"ACKS-EQUIPMENT.escape.holder.held": "удерживается {name}",
+"ACKS-EQUIPMENT.escape.holder.none": "нет держателя",
+"ACKS-EQUIPMENT.escape.holder.pending": "держатель не определён: выберите цель, затем нажмите",
+"ACKS-EQUIPMENT.escape.menu.slip": "Спасбросок от парализа",
+"ACKS-EQUIPMENT.escape.menu.break": "Выбивание дверей",
+"ACKS-EQUIPMENT.escape.menu.breakNoFigure": "{option} · нет фигуры: укажите цель",
+"ACKS-EQUIPMENT.escape.tip.slip": "Спасбросок от парализа, нужно {target}: {parts}",
+"ACKS-EQUIPMENT.escape.tip.break": "Выбивание дверей, нужно {target}: {parts}",
+"ACKS-EQUIPMENT.escape.part.sheetSlip": "Спасбросок от парализа, бланк",
+"ACKS-EQUIPMENT.escape.part.sheetBreak": "Выбивание дверей, бланк",
+"ACKS-EQUIPMENT.escape.part.typed": "Цель указана Арбитром",
+"ACKS-EQUIPMENT.escape.part.size": "Размер: {escaper} против {holder}",
+"ACKS-EQUIPMENT.escape.part.sizeHolder": "Размер: держатель неизвестен",
+"ACKS-EQUIPMENT.escape.part.sizeUnknown": "Размер: размер или шаг неизвестны",
+"ACKS-EQUIPMENT.escape.part.contortionism": "Гибкость",
+"ACKS-EQUIPMENT.escape.part.breakPenalty": "Паутина",
+"ACKS-EQUIPMENT.escape.part.sizeBonus": "Размер: {size}",
+"ACKS-EQUIPMENT.escape.part.sizeBonusUnknown": "Размер: неизвестно",
+"ACKS-EQUIPMENT.escape.part.judge": "Модификатор Арбитра",
+"ACKS-EQUIPMENT.escape.part.none": "нет",
+"ACKS-EQUIPMENT.escape.part.pending": "ожидание",
+"ACKS-EQUIPMENT.escape.page.size": "RR p.303",
+"ACKS-EQUIPMENT.escape.page.contortionism": "RR ch. 3",
+"ACKS-EQUIPMENT.escape.page.escape": "RR p.507",
+"ACKS-EQUIPMENT.escape.page.web": "RR p.514",
+"ACKS-EQUIPMENT.escape.card.title": "{option} · {cause}",
+"ACKS-EQUIPMENT.escape.card.colPart": "Часть",
+"ACKS-EQUIPMENT.escape.card.colFigure": "Фигура",
+"ACKS-EQUIPMENT.escape.card.colNeeds": "Требуется",
+"ACKS-EQUIPMENT.escape.card.colResult": "Результат",
+"ACKS-EQUIPMENT.escape.card.roll": "1d20 = {n}",
+"ACKS-EQUIPMENT.escape.card.auto": "Автоматически, без броска",
+"ACKS-EQUIPMENT.escape.card.rolled": "Брошено",
+"ACKS-EQUIPMENT.escape.card.pendingNote": "Часть с пометкой «ожидает» не импортируется или не известна; бросок делается по тем фигурам, которые известны.",
+"ACKS-EQUIPMENT.escape.outcome.ended": "Успех · {cause} завершён",
+"ACKS-EQUIPMENT.escape.outcome.helpless": "Провал · теперь беспомощный ({page})",
+"ACKS-EQUIPMENT.escape.outcome.still": "Провал · всё ещё {condition}",
+"ACKS-EQUIPMENT.escape.outcome.undecided": "Нет фигуры на бланке, чтобы решить это",
+"ACKS-EQUIPMENT.escape.notify.notOwner": "{name} не ваш для броска.",
+"ACKS-EQUIPMENT.escape.notify.gone": "Это удержание на {name} исчезло.",
+"ACKS-EQUIPMENT.escape.notify.goneUnnamed": "Это удержание исчезло.",
+"ACKS-EQUIPMENT.escape.notify.barred": "{name} в состоянии {conditions}, что исключает его атаку (RR 507-515). Паутина на {held} остаётся без изменений.",
+}
+
+# verify coverage
+missing = [k for k in src if k not in T]
+extra = [k for k in T if k not in src]
+if missing: print("MISSING:", missing)
+if extra: print("EXTRA:", extra)
+
+PH = re.compile(r"\{[^{}]+\}")
+def phc(s):
+    return {t: s.count(t) for t in PH.findall(s)}
+def tags(s):
+    return re.findall(r"<[^>]+>", s)
+
+prob = []
+for k, v in src.items():
+    if k not in T:
+        continue
+    t = T[k]
+    if phc(v) != phc(t):
+        prob.append((k, "placeholders", phc(v), phc(t)))
+    if tags(v) != tags(t):
+        prob.append((k, "html", tags(v), tags(t)))
+for p in prob: print(p)
+print("coverage ok" if not missing and not extra and not prob else "problems")
+out = {k: T[k] for k in src}
+Path('work/translated').mkdir(parents=True, exist_ok=True)
+Path('work/translated/ACKS-EQUIPMENT.04.json').write_text(
+    json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding='utf-8')
+print("written", len(out))
+PYEOF
+python3 /tmp/opencode/tr.py
+coverage ok
+written 250
+> build · flint-v1.1-free
+All 250 keys covered with matching placeholders and HTML. Now run the checker.
+[0m$ [0mpython3 tools/check_part.py ACKS-EQUIPMENT.04.json
+ACKS-EQUIPMENT.04.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · flint-v1.1-free
+The check passes. Let me do a quick sanity review of the written file.
+[0m$ [0mpython3 -c "
+import json
+d=json.load(open('work/translated/ACKS-EQUIPMENT.04.json'))
+for k in ['ACKS-EQUIPMENT.itemSheet.contents.refusedWith','ACKS-EQUIPMENT.itemSheet.weather.readsName','ACKS-EQUIPMENT.itemSheet.know.detectedHint','ACKS-EQUIPMENT.itemSheet.disguise.fieldHint','ACKS-EQUIPMENT.escape.card.pendingNote','ACKS-EQUIPMENT.itemSheet.contents.stone','ACKS-EQUIPMENT.itemSheet.named.trueLine']:
+    print(k,'=>',d[k])
+"
+ACKS-EQUIPMENT.itemSheet.contents.refusedWith => Что-то другое отклоняется: „{message}“
+ACKS-EQUIPMENT.itemSheet.weather.readsName => Читается как: отводит от мороза, из имени („{word}“)
+ACKS-EQUIPMENT.itemSheet.know.detectedHint => Марка Арбитра: игрокам сообщают, что этот предмет волшебный, только после его выявления. Определение помечает предмет как выявленный (JJ ch. 4, Identifying Magic Items).
+ACKS-EQUIPMENT.itemSheet.disguise.fieldHint => Что видят игроки вместо истинного значения. Если пусто, показывается истинное значение, а серая текст — это значение. Типовая маскировка без описания: игроки ничего не видят.
+ACKS-EQUIPMENT.escape.card.pendingNote => Часть с пометкой «ожидает» не импортируется или не известна; бросок делается по тем фигурам, которые известны.
+ACKS-EQUIPMENT.itemSheet.contents.stone => стоун
+ACKS-EQUIPMENT.itemSheet.named.trueLine => Истинное имя, только Арбитр · проговорив, открывает каждую точку
+> build · flint-v1.1-free
+Готово. Итог:
+
+- **Файлы переведённые:** `work/source/ACKS-EQUIPMENT.04.json` → `work/translated/ACKS-EQUIPMENT.04.json` (только этот файл; ключи, порядок и количество ключей сохранены; значения — строки, валидный JSON UTF-8, без комментариев).
+- **Количество ключей:** 250.
+- **Сохранено без изменений (по правилам):** все подстановки `{n}`, `{max}`, `{name}`, `{cite}`, `{message}`, `{slot}`, `{kind}`, `{size}`, `{source}`, `{option}`, `{cause}`, `{condition}`, `{escaper}`, `{holder}`, `{style}`, `{attr}`, `{type}`, `{base}`, `{words}`, `{word}`, `{words}`; формулы и коды (`1d20 = {n}`, `RR p.507`, `RR 507-515`, `RR ch. 3`, `(JJ ch. 4, Identifying Magic Items)`, `RR p.129` и т.п.); разделитель `·`, эм-одиночки `—`, скобки, HTML (в этом файле HTML нет).
+- **Термины, вызвавшие сомнения (выбранные по глоссарию/преcedent существующих переведённых файлов):** Judge→Арбитр, Armor class→Класс брони, Encumbrance→Нагрузка, Contortionism→Гибкость, Helpless→беспомощный, Webbed/web→паутина, Dungeonbashing→Выбивание дверей, Lockpicking→взлом, stone→стоун, gp→зм, Disguise→Маскировка, Curse→Проклятие, True name→Истинное имя, "Curse known"→«Проклятие известно», "Left/Right"→«Осталось/…», "Will Accept"→«Принимает», "Refusal message"→«Сообщение отказа», "As it reads"→«По значению», "Keeps out the cold"→«Отводит от мороза», "Hastily/Methodically"→«Спеша/Обдуманно», "Automatic, no die"→«Автоматически, без броска».
+- **Проверка:** `python3 tools/check_part.py ACKS-EQUIPMENT.04.json` → `ACKS-EQUIPMENT.04.json: OK (250 keys)`, `All 1 part(s) OK` (все замечания исправлены; проблемных строк нет).

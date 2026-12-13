@@ -1,0 +1,22 @@
+{
+  "TYPES.Actor.acks-extras.animal": "Animal",
+  "TYPES.Actor.acks-extras.group": "Group",
+  "TYPES.Actor.acks-extras.template": "Template (Generator)",
+  "TYPES.Actor.acks-extras.party": "Party Formation",
+  "TYPES.Actor.acks-extras.location": "Location",
+  "TYPES.Actor.acks-extras.faction": "Faction",
+  "TYPES.Actor.acks-extras.domain": "Domain",
+  "TYPES.Actor.acks-extras.vehicle": "Vehicle",
+  "TYPES.RegionBehavior.acks-extras.encounterZone": "ACKS Encounter Zone",
+  "TYPES.RegionBehavior.acks-extras.trapZone": "Trap Zone",
+  "TYPES.RegionBehavior.acks-extras.district": "ACKS District",
+  "TYPES.RegionBehavior.acks-extras.aura": "ACKS Item Reach",
+  "TYPES.Item.acks-extras.attitude": "Attitude",
+  "TYPES.Item.acks-extras.class": "Class",
+  "TYPES.Item.acks-extras.race": "Race",
+  "TYPES.Item.acks-extras.trap": "Trap",
+  "TYPES.Item.acks-extras.hazard": "Hazard",
+  "TYPES.Item.acks-extras.variation": "Variation",
+  "TYPES.Item.acks-extras.merchandise": "Merchandise",
+  "TYPES.Item.acks-extras.marketReport": "Market Report"
+}

@@ -1,0 +1,23 @@
+{
+  "ACKS-LOCATION.sceneSearch.keying.tab.drop": "Drop a trap, an obstacle or a condition here, or on the place's area on the map. Goods dropped here still go to the place's goods.",
+  "ACKS-LOCATION.sceneSearch.keying.tab.dropTip": "A trap, obstacle or condition item becomes a thing of this place; any other item is stored as goods.",
+  "ACKS-LOCATION.sceneSearch.keying.tab.empty": "Nothing is keyed at this place yet.",
+  "ACKS-LOCATION.sceneSearch.keying.tab.openTip": "Open this thing to key its layers.",
+  "ACKS-LOCATION.sceneSearch.keying.tab.derived": "From the map (read, not keyed)",
+  "ACKS-LOCATION.sceneSearch.keying.summary.layer": "{how}: {parts}",
+  "ACKS-LOCATION.sceneSearch.keying.summary.inspect": "no throw",
+  "ACKS-LOCATION.sceneSearch.keying.summary.search": "search throw",
+  "ACKS-LOCATION.sceneSearch.keying.summary.skill": "{name}",
+  "ACKS-LOCATION.sceneSearch.keying.summary.unnamed": "no proficiency named",
+  "ACKS-LOCATION.sceneSearch.keying.summary.clue": "a clue",
+  "ACKS-LOCATION.sceneSearch.keying.summary.reveal": "shows {n}",
+  "ACKS-LOCATION.sceneSearch.keying.summary.tools.one": "1 tool",
+  "ACKS-LOCATION.sceneSearch.keying.summary.tools.other": "{n} tools",
+  "ACKS-LOCATION.sceneSearch.keying.flag.hidden": "hidden",
+  "ACKS-LOCATION.sceneSearch.keying.flag.front": "a clue in front of a secret",
+  "ACKS-LOCATION.sceneSearch.keying.flag.lot": "dealt at open",
+  "ACKS-LOCATION.sceneSearch.keying.flag.door": "wall door",
+  "ACKS-LOCATION.sceneSearch.keying.flag.secretDoor": "secret wall · hidden",
+  "ACKS-LOCATION.sceneSearch.keying.flag.oldTrap": "old trap zone",
+  "ACKS-LOCATION.sceneSearch.keying.flag.oldTrapHidden": "hidden (not known)"
+}

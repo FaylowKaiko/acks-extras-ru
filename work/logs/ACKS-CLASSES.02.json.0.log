@@ -1,0 +1,26 @@
+[0m
+> build · hy4-flash-free
+Я начну с чтения двух указанных файлов.
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · hy4-flash-free
+Теперь прочитаю исходный файл, который нужно перевести.
+[0m→ [0mRead work/source/ACKS-CLASSES.02.json 
+> build · hy4-flash-free
+Я прочитал оба нужных файла. Теперь запишу перевод всех ключей.
+[0m← [0mWrite work/translated/ACKS-CLASSES.02.json
+Created file successfully: work/translated/ACKS-CLASSES.02.json
+> build · hy4-flash-free
+Файл записан. Запускаю проверку.
+[0m$ [0mpython3 tools/check_part.py ACKS-CLASSES.02.json
+ACKS-CLASSES.02.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Перевод завершён.
+
+- **Файл:** `work/translated/ACKS-CLASSES.02.json`
+- **Ключей:** 250 (столько же, сколько в исходнике; порядок и состав сохранены)
+- **Проверка:** `python3 tools/check_part.py ACKS-CLASSES.02.json` → `ACKS-CLASSES.02.json: OK (250 keys)`, `All 1 part(s) OK` — замечаний нет.
+
+Сомнения при переводе: названия разделов книг внутри ссылок (`RR ch. 1, Hit Points`, `Starting templates`) оставлены без изменений по правилу «ссылки не трогать»; технические значения (`all`, `missile:all`, `melee:<size>`, `dual`, `magicTypes`) сохранены как коды.

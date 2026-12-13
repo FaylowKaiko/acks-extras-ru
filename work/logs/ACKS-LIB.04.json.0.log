@@ -1,0 +1,27 @@
+[0m
+> build · iceman-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-LIB.04.json 
+> build · iceman-free
+[0m← [0mWrite work/translated/ACKS-LIB.04.json
+Created file successfully: work/translated/ACKS-LIB.04.json
+> build · iceman-free
+[0m$ [0mpython3 tools/check_part.py ACKS-LIB.04.json
+ACKS-LIB.04.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · iceman-free
+[0m$ [0mpython3 -c "import json; s=json.load(open('work/source/ACKS-LIB.04.json')); t=json.load(open('work/translated/ACKS-LIB.04.json')); print(len(s), len(t), list(s.keys())==list(t.keys()))"
+250 250 True
+> build · iceman-free
+**Файл:** `work/translated/ACKS-LIB.04.json` (источник: `work/source/ACKS-LIB.04.json`)
+
+- **Ключей:** 250 (совпадают с исходником, порядок сохранён)
+- **Проверка:** `python3 tools/check_part.py ACKS-LIB.04.json` → `OK (250 keys)` / `All 1 part(s) OK`
+
+**Сомнения по терминам (выбрано по контексту):**
+- `Warband` → «Отряд» (в глоссарии есть Troop/Company как «Отряд/Рота»; для карточки военной группы выбрано нейтральное «Отряд»).
+- `bodies` (количество существ в стопках/группах) → «особей» (нейтрально для людей и монстров; в коротких метках «Особей: {n}»).
+- `Dismiss` (в настройке удаления/снятия) → «снятие/снять» (по контексту кнопок «Dismiss» в списке/вкладке последователей).
+- `Recipe` (редактор семейства) → «Рецепт» (буквально, как название инструмента генерации; оставлено единообразно).

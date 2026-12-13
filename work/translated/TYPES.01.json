@@ -1,0 +1,22 @@
+{
+  "TYPES.Actor.acks-extras.animal": "Животное",
+  "TYPES.Actor.acks-extras.group": "Группа",
+  "TYPES.Actor.acks-extras.template": "Шаблон (генератор)",
+  "TYPES.Actor.acks-extras.party": "Отряд",
+  "TYPES.Actor.acks-extras.location": "Локация",
+  "TYPES.Actor.acks-extras.faction": "Фракция",
+  "TYPES.Actor.acks-extras.domain": "Домен",
+  "TYPES.Actor.acks-extras.vehicle": "Транспорт",
+  "TYPES.RegionBehavior.acks-extras.encounterZone": "Зона столкновений ACKS",
+  "TYPES.RegionBehavior.acks-extras.trapZone": "Зона ловушек",
+  "TYPES.RegionBehavior.acks-extras.district": "ACKS Район",
+  "TYPES.RegionBehavior.acks-extras.aura": "Радиус предметов ACKS",
+  "TYPES.Item.acks-extras.attitude": "Отношение",
+  "TYPES.Item.acks-extras.class": "Класс",
+  "TYPES.Item.acks-extras.race": "Раса",
+  "TYPES.Item.acks-extras.trap": "Ловушка",
+  "TYPES.Item.acks-extras.hazard": "Опасность",
+  "TYPES.Item.acks-extras.variation": "Вариация",
+  "TYPES.Item.acks-extras.merchandise": "Товары",
+  "TYPES.Item.acks-extras.marketReport": "Отчёт рынка"
+}

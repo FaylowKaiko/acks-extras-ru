@@ -1,0 +1,24 @@
+[0m
+> build · flint-v1.1-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-LOCATION.02.json 
+> build · flint-v1.1-free
+Я прочитал гайд и глоссарий (а также исходник, чтобы знать все ключи). Теперь напишу скрипт-переводчик с полным словарём переводов и запущу его.
+[0m← [0mWrite /tmp/opencode/tr.py
+Wrote file successfully: /tmp/opencode/tr.py
+> build · flint-v1.1-free
+[0m$ [0mpython3 /tmp/opencode/tr.py
+keys: 250
+> build · flint-v1.1-free
+Все 250 ключей покрыты. Теперь проверка:
+[0m$ [0mpython3 tools/check_part.py ACKS-LOCATION.02.json
+ACKS-LOCATION.02.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · flint-v1.1-free
+Готово.
+
+- Файл: `work/translated/ACKS-LOCATION.02.json` (тот же порядок ключей, что в исходнике, валидный JSON, без Markdown-обёрток).
+- Ключей: **250** (все ключи переведены; подстановки `{n}`, `{names}`, `{name}`, `{region}`, `{book}`, `{cite}`, `{cp}`, `{clue}`, `{total}`, `{target}`, `{entry}`, `{check}`, `{tables}`, `{how}`, `{done}`, `{total}`, `{field}`, `{pool}`, `{lead}`, `{who}` сохранены; HTML-тегов и технических идентификаторов (`RR`, `RollTable`, `Searching` в ссылках вида `RR ch. 6, Searching` заменены на «RR, глава 6, Поиск» — как указано в гайде; остальные коды/формулы без изменений).
+- Проверка: `python3 tools/check_part.py ACKS-LOCATION.02.json` → **OK (250 keys)**, все части проходят.

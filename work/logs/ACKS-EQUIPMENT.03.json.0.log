@@ -1,0 +1,932 @@
+[0m
+> build · iceman-free
+[0m$ [0msed -n '1,220p' /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/TRANSLATION_GUIDE.md
+# Руководство по переводу ACKS Extras
+
+Ты переводишь **только интерфейсные строки** модуля Foundry VTT «ACKS II — Extras» на русский язык. Оригинальный модуль не изменяется. Твоя работа — аккуратный JSON-файл с теми же ключами и переведёнными значениями.
+
+## Вход и выход
+
+- Исходник: `work/source/<part>.json` — плоский объект `{"ключ": "английская строка", ...}`.
+- Результат: `work/translated/<part>.json` — такой же объект, те же ключи, значения по-русски.
+- Не добавляй и не удаляй ключи. Не меняй порядок ключей без необходимости.
+- Только валидный JSON в UTF-8, без комментариев, без Markdown-обёрток.
+- Если значение — не строка, оставь как есть (в исходниках почти всё строки).
+
+## Обязательные правила
+
+1. **Не переводи имена подстановок.** `{name}`, `{count}`, `{cite}`, `{level}` и любые другие `{...}` должны остаться точно такими же. Если в исходнике `{name}` встречается дважды, в переводе тоже должно быть два `{name}`.
+2. **Сохраняй HTML-теги.** `<p>`, `<strong>`, `<em>`, `<br>` и их порядок/количество. Не добавляй новые теги без необходимости.
+3. **Сохраняй числа, формулы, кости и код:** `1d8`, `2d6+1`, `AC 5`, `RR p.267`, `@UUID[...]`, `systems/acks/...`, `ACKS-...`.
+4. **Сохраняй двоеточия, многоточия, восклицательные знаки, ведущие/замыкающие пробелы** там, где они есть. Не добавляй точку в конце, если её не было.
+5. **Не переводи ключи** (левая часть JSON) и технические идентификаторы.
+6. **Не оставляй английский текст без причины.** Латинскими могут оставаться: имена собственные, названия книг/классов из книг, аббревиатуры (`AC`, `HD`, `XP`, `GP`, `SP`, `CP`), коды, формулы, `OK`. Если сомневаешься — переведи.
+7. **Стиль UI:** коротко, по делу, имперсонально/инфинитив. Без «ты» и «вы». Кнопки — с заглавной буквы, подсказки — обычными предложениями.
+8. **Кавычки:** используй русские «ёлочки» для quoted text. Внутри — „лапки“, если нужны вложенные.
+9. **Числа и единицы:** `ft` → `фут`/`футов` по смыслу, `miles` → `мили`, `stone` → `стоун`, `GP` → `зм` (золотые монеты) только если это денежная единица; иначе оставь `GP` для краткости. `XP` → `ОП` (опыт).
+10. **Множественное число.** Модуль выбирает только `.one`/`.other`. В русском это не три формы. Формулируй так, чтобы работало при любом числе: лучше «Раундов: {amount}», «Осталось раундов: {n}», «Количество: {count}», чем «{amount} раундов». Для `.one` — форма для 1, для `.other` — универсальная/родительный падеж.
+    - Исключение: если у ключа `.other` **нет парного** `.one`, то `other` — это не множественное число, а категория «Other». Переводи как «Прочее», «Другое», «Остальные…» по смыслу (например, `ACKS-DOMAINS.role.other` → «Прочее», `ACKS-CHARACTER.magic.other` → «Другие заклинания», `ACKS-LIB.enum.saveKind.other` → «Что-то ещё»).
+11. **Сокращения.** В тесных местах (колонки, чипы) можно использовать: КБ (класс брони), КЗ (кости здоровья), ОЗ (очки здоровья), ОП (опыт), зм/см/мм (монеты), фт (футы) — но в длинных подсказках лучше полные слова.
+12. **Не переводи названия книг и авторские имена.** Например, `Monstrous Manual` можно оставить или дать «Бестиарий (Monstrous Manual)» при первом упоминании; `Revised Rulebook` → «Пересмотренная книга правил (RR)»; `Judges Journal` → «Журнал Арбитра (JJ)»; `Treasure Tome` → «Сокровищница (TT)». Ссылки `RR p.267` не трогай.
+
+## Глоссарий
+
+Полный глоссарий: `work/glossary.tsv` (396 терминов из проекта перевода ACKSII-RU). Сверяйся с ним. Ключевые термины:
+
+| English | Русский |
+|---|---|
+| Judge | Арбитр |
+| Player | игрок |
+| Character | персонаж |
+| Actor | Актёр |
+| Item | Предмет |
+| Token | Токен |
+| Macro | Макрос |
+| Compendium | Компендиум |
+| Sheet | бланк |
+| Proficiencies | Навыки |
+| Class powers | классовые способности |
+| Armor Class (AC) | Класс брони (КБ) |
+| Hit Dice (HD) | Кости Здоровья (КЗ) |
+| Hit Points (HP) | Очки Здоровья (ОЗ) |
+| Experience (XP) | Опыт (ОП) |
+| Saving throw | спасбросок |
+| Proficiency throw | бросок навыка |
+| Attack throw | бросок атаки |
+| Encumbrance | Нагрузка |
+| Domain | Домен |
+| Faction | Фракция |
+| Influence | Влияние |
+| Standing | Положение |
+| Loyalty | Лояльность |
+| Morale | Боевой дух |
+| Henchman | Приспешник |
+| Hireling | Спутник (наёмный работник) |
+| Retainer | Слуга/приспешник по контексту |
+| Vehicle | Транспорт |
+| Market | Рынок |
+| Merchant | Торговец |
+| Treasure | Сокровища |
+| Spell | Заклинание |
+| Spell repertoire | Репертуар заклинаний |
+| Casting tradition | Традиция колдовства |
+| Gnosis | Гнозис |
+| Ritual | Ритуал |
+| Ceremonial | Церемониальная магия |
+| Vancian | ванианская магия |
+| Reaction | Реакция |
+| Wilderness | Дикая местность |
+| Overland travel | Путешествие по местности |
+| Weather | Погода |
+| Encounter | Столкновение/встреча |
+| Round | Раунд |
+| Turn | Ход/тур (по контексту) |
+| Initiative | Инициатива |
+| Surprise | Внезапность |
+| Stronghold | Крепость |
+| Vassal | Вассал |
+| Revenue | Доход |
+| Troop | Отряд |
+| Company | Рота/отряд |
+| Wage | Жалованье |
+| Hire | Нанимать |
+| Recruit | Вербовать |
+| Candidate | Кандидат |
+
+Если термин из глоссария противоречит контексту (например, `Hireling` в конкретном окне — «наёмник»), выбирай контекст, но держись единообразия внутри файла.
+
+## Примеры
+
+Исходник:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Overview",
+  "ACKS-CLASSES.sheet.xpUnread": "Some levels have no experience figure: the import could not read it from your book. Type each level's experience and title on the Progression tab from your copy ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds"
+}
+```
+
+Перевод:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Обзор",
+  "ACKS-CLASSES.sheet.xpUnread": "У некоторых уровней нет значения опыта: импорт не смог прочитать его из вашей книги. Введите опыт и название каждого уровня на вкладке «Прогресс» по вашей копии ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} раунд",
+  "ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}"
+}
+```
+
+## Проверка
+
+После записи файла запусти:
+
+```bash
+python3 tools/check_part.py <part>.json
+```
+
+Исправь все замечания. Если check ругается на «looks untranslated», но строка действительно должна остаться латиницей (код, имя, формула), можно оставить — но отметь это в отчёте.
+
+## Отчёт
+
+В конце ответа напиши:
+- какие файлы перевёл;
+- сколько ключей;
+- какие термины вызвали сомнения;
+- результаты check.
+[0m$ [0mcat /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-EQUIPMENT.03.json
+{
+  "ACKS-EQUIPMENT.examine.found": "{name} examined {item} and found: {found}.",
+  "ACKS-EQUIPMENT.examine.foundNone": "{name} examined {item} and found nothing to name.",
+  "ACKS-EQUIPMENT.examine.failed": "{name} examined {item} and learned nothing.",
+  "ACKS-EQUIPMENT.examine.secret": "{name}'s examination of {item} was rolled in secret, so nothing was written. A success would show: {found}.",
+  "ACKS-EQUIPMENT.examine.secretNone": "{name}'s examination of {item} was rolled in secret, so nothing was written. A success would have nothing to show.",
+  "ACKS-EQUIPMENT.variations.baseType": "This item is",
+  "ACKS-EQUIPMENT.variations.remove": "Remove",
+  "ACKS-EQUIPMENT.variations.removeHint": "Take this variation off. The item's numbers go back to what they were without it.",
+  "ACKS-EQUIPMENT.variations.reveal": "Reveal",
+  "ACKS-EQUIPMENT.variations.revealHint": "Show this to the players. This is what identifying an item is.",
+  "ACKS-EQUIPMENT.variations.conceal": "Conceal",
+  "ACKS-EQUIPMENT.variations.concealHint": "Hide this from the players. They see the item without it, priced without it.",
+  "ACKS-EQUIPMENT.variations.badBaseType": "An item of this kind cannot be {type}.",
+  "ACKS-EQUIPMENT.variations.refuse.unknownVariation": "That is not a variation.",
+  "ACKS-EQUIPMENT.variations.refuse.wrongBaseType": "{key} does not go on an item of this kind.",
+  "ACKS-EQUIPMENT.variations.refuse.familyClash": "This already has {key}, and an item has only one of those.",
+  "ACKS-EQUIPMENT.variations.refuse.supersedes": "This would supersede {key}, which it already has.",
+  "ACKS-EQUIPMENT.variations.refuse.superseded": "{key} already supersedes that.",
+  "ACKS-EQUIPMENT.variations.refuse.selfContained": "A variation cannot be applied to itself.",
+  "ACKS-EQUIPMENT.variations.refuse.legacyClash": "This item already records {key} in its own field above. Clear that first.",
+  "ACKS-EQUIPMENT.variations.refuse.alreadySilver": "This weapon is already silver, so a plating would count twice.",
+  "ACKS-EQUIPMENT.variations.notImported": "{key} is not imported ({cite}), so nothing was changed.",
+  "ACKS-EQUIPMENT.variations.readFailed": "A shelf could not be read, so {key} could not be looked up and nothing was changed.",
+  "ACKS-EQUIPMENT.variations.sheet": "Variation",
+  "ACKS-EQUIPMENT.variations.kindUnset": "— unset —",
+  "ACKS-EQUIPMENT.variations.kind.quality": "Quality",
+  "ACKS-EQUIPMENT.variations.kind.material": "Material",
+  "ACKS-EQUIPMENT.variations.kind.form": "Form",
+  "ACKS-EQUIPMENT.variations.kind.named": "Named",
+  "ACKS-EQUIPMENT.variations.kind.appearance": "Appearance",
+  "ACKS-EQUIPMENT.variations.legendWhat": "What it is",
+  "ACKS-EQUIPMENT.variations.legendChanges": "What it changes",
+  "ACKS-EQUIPMENT.variations.legendCost": "What it costs",
+  "ACKS-EQUIPMENT.variations.legendKnown": "Who may know",
+  "ACKS-EQUIPMENT.variations.legendDescription": "Description",
+  "ACKS-EQUIPMENT.variations.field.key": "Key",
+  "ACKS-EQUIPMENT.variations.field.kind": "Kind",
+  "ACKS-EQUIPMENT.variations.field.appliesTo": "Applies to",
+  "ACKS-EQUIPMENT.variations.field.supersedes": "Supersedes",
+  "ACKS-EQUIPMENT.variations.field.bonus": "Attack bonus",
+  "ACKS-EQUIPMENT.variations.field.damage": "Damage",
+  "ACKS-EQUIPMENT.variations.field.ac": "AC",
+  "ACKS-EQUIPMENT.variations.field.weight6": "Weight (sixths of a stone)",
+  "ACKS-EQUIPMENT.variations.field.costBaseMul": "Scales the listed price",
+  "ACKS-EQUIPMENT.variations.field.costAdd": "Flat surcharge",
+  "ACKS-EQUIPMENT.variations.field.costMul": "Scales the whole",
+  "ACKS-EQUIPMENT.variations.field.hidden": "Hidden",
+  "ACKS-EQUIPMENT.variations.field.read": "Legible",
+  "ACKS-EQUIPMENT.variations.field.language": "Written in",
+  "ACKS-EQUIPMENT.variations.hint.key": "Namespaced, like masterwork.weaponToHit. Everything before the first dot is the group: an item carries one variation from each group.",
+  "ACKS-EQUIPMENT.variations.hint.appliesTo": "Leave blank for anything.",
+  "ACKS-EQUIPMENT.variations.hint.supersedes": "A trailing .* matches a whole group. Leave blank unless a page says otherwise.",
+  "ACKS-EQUIPMENT.variations.hint.weight6": "Six to the stone. Negative makes the item lighter.",
+  "ACKS-EQUIPMENT.variations.hint.costOrder": "Applied in this order: the listed price is scaled, the surcharge is added, then the whole is scaled.",
+  "ACKS-EQUIPMENT.variations.hint.hidden": "The players see the item without this, and priced without it. What it does still applies.",
+  "ACKS-EQUIPMENT.variations.hint.read": "Off means it can be seen but not understood.",
+  "ACKS-EQUIPMENT.variations.hint.language": "The tongue it is written in, if reading it needs one.",
+  "ACKS-EQUIPMENT.itemSheet.tabsLabel": "Item sheet sections",
+  "ACKS-EQUIPMENT.itemSheet.of": "of {n}",
+  "ACKS-EQUIPMENT.itemSheet.tab.rolls": "Rolls",
+  "ACKS-EQUIPMENT.itemSheet.tab.chart": "Chart",
+  "ACKS-EQUIPMENT.itemSheet.tab.durability": "Durability",
+  "ACKS-EQUIPMENT.itemSheet.tab.effects": "Effects",
+  "ACKS-EQUIPMENT.itemSheet.tab.contents": "Contents",
+  "ACKS-EQUIPMENT.itemSheet.tab.appearance": "Appearance",
+  "ACKS-EQUIPMENT.itemSheet.tab.details": "Details",
+  "ACKS-EQUIPMENT.itemSheet.band.quantity": "How many are in the stack.",
+  "ACKS-EQUIPMENT.itemSheet.band.value": "Value",
+  "ACKS-EQUIPMENT.itemSheet.band.stone": "1/6 st",
+  "ACKS-EQUIPMENT.itemSheet.band.weightHint": "Weight in sixths of a stone. Six to the stone. Where the item states a bundle size, this is the weight of one bundle.",
+  "ACKS-EQUIPMENT.itemSheet.band.perStone": "Per stone",
+  "ACKS-EQUIPMENT.itemSheet.band.perStoneHint": "How many of these weigh one stone. Blank weighs them as the system weighs coin.",
+  "ACKS-EQUIPMENT.itemSheet.band.valueHint": "Listed price, in gold pieces. Plating, masterwork, variations and condition build on it in Details; where they change it, the worth reads beside the field.",
+  "ACKS-EQUIPMENT.itemSheet.band.openScene": "Open the scene this chart draws.",
+  "ACKS-EQUIPMENT.itemSheet.band.conditionHint": "Visible to everyone — damage cannot be disguised.",
+  "ACKS-EQUIPMENT.itemSheet.band.masked": "Masked",
+  "ACKS-EQUIPMENT.itemSheet.band.maskedHint": "Players see the disguise. You see the true item.",
+  "ACKS-EQUIPMENT.itemSheet.band.disguise": "Give this item an apparent identity: players see the disguise, not the truth. Opens the Appearance tab, turning Can be disguised on.",
+  "ACKS-EQUIPMENT.itemSheet.band.disguiseOn": "Disguised. Opens the Appearance tab, where the disguise is edited or removed.",
+  "ACKS-EQUIPMENT.itemSheet.band.cursed": "Cursed",
+  "ACKS-EQUIPMENT.itemSheet.band.judgeView": "Judge view",
+  "ACKS-EQUIPMENT.itemSheet.condition.damaged": "Damaged",
+  "ACKS-EQUIPMENT.itemSheet.condition.destroyed": "Destroyed",
+  "ACKS-EQUIPMENT.itemSheet.condition.breaks": "Breaks",
+  "ACKS-EQUIPMENT.itemSheet.condition.breakable": "Breakable (RR ch. 4)",
+  "ACKS-EQUIPMENT.itemSheet.condition.acFull": "Full: {n}",
+  "ACKS-EQUIPMENT.itemSheet.condition.acScavenged": "Scavenged condition: {n}",
+  "ACKS-EQUIPMENT.itemSheet.condition.acItemLoss": "Item loss: -{n}. {cite}",
+  "ACKS-EQUIPMENT.itemSheet.condition.materialHint": "Decides which damage types can destroy it (item loss).",
+  "ACKS-EQUIPMENT.itemSheet.condition.markDestroyed": "Mark destroyed",
+  "ACKS-EQUIPMENT.itemSheet.condition.restore": "Restore",
+  "ACKS-EQUIPMENT.itemSheet.condition.cannotSneak": "Cannot sneak while worn",
+  "ACKS-EQUIPMENT.itemSheet.value.value": "Value",
+  "ACKS-EQUIPMENT.itemSheet.value.coin": "What the stack is worth — its count at the value of one.",
+  "ACKS-EQUIPMENT.itemSheet.value.apparent": "Apparent worth — what it passes for until identified.",
+  "ACKS-EQUIPMENT.itemSheet.value.maskValue": "The value of the disguise.",
+  "ACKS-EQUIPMENT.itemSheet.value.trueValue": "True value — players see the disguise's.",
+  "ACKS-EQUIPMENT.itemSheet.value.unknown": "Marked unappraised in Details — nobody has put a price on it.",
+  "ACKS-EQUIPMENT.itemSheet.value.na": "Marked not saleable in Details.",
+  "ACKS-EQUIPMENT.itemSheet.value.unknownLabel": "Unknown",
+  "ACKS-EQUIPMENT.itemSheet.value.mode.priced": "Priced",
+  "ACKS-EQUIPMENT.itemSheet.value.mode.unknown": "Unknown",
+  "ACKS-EQUIPMENT.itemSheet.value.mode.na": "N/A",
+  "ACKS-EQUIPMENT.itemSheet.value.hint.priced": "Apparent worth until identified, then the full price.",
+  "ACKS-EQUIPMENT.itemSheet.value.hint.unknown": "Nobody has appraised it; the badge reads Unknown.",
+  "ACKS-EQUIPMENT.itemSheet.value.hint.na": "Not a saleable item — the badge reads a dash.",
+  "ACKS-EQUIPMENT.itemSheet.rail.emptyRoll": "Empty roll slot — pin a roll on the Rolls tab.",
+  "ACKS-EQUIPMENT.itemSheet.rail.emptyState": "Empty state slot.",
+  "ACKS-EQUIPMENT.itemSheet.rail.changeArt": "Change the item art.",
+  "ACKS-EQUIPMENT.itemSheet.rail.moreRolls": "More rolls than the art carries — open the Rolls tab.",
+  "ACKS-EQUIPMENT.itemSheet.rail.equipHint": "Worn or wielded. Click to toggle.",
+  "ACKS-EQUIPMENT.itemSheet.rail.readyHint": "A torch stack is carried, not held — click to ready one torch and draw it.",
+  "ACKS-EQUIPMENT.itemSheet.rail.splitHint": "A stack cannot be equipped — click to split one out and equip it.",
+  "ACKS-EQUIPMENT.itemSheet.rail.restackHint": "One split from its stack and equipped — click to return it.",
+  "ACKS-EQUIPMENT.itemSheet.rail.favoriteHint": "Pinned to the character sheet's favourites.",
+  "ACKS-EQUIPMENT.itemSheet.rail.capacityHint": "How full it is — open Contents.",
+  "ACKS-EQUIPMENT.itemSheet.rail.lockHint": "Locked — open Durability for the lock.",
+  "ACKS-EQUIPMENT.itemSheet.aura.title": "Aura",
+  "ACKS-EQUIPMENT.itemSheet.aura.none": "None",
+  "ACKS-EQUIPMENT.itemSheet.aura.arcane": "Arcane aura",
+  "ACKS-EQUIPMENT.itemSheet.aura.divine": "Divine aura",
+  "ACKS-EQUIPMENT.itemSheet.aura.eldritch": "Eldritch aura",
+  "ACKS-EQUIPMENT.itemSheet.aura.hint": "Detectable before identification — a disguise does not mask it.",
+  "ACKS-EQUIPMENT.itemSheet.curse.told": "The players have been told this item is cursed (JJ ch. 4, Identifying Magic Items).",
+  "ACKS-EQUIPMENT.itemSheet.curse.secret": "Judge's mark: this item is cursed and the players have not been told (JJ ch. 4, Identifying Magic Items).",
+  "ACKS-EQUIPMENT.itemSheet.editor.edit": "Edit this item",
+  "ACKS-EQUIPMENT.itemSheet.editor.editDone": "Done editing",
+  "ACKS-EQUIPMENT.itemSheet.editor.ownership": "Ownership and visibility",
+  "ACKS-EQUIPMENT.itemSheet.editor.source": "Compendium source and identification",
+  "ACKS-EQUIPMENT.itemSheet.editor.changeArt": "Change the art",
+  "ACKS-EQUIPMENT.itemSheet.record.title": "Record",
+  "ACKS-EQUIPMENT.itemSheet.field.damage": "Damage",
+  "ACKS-EQUIPMENT.itemSheet.field.damageAlternate": "Two-handed damage",
+  "ACKS-EQUIPMENT.itemSheet.field.bonus": "Bonus",
+  "ACKS-EQUIPMENT.itemSheet.field.damageBonus": "Damage bonus",
+  "ACKS-EQUIPMENT.itemSheet.field.rangeShort": "Short",
+  "ACKS-EQUIPMENT.itemSheet.field.rangeMedium": "Medium",
+  "ACKS-EQUIPMENT.itemSheet.field.rangeLong": "Long",
+  "ACKS-EQUIPMENT.itemSheet.field.save": "Save",
+  "ACKS-EQUIPMENT.itemSheet.field.ac": "Armor class",
+  "ACKS-EQUIPMENT.itemSheet.field.armorType": "Armor type",
+  "ACKS-EQUIPMENT.itemSheet.field.quantity": "Quantity",
+  "ACKS-EQUIPMENT.itemSheet.field.quantityMax": "Max",
+  "ACKS-EQUIPMENT.itemSheet.field.per": "Per",
+  "ACKS-EQUIPMENT.itemSheet.field.perHint": "How many units one stated weight covers. Leave at 1 unless the weight is given for a bundle.",
+  "ACKS-EQUIPMENT.itemSheet.field.copperValue": "Value each, cp",
+  "ACKS-EQUIPMENT.itemSheet.field.perStone": "Per stone",
+  "ACKS-EQUIPMENT.itemSheet.field.perStoneHint": "How many of these weigh one stone. Blank weighs them as the system weighs coin.",
+  "ACKS-EQUIPMENT.itemSheet.rolls.pin": "Pin to the art",
+  "ACKS-EQUIPMENT.itemSheet.rolls.unpin": "Unpin from the art",
+  "ACKS-EQUIPMENT.itemSheet.rolls.roll": "Roll",
+  "ACKS-EQUIPMENT.itemSheet.rolls.none": "No Rolls",
+  "ACKS-EQUIPMENT.itemSheet.rolls.noneHint": "Nothing on this item throws dice.",
+  "ACKS-EQUIPMENT.itemSheet.rolls.noRoller": "Nobody to roll: open the item from a character, control a token, or assign your character.",
+  "ACKS-EQUIPMENT.itemSheet.rolls.throw": "throw",
+  "ACKS-EQUIPMENT.itemSheet.rolls.dieLabel": "Damage die",
+  "ACKS-EQUIPMENT.itemSheet.rolls.range": "range {range}",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.nonProficient": "Non-proficient",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.noShield": "No shield",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.trickery": "Combat Trickery",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.gloved": "Gloves block it",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.loud": "Loud",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.melee": "Melee",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.twoHanded": "Two-handed",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.shoot": "Shoot",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.hurled": "Hurled",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.pick": "Pick the lock",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.pickLine": "Lockpicking throw",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.bash": "Break it open",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.bashLine": "Dungeonbashing throw · contents spill",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.bashFragile": "Dungeonbashing throw · fragile contents break",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.attackModes": "Attack Modes",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.maneuvers": "Special Manoeuvres",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.maneuversNote": "Overlay",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.spells": "Spells Inscribed · Level {n}",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.spellsNote": "{n} recorded",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.lock": "The Lock",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.lockShut": "Shut",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.lockOpen": "Open",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.save": "{save} save",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.noSave": "No save",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.tip": "{parts}. Read from {cite}.",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.byHand": "the value set in the Ruledata Browser",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.maneuverDisarm": "RR p.305",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.maneuverPenalties": "RR p.306",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.combatTrickery": "RR p.109",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.maneuverQualities": "RR p.127",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.hookedWeapon": "MM p.56",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.base": "Base",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.trickery": "Combat Trickery",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.hooked": "Hooked weapon",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.entangling": "Entangling",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.flexible": "Flexible",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.incapacitating": "Incapacitating",
+  "ACKS-EQUIPMENT.itemSheet.rolls.spell.level": "Level {n}",
+  "ACKS-EQUIPMENT.itemSheet.rolls.src.contents": "From contents",
+  "ACKS-EQUIPMENT.itemSheet.chart.charted": "{pct} charted",
+  "ACKS-EQUIPMENT.itemSheet.chart.frameHint": "Drawn from the scene's explored fog of war — dark ground is uncharted.",
+  "ACKS-EQUIPMENT.itemSheet.chart.captureAlt": "The explored ground, as last captured.",
+  "ACKS-EQUIPMENT.itemSheet.chart.caption": "Fog of war capture",
+  "ACKS-EQUIPMENT.itemSheet.chart.blank": "Blank",
+  "ACKS-EQUIPMENT.itemSheet.chart.blankHint": "Nothing captured yet — redraw it from exploration.",
+  "ACKS-EQUIPMENT.itemSheet.chart.open": "Open Scene",
+  "ACKS-EQUIPMENT.itemSheet.chart.update": "Update From Exploration",
+  "ACKS-EQUIPMENT.itemSheet.chart.updateHint": "Redraw the chart from the ground explored so far.",
+  "ACKS-EQUIPMENT.itemSheet.chart.unbind": "Unbind",
+  "ACKS-EQUIPMENT.itemSheet.chart.noScene": "The scene this chart drew no longer exists.",
+  "ACKS-EQUIPMENT.itemSheet.chart.noExploration": "Nothing has been explored on that scene yet.",
+  "ACKS-EQUIPMENT.itemSheet.chart.updated": "Chart redrawn — {pct}% of the scene charted.",
+  "ACKS-EQUIPMENT.itemSheet.lock.title": "The Lock",
+  "ACKS-EQUIPMENT.itemSheet.lock.locked": "Locked",
+  "ACKS-EQUIPMENT.itemSheet.lock.quality": "Quality",
+  "ACKS-EQUIPMENT.itemSheet.lock.pick": "Pick throw",
+  "ACKS-EQUIPMENT.itemSheet.lock.pickHint": "A modifier to the Lockpicking throw.",
+  "ACKS-EQUIPMENT.itemSheet.lock.fragile": "Fragile contents",
+  "ACKS-EQUIPMENT.itemSheet.lock.fragileHint": "Breaking it open destroys what is inside.",
+  "ACKS-EQUIPMENT.itemSheet.lock.jammed": "Jammed",
+  "ACKS-EQUIPMENT.itemSheet.lock.jammedHint": "A pick broke in the lock.",
+  "ACKS-EQUIPMENT.itemSheet.lock.keys": "Keys That Open It",
+  "ACKS-EQUIPMENT.itemSheet.lock.keysHint": "Drop a key item here.",
+  "ACKS-EQUIPMENT.itemSheet.lock.removeKey": "Remove this key",
+  "ACKS-EQUIPMENT.itemSheet.lock.noKey": "No key bound",
+  "ACKS-EQUIPMENT.itemSheet.lock.bash": "Bash",
+  "ACKS-EQUIPMENT.itemSheet.effects.own": "Carried By The Item",
+  "ACKS-EQUIPMENT.itemSheet.effects.ownNote": "Editable",
+  "ACKS-EQUIPMENT.itemSheet.effects.configure": "Configure this effect",
+  "ACKS-EQUIPMENT.itemSheet.effects.delete": "Delete this effect",
+  "ACKS-EQUIPMENT.itemSheet.effects.add": "Add Effect",
+  "ACKS-EQUIPMENT.itemSheet.effects.addHint": "Adds an effect to this item and opens it. Choose a blank effect or a magic light.",
+  "ACKS-EQUIPMENT.itemSheet.effects.addBlank": "Blank Effect",
+  "ACKS-EQUIPMENT.itemSheet.effects.addBlankHint": "Blank Effect: an empty effect for whoever holds this item, applying only while it is worn if it can be worn, for you to fill in.",
+  "ACKS-EQUIPMENT.itemSheet.effects.addLight": "Magic Light",
+  "ACKS-EQUIPMENT.itemSheet.effects.addLightHint": "Magic Light: an effect that sheds light from whoever wears this item, or carries it outside a container if it cannot be worn, with the reach in feet left for you to type.",
+  "ACKS-EQUIPMENT.itemSheet.effects.lightEffect": "Magic light",
+  "ACKS-EQUIPMENT.itemSheet.effects.mundane": "Mundane",
+  "ACKS-EQUIPMENT.itemSheet.effects.mundaneHint": "Add an effect, or drop an enchantment onto this item.",
+  "ACKS-EQUIPMENT.itemSheet.effects.unidentified": "Unidentified",
+  "ACKS-EQUIPMENT.itemSheet.effects.unidentifiedHint": "Its effects are hidden until it is identified.",
+  "ACKS-EQUIPMENT.itemSheet.effects.inherited": "Granted While Equipped",
+  "ACKS-EQUIPMENT.itemSheet.effects.inheritedNote": "From the bearer · read only",
+  "ACKS-EQUIPMENT.itemSheet.effects.nothingGranted": "Nothing Granted",
+  "ACKS-EQUIPMENT.itemSheet.effects.nothingGrantedHint": "The bearer's class, proficiencies and attributes add nothing to this item.",
+  "ACKS-EQUIPMENT.itemSheet.effects.noChanges": "No changes",
+  "ACKS-EQUIPMENT.itemSheet.effects.disabled": "Disabled",
+  "ACKS-EQUIPMENT.itemSheet.effects.whileEquipped": "Equipped",
+  "ACKS-EQUIPMENT.itemSheet.effects.notWorn": "Not worn",
+  "ACKS-EQUIPMENT.itemSheet.effects.whileCarried": "While carried",
+  "ACKS-EQUIPMENT.itemSheet.effects.carriedToggle": "Applies while carried, worn or not",
+  "ACKS-EQUIPMENT.itemSheet.effects.onItem": "On the item",
+  "ACKS-EQUIPMENT.itemSheet.named.title": "The Name"
+}
+[0m$ [0msed -n '1,260p' /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/glossary.tsv
+en	ru	abbr	category
+Judge	Арбитр		Системные термины (несортированных)
+Attributes	Атрибуты		Системные термины (несортированных)
+Proficiencies	Навыки		Системные термины (несортированных)
+Class powers	классовые способности		Системные термины (несортированных)
+Armor Class (AC)	Класс брони	КБ	Системные термины (несортированных)
+Stone	Стоун		Системные термины (несортированных)
+Hit Dice	Кости Здоровья	КЗ	Системные термины (несортированных)
+Hit Points	Очки Здоровья	ОЗ	Системные термины (несортированных)
+PC	ПИ		Системные термины (несортированных)
+NPC	НИП		Системные термины (несортированных)
+Exp	Опыт		Системные термины (несортированных)
+Mercantile Ventures	коммерческая деятельность		Системные термины (несортированных)
+Arcane power	Магическая сила		Системные термины (несортированных)
+Hex	гекс		Системные термины (несортированных)
+Populating	популяция		Системные термины (несортированных)
+Strength (STR)	Сила	СИЛ	Системные термины (несортированных)
+Intellect (INT)	Интеллект	ИНТ	Системные термины (несортированных)
+Will (WIL)	Воля	ВОЛ	Системные термины (несортированных)
+Constitution (CON)	Телосложение	ТЕЛ	Системные термины (несортированных)
+Dexterity (DEX)	Ловкость	ЛОВ	Системные термины (несортированных)
+Charisma (CHA)	Харизма	ХАР	Системные термины (несортированных)
+Longbowman	стрелок		Системные термины (несортированных)
+Equipment	Снаряжение		Системные термины (несортированных)
+equip	снарядить		Системные термины (несортированных)
+party	группа		Системные термины (несортированных)
+adventurers	авантюристы, искатели приключений		Системные термины (несортированных)
+party formation/ marching	Боевой / походный порядок		Системные термины (несортированных)
+secret doors	секретные двери		Системные термины (несортированных)
+Hunting and Foraging	охота и собирательство		Системные термины (несортированных)
+Wild	дикие земли		Системные термины (несортированных)
+Evasion	Избегание		Системные термины (несортированных)
+Simulating / simulation	Симуляция		Системные термины (несортированных)
+Reactions	Реакция		Системные термины (несортированных)
+round	Раунд		Системные термины (несортированных)
+initiative segment	сегмент инициативы		Системные термины (несортированных)
+retreat	отступление		Системные термины (несортированных)
+withdraw	отход		Системные термины (несортированных)
+Readied to Attack/combat action	подготовленная атака / боевое действие		Системные термины (несортированных)
+initiative number	номер инициативы		Системные термины (несортированных)
+March	маршировать		Системные термины (несортированных)
+take cover	укрыться		Системные термины (несортированных)
+Escape	побег		Системные термины (несортированных)
+To hit	бросок атаки		Системные термины (несортированных)
+attack sequence	последовательность атак		Системные термины (несортированных)
+missile	дальнобойный		Системные термины (несортированных)
+line of sight	линия видимости		Системные термины (несортированных)
+range	радиус действия		Системные термины (несортированных)
+Unholy, Holy	Проклятая, Святая		Системные термины (несортированных)
+extraordinary (damage)	Особый		Системные термины (несортированных)
+Resistance	устойчивость		Системные термины (несортированных)
+enchanted	заколдованный, зачарованный		Системные термины (несортированных)
+Fear	страх		Системные термины (несортированных)
+Halt	остановка		Системные термины (несортированных)
+Spell-like	подобный заклинанию		Системные термины (несортированных)
+concentration	концентрация		Системные термины (несортированных)
+a second-rank combatant’s	боец второго ряда		Системные термины (несортированных)
+Lance	кавалерийское копье		Системные термины (несортированных)
+noiseleness	бесшумный		Системные термины (несортированных)
+Staff	посох		Системные термины (несортированных)
+Rod	жезл		Системные термины (несортированных)
+Wand	волшебная палочка		Системные термины (несортированных)
+flail	цеп		Системные термины (несортированных)
+Polearm	древковое		Системные термины (несортированных)
+Hide	прятаться		Системные термины (несортированных)
+optional	опциональное правило		Системные термины (несортированных)
+Full Round Actions	действие полного раунда		Системные термины (несортированных)
+Movement Actions	действие движения		Системные термины (несортированных)
+Combat Actions	боевое действие		Системные термины (несортированных)
+Cast a spell	Произносить заклинание		Системные термины (несортированных)
+Ready or loosen a shield	поднять или опустить щит		Системные термины (несортированных)
+Ready Action	подготовить действие		Системные термины (несортированных)
+vehicle	транспортные средства, Транспорт		Системные термины (несортированных)
+mount	ездовое животное		Системные термины (несортированных)
+Mortal Wounds	смертельные раны		Системные термины (несортированных)
+permanent wound	необратимые раны		Системные термины (несортированных)
+Tampering with Mortality	игра со смертью		Системные термины (несортированных)
+nonlethal	Нелетальный		Системные термины (несортированных)
+lay on hands	возложение рук		Системные термины (несортированных)
+Countercharge	противодействие натиску		Системные термины (несортированных)
+Horsetail	Хвощ		Системные термины (несортированных)
+proselytizing	проповедование		Системные термины (несортированных)
+Caster	заклинатель		Системные термины (несортированных)
+Encumbrance	Нагрузка		Системные термины (несортированных)
+alignment	Мировоззрение		Системные термины (несортированных)
+Order, lawful	порядочное		Системные термины (несортированных)
+Chaos	хаотичное		Системные термины (несортированных)
+Hijinks	Происки		Системные термины (несортированных)
+DELVES	Вылазки		Авантюрные предприятия
+EXPEDITIONS	Экспедиции		Авантюрные предприятия
+VOYAGES	Плавания		Авантюрные предприятия
+ENCOUNTERS	Столкновения		Авантюрные предприятия
+Youth	Юность		Возрасты
+Adult	Взрослый		Возрасты
+Middle Aged	Средний возраст		Возрасты
+Old	Старый		Возрасты
+Ancient	Древний		Возрасты
+dedicated activities	Целенаправленная деятельность		Типы (активности) деятельности
+ancillary activities	Вспомогательная деятельность		Типы (активности) деятельности
+incidental activities	Несущественная деятельность		Типы (активности) деятельности
+strenuous activities	Утомительная деятельность		Типы (активности) деятельности
+mercantile activity	Коммерческая активность		Типы (активности) деятельности
+Assassin	Ассасин		Классы
+Barbarian	Варвар		Классы
+Bard	Бард		Классы
+Bladedancer	Дева клинков		Классы
+Crusader	Крестоносец		Классы
+Explorer	Исследователь		Классы
+Fighter	Воин		Классы
+Mage	Маг		Классы
+Paladin	Паладин		Классы
+Priestess	Жрица		Классы
+Thief	Вор		Классы
+Shaman	Шаман		Классы
+Venturer	Торговец		Классы
+Warlock	Колдун		Классы
+Witch	Ведьма		Классы
+Dwarven Vaultguard	Дварфийский страж убежищ		Классы
+Dwarven Craftpriest	Дварфийский мастер-жрец		Классы
+Elven nightblade	Эльфийский ночной клинок		Классы
+Elven spellswords	Эльфийский мечник-чародей		Классы
+Nobiran wonderworker	Нобирийский чудотворцец		Классы
+Zaharan ruinguard	Захарийский страж руин		Классы
+Searching	поиск		Class Power Способности класса (стартовые и дополнительные)
+Lockpicking	взлом		Class Power Способности класса (стартовые и дополнительные)
+Listening	подслушивание		Class Power Способности класса (стартовые и дополнительные)
+Avoid surprise	раунд внезапности		Class Power Способности класса (стартовые и дополнительные)
+Graceful Fighting	грациозный бой		Class Power Способности класса (стартовые и дополнительные)
+Paralysis	от паралича		Saving throw - Спасбросок
+Death	от смерти		Saving throw - Спасбросок
+Blast	от разрушений		Saving throw - Спасбросок
+Implements	от артефактов		Saving throw - Спасбросок
+Spells	от заклинаний		Saving throw - Спасбросок
+Realm	Владение		Места
+Domain	Домен		Места
+Hideout	Укрытие		Крепости
+Vault	Убежище		Крепости
+Lair	Логово		Крепости
+Fastness	Оплот		Крепости
+Sanctum	Санктум		Крепости
+Dungeon	Подземелья		Крепости
+Cloister	Монастырь		Крепости
+Castle	Замок		Крепости
+Chieftain Hall	Зал вождей		Крепости
+Great Hall	Большой зал		Крепости
+Fortress	Крепость		Крепости
+Medicine Lodge	Капище		Крепости
+Cottage	Изба		Крепости
+Guildhouse	Торговый дом		Крепости
+Dark Fortress	Тёмная крепость		Крепости
+Border Fort	Пограничный форт		Крепости
+Fortified Church	Укреплённая церковь		Крепости
+Auran (Empire)	Ауранская		Топонимы
+Jutland (coast)	Ютландское		Топонимы
+Skysos	Скизия		Топонимы
+Ivory Kingdoms	Королевства слоновой кости		Топонимы
+Clear	Равнины		Terrain types Типы местности 
+Grass	Поля		Terrain types Типы местности 
+Scrub	Саванна		Terrain types Типы местности 
+Hills	Холмы		Terrain types Типы местности 
+Barren	Степь		Terrain types Типы местности 
+Desert	Пустыня		Terrain types Типы местности 
+Mountains	Горы		Terrain types Типы местности 
+Woods	Лес		Terrain types Типы местности 
+Swamp	Болота		Terrain types Типы местности 
+Jugnle	Джунгли		Terrain types Типы местности 
+Apprentice	ученик		Наёмники и прочие типы
+Companion	компаньон		Наёмники и прочие типы
+Military troops	военные		Наёмники и прочие типы
+Syndicate Members	члены синдиката		Наёмники и прочие типы
+Cleave	рассечение		Особенности
+Backstab	Удар в спину		Особенности
+Traversing	прорывание		Особенности
+Shadowy senses	теневое чутье		Особенности
+Lightless vision	тёмное зрение		Особенности
+Rebuke undead	Изгнание нежити		Особенности
+Manual of Arms	военная подготовка		Особенности
+Adventuring	Авантюризм		Особенности
+Ambushing	Засада		Особенности
+Battlefield Prowess	Боевая доблесть		Особенности
+Animal Reflexes	Животные инстинкты		Особенности
+small	малый		Размер
+tiny	крошечный		Размер
+Large	Большие		Размер
+huge	Огромные		Размер
+gigantic	Гигантский		Размер
+colossal	Колоссальные		Размер
+Venturers	Купцы		НПС
+Hireling	Спутник		НПС
+Henchmen	Приспешник		НПС
+Mercenary	Наемник		НПС
+Specialist	специалист		НПС
+Studious Spellcasters	Учёные заклинатели		НПС
+Sell-sword / Man-at-arms	Наёмник		НПС
+Swordmaster	Мастер меча		НПС
+Oozes	слизь		Название существ
+Incarnations	воплощения		Название существ
+Vermin	вредители		Название существ
+Ravila	Равила		Имена
+Augilar	Огилар		Имена
+Skandara	Скандара		Имена
+Orm	Орм		Имена
+Quintus	Квинт		Имена
+Norden	Норден		Имена
+Athelstan	Этельстан		Имена
+Marcus	Маркус		Имена
+Balbus	Бальбус		Имена
+Acrobatics	Акробатика		▶ Навыки
+Alchemy	Алхимия		▶ Навыки
+Alertness	Внимательность		▶ Навыки
+Animal Husbandry	Уход за животными		▶ Навыки
+Animal Training	Дрессировка		▶ Навыки
+Arcane Dabbling	Основы магии		▶ Навыки
+Armor Training	Тренировка в доспехах		▶ Навыки
+Art/Craft	Искусство/Ремесло		▶ Навыки
+Backstabbing	Удар в спину		▶ Навыки
+Bargaining	Торг		▶ Навыки
+Battle Magic	Боевая магия		▶ Навыки
+Beast Friendship	Дружба с животными		▶ Навыки
+Berserkergang	Берсерк		▶ Навыки
+Black Lore of Zahar	Темные знания Захарийцев		▶ Навыки
+Blind Fighting	Бой вслепую		▶ Навыки
+Bribery	Подкуп		▶ Навыки
+Bright Lore of Aura	Светлые знания Ауры		▶ Навыки
+Cat Burglary	Кошачья грация		▶ Навыки
+Caving	Исследователь подземелий		▶ Навыки
+Climbing	Лазание		▶ Навыки
+Collegiate Wizardry	Школа магии		▶ Навыки
+Combat Ferocity	Боевая свирепость		▶ Навыки
+Combat Reflexes	Боевые рефлексы		▶ Навыки
+Combat Trickery	Боевая хитрость		▶ Навыки
+Command	Командование		▶ Навыки
+Contemplation	Созерцание		▶ Навыки
+Contortionism	Гибкость		▶ Навыки
+Counterspelling	Рассеивание магии		▶ Навыки
+Craft (locksmithing)	Изготовление отмычек		▶ Навыки
+Deciphering	Дешифрирование		▶ Навыки
+Diplomacy	Дипломатия		▶ Навыки
+Disguise	Маскировка		▶ Навыки
+Divine Blessing	Божественное благословение		▶ Навыки
+Divine Health	Божественное здоровье		▶ Навыки
+Driving	Возничий		▶ Навыки
+Dungeonbashing Expertise	Эксперт выбивания дверей		▶ Навыки
+Dwarven Brewing	Дварфийское пивоварение		▶ Навыки
+Eavesdropping	Чутье		▶ Навыки
+Elementalism	Элементализм		▶ Навыки
+Elven Bloodline	Эльфийская кровь		▶ Навыки
+Endurance	Стойкость		▶ Навыки
+Engineering	Инженерное дело		▶ Навыки
+Expanded Repertoire	Расширенный репертуар		▶ Навыки
+Experimenting	Экспериментаторство		▶ Навыки
+Expert Bargaining	Торговый эксперт		▶ Навыки
+Expert Traveling	Эксперт путешествий		▶ Навыки
+Familiar	Фамильяр		▶ Навыки
+Fighting Style Specialization	Специализация на боевом стиле		▶ Навыки
+Folkways	Фольклор		▶ Навыки
+Gambling	Азартные игры		▶ Навыки
+Goblin-Slaying	Убийца гоблинов		▶ Навыки
+Healing	Целительство		▶ Навыки
+Illusion Resistance	Устойчивость к иллюзиям		▶ Навыки
+> build · iceman-free
+[0m$ [0mcat > /tmp/opencode/translate_03.py << 'PY'
+import json
+
+data = {
+  "ACKS-EQUIPMENT.examine.found": "{name} осмотрел(а) {item} и обнаружил(а): {found}.",
+  "ACKS-EQUIPMENT.examine.foundNone": "{name} осмотрел(а) {item} и ничего не обнаружил(а).",
+  "ACKS-EQUIPMENT.examine.failed": "{name} осмотрел(а) {item}, но ничего не узнал(а).",
+  "ACKS-EQUIPMENT.examine.secret": "Осмотр {item} персонажем {name} был скрытой проверкой, поэтому ничего не записано. При успехе было бы показано: {found}.",
+  "ACKS-EQUIPMENT.examine.secretNone": "Осмотр {item} персонажем {name} был скрытой проверкой, поэтому ничего не записано. При успехе показать было бы нечего.",
+  "ACKS-EQUIPMENT.variations.baseType": "Этот предмет —",
+  "ACKS-EQUIPMENT.variations.remove": "Снять",
+  "ACKS-EQUIPMENT.variations.removeHint": "Снять эту модификацию. Параметры предмета вернутся к значениям без неё.",
+  "ACKS-EQUIPMENT.variations.reveal": "Показать",
+  "ACKS-EQUIPMENT.variations.revealHint": "Показать игрокам. Это и есть опознание предмета.",
+  "ACKS-EQUIPMENT.variations.conceal": "Скрыть",
+  "ACKS-EQUIPMENT.variations.concealHint": "Скрыть от игроков. Они увидят предмет без неё и с ценой без неё.",
+  "ACKS-EQUIPMENT.variations.badBaseType": "Предмет такого рода не может быть {type}.",
+  "ACKS-EQUIPMENT.variations.refuse.unknownVariation": "Это не модификация.",
+  "ACKS-EQUIPMENT.variations.refuse.wrongBaseType": "{key} не подходит для предмета такого рода.",
+  "ACKS-EQUIPMENT.variations.refuse.familyClash": "На предмете уже есть {key}, а предмет может иметь только одну такую модификацию.",
+  "ACKS-EQUIPMENT.variations.refuse.supersedes": "Это заменит {key}, которая уже есть на предмете.",
+  "ACKS-EQUIPMENT.variations.refuse.superseded": "{key} уже заменяет это.",
+  "ACKS-EQUIPMENT.variations.refuse.selfContained": "Модификацию нельзя применить к самой себе.",
+  "ACKS-EQUIPMENT.variations.refuse.legacyClash": "На этом предмете уже указано {key} в его собственном поле выше. Сначала очистите это поле.",
+  "ACKS-EQUIPMENT.variations.refuse.alreadySilver": "Это оружие уже серебряное, поэтому покрытие будет учтено дважды.",
+  "ACKS-EQUIPMENT.variations.notImported": "{key} не импортировано ({cite}), поэтому ничего не изменено.",
+  "ACKS-EQUIPMENT.variations.readFailed": "Не удалось прочитать полку, поэтому {key} не удалось найти и ничего не изменено.",
+  "ACKS-EQUIPMENT.variations.sheet": "Модификация",
+  "ACKS-EQUIPMENT.variations.kindUnset": "— не выбрано —",
+  "ACKS-EQUIPMENT.variations.kind.quality": "Качество",
+  "ACKS-EQUIPMENT.variations.kind.material": "Материал",
+  "ACKS-EQUIPMENT.variations.kind.form": "Форма",
+  "ACKS-EQUIPMENT.variations.kind.named": "Именная",
+  "ACKS-EQUIPMENT.variations.kind.appearance": "Внешний вид",
+  "ACKS-EQUIPMENT.variations.legendWhat": "Что это",
+  "ACKS-EQUIPMENT.variations.legendChanges": "Что меняет",
+  "ACKS-EQUIPMENT.variations.legendCost": "Что стоит",
+  "ACKS-EQUIPMENT.variations.legendKnown": "Кому известно",
+  "ACKS-EQUIPMENT.variations.legendDescription": "Описание",
+  "ACKS-EQUIPMENT.variations.field.key": "Ключ",
+  "ACKS-EQUIPMENT.variations.field.kind": "Вид",
+  "ACKS-EQUIPMENT.variations.field.appliesTo": "Применяется к",
+  "ACKS-EQUIPMENT.variations.field.supersedes": "Заменяет",
+  "ACKS-EQUIPMENT.variations.field.bonus": "Бонус атаки",
+  "ACKS-EQUIPMENT.variations.field.damage": "Урон",
+  "ACKS-EQUIPMENT.variations.field.ac": "КБ",
+  "ACKS-EQUIPMENT.variations.field.weight6": "Вес (шестые стону)",
+  "ACKS-EQUIPMENT.variations.field.costBaseMul": "Множитель указанной цены",
+  "ACKS-EQUIPMENT.variations.field.costAdd": "Фиксированная наценка",
+  "ACKS-EQUIPMENT.variations.field.costMul": "Множитель итога",
+  "ACKS-EQUIPMENT.variations.field.hidden": "Скрытая",
+  "ACKS-EQUIPMENT.variations.field.read": "Читаемая",
+  "ACKS-EQUIPMENT.variations.field.language": "Язык текста",
+  "ACKS-EQUIPMENT.variations.hint.key": "С пространством имён, например masterwork.weaponToHit. Всё до первой точки — группа: предмет несёт одну модификацию из каждой группы.",
+  "ACKS-EQUIPMENT.variations.hint.appliesTo": "Оставьте пустым для всего.",
+  "ACKS-EQUIPMENT.variations.hint.supersedes": "Завершающее .* соответствует целой группе. Оставьте пустым, если на странице не указано иное.",
+  "ACKS-EQUIPMENT.variations.hint.weight6": "Шесть на стоун. Отрицательное значение делает предмет легче.",
+  "ACKS-EQUIPMENT.variations.hint.costOrder": "Применяется в таком порядке: указанная цена умножается, добавляется наценка, затем итог умножается.",
+  "ACKS-EQUIPMENT.variations.hint.hidden": "Игроки видят предмет без этого и с ценой без этого. Эффект всё равно применяется.",
+  "ACKS-EQUIPMENT.variations.hint.read": "Если выключено, это видно, но нельзя прочесть.",
+  "ACKS-EQUIPMENT.variations.hint.language": "Язык, на котором это написано, если для чтения нужен язык.",
+  "ACKS-EQUIPMENT.itemSheet.tabsLabel": "Разделы листа предмета",
+  "ACKS-EQUIPMENT.itemSheet.of": "из {n}",
+  "ACKS-EQUIPMENT.itemSheet.tab.rolls": "Броски",
+  "ACKS-EQUIPMENT.itemSheet.tab.chart": "Карта",
+  "ACKS-EQUIPMENT.itemSheet.tab.durability": "Прочность",
+  "ACKS-EQUIPMENT.itemSheet.tab.effects": "Эффекты",
+  "ACKS-EQUIPMENT.itemSheet.tab.contents": "Содержимое",
+  "ACKS-EQUIPMENT.itemSheet.tab.appearance": "Внешний вид",
+  "ACKS-EQUIPMENT.itemSheet.tab.details": "Подробности",
+  "ACKS-EQUIPMENT.itemSheet.band.quantity": "Сколько единиц в стопке.",
+  "ACKS-EQUIPMENT.itemSheet.band.value": "Стоимость",
+  "ACKS-EQUIPMENT.itemSheet.band.stone": "1/6 ст",
+  "ACKS-EQUIPMENT.itemSheet.band.weightHint": "Вес в шестых стоуна. Шесть на стоун. Если у предмета указан размер связки, это вес одной связки.",
+  "ACKS-EQUIPMENT.itemSheet.band.perStone": "На стоун",
+  "ACKS-EQUIPMENT.itemSheet.band.perStoneHint": "Сколько таких предметов весит один стоун. Пустое значение — вес считается как у монет в системе.",
+  "ACKS-EQUIPMENT.itemSheet.band.valueHint": "Указанная цена в золотых монетах. Покрытие, мастерство, модификации и состояние влияют на неё в разделе «Подробности»; если они её меняют, итоговая стоимость показывается рядом с полем.",
+  "ACKS-EQUIPMENT.itemSheet.band.openScene": "Открыть сцену, с которой снята эта карта.",
+  "ACKS-EQUIPMENT.itemSheet.band.conditionHint": "Видно всем — повреждения нельзя замаскировать.",
+  "ACKS-EQUIPMENT.itemSheet.band.masked": "Под маской",
+  "ACKS-EQUIPMENT.itemSheet.band.maskedHint": "Игроки видят маскировку. Вы видите истинный предмет.",
+  "ACKS-EQUIPMENT.itemSheet.band.disguise": "Задать предмету мнимую личность: игроки видят маскировку, а не правду. Открывает вкладку «Внешний вид» и включает «Можно замаскировать».",
+  "ACKS-EQUIPMENT.itemSheet.band.disguiseOn": "Замаскировано. Открывает вкладку «Внешний вид», где маскировку можно изменить или снять.",
+  "ACKS-EQUIPMENT.itemSheet.band.cursed": "Проклят",
+  "ACKS-EQUIPMENT.itemSheet.band.judgeView": "Вид Арбитра",
+  "ACKS-EQUIPMENT.itemSheet.condition.damaged": "Повреждён",
+  "ACKS-EQUIPMENT.itemSheet.condition.destroyed": "Разрушен",
+  "ACKS-EQUIPMENT.itemSheet.condition.breaks": "Ломается",
+  "ACKS-EQUIPMENT.itemSheet.condition.breakable": "Ломкое (RR ch. 4)",
+  "ACKS-EQUIPMENT.itemSheet.condition.acFull": "Полный: {n}",
+  "ACKS-EQUIPMENT.itemSheet.condition.acScavenged": "В состоянии «снято с трофея»: {n}",
+  "ACKS-EQUIPMENT.itemSheet.condition.acItemLoss": "Потеря предмета: -{n}. {cite}",
+  "ACKS-EQUIPMENT.itemSheet.condition.materialHint": "Определяет, какие типы урона могут его разрушить (потеря предмета).",
+  "ACKS-EQUIPMENT.itemSheet.condition.markDestroyed": "Отметить разрушенным",
+  "ACKS-EQUIPMENT.itemSheet.condition.restore": "Восстановить",
+  "ACKS-EQUIPMENT.itemSheet.condition.cannotSneak": "Нельзя красться в этом",
+  "ACKS-EQUIPMENT.itemSheet.value.value": "Стоимость",
+  "ACKS-EQUIPMENT.itemSheet.value.coin": "Стоимость стопки — количество, умноженное на цену одной единицы.",
+  "ACKS-EQUIPMENT.itemSheet.value.apparent": "Мнимая стоимость — за что предмет сойдёт, пока не опознан.",
+  "ACKS-EQUIPMENT.itemSheet.value.maskValue": "Стоимость маскировки.",
+  "ACKS-EQUIPMENT.itemSheet.value.trueValue": "Истинная стоимость — игроки видят стоимость маскировки.",
+  "ACKS-EQUIPMENT.itemSheet.value.unknown": "В разделе «Подробности» отмечено «не оценено» — цену ещё никто не назначил.",
+  "ACKS-EQUIPMENT.itemSheet.value.na": "В разделе «Подробности» отмечено «не продаётся».",
+  "ACKS-EQUIPMENT.itemSheet.value.unknownLabel": "Неизвестно",
+  "ACKS-EQUIPMENT.itemSheet.value.mode.priced": "Оценено",
+  "ACKS-EQUIPMENT.itemSheet.value.mode.unknown": "Неизвестно",
+  "ACKS-EQUIPMENT.itemSheet.value.mode.na": "Н/Д",
+  "ACKS-EQUIPMENT.itemSheet.value.hint.priced": "Мнимая стоимость до опознания, затем полная цена.",
+  "ACKS-EQUIPMENT.itemSheet.value.hint.unknown": "Ещё никто не оценил; на значке будет «Неизвестно».",
+  "ACKS-EQUIPMENT.itemSheet.value.hint.na": "Непродаваемый предмет — на значке будет прочерк.",
+  "ACKS-EQUIPMENT.itemSheet.rail.emptyRoll": "Пустая ячейка броска — закрепите бросок на вкладке «Броски».",
+  "ACKS-EQUIPMENT.itemSheet.rail.emptyState": "Пустая ячейка состояния.",
+  "ACKS-EQUIPMENT.itemSheet.rail.changeArt": "Изменить изображение предмета.",
+  "ACKS-EQUIPMENT.itemSheet.rail.moreRolls": "Бросков больше, чем помещается на изображении — откройте вкладку «Броски».",
+  "ACKS-EQUIPMENT.itemSheet.rail.equipHint": "Надето или в руках. Нажмите, чтобы переключить.",
+  "ACKS-EQUIPMENT.itemSheet.rail.readyHint": "Стопка факелов переносится, но не держится — нажмите, чтобы приготовить один факел и взять его в руки.",
+  "ACKS-EQUIPMENT.itemSheet.rail.splitHint": "Стопку нельзя экипировать — нажмите, чтобы отделить одну единицу и экипировать её.",
+  "ACKS-EQUIPMENT.itemSheet.rail.restackHint": "Одна единица отделена от стопки и экипирована — нажмите, чтобы вернуть её обратно.",
+  "ACKS-EQUIPMENT.itemSheet.rail.favoriteHint": "Закреплено в избранном на бланке персонажа.",
+  "ACKS-EQUIPMENT.itemSheet.rail.capacityHint": "Насколько заполнено — откройте «Содержимое».",
+  "ACKS-EQUIPMENT.itemSheet.rail.lockHint": "Заперто — откройте «Прочность» для замка.",
+  "ACKS-EQUIPMENT.itemSheet.aura.title": "Аура",
+  "ACKS-EQUIPMENT.itemSheet.aura.none": "Нет",
+  "ACKS-EQUIPMENT.itemSheet.aura.arcane": "Магическая аура",
+  "ACKS-EQUIPMENT.itemSheet.aura.divine": "Божественная аура",
+  "ACKS-EQUIPMENT.itemSheet.aura.eldritch": "Потусторонняя аура",
+  "ACKS-EQUIPMENT.itemSheet.aura.hint": "Обнаруживается до опознания — маскировка её не скрывает.",
+  "ACKS-EQUIPMENT.itemSheet.curse.told": "Игрокам сообщили, что этот предмет проклят (JJ ch. 4, Identifying Magic Items).",
+  "ACKS-EQUIPMENT.itemSheet.curse.secret": "Отметка Арбитра: этот предмет проклят, но игрокам об этом не сообщили (JJ ch. 4, Identifying Magic Items).",
+  "ACKS-EQUIPMENT.itemSheet.editor.edit": "Редактировать этот предмет",
+  "ACKS-EQUIPMENT.itemSheet.editor.editDone": "Завершить редактирование",
+  "ACKS-EQUIPMENT.itemSheet.editor.ownership": "Владение и видимость",
+  "ACKS-EQUIPMENT.itemSheet.editor.source": "Источник из компендиума и опознание",
+  "ACKS-EQUIPMENT.itemSheet.editor.changeArt": "Изменить изображение",
+  "ACKS-EQUIPMENT.itemSheet.record.title": "Запись",
+  "ACKS-EQUIPMENT.itemSheet.field.damage": "Урон",
+  "ACKS-EQUIPMENT.itemSheet.field.damageAlternate": "Урон двуручным хватом",
+  "ACKS-EQUIPMENT.itemSheet.field.bonus": "Бонус",
+  "ACKS-EQUIPMENT.itemSheet.field.damageBonus": "Бонус урона",
+  "ACKS-EQUIPMENT.itemSheet.field.rangeShort": "Близкая",
+  "ACKS-EQUIPMENT.itemSheet.field.rangeMedium": "Средняя",
+  "ACKS-EQUIPMENT.itemSheet.field.rangeLong": "Дальняя",
+  "ACKS-EQUIPMENT.itemSheet.field.save": "Спасбросок",
+  "ACKS-EQUIPMENT.itemSheet.field.ac": "Класс брони",
+  "ACKS-EQUIPMENT.itemSheet.field.armorType": "Тип доспеха",
+  "ACKS-EQUIPMENT.itemSheet.field.quantity": "Количество",
+  "ACKS-EQUIPMENT.itemSheet.field.quantityMax": "Макс.",
+  "ACKS-EQUIPMENT.itemSheet.field.per": "На",
+  "ACKS-EQUIPMENT.itemSheet.field.perHint": "На сколько единиц приходится указанный вес. Оставьте 1, если вес указан не за связку.",
+  "ACKS-EQUIPMENT.itemSheet.field.copperValue": "Цена за единицу, мм",
+  "ACKS-EQUIPMENT.itemSheet.field.perStone": "На стоун",
+  "ACKS-EQUIPMENT.itemSheet.field.perStoneHint": "Сколько таких предметов весит один стоун. Пустое значение — вес считается как у монет в системе.",
+  "ACKS-EQUIPMENT.itemSheet.rolls.pin": "Закрепить на изображении",
+  "ACKS-EQUIPMENT.itemSheet.rolls.unpin": "Открепить от изображения",
+  "ACKS-EQUIPMENT.itemSheet.rolls.roll": "Бросок",
+  "ACKS-EQUIPMENT.itemSheet.rolls.none": "Нет бросков",
+  "ACKS-EQUIPMENT.itemSheet.rolls.noneHint": "Этот предмет не использует броски кубиков.",
+  "ACKS-EQUIPMENT.itemSheet.rolls.noRoller": "Некому бросать: откройте предмет у персонажа, возьмите токен под контроль или назначьте своего персонажа.",
+  "ACKS-EQUIPMENT.itemSheet.rolls.throw": "бросок",
+  "ACKS-EQUIPMENT.itemSheet.rolls.dieLabel": "Кость урона",
+  "ACKS-EQUIPMENT.itemSheet.rolls.range": "дистанция {range}",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.nonProficient": "Без навыка",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.noShield": "Без щита",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.trickery": "Боевая хитрость",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.gloved": "Мешают перчатки",
+  "ACKS-EQUIPMENT.itemSheet.rolls.mod.loud": "Шумно",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.melee": "Ближний бой",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.twoHanded": "Двуручный",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.shoot": "Выстрел",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.hurled": "Метание",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.pick": "Вскрыть замок",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.pickLine": "Бросок взлома",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.bash": "Выломать",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.bashLine": "Бросок выбивания дверей · содержимое рассыпается",
+  "ACKS-EQUIPMENT.itemSheet.rolls.row.bashFragile": "Бросок выбивания дверей · хрупкое содержимое ломается",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.attackModes": "Режимы атаки",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.maneuvers": "Особые манёвры",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.maneuversNote": "Модификатор",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.spells": "Записанные заклинания · Уровень {n}",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.spellsNote": "Записано: {n}",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.lock": "Замок",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.lockShut": "Заперт",
+  "ACKS-EQUIPMENT.itemSheet.rolls.group.lockOpen": "Открыт",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.save": "Спасбросок: {save}",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.noSave": "Без спасброска",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.tip": "{parts}. По {cite}.",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.byHand": "значение, заданное в «Обозревателе данных правил»",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.maneuverDisarm": "RR p.305",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.maneuverPenalties": "RR p.306",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.combatTrickery": "RR p.109",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.maneuverQualities": "RR p.127",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.page.hookedWeapon": "MM p.56",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.base": "База",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.trickery": "Боевая хитрость",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.hooked": "Цепляющее оружие",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.entangling": "Опутывающее",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.flexible": "Гибкое",
+  "ACKS-EQUIPMENT.itemSheet.rolls.maneuver.part.incapacitating": "Обездвиживающее",
+  "ACKS-EQUIPMENT.itemSheet.rolls.spell.level": "Уровень {n}",
+  "ACKS-EQUIPMENT.itemSheet.rolls.src.contents": "Из содержимого",
+  "ACKS-EQUIPMENT.itemSheet.chart.charted": "Нанесено: {pct}",
+  "ACKS-EQUIPMENT.itemSheet.chart.frameHint": "Снято с исследованного тумана войны сцены — тёмная область не нанесена на карту.",
+  "ACKS-EQUIPMENT.itemSheet.chart.captureAlt": "Исследованная область по состоянию на момент последнего снимка.",
+  "ACKS-EQUIPMENT.itemSheet.chart.caption": "Снимок тумана войны",
+  "ACKS-EQUIPMENT.itemSheet.chart.blank": "Пусто",
+  "ACKS-EQUIPMENT.itemSheet.chart.blankHint": "Ещё ничего не нанесено — перерисуйте карту по результатам исследования.",
+  "ACKS-EQUIPMENT.itemSheet.chart.open": "Открыть сцену",
+  "ACKS-EQUIPMENT.itemSheet.chart.update": "Обновить по разведке",
+  "ACKS-EQUIPMENT.itemSheet.chart.updateHint": "Перерисовать карту по уже исследованной области.",
+  "ACKS-EQUIPMENT.itemSheet.chart.unbind": "Отвязать",
+  "ACKS-EQUIPMENT.itemSheet.chart.noScene": "Сцена, с которой была снята эта карта, больше не существует.",
+  "ACKS-EQUIPMENT.itemSheet.chart.noExploration": "На этой сцене ещё ничего не исследовано.",
+  "ACKS-EQUIPMENT.itemSheet.chart.updated": "Карта перерисована — нанесено {pct}% сцены.",
+  "ACKS-EQUIPMENT.itemSheet.lock.title": "Замок",
+  "ACKS-EQUIPMENT.itemSheet.lock.locked": "Заперт",
+  "ACKS-EQUIPMENT.itemSheet.lock.quality": "Качество",
+  "ACKS-EQUIPMENT.itemSheet.lock.pick": "Бросок взлома",
+  "ACKS-EQUIPMENT.itemSheet.lock.pickHint": "Модификатор к броску взлома.",
+  "ACKS-EQUIPMENT.itemSheet.lock.fragile": "Хрупкое содержимое",
+  "ACKS-EQUIPMENT.itemSheet.lock.fragileHint": "Взлом силой уничтожит содержимое.",
+  "ACKS-EQUIPMENT.itemSheet.lock.jammed": "Заклинен",
+  "ACKS-EQUIPMENT.itemSheet.lock.jammedHint": "В замке сломалась отмычка.",
+  "ACKS-EQUIPMENT.itemSheet.lock.keys": "Подходящие ключи",
+  "ACKS-EQUIPMENT.itemSheet.lock.keysHint": "Перетащите сюда предмет-ключ.",
+  "ACKS-EQUIPMENT.itemSheet.lock.removeKey": "Убрать этот ключ",
+  "ACKS-EQUIPMENT.itemSheet.lock.noKey": "Ключ не привязан",
+  "ACKS-EQUIPMENT.itemSheet.lock.bash": "Взлом силой",
+  "ACKS-EQUIPMENT.itemSheet.effects.own": "Эффекты предмета",
+  "ACKS-EQUIPMENT.itemSheet.effects.ownNote": "Можно редактировать",
+  "ACKS-EQUIPMENT.itemSheet.effects.configure": "Настроить этот эффект",
+  "ACKS-EQUIPMENT.itemSheet.effects.delete": "Удалить этот эффект",
+  "ACKS-EQUIPMENT.itemSheet.effects.add": "Добавить эффект",
+  "ACKS-EQUIPMENT.itemSheet.effects.addHint": "Добавляет эффект этому предмету и открывает его. Выберите пустой эффект или магический свет.",
+  "ACKS-EQUIPMENT.itemSheet.effects.addBlank": "Пустой эффект",
+  "ACKS-EQUIPMENT.itemSheet.effects.addBlankHint": "Пустой эффект: пустой эффект для того, кто держит этот предмет; применяется только когда предмет надет, если его можно надеть. Заполняется вручную.",
+  "ACKS-EQUIPMENT.itemSheet.effects.addLight": "Магический свет",
+  "ACKS-EQUIPMENT.itemSheet.effects.addLightHint": "Магический свет: эффект, излучающий свет от того, кто носит этот предмет, или несёт его вне контейнера, если предмет нельзя надеть; радиус в футах нужно вписать вручную.",
+  "ACKS-EQUIPMENT.itemSheet.effects.lightEffect": "Магический свет",
+  "ACKS-EQUIPMENT.itemSheet.effects.mundane": "Обычный",
+  "ACKS-EQUIPMENT.itemSheet.effects.mundaneHint": "Добавьте эффект или перетащите зачарование на этот предмет.",
+  "ACKS-EQUIPMENT.itemSheet.effects.unidentified": "Не опознано",
+  "ACKS-EQUIPMENT.itemSheet.effects.unidentifiedHint": "Его эффекты скрыты, пока предмет не опознан.",
+  "ACKS-EQUIPMENT.itemSheet.effects.inherited": "Даётся, пока экипировано",
+  "ACKS-EQUIPMENT.itemSheet.effects.inheritedNote": "От носителя · только чтение",
+  "ACKS-EQUIPMENT.itemSheet.effects.nothingGranted": "Ничего не даётся",
+  "ACKS-EQUIPMENT.itemSheet.effects.nothingGrantedHint": "Класс, навыки и атрибуты носителя ничего не добавляют этому предмету.",
+  "ACKS-EQUIPMENT.itemSheet.effects.noChanges": "Нет изменений",
+  "ACKS-EQUIPMENT.itemSheet.effects.disabled": "Отключено",
+  "ACKS-EQUIPMENT.itemSheet.effects.whileEquipped": "Экипировано",
+  "ACKS-EQUIPMENT.itemSheet.effects.notWorn": "Не надето",
+  "ACKS-EQUIPMENT.itemSheet.effects.whileCarried": "При переноске",
+  "ACKS-EQUIPMENT.itemSheet.effects.carriedToggle": "Действует при переноске, надетым или нет",
+  "ACKS-EQUIPMENT.itemSheet.effects.onItem": "На предмете",
+  "ACKS-EQUIPMENT.itemSheet.named.title": "Имя"
+}
+
+out = '/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-EQUIPMENT.03.json'
+with open(out, 'w', encoding='utf-8') as f:
+    json.dump(data, f, ensure_ascii=False, indent=2)
+    f.write('\n')
+print(len(data))
+PY
+python3 /tmp/opencode/translate_03.py
+
+250
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 tools/check_part.py ACKS-EQUIPMENT.03.json
+ACKS-EQUIPMENT.03.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · iceman-free
+Готово:
+
+- Переведён файл: `work/translated/ACKS-EQUIPMENT.03.json` (источник: `work/source/ACKS-EQUIPMENT.03.json`)
+- Ключей: 250
+- Проверка: `python3 tools/check_part.py ACKS-EQUIPMENT.03.json` → `OK (250 keys)`, `All 1 part(s) OK`
+
+Сомнения/примечания по терминам (оставлено осознанно):
+- Ссылки на книги/страницы сохранены без изменений: `RR ch. 4`, `RR p.305/306/109/127`, `MM p.56`, `JJ ch. 4, Identifying Magic Items`.
+- `Scavenged condition` переведено как «В состоянии „снято с трофея“» (по смыслу состояния доспеха/предмета).
+- `cp` в поле цены передано как «мм» (медные монеты) в соответствии с глоссарием сокращений.

@@ -1,0 +1,33 @@
+[0m
+> build · hy4-flash-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-FACTIONS.01.json 
+> build · hy4-flash-free
+I've read the guide, glossary, and source. Now writing the translation.
+[0m← [0mWrite work/translated/ACKS-FACTIONS.01.json
+Created file successfully: work/translated/ACKS-FACTIONS.01.json
+> build · hy4-flash-free
+[0m$ [0mpython3 -c "
+import json
+s=json.load(open('work/source/ACKS-FACTIONS.01.json'))
+t=json.load(open('work/translated/ACKS-FACTIONS.01.json'))
+print('keys source:',len(s),'translated:',len(t))
+print('same keys order:',list(s)==list(t))
+print('non-string values:',[k for k,v in t.items() if not isinstance(v,str)])
+"
+keys source: 124 translated: 124
+same keys order: True
+non-string values: []
+[0m$ [0mpython3 tools/check_part.py ACKS-FACTIONS.01.json
+ACKS-FACTIONS.01.json: OK (124 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Перевод завершён.
+
+- Файл: `work/translated/ACKS-FACTIONS.01.json`
+- Ключей: 124 (порядок и состав совпадают с исходником)
+- Проверка: `python3 tools/check_part.py ACKS-FACTIONS.01.json` → **OK**, 124 ключей, ошибок и замечаний нет.
+
+Терминологические решения: `Standing` → «Положение», `Stance` → «Позиция», `Strength` (численность фракции) → «Численность», `Seat` → «Резиденция», `Ledger` → «Реестр», `Faction` → «Фракция», `Judge` → «Арбитр».

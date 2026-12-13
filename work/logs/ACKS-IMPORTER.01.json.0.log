@@ -1,0 +1,1831 @@
+[0m
+> build · flint-v1.1-free
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/source/ACKS-IMPORTER.01.json 
+> build · flint-v1.1-free
+[0m$ [0mwc -l work/source/ACKS-IMPORTER.01.json work/TRANSLATION_GUIDE.md work/glossary.tsv
+252 work/source/ACKS-IMPORTER.01.json
+  132 work/TRANSLATION_GUIDE.md
+  397 work/glossary.tsv
+  781 итого
+> build · flint-v1.1-free
+[0m$ [0mcat work/source/ACKS-IMPORTER.01.json
+{
+  "ACKS-IMPORTER.leaderTemplate.name": "{name} (leaders)",
+  "ACKS-IMPORTER.kits.name": "{variant} — {kit}",
+  "ACKS-IMPORTER.kits.folder": "Kits",
+  "ACKS-IMPORTER.kits.humanVariant": "Human",
+  "ACKS-IMPORTER.kits.humanVeteran": "Veteran {kit}",
+  "ACKS-IMPORTER.kits.humanConscript": "Conscripts",
+  "ACKS-IMPORTER.organisation.troopAxis": "Special troop",
+  "ACKS-IMPORTER.organisation.noTroop": "No special troop",
+  "ACKS-IMPORTER.organisation.traitAxis": "Tribal trait",
+  "ACKS-IMPORTER.organisation.noTrait": "No trait",
+  "ACKS-IMPORTER.organisation.gearAxis": "Optional equipment",
+  "ACKS-IMPORTER.organisation.sourceAxis": "Leader figures",
+  "ACKS-IMPORTER.organisation.sourcePrinted": "As printed",
+  "ACKS-IMPORTER.organisation.sourceTable": "Leader table ({cite})",
+  "ACKS-IMPORTER.organisation.sourceTableUncited": "Leader table",
+  "ACKS-IMPORTER.tables.gmOnly": "Only a GM can import rules tables into the world.",
+  "ACKS-IMPORTER.tables.noSettings": "Reading rules tables into the world needs the permission to modify configuration settings.",
+  "ACKS-IMPORTER.tables.noProvider": "No rules-table host is active. Reload, and report it if it persists.",
+  "ACKS-IMPORTER.tables.imported": "imported {tables} rules table(s) from your books into this world ({docs}).",
+  "ACKS-IMPORTER.tables.missingBooks": "some tables need books not connected on this seat ({books}). Connect them and re-run the import to fill the rest.",
+  "ACKS-IMPORTER.tables.builderApplied": "Class builder applied: {races} race(s) materialized, {builds} Ready-for-Play build(s) stamped onto their classes.",
+  "ACKS-IMPORTER.gs.title": "Getting Started — ACKS II Content",
+  "ACKS-IMPORTER.gs.intro": "This module reads rules text from your own ACKS II PDFs. The GM connects their books once and imports what the cookbook ships; the text of a connected book is saved to the world, so every other seat imports from it without the PDF, and a book put on the server is also read from there, so nobody re-picks files each session. Pictures still need the PDF.",
+  "ACKS-IMPORTER.gs.gmHead": "2 · Import content (GM)",
+  "ACKS-IMPORTER.gs.gmBody": "With your books connected, the Import tab imports everything the cookbook ships, whole or one step at a time. Safe to run again later — nothing is duplicated.",
+  "ACKS-IMPORTER.gs.stepAbilities": "Importing abilities…",
+  "ACKS-IMPORTER.gs.stepEquipment": "Importing equipment…",
+  "ACKS-IMPORTER.gs.stepVariations": "Importing item variations…",
+  "ACKS-IMPORTER.gs.stepTraps": "Importing traps…",
+  "ACKS-IMPORTER.gs.stepVehicles": "Importing vehicles…",
+  "ACKS-IMPORTER.gs.stepMerchandise": "Importing merchandise…",
+  "ACKS-IMPORTER.gs.merchGo": "Build merchandise items from imported tables",
+  "ACKS-IMPORTER.gs.stepClasses": "Importing character classes…",
+  "ACKS-IMPORTER.gs.stepTemplatePackages": "Building class template packages…",
+  "ACKS-IMPORTER.gs.stepCommunityClasses": "Importing community classes…",
+  "ACKS-IMPORTER.gs.stepEditionUpdates": "Adding the official ACKS I class updates…",
+  "ACKS-IMPORTER.gs.stepStartingAge": "Setting the classes’ starting ages…",
+  "ACKS-IMPORTER.gs.stepMonsters": "Importing monsters & NPCs…",
+  "ACKS-IMPORTER.gs.stepCompanions": "Linking companion creatures…",
+  "ACKS-IMPORTER.gs.stepJournals": "Importing journals…",
+  "ACKS-IMPORTER.gs.stepPoi": "Importing points of interest…",
+  "ACKS-IMPORTER.gs.stepFactions": "Importing organisations as factions…",
+  "ACKS-IMPORTER.gs.stepMarkets": "Importing market profiles…",
+  "ACKS-IMPORTER.gs.stepDomains": "Importing domain records as domains…",
+  "ACKS-IMPORTER.gs.stepRollTables": "Importing roll tables…",
+  "ACKS-IMPORTER.gs.stepScenes": "Mending the maps in this world…",
+  "ACKS-IMPORTER.gs.stepAdventureItems": "Importing the items each adventure book introduces…",
+  "ACKS-IMPORTER.gs.stepMagicItems": "Importing each book's magic items…",
+  "ACKS-IMPORTER.gs.stepBookArt": "Cutting each book's treasure art from your copy…",
+  "ACKS-IMPORTER.gs.stepAdventures": "Writing each adventure book to the library as one Adventure…",
+  "ACKS-IMPORTER.gs.stepTables": "Importing rules tables…",
+  "ACKS-IMPORTER.gs.stepTablesApply": "Applying the rules tables to races, classes, skills and languages…",
+  "ACKS-IMPORTER.gs.importOverall": "Importing everything",
+  "ACKS-IMPORTER.gs.importDone": "Done — see the chat log and notifications for details.",
+  "ACKS-IMPORTER.gs.dismiss": "Don't open this automatically again (this seat)",
+  "ACKS-IMPORTER.gs.settingName": "Hide the Getting Started popup",
+  "ACKS-IMPORTER.gs.settingHint": "When unchecked, the Getting Started walkthrough opens on join for this seat until a book has been connected.",
+  "ACKS-IMPORTER.ui.connectWrongBook": "that file is {actual}, not {book} — it was not read, so nothing is imported from the wrong book. Connect {actual} on its own, or pick the right file for {book}.",
+  "ACKS-IMPORTER.ui.locationSaved": "{book}: location remembered on this device. The file itself is never stored.",
+  "ACKS-IMPORTER.ui.locationNameOnly": "{book}: this browser can't reopen files on its own, so only the name \"{name}\" is remembered — you'll be offered it again next session.",
+  "ACKS-IMPORTER.ui.locationNotSaved": "{book} is open and readable, but this browser wouldn't let its location be remembered — you'll be asked for the file again next session.",
+  "ACKS-IMPORTER.ui.locationUnnamed": "unnamed location",
+  "ACKS-IMPORTER.ui.booksOpen": "Readable here — {scope} ready to import.",
+  "ACKS-IMPORTER.ui.booksAbsent": "Not connected on this seat — connecting would let you import {scope}.",
+  "ACKS-IMPORTER.ui.booksOpenForm": "Readable here — the official-sheet window exports characters into it.",
+  "ACKS-IMPORTER.ui.booksAbsentForm": "Not connected on this seat — connecting lets the official-sheet window export characters into it.",
+  "ACKS-IMPORTER.ui.connectNotForm": "that file is not the fillable {book} ({share}% of its fields) — it was not read. Pick the fillable copy.",
+  "ACKS-IMPORTER.ui.booksNoScope": "nothing shipped for it yet",
+  "ACKS-IMPORTER.ui.booksConnectGo": "Connect…",
+  "ACKS-IMPORTER.ui.reconnectGo": "Unlock",
+  "ACKS-IMPORTER.ui.reconnectRetry": "Retry",
+  "ACKS-IMPORTER.ui.reconnectOpened": "open — readable this session.",
+  "ACKS-IMPORTER.ui.reconnectFailed": "could not be opened. If the file moved, use Connect Your Book.",
+  "ACKS-IMPORTER.ui.reconnectHandle": "remembered as {where} — one click unlocks it.",
+  "ACKS-IMPORTER.ui.reconnectUrlFailed": "could not be read at {where} — has it moved?",
+  "ACKS-IMPORTER.ui.reconnectFile": "Last time this was \"{name}\". This browser can't reopen it on its own — choose it again.",
+  "ACKS-IMPORTER.ui.reconnectAllOpen": "every remembered book is already open this session: {books}.",
+  "ACKS-IMPORTER.cache.settingName": "Keep books open across a page reload (seconds)",
+  "ACKS-IMPORTER.cache.settingHint": "Foundry reloads often, and on a remote seat every reload means re-picking each PDF. For this many seconds after the page goes away, your books reopen by themselves. It is a bridge across a reload, not a copy of the book: leave the table for longer than this and it empties, as does Forget Books. 0 turns it off.",
+  "ACKS-IMPORTER.ui.reconnectAllDone": "matched and opened {count} book(s).",
+  "ACKS-IMPORTER.ui.reconnectAllUnmatched": "couldn't tell which book these are — use the per-book picker for them: {files}",
+  "ACKS-IMPORTER.ui.reconnectFolderGo": "Reopen from folder",
+  "ACKS-IMPORTER.ui.reconnectFolderDenied": "permission was not granted — the folder stays closed.",
+  "ACKS-IMPORTER.ui.connectFolderGo": "Connect a folder…",
+  "ACKS-IMPORTER.ui.folderNoPdfs": "no PDFs found in that folder — nothing was read.",
+  "ACKS-IMPORTER.ui.folderNone": "none of that folder's PDFs matched a book this module reads — connect the book by picking its file, so you name the pairing yourself.",
+  "ACKS-IMPORTER.ui.folderDone": "connected {count} book(s) from the folder: {books}.",
+  "ACKS-IMPORTER.ui.folderSkipped": "{skipped} other PDF(s) in the folder were left alone (the console names them).",
+  "ACKS-IMPORTER.ui.statusNote": "Books are read from your own files. A GM seat that connects a book saves its text to this world, so every seat reads it without the PDF; what you import is written into this world.",
+  "ACKS-IMPORTER.ui.progressOpening": "opening the file",
+  "ACKS-IMPORTER.ui.progressReading": "Reading {book}…",
+  "ACKS-IMPORTER.ui.progressJournals": "Importing journals…",
+  "ACKS-IMPORTER.ui.progressPoi": "Importing points of interest…",
+  "ACKS-IMPORTER.ui.progressPictureText": "Reading picture text, PDF page {page}…",
+  "ACKS-IMPORTER.ui.progressMarkets": "Importing market profiles…",
+  "ACKS-IMPORTER.ui.progressDomains": "Importing domain records…",
+  "ACKS-IMPORTER.ui.domainsDone": "Domain records: {made} domain(s) created, {rewritten} written over, {already} already held, {parented} given their liege, {waiting} waiting for their place to be imported, {refused} skipped (page did not match the cookbook).",
+  "ACKS-IMPORTER.monster.extractionAbility": "Printed modifiers",
+  "ACKS-IMPORTER.markets.label": "Market {n}",
+  "ACKS-IMPORTER.markets.unmapped": "Market profiles: {n} printed good(s) match no merchandise and were left out. Add the name to a merchandise item's Aliases, then import again: {list}",
+  "ACKS-IMPORTER.markets.classConflict": "Market profiles: the domain record and the demand grid print different market classes for {list}. The record's class was used.",
+  "ACKS-IMPORTER.markets.erratumMoved": "Corrected by the module (erratum {id}): the printed demand grid sets this market's figures beside another market's name. Its base demand and class are read from the figures that belong to it.",
+  "ACKS-IMPORTER.markets.erratumUnprinted": "Corrected by the module (erratum {id}): the printed demand grid sets this market's name beside another market's figures and prints none of its own. No base demand or class is imported for it.",
+  "ACKS-IMPORTER.markets.erratumClass": "Corrected by the module (erratum {id}): the printed demand grid gives this market a different class from its domain record. The record's class is used.",
+  "ACKS-IMPORTER.markets.erratumFamilies": "Corrected by the module (erratum {id}): the urban family count printed on this market's domain record disagrees with the record's class and the demand grid's. No family count is imported for it.",
+  "ACKS-IMPORTER.markets.duplicates": "Market profiles: {n} printed good(s) feed a merchandise item another column already fills, and were left out: {list}. A good mapped through Aliases takes precedence.",
+  "ACKS-IMPORTER.markets.done": "Market profiles: {made} market(s) created, {updated} updated, {paired} joined to the same market from another book, {kept} kept as set by the Judge or a later printing, {waiting} waiting for their place to be imported, {refused} skipped (page did not match the cookbook).",
+  "ACKS-IMPORTER.ui.progressFactions": "Importing organisations…",
+  "ACKS-IMPORTER.ui.progressRollTables": "Importing roll tables…",
+  "ACKS-IMPORTER.ui.progressScenes": "Mending the maps in this world…",
+  "ACKS-IMPORTER.ui.sceneQuarter": "Quarter {n}",
+  "ACKS-IMPORTER.ui.sceneStorey": "Storey {n}",
+  "ACKS-IMPORTER.ui.scenePart": "{place} ({n})",
+  "ACKS-IMPORTER.ui.sceneIndoors": "Indoors",
+  "ACKS-IMPORTER.light.fire": "Fire",
+  "ACKS-IMPORTER.light.lamp": "Lamp",
+  "ACKS-IMPORTER.light.magic": "Magic light",
+  "ACKS-IMPORTER.ui.scenesSummary": "maps: {held} in this world kept, {repaired} links mended, {shelved} on the shelf (Manage Imports, Adventures tab, Take out)",
+  "ACKS-IMPORTER.ui.scenesRepairFailed": "{n} map(s) could not be mended (the console says why)",
+  "ACKS-IMPORTER.ui.progressAdventures": "Writing adventure books to the library…",
+  "ACKS-IMPORTER.ui.progressAdventureItems": "Importing a book's items…",
+  "ACKS-IMPORTER.ui.progressMagicItems": "Importing a book's magic items…",
+  "ACKS-IMPORTER.ui.progressBookArt": "Cutting a book's treasure art…",
+  "ACKS-IMPORTER.bookArt.done": "Book art: {written} picture(s) written, {reused} reused, {missed} not found on this copy.",
+  "ACKS-IMPORTER.bookArt.untouched": "No picture of {books} was found on this copy (another printing?), so its art table was left as it was.",
+  "ACKS-IMPORTER.bookArt.noUploader": "This build cannot cut pictures from a book yet.",
+  "ACKS-IMPORTER.bookArt.noPermission": "Book art needs these permissions: {permissions}.",
+  "ACKS-IMPORTER.magicItems.category.potions": "Potions",
+  "ACKS-IMPORTER.magicItems.category.rings": "Rings",
+  "ACKS-IMPORTER.magicItems.category.scrolls": "Scrolls",
+  "ACKS-IMPORTER.magicItems.category.implements": "Implements",
+  "ACKS-IMPORTER.magicItems.category.misc": "Miscellaneous items",
+  "ACKS-IMPORTER.magicItems.category.swords": "Swords",
+  "ACKS-IMPORTER.magicItems.category.weapons": "Miscellaneous weapons",
+  "ACKS-IMPORTER.magicItems.category.armors": "Armour",
+  "ACKS-IMPORTER.ui.adventuresWritten": "{n} book Adventure(s) written to the library",
+  "ACKS-IMPORTER.ui.adventuresRebuilt": "{n} rebuilt, what they carry having changed",
+  "ACKS-IMPORTER.ui.adventuresKept": "{n} kept as the Judge edited them (delete one from its compendium to have it written again)",
+  "ACKS-IMPORTER.ui.adventuresHeld": "{n} already current",
+  "ACKS-IMPORTER.ui.adventuresEmpty": "{n} book(s) with nothing imported yet to carry",
+  "ACKS-IMPORTER.ui.adventuresFailed": "{n} not written (see the console)",
+  "ACKS-IMPORTER.ui.adventuresMapsRefused": "{n} map(s) not rebuilt for their Adventure (see the console)",
+  "ACKS-IMPORTER.ui.booksAdventure": "In the library as one Adventure: {scenes} map(s), {places} place(s) and quarter(s), {factions} organisation(s), {domains} domain(s), {actors} other actor(s), {tables} list(s), {journals} journal(s), {items} item(s).",
+  "ACKS-IMPORTER.ui.booksAdventureHeld": "In the library as one Adventure.",
+  "ACKS-IMPORTER.ui.booksAdventureNone": "Not in the library as an Adventure yet; Import Everything writes it.",
+  "ACKS-IMPORTER.ui.scenesWallsFailed": "{n} map(s) got no traced walls (the trace found none or could not run; a map the stored Adventure holds with walls is left as it was; the console says why)",
+  "ACKS-IMPORTER.ui.sceneZone": "Zone {n} ({book})",
+  "ACKS-IMPORTER.ui.scenesZonesMade": "{n} encounter zone(s) laid over their maps",
+  "ACKS-IMPORTER.ui.scenesZonesHeld": "{n} encounter zone(s) already on their maps",
+  "ACKS-IMPORTER.ui.scenesZonesRefused": "{n} encounter zone(s) refused (the page did not match the cookbook, or no cell of the map lies inside the outline)",
+  "ACKS-IMPORTER.ui.sceneLink": "Link {n}",
+  "ACKS-IMPORTER.ui.sceneLinkEnd": "{name}, {way}",
+  "ACKS-IMPORTER.ui.compass.nw": "north-west",
+  "ACKS-IMPORTER.ui.compass.n": "north",
+  "ACKS-IMPORTER.ui.compass.ne": "north-east",
+  "ACKS-IMPORTER.ui.compass.w": "west",
+  "ACKS-IMPORTER.ui.compass.c": "middle",
+  "ACKS-IMPORTER.ui.compass.e": "east",
+  "ACKS-IMPORTER.ui.compass.sw": "south-west",
+  "ACKS-IMPORTER.ui.compass.s": "south",
+  "ACKS-IMPORTER.ui.compass.se": "south-east",
+  "ACKS-IMPORTER.ui.sceneLinkAsk": "Take {token} on to {region} ({scene})?",
+  "ACKS-IMPORTER.ui.sceneLinkAskWhich": "Where does {token} go on to?",
+  "ACKS-IMPORTER.ui.scenesLinksMade": "{n} way(s) between maps laid down",
+  "ACKS-IMPORTER.ui.scenesLinksHeld": "{n} way(s) between maps already laid",
+  "ACKS-IMPORTER.ui.scenesLinksRepaired": "{n} way(s) between maps pointed again at where they lead",
+  "ACKS-IMPORTER.ui.scenesLinksRefused": "{n} way(s) between maps refused (a map they name is in no cookbook)",
+  "ACKS-IMPORTER.ui.poiRegionsDescribed": "{n} region(s) described",
+  "ACKS-IMPORTER.ui.poiSitesBound": "{n} site(s) written onto a market or the settlement",
+  "ACKS-IMPORTER.ui.poiOccupantsRostered": "{n} occupant(s) rostered",
+  "ACKS-IMPORTER.ui.poiRosterWaiting": "{n} occupant link(s) waiting on a creature the library does not hold",
+  "ACKS-IMPORTER.ui.poiCreaturesMade": "{n} creature(s) made from a room's stat line",
+  "ACKS-IMPORTER.ui.poiPlacesPaired": "{n} place(s) joined to the one another book prints",
+  "ACKS-IMPORTER.ui.poiOccupantHp": "hp {hp}",
+  "ACKS-IMPORTER.character.asPrinted": "As printed",
+  "ACKS-IMPORTER.character.differs": "printed {printed}; the character has {inForce}",
+  "ACKS-IMPORTER.character.missing": "Not in the library",
+  "ACKS-IMPORTER.character.oneOf": "One of: {names}",
+  "ACKS-IMPORTER.character.readAs": "Class read as",
+  "ACKS-IMPORTER.adventure.caption": "{book} as the importer made it: every map, with the book's places, organisations, people, lists, journals and items.",
+  "ACKS-IMPORTER.adventure.intro": "Built by the importer from your copy of {book}. Importing it sets the book up in a world: every map, the places and quarters on them, and the organisations of the book.",
+  "ACKS-IMPORTER.adventure.contents": "{scenes} map(s), {places} place(s) and quarter(s), {factions} organisation(s), {domains} domain(s), {actors} other actor(s), {tables} list(s), {journals} journal(s), {items} item(s).",
+  "ACKS-IMPORTER.adventure.fillRule": "Importing never changes anything this world already holds. It adds what is missing; a person, a list, a journal, an item or a place no map shows stays in this world's library when the library holds it, and what names it points at it there.",
+  "ACKS-IMPORTER.adventure.resetRule": "To put part of the book back as it was imported, delete that part and import again. Places arrive hidden, and no map is activated or added to the navigation bar.",
+  "ACKS-IMPORTER.adventure.seatsLeft": "{n} organisation or domain seat(s) or holding(s) no map shows stay in this world's library, where their organisations and domains point at them.",
+  "ACKS-IMPORTER.adventure.filled": "{name}: {added} document(s) added; {held} already in this world and left as they were; {shelved} left in the library, where what names them points; {skipped} left out of this import.",
+  "ACKS-IMPORTER.adventure.nothingToAdd": "{name}: this world already holds everything it would add, so nothing was added. To put part of it back as it was imported, delete that part and import again.",
+  "ACKS-IMPORTER.adventure.fillFailed": "{name} was not imported: working out what this world is missing failed, and importing it as it stands would overwrite what the world holds. The console has the reason.",
+  "ACKS-IMPORTER.adventure.libraryLoading": "{name} was not imported yet: this world's library is still loading, and importing now would copy documents the library already holds. Try again in a moment.",
+  "ACKS-IMPORTER.adventure.takenOne": "{name} is in the world, with {n} document(s) it needs.",
+  "ACKS-IMPORTER.adventure.takenMany": "{n} map(s) taken out of {book}, with {m} document(s) they need.",
+  "ACKS-IMPORTER.adventure.restored": "{book}: {n} document(s) put back.",
+  "ACKS-IMPORTER.adventure.restoreNothing": "{book}: nothing is missing.",
+  "ACKS-IMPORTER.adventure.alreadyHeld": "{name} is already in the world.",
+  "ACKS-IMPORTER.adventure.noAdventure": "{book} has no Adventure on the shelf.",
+  "ACKS-IMPORTER.adventure.noMaps": "The Adventure of {book} does not carry that map. Write Adventure and try again.",
+  "ACKS-IMPORTER.adventure.notRun": "The import was stopped before it began (the console may say why).",
+  "ACKS-IMPORTER.adventure.libraryWarming": "{name}: loading this world's library first, so the import copies nothing the library already holds.",
+  "ACKS-IMPORTER.ui.progressTables": "Reading rules tables from your books…",
+  "ACKS-IMPORTER.ui.progressAbilities": "Importing abilities…",
+  "ACKS-IMPORTER.ui.progressEquipment": "Importing equipment…",
+  "ACKS-IMPORTER.ui.progressUpdate": "Updating abilities…",
+  "ACKS-IMPORTER.ui.progressCompanions": "Filling companion slots…",
+  "ACKS-IMPORTER.ui.close": "Close",
+  "ACKS-IMPORTER.ui.abilTitle": "Cookbook — import proficiencies, powers & skills",
+  "ACKS-IMPORTER.ui.abilIntro": "{n} abilities available. Books connected this seat: {books}. An ability is read from its own book, so one whose book is not connected here is passed over.",
+  "ACKS-IMPORTER.ui.abilNoBook": "none — nothing imports until a book is connected",
+  "ACKS-IMPORTER.ui.abilAllCats": "All categories",
+  "ACKS-IMPORTER.ui.abilHidePresent": "Hide already imported",
+  "ACKS-IMPORTER.ui.abilSelectShown": "Select shown",
+  "ACKS-IMPORTER.ui.abilClear": "Clear",
+  "ACKS-IMPORTER.ui.abilCount": "{n} selected of {shown} shown",
+  "ACKS-IMPORTER.ui.abilGo": "Import selected",
+  "ACKS-IMPORTER.ui.abilDone": "Imported {done} of {picked} into the \"{pack}\" compendium.",
+  "ACKS-IMPORTER.ui.abilPassed": "{n} passed over — this world holds no text of their book and its PDF is not on this seat.",
+  "ACKS-IMPORTER.ui.passedNeedsPdf": "{n} passed over — their picture text needs the PDF.",
+  "ACKS-IMPORTER.ui.owedPictures": "Pictures that need the PDF: {n}. Connect {books} on a GM seat.",
+  "ACKS-IMPORTER.ui.owedEntries": "Entries read from a picture that need the PDF: {n}. Connect {books} on a GM seat.",
+  "ACKS-IMPORTER.ui.abilAlias": "Its rules text is printed under another entry; it does not stack with that one.",
+  "ACKS-IMPORTER.ui.abilDeprecated": "Removed in ACKS II — imports with a caution.",
+  "ACKS-IMPORTER.ui.abilPresent": "Already in this world.",
+  "ACKS-IMPORTER.ui.browseAbilities": "Browse…",
+  "ACKS-IMPORTER.ui.browseAbilitiesTip": "Pick which proficiencies, powers and skills to import, filtered by category and name.",
+  "ACKS-IMPORTER.ui.importAllAbilities": "Import Abilities",
+  "ACKS-IMPORTER.ui.importAllAbilitiesTip": "Import every proficiency, power and skill the cookbook ships, as shared items. Already-imported ones are reused, never duplicated.",
+  "ACKS-IMPORTER.ui.updateAllAbilities": "Update Abilities",
+  "ACKS-IMPORTER.ui.updateAllAbilitiesTip": "Refresh every ability in the world — loose items and the copies on actors — against the current cookbook. Ones with no cookbook id are matched by name and adopted.",
+  "ACKS-IMPORTER.ui.collideTitle": "Abilities that already have their own text",
+  "ACKS-IMPORTER.ui.collideIntro": "{n} abilit(ies) match a book definition by name only — this module did not create them, and someone has written their descriptions. Updating replaces that writing with the book's own text. Keeping renames the original out of the way and puts a working copy beside it, so the character holds both.",
+  "ACKS-IMPORTER.ui.collideRename": "Keep the text, rename to",
+  "ACKS-IMPORTER.ui.collideOverwrite": "Replace it with the book reference",
+  "ACKS-IMPORTER.ui.collideAllRename": "Keep every one",
+  "ACKS-IMPORTER.ui.collideAllOverwrite": "Replace every one",
+  "ACKS-IMPORTER.ui.collideApply": "Apply",
+  "ACKS-IMPORTER.ui.collideKeepAll": "Leave them all alone",
+  "ACKS-IMPORTER.ui.collideOn": "on {actor}",
+  "ACKS-IMPORTER.ui.collideWorld": "item library",
+  "ACKS-IMPORTER.ui.renamedName": "{name} (original)",
+  "ACKS-IMPORTER.ui.progressResolve": "Applying your choices…",
+  "ACKS-IMPORTER.ui.browseTitle": "Browse a book page",
+  "ACKS-IMPORTER.ui.browsePage": "PDF page",
+  "ACKS-IMPORTER.ui.browseNote": "Uses the book already connected on this seat or saved to this world; otherwise choose its PDF file (read locally in this browser, and not uploaded: a GM seat saves only its text to this world).",
+  "ACKS-IMPORTER.ui.browseGo": "Scan page",
+  "ACKS-IMPORTER.ui.browseFound": "{n} extraction anchor(s) detected on {book}, PDF p. {page} — tick what to load:",
+  "ACKS-IMPORTER.ui.browsePick": "{book} — PDF p. {page}",
+  "ACKS-IMPORTER.ui.browseLoad": "Load selected",
+  "ACKS-IMPORTER.ui.browseDone": "{n} document(s) created from {book} PDF p. {page} — text and page reference saved in the world.",
+  "ACKS-IMPORTER.ui.modeDisplay": "heading",
+  "ACKS-IMPORTER.ui.modeRunin": "entry",
+  "ACKS-IMPORTER.ui.kindLabel": "Create as"
+}
+[0m$ [0mcat work/TRANSLATION_GUIDE.md; echo ====GLOSSARY====; cat work/glossary.tsv
+# Руководство по переводу ACKS Extras
+
+Ты переводишь **только интерфейсные строки** модуля Foundry VTT «ACKS II — Extras» на русский язык. Оригинальный модуль не изменяется. Твоя работа — аккуратный JSON-файл с теми же ключами и переведёнными значениями.
+
+## Вход и выход
+
+- Исходник: `work/source/<part>.json` — плоский объект `{"ключ": "английская строка", ...}`.
+- Результат: `work/translated/<part>.json` — такой же объект, те же ключи, значения по-русски.
+- Не добавляй и не удаляй ключи. Не меняй порядок ключей без необходимости.
+- Только валидный JSON в UTF-8, без комментариев, без Markdown-обёрток.
+- Если значение — не строка, оставь как есть (в исходниках почти всё строки).
+
+## Обязательные правила
+
+1. **Не переводи имена подстановок.** `{name}`, `{count}`, `{cite}`, `{level}` и любые другие `{...}` должны остаться точно такими же. Если в исходнике `{name}` встречается дважды, в переводе тоже должно быть два `{name}`.
+2. **Сохраняй HTML-теги.** `<p>`, `<strong>`, `<em>`, `<br>` и их порядок/количество. Не добавляй новые теги без необходимости.
+3. **Сохраняй числа, формулы, кости и код:** `1d8`, `2d6+1`, `AC 5`, `RR p.267`, `@UUID[...]`, `systems/acks/...`, `ACKS-...`.
+4. **Сохраняй двоеточия, многоточия, восклицательные знаки, ведущие/замыкающие пробелы** там, где они есть. Не добавляй точку в конце, если её не было.
+5. **Не переводи ключи** (левая часть JSON) и технические идентификаторы.
+6. **Не оставляй английский текст без причины.** Латинскими могут оставаться: имена собственные, названия книг/классов из книг, аббревиатуры (`AC`, `HD`, `XP`, `GP`, `SP`, `CP`), коды, формулы, `OK`. Если сомневаешься — переведи.
+7. **Стиль UI:** коротко, по делу, имперсонально/инфинитив. Без «ты» и «вы». Кнопки — с заглавной буквы, подсказки — обычными предложениями.
+8. **Кавычки:** используй русские «ёлочки» для quoted text. Внутри — „лапки“, если нужны вложенные.
+9. **Числа и единицы:** `ft` → `фут`/`футов` по смыслу, `miles` → `мили`, `stone` → `стоун`, `GP` → `зм` (золотые монеты) только если это денежная единица; иначе оставь `GP` для краткости. `XP` → `ОП` (опыт).
+10. **Множественное число.** Модуль выбирает только `.one`/`.other`. В русском это не три формы. Формулируй так, чтобы работало при любом числе: лучше «Раундов: {amount}», «Осталось раундов: {n}», «Количество: {count}», чем «{amount} раундов». Для `.one` — форма для 1, для `.other` — универсальная/родительный падеж.
+11. **Сокращения.** В тесных местах (колонки, чипы) можно использовать: КБ (класс брони), КЗ (кости здоровья), ОЗ (очки здоровья), ОП (опыт), зм/см/мм (монеты), фт (футы) — но в длинных подсказках лучше полные слова.
+12. **Не переводи названия книг и авторские имена.** Например, `Monstrous Manual` можно оставить или дать «Бестиарий (Monstrous Manual)» при первом упоминании; `Revised Rulebook` → «Пересмотренная книга правил (RR)»; `Judges Journal` → «Журнал Арбитра (JJ)»; `Treasure Tome` → «Сокровищница (TT)». Ссылки `RR p.267` не трогай.
+
+## Глоссарий
+
+Полный глоссарий: `work/glossary.tsv` (396 терминов из проекта перевода ACKSII-RU). Сверяйся с ним. Ключевые термины:
+
+| English | Русский |
+|---|---|
+| Judge | Арбитр |
+| Player | игрок |
+| Character | персонаж |
+| Actor | Актёр |
+| Item | Предмет |
+| Token | Токен |
+| Macro | Макрос |
+| Compendium | Компендиум |
+| Sheet | бланк |
+| Proficiencies | Навыки |
+| Class powers | классовые способности |
+| Armor Class (AC) | Класс брони (КБ) |
+| Hit Dice (HD) | Кости Здоровья (КЗ) |
+| Hit Points (HP) | Очки Здоровья (ОЗ) |
+| Experience (XP) | Опыт (ОП) |
+| Saving throw | спасбросок |
+| Proficiency throw | бросок навыка |
+| Attack throw | бросок атаки |
+| Encumbrance | Нагрузка |
+| Domain | Домен |
+| Faction | Фракция |
+| Influence | Влияние |
+| Standing | Положение |
+| Loyalty | Лояльность |
+| Morale | Боевой дух |
+| Henchman | Приспешник |
+| Hireling | Спутник (наёмный работник) |
+| Retainer | Слуга/приспешник по контексту |
+| Vehicle | Транспорт |
+| Market | Рынок |
+| Merchant | Торговец |
+| Treasure | Сокровища |
+| Spell | Заклинание |
+| Spell repertoire | Репертуар заклинаний |
+| Casting tradition | Традиция колдовства |
+| Gnosis | Гнозис |
+| Ritual | Ритуал |
+| Ceremonial | Церемониальная магия |
+| Vancian | ванианская магия |
+| Reaction | Реакция |
+| Wilderness | Дикая местность |
+| Overland travel | Путешествие по местности |
+| Weather | Погода |
+| Encounter | Столкновение/встреча |
+| Round | Раунд |
+| Turn | Ход/тур (по контексту) |
+| Initiative | Инициатива |
+| Surprise | Внезапность |
+| Stronghold | Крепость |
+| Vassal | Вассал |
+| Revenue | Доход |
+| Troop | Отряд |
+| Company | Рота/отряд |
+| Wage | Жалованье |
+| Hire | Нанимать |
+| Recruit | Вербовать |
+| Candidate | Кандидат |
+
+Если термин из глоссария противоречит контексту (например, `Hireling` в конкретном окне — «наёмник»), выбирай контекст, но держись единообразия внутри файла.
+
+## Примеры
+
+Исходник:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Overview",
+  "ACKS-CLASSES.sheet.xpUnread": "Some levels have no experience figure: the import could not read it from your book. Type each level's experience and title on the Progression tab from your copy ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds"
+}
+```
+
+Перевод:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Обзор",
+  "ACKS-CLASSES.sheet.xpUnread": "У некоторых уровней нет значения опыта: импорт не смог прочитать его из вашей книги. Введите опыт и название каждого уровня на вкладке «Прогресс» по вашей копии ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} раунд",
+  "ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}"
+}
+```
+
+## Проверка
+
+После записи файла запусти:
+
+```bash
+python3 tools/check_part.py <part>.json
+```
+
+Исправь все замечания. Если check ругается на «looks untranslated», но строка действительно должна остаться латиницей (код, имя, формула), можно оставить — но отметь это в отчёте.
+
+## Отчёт
+
+В конце ответа напиши:
+- какие файлы перевёл;
+- сколько ключей;
+- какие термины вызвали сомнения;
+- результаты check.
+====GLOSSARY====
+en	ru	abbr	category
+Judge	Арбитр		Системные термины (несортированных)
+Attributes	Атрибуты		Системные термины (несортированных)
+Proficiencies	Навыки		Системные термины (несортированных)
+Class powers	классовые способности		Системные термины (несортированных)
+Armor Class (AC)	Класс брони	КБ	Системные термины (несортированных)
+Stone	Стоун		Системные термины (несортированных)
+Hit Dice	Кости Здоровья	КЗ	Системные термины (несортированных)
+Hit Points	Очки Здоровья	ОЗ	Системные термины (несортированных)
+PC	ПИ		Системные термины (несортированных)
+NPC	НИП		Системные термины (несортированных)
+Exp	Опыт		Системные термины (несортированных)
+Mercantile Ventures	коммерческая деятельность		Системные термины (несортированных)
+Arcane power	Магическая сила		Системные термины (несортированных)
+Hex	гекс		Системные термины (несортированных)
+Populating	популяция		Системные термины (несортированных)
+Strength (STR)	Сила	СИЛ	Системные термины (несортированных)
+Intellect (INT)	Интеллект	ИНТ	Системные термины (несортированных)
+Will (WIL)	Воля	ВОЛ	Системные термины (несортированных)
+Constitution (CON)	Телосложение	ТЕЛ	Системные термины (несортированных)
+Dexterity (DEX)	Ловкость	ЛОВ	Системные термины (несортированных)
+Charisma (CHA)	Харизма	ХАР	Системные термины (несортированных)
+Longbowman	стрелок		Системные термины (несортированных)
+Equipment	Снаряжение		Системные термины (несортированных)
+equip	снарядить		Системные термины (несортированных)
+party	группа		Системные термины (несортированных)
+adventurers	авантюристы, искатели приключений		Системные термины (несортированных)
+party formation/ marching	Боевой / походный порядок		Системные термины (несортированных)
+secret doors	секретные двери		Системные термины (несортированных)
+Hunting and Foraging	охота и собирательство		Системные термины (несортированных)
+Wild	дикие земли		Системные термины (несортированных)
+Evasion	Избегание		Системные термины (несортированных)
+Simulating / simulation	Симуляция		Системные термины (несортированных)
+Reactions	Реакция		Системные термины (несортированных)
+round	Раунд		Системные термины (несортированных)
+initiative segment	сегмент инициативы		Системные термины (несортированных)
+retreat	отступление		Системные термины (несортированных)
+withdraw	отход		Системные термины (несортированных)
+Readied to Attack/combat action	подготовленная атака / боевое действие		Системные термины (несортированных)
+initiative number	номер инициативы		Системные термины (несортированных)
+March	маршировать		Системные термины (несортированных)
+take cover	укрыться		Системные термины (несортированных)
+Escape	побег		Системные термины (несортированных)
+To hit	бросок атаки		Системные термины (несортированных)
+attack sequence	последовательность атак		Системные термины (несортированных)
+missile	дальнобойный		Системные термины (несортированных)
+line of sight	линия видимости		Системные термины (несортированных)
+range	радиус действия		Системные термины (несортированных)
+Unholy, Holy	Проклятая, Святая		Системные термины (несортированных)
+extraordinary (damage)	Особый		Системные термины (несортированных)
+Resistance	устойчивость		Системные термины (несортированных)
+enchanted	заколдованный, зачарованный		Системные термины (несортированных)
+Fear	страх		Системные термины (несортированных)
+Halt	остановка		Системные термины (несортированных)
+Spell-like	подобный заклинанию		Системные термины (несортированных)
+concentration	концентрация		Системные термины (несортированных)
+a second-rank combatant’s	боец второго ряда		Системные термины (несортированных)
+Lance	кавалерийское копье		Системные термины (несортированных)
+noiseleness	бесшумный		Системные термины (несортированных)
+Staff	посох		Системные термины (несортированных)
+Rod	жезл		Системные термины (несортированных)
+Wand	волшебная палочка		Системные термины (несортированных)
+flail	цеп		Системные термины (несортированных)
+Polearm	древковое		Системные термины (несортированных)
+Hide	прятаться		Системные термины (несортированных)
+optional	опциональное правило		Системные термины (несортированных)
+Full Round Actions	действие полного раунда		Системные термины (несортированных)
+Movement Actions	действие движения		Системные термины (несортированных)
+Combat Actions	боевое действие		Системные термины (несортированных)
+Cast a spell	Произносить заклинание		Системные термины (несортированных)
+Ready or loosen a shield	поднять или опустить щит		Системные термины (несортированных)
+Ready Action	подготовить действие		Системные термины (несортированных)
+vehicle	транспортные средства, Транспорт		Системные термины (несортированных)
+mount	ездовое животное		Системные термины (несортированных)
+Mortal Wounds	смертельные раны		Системные термины (несортированных)
+permanent wound	необратимые раны		Системные термины (несортированных)
+Tampering with Mortality	игра со смертью		Системные термины (несортированных)
+nonlethal	Нелетальный		Системные термины (несортированных)
+lay on hands	возложение рук		Системные термины (несортированных)
+Countercharge	противодействие натиску		Системные термины (несортированных)
+Horsetail	Хвощ		Системные термины (несортированных)
+proselytizing	проповедование		Системные термины (несортированных)
+Caster	заклинатель		Системные термины (несортированных)
+Encumbrance	Нагрузка		Системные термины (несортированных)
+alignment	Мировоззрение		Системные термины (несортированных)
+Order, lawful	порядочное		Системные термины (несортированных)
+Chaos	хаотичное		Системные термины (несортированных)
+Hijinks	Происки		Системные термины (несортированных)
+DELVES	Вылазки		Авантюрные предприятия
+EXPEDITIONS	Экспедиции		Авантюрные предприятия
+VOYAGES	Плавания		Авантюрные предприятия
+ENCOUNTERS	Столкновения		Авантюрные предприятия
+Youth	Юность		Возрасты
+Adult	Взрослый		Возрасты
+Middle Aged	Средний возраст		Возрасты
+Old	Старый		Возрасты
+Ancient	Древний		Возрасты
+dedicated activities	Целенаправленная деятельность		Типы (активности) деятельности
+ancillary activities	Вспомогательная деятельность		Типы (активности) деятельности
+incidental activities	Несущественная деятельность		Типы (активности) деятельности
+strenuous activities	Утомительная деятельность		Типы (активности) деятельности
+mercantile activity	Коммерческая активность		Типы (активности) деятельности
+Assassin	Ассасин		Классы
+Barbarian	Варвар		Классы
+Bard	Бард		Классы
+Bladedancer	Дева клинков		Классы
+Crusader	Крестоносец		Классы
+Explorer	Исследователь		Классы
+Fighter	Воин		Классы
+Mage	Маг		Классы
+Paladin	Паладин		Классы
+Priestess	Жрица		Классы
+Thief	Вор		Классы
+Shaman	Шаман		Классы
+Venturer	Торговец		Классы
+Warlock	Колдун		Классы
+Witch	Ведьма		Классы
+Dwarven Vaultguard	Дварфийский страж убежищ		Классы
+Dwarven Craftpriest	Дварфийский мастер-жрец		Классы
+Elven nightblade	Эльфийский ночной клинок		Классы
+Elven spellswords	Эльфийский мечник-чародей		Классы
+Nobiran wonderworker	Нобирийский чудотворцец		Классы
+Zaharan ruinguard	Захарийский страж руин		Классы
+Searching	поиск		Class Power Способности класса (стартовые и дополнительные)
+Lockpicking	взлом		Class Power Способности класса (стартовые и дополнительные)
+Listening	подслушивание		Class Power Способности класса (стартовые и дополнительные)
+Avoid surprise	раунд внезапности		Class Power Способности класса (стартовые и дополнительные)
+Graceful Fighting	грациозный бой		Class Power Способности класса (стартовые и дополнительные)
+Paralysis	от паралича		Saving throw - Спасбросок
+Death	от смерти		Saving throw - Спасбросок
+Blast	от разрушений		Saving throw - Спасбросок
+Implements	от артефактов		Saving throw - Спасбросок
+Spells	от заклинаний		Saving throw - Спасбросок
+Realm	Владение		Места
+Domain	Домен		Места
+Hideout	Укрытие		Крепости
+Vault	Убежище		Крепости
+Lair	Логово		Крепости
+Fastness	Оплот		Крепости
+Sanctum	Санктум		Крепости
+Dungeon	Подземелья		Крепости
+Cloister	Монастырь		Крепости
+Castle	Замок		Крепости
+Chieftain Hall	Зал вождей		Крепости
+Great Hall	Большой зал		Крепости
+Fortress	Крепость		Крепости
+Medicine Lodge	Капище		Крепости
+Cottage	Изба		Крепости
+Guildhouse	Торговый дом		Крепости
+Dark Fortress	Тёмная крепость		Крепости
+Border Fort	Пограничный форт		Крепости
+Fortified Church	Укреплённая церковь		Крепости
+Auran (Empire)	Ауранская		Топонимы
+Jutland (coast)	Ютландское		Топонимы
+Skysos	Скизия		Топонимы
+Ivory Kingdoms	Королевства слоновой кости		Топонимы
+Clear	Равнины		Terrain types Типы местности 
+Grass	Поля		Terrain types Типы местности 
+Scrub	Саванна		Terrain types Типы местности 
+Hills	Холмы		Terrain types Типы местности 
+Barren	Степь		Terrain types Типы местности 
+Desert	Пустыня		Terrain types Типы местности 
+Mountains	Горы		Terrain types Типы местности 
+Woods	Лес		Terrain types Типы местности 
+Swamp	Болота		Terrain types Типы местности 
+Jugnle	Джунгли		Terrain types Типы местности 
+Apprentice	ученик		Наёмники и прочие типы
+Companion	компаньон		Наёмники и прочие типы
+Military troops	военные		Наёмники и прочие типы
+Syndicate Members	члены синдиката		Наёмники и прочие типы
+Cleave	рассечение		Особенности
+Backstab	Удар в спину		Особенности
+Traversing	прорывание		Особенности
+Shadowy senses	теневое чутье		Особенности
+Lightless vision	тёмное зрение		Особенности
+Rebuke undead	Изгнание нежити		Особенности
+Manual of Arms	военная подготовка		Особенности
+Adventuring	Авантюризм		Особенности
+Ambushing	Засада		Особенности
+Battlefield Prowess	Боевая доблесть		Особенности
+Animal Reflexes	Животные инстинкты		Особенности
+small	малый		Размер
+tiny	крошечный		Размер
+Large	Большие		Размер
+huge	Огромные		Размер
+gigantic	Гигантский		Размер
+colossal	Колоссальные		Размер
+Venturers	Купцы		НПС
+Hireling	Спутник		НПС
+Henchmen	Приспешник		НПС
+Mercenary	Наемник		НПС
+Specialist	специалист		НПС
+Studious Spellcasters	Учёные заклинатели		НПС
+Sell-sword / Man-at-arms	Наёмник		НПС
+Swordmaster	Мастер меча		НПС
+Oozes	слизь		Название существ
+Incarnations	воплощения		Название существ
+Vermin	вредители		Название существ
+Ravila	Равила		Имена
+Augilar	Огилар		Имена
+Skandara	Скандара		Имена
+Orm	Орм		Имена
+Quintus	Квинт		Имена
+Norden	Норден		Имена
+Athelstan	Этельстан		Имена
+Marcus	Маркус		Имена
+Balbus	Бальбус		Имена
+Acrobatics	Акробатика		▶ Навыки
+Alchemy	Алхимия		▶ Навыки
+Alertness	Внимательность		▶ Навыки
+Animal Husbandry	Уход за животными		▶ Навыки
+Animal Training	Дрессировка		▶ Навыки
+Arcane Dabbling	Основы магии		▶ Навыки
+Armor Training	Тренировка в доспехах		▶ Навыки
+Art/Craft	Искусство/Ремесло		▶ Навыки
+Backstabbing	Удар в спину		▶ Навыки
+Bargaining	Торг		▶ Навыки
+Battle Magic	Боевая магия		▶ Навыки
+Beast Friendship	Дружба с животными		▶ Навыки
+Berserkergang	Берсерк		▶ Навыки
+Black Lore of Zahar	Темные знания Захарийцев		▶ Навыки
+Blind Fighting	Бой вслепую		▶ Навыки
+Bribery	Подкуп		▶ Навыки
+Bright Lore of Aura	Светлые знания Ауры		▶ Навыки
+Cat Burglary	Кошачья грация		▶ Навыки
+Caving	Исследователь подземелий		▶ Навыки
+Climbing	Лазание		▶ Навыки
+Collegiate Wizardry	Школа магии		▶ Навыки
+Combat Ferocity	Боевая свирепость		▶ Навыки
+Combat Reflexes	Боевые рефлексы		▶ Навыки
+Combat Trickery	Боевая хитрость		▶ Навыки
+Command	Командование		▶ Навыки
+Contemplation	Созерцание		▶ Навыки
+Contortionism	Гибкость		▶ Навыки
+Counterspelling	Рассеивание магии		▶ Навыки
+Craft (locksmithing)	Изготовление отмычек		▶ Навыки
+Deciphering	Дешифрирование		▶ Навыки
+Diplomacy	Дипломатия		▶ Навыки
+Disguise	Маскировка		▶ Навыки
+Divine Blessing	Божественное благословение		▶ Навыки
+Divine Health	Божественное здоровье		▶ Навыки
+Driving	Возничий		▶ Навыки
+Dungeonbashing Expertise	Эксперт выбивания дверей		▶ Навыки
+Dwarven Brewing	Дварфийское пивоварение		▶ Навыки
+Eavesdropping	Чутье		▶ Навыки
+Elementalism	Элементализм		▶ Навыки
+Elven Bloodline	Эльфийская кровь		▶ Навыки
+Endurance	Стойкость		▶ Навыки
+Engineering	Инженерное дело		▶ Навыки
+Expanded Repertoire	Расширенный репертуар		▶ Навыки
+Experimenting	Экспериментаторство		▶ Навыки
+Expert Bargaining	Торговый эксперт		▶ Навыки
+Expert Traveling	Эксперт путешествий		▶ Навыки
+Familiar	Фамильяр		▶ Навыки
+Fighting Style Specialization	Специализация на боевом стиле		▶ Навыки
+Folkways	Фольклор		▶ Навыки
+Gambling	Азартные игры		▶ Навыки
+Goblin-Slaying	Убийца гоблинов		▶ Навыки
+Healing	Целительство		▶ Навыки
+Illusion Resistance	Устойчивость к иллюзиям		▶ Навыки
+Intimidation	Запугивание		▶ Навыки
+Kin-Slaying	Убийца родичей		▶ Навыки
+Knowledge	Знания		▶ Навыки
+Labor	Труд		▶ Навыки
+Land Surveying	Геодезия		▶ Навыки
+Language	Язык		▶ Навыки
+Laying on Hands	Возложение рук		▶ Навыки
+Leadership	Лидерство		▶ Навыки
+Lip Reading	Чтение по губам		▶ Навыки
+Lockpicking Expertise	Мастерство взлома		▶ Навыки
+Loremastery	Мифография		▶ Навыки
+Magical Engineering	Магическая Инженерия		▶ Навыки
+Magical Music	Волшебное музицирование		▶ Навыки
+Mapping	Картография		▶ Навыки
+Martial Training	Боевая подготовка		▶ Навыки
+Mastery of Conjuration & Summoning	Мастерство колдовства и призыва		▶ Навыки
+Mastery of Enchantments & Illusions	Мастерство зачарования и иллюзий		▶ Навыки
+Mercantile Network	Торговая сеть		▶ Навыки
+Military Strategy	Военная стратегия		▶ Навыки
+Mimicry	Мимикрия		▶ Навыки
+Mountaineering	Альпинизм		▶ Навыки
+Mounted Combat	Бой верхом		▶ Навыки
+Multilingual	Полиглот		▶ Навыки
+Mystic Aura	Мистическая аура		▶ Навыки
+Natural Stealth	Природная скрытность		▶ Навыки
+Naturalism	Природоведение		▶ Навыки
+Navigation	Навигация		▶ Навыки
+Overrun	Пробиться		▶ Навыки
+Pathfinding	Поиск пути		▶ Навыки
+Passing Without Trace	Проход без следа		▶ Навыки
+Performance	Выступление		▶ Навыки
+Pickpocketing	Карманные кражи		▶ Навыки
+Poisoning	Знание ядов		▶ Навыки
+Precise Shooting	Точная стрельба		▶ Навыки
+Prestidigitation	Фокусничество		▶ Навыки
+Profession	Профессия		▶ Навыки
+Prophecy	Пророчество		▶ Навыки
+Prospecting	Геолог		▶ Навыки
+Quiet Magic	Тихая магия		▶ Навыки
+Reliquarianism	Реликварианизм		▶ Навыки
+Revelry	Гуляка		▶ Навыки
+Riding	Верховая езда		▶ Навыки
+Righteous Rebuke	Праведное изгнание		▶ Навыки
+Running	Бегун		▶ Навыки
+Rowing	Гребля		▶ Навыки
+Rumormongering	Распускание слухов		▶ Навыки
+Sailing	Хождение под парусом		▶ Навыки
+Scrollreading	Чтение свитков		▶ Навыки
+Seafaring	Мореплавание		▶ Навыки
+Seduction	Соблазнение		▶ Навыки
+Sensing Evil	Чувство зла		▶ Навыки
+Sensing Good	Чувство добра		▶ Навыки
+Sensing Power	Чувство силы		▶ Навыки
+Siege Engineering	Осадное дело		▶ Навыки
+Signaling	Сигналы		▶ Навыки
+Skirmishing	Бей и беги		▶ Навыки
+Skulking	Поиск укрытий		▶ Навыки
+Sneaking	Подкрадывание		▶ Навыки
+Sniping	Подготовка снайпера		▶ Навыки
+Soothsaying	Гадание		▶ Навыки
+Streetwise	Знание улиц		▶ Навыки
+Sunder	Разделение		▶ Навыки
+Survival	Выживание		▶ Навыки
+Swashbuckling	Бравада		▶ Навыки
+Swimming	Плавание		▶ Навыки
+Syncretism	Синкретизм		▶ Навыки
+Theology	Теология		▶ Навыки
+Tracking	Выслеживание		▶ Навыки
+Transmogrification	Трансмогрификация		▶ Навыки
+Trapfinding	Поиск ловушек		▶ Навыки
+Trapping	Создание ловушек		▶ Навыки
+Treachery	Вероломство		▶ Навыки
+Unarmed Fighting	Рукопашный бой		▶ Навыки
+Unflappable Casting	Непоколебимый заклинатель		▶ Навыки
+Vermin-Slaying	Убийца вредителей		▶ Навыки
+Wakefulness	Транс		▶ Навыки
+Weapon Finesse	Изящное владение оружием		▶ Навыки
+Weapon Focus	Любимое оружие		▶ Навыки
+Beholding	Наблюдающий		◈ Состояния
+Berserk	Берсерк		◈ Состояния
+Bewitched	Околдованный		◈ Состояния
+Blessed/Inspired	Благословленный/Воодушевленный		◈ Состояния
+Blinded	Ослепленный		◈ Состояния
+Burning	Горящий		◈ Состояния
+Charging	В натиске		◈ Состояния
+Choking / Vomiting	Удушение/Рвота		◈ Состояния
+Clambering	Карабкающийся		◈ Состояния
+Concentrating	Концентрирующийся		◈ Состояния
+Concentrating and Stationary	Концентрирующийся и Неподвижно		◈ Состояния
+Cowering	Трясущийся		◈ Состояния
+Deafened	Глухой		◈ Состояния
+Dehydrated	Обезвоженный		◈ Состояния
+Disfavored	Неугодный		◈ Состояния
+Disordered	В беспорядке		◈ Состояния
+Dominated	ЗАДОМИНИРОВАННЫЙ		◈ Состояния
+Drowning	Утопающий		◈ Состояния
+Enervated	Обессиленный		◈ Состояния
+Engaged	Вплотную		◈ Состояния
+Enlarged	Увеличенный		◈ Состояния
+Enslaved	Порабощенный		◈ Состояния
+Enthralled	Одурманенный		◈ Состояния
+Faltering	Нерешительный		◈ Состояния
+Fatigued	Истощённый		◈ Состояния
+Flanked	Фланкированный		◈ Состояния
+Forgetful	Забывчивый		◈ Состояния
+Frightened	Устрашенный		◈ Состояния
+Grabbed	Схваченный		◈ Состояния
+Helpless	Беспомощный		◈ Состояния
+Hidden	Спрятанный		◈ Состояния
+Hungry	Голодный		◈ Состояния
+Hypothermic	переохлажденный		◈ Состояния
+Immune	Неуязвимый		◈ Состояния
+Incapacitated	Недееспособный		◈ Состояния
+Infuriated	Разъяренный		◈ Состояния
+Mesmerized	Загипнотизированный		◈ Состояния
+Mad	Безумный		◈ Состояния
+Mute	Немой		◈ Состояния
+Paralyzed	Парализованный		◈ Состояния
+Petrified	Окаменевший		◈ Состояния
+Prone	Опрокинутый		◈ Состояния
+Queasy	Недомогание		◈ Состояния
+Resistant	Устойчивый		◈ Состояния
+Restrained	Скованный		◈ Состояния
+Shaken	Трясущийся		◈ Состояния
+Shrunk	Сжатый		◈ Состояния
+Slumbering	Дремлющий		◈ Состояния
+Starving	Оголодавший		◈ Состояния
+Stuck	Застрявшая		◈ Состояния
+Subjacent	Нижестоящий		◈ Состояния
+Surprised	Ошарашен		◈ Состояния
+Unconscious	Бессознательный		◈ Состояния
+Underfed	Недокормленный		◈ Состояния
+Vexed	Раздраженный		◈ Состояния
+Vulnerable	Уязвимый		◈ Состояния
+Webbed	Опутанный		◈ Состояния
+Winded	Запыхавшийся		◈ Состояния
+Wrestled	Скрученный		◈ Состояния
+> build · flint-v1.1-free
+Позвольте мне изучить скрипт проверки, чтобы понять его критерии.
+[0m$ [0mcat tools/check_part.py
+#!/usr/bin/env python3
+"""Check one translated part against its English source.
+
+Usage:
+    python3 tools/check_part.py ACKS-LIB.01.json
+    python3 tools/check_part.py --all
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "work" / "source"
+DST = ROOT / "work" / "translated"
+
+PLACEHOLDER = re.compile(r"\{[^{}]+\}")
+HTML_TAG = re.compile(r"<[^>]+>")
+CJK = re.compile(r"[\u3000-\u9fff\uff00-\uffef]")
+CYRILLIC = re.compile(r"[А-Яа-яЁё]")
+LATIN_WORD = re.compile(r"[A-Za-z]{4,}")
+
+
+def placeholder_counts(text: str) -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for token in PLACEHOLDER.findall(text):
+        counts[token] = counts.get(token, 0) + 1
+    return counts
+
+
+def flatten(value, prefix=""):
+    if isinstance(value, dict):
+        for key, item in value.items():
+            yield from flatten(item, f"{prefix}.{key}" if prefix else key)
+    else:
+        yield prefix, value
+
+
+def check_part(part: str, verbose: bool = True) -> list[str]:
+    src_path = SRC / part
+    dst_path = DST / part
+    problems: list[str] = []
+    if not dst_path.exists():
+        return [f"{part}: missing translated file"]
+
+    try:
+        src = json.loads(src_path.read_text(encoding="utf-8"))
+        dst = json.loads(dst_path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        return [f"{part}: invalid JSON: {exc}"]
+
+    src_flat = dict(flatten(src))
+    dst_flat = dict(flatten(dst))
+
+    missing = [k for k in src_flat if k not in dst_flat]
+    extra = [k for k in dst_flat if k not in src_flat]
+    if missing:
+        problems.append(f"{part}: missing {len(missing)} keys: {missing[:8]}")
+    if extra:
+        problems.append(f"{part}: extra {len(extra)} keys: {extra[:8]}")
+
+    for key in src_flat:
+        if key not in dst_flat:
+            continue
+        source = str(src_flat[key])
+        target = dst_flat[key]
+        if not isinstance(target, str):
+            problems.append(f"{part}: {key}: value is not a string")
+            continue
+        if not target.strip():
+            problems.append(f"{part}: {key}: empty translation")
+            continue
+        if placeholder_counts(source) != placeholder_counts(target):
+            problems.append(
+                f"{part}: {key}: placeholders differ: "
+                f"{placeholder_counts(source)} != "
+                f"{placeholder_counts(target)}"
+            )
+        if sorted(HTML_TAG.findall(source)) != sorted(HTML_TAG.findall(target)):
+            problems.append(f"{part}: {key}: HTML tags differ")
+        if CJK.search(target):
+            problems.append(f"{part}: {key}: CJK characters in translation")
+        # Flag a fully untranslated sentence, but allow proper nouns, dice, code.
+        # Ignore placeholders and tags: "{label} {value}" has nothing to translate.
+        target_words = LATIN_WORD.findall(PLACEHOLDER.sub(" ", HTML_TAG.sub(" ", target)))
+        if (
+            CYRILLIC.search(source) is None
+            and CYRILLIC.search(target) is None
+            and len(target_words) >= 2
+            and target.strip() == source.strip()
+        ):
+            problems.append(f"{part}: {key}: looks untranslated")
+    if verbose and not problems:
+        print(f"{part}: OK ({len(src_flat)} keys)")
+    return problems
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("part", nargs="?")
+    parser.add_argument("--all", action="store_true")
+    args = parser.parse_args()
+
+    if args.all:
+        parts = sorted(p.name for p in SRC.glob("*.json"))
+    elif args.part:
+        parts = [args.part]
+    else:
+        parser.error("give a part name or --all")
+
+    all_problems: list[str] = []
+    for part in parts:
+        all_problems.extend(check_part(part, verbose=not args.all))
+    if all_problems:
+        print(f"\n{len(all_problems)} problem(s):")
+        for problem in all_problems:
+            print("  -", problem)
+        sys.exit(1)
+    print(f"\nAll {len(parts)} part(s) OK")
+
+
+if __name__ == "__main__":
+    main()
+> build · flint-v1.1-free
+[0m$ [0mpython3 -c "import json;d=json.load(open('work/source/ACKS-IMPORTER.01.json'));print(len(d));[print(k) for k in d]"
+250
+ACKS-IMPORTER.leaderTemplate.name
+ACKS-IMPORTER.kits.name
+ACKS-IMPORTER.kits.folder
+ACKS-IMPORTER.kits.humanVariant
+ACKS-IMPORTER.kits.humanVeteran
+ACKS-IMPORTER.kits.humanConscript
+ACKS-IMPORTER.organisation.troopAxis
+ACKS-IMPORTER.organisation.noTroop
+ACKS-IMPORTER.organisation.traitAxis
+ACKS-IMPORTER.organisation.noTrait
+ACKS-IMPORTER.organisation.gearAxis
+ACKS-IMPORTER.organisation.sourceAxis
+ACKS-IMPORTER.organisation.sourcePrinted
+ACKS-IMPORTER.organisation.sourceTable
+ACKS-IMPORTER.organisation.sourceTableUncited
+ACKS-IMPORTER.tables.gmOnly
+ACKS-IMPORTER.tables.noSettings
+ACKS-IMPORTER.tables.noProvider
+ACKS-IMPORTER.tables.imported
+ACKS-IMPORTER.tables.missingBooks
+ACKS-IMPORTER.tables.builderApplied
+ACKS-IMPORTER.gs.title
+ACKS-IMPORTER.gs.intro
+ACKS-IMPORTER.gs.gmHead
+ACKS-IMPORTER.gs.gmBody
+ACKS-IMPORTER.gs.stepAbilities
+ACKS-IMPORTER.gs.stepEquipment
+ACKS-IMPORTER.gs.stepVariations
+ACKS-IMPORTER.gs.stepTraps
+ACKS-IMPORTER.gs.stepVehicles
+ACKS-IMPORTER.gs.stepMerchandise
+ACKS-IMPORTER.gs.merchGo
+ACKS-IMPORTER.gs.stepClasses
+ACKS-IMPORTER.gs.stepTemplatePackages
+ACKS-IMPORTER.gs.stepCommunityClasses
+ACKS-IMPORTER.gs.stepEditionUpdates
+ACKS-IMPORTER.gs.stepStartingAge
+ACKS-IMPORTER.gs.stepMonsters
+ACKS-IMPORTER.gs.stepCompanions
+ACKS-IMPORTER.gs.stepJournals
+ACKS-IMPORTER.gs.stepPoi
+ACKS-IMPORTER.gs.stepFactions
+ACKS-IMPORTER.gs.stepMarkets
+ACKS-IMPORTER.gs.stepDomains
+ACKS-IMPORTER.gs.stepRollTables
+ACKS-IMPORTER.gs.stepScenes
+ACKS-IMPORTER.gs.stepAdventureItems
+ACKS-IMPORTER.gs.stepMagicItems
+ACKS-IMPORTER.gs.stepBookArt
+ACKS-IMPORTER.gs.stepAdventures
+ACKS-IMPORTER.gs.stepTables
+ACKS-IMPORTER.gs.stepTablesApply
+ACKS-IMPORTER.gs.importOverall
+ACKS-IMPORTER.gs.importDone
+ACKS-IMPORTER.gs.dismiss
+ACKS-IMPORTER.gs.settingName
+ACKS-IMPORTER.gs.settingHint
+ACKS-IMPORTER.ui.connectWrongBook
+ACKS-IMPORTER.ui.locationSaved
+ACKS-IMPORTER.ui.locationNameOnly
+ACKS-IMPORTER.ui.locationNotSaved
+ACKS-IMPORTER.ui.locationUnnamed
+ACKS-IMPORTER.ui.booksOpen
+ACKS-IMPORTER.ui.booksAbsent
+ACKS-IMPORTER.ui.booksOpenForm
+ACKS-IMPORTER.ui.booksAbsentForm
+ACKS-IMPORTER.ui.connectNotForm
+ACKS-IMPORTER.ui.booksNoScope
+ACKS-IMPORTER.ui.booksConnectGo
+ACKS-IMPORTER.ui.reconnectGo
+ACKS-IMPORTER.ui.reconnectRetry
+ACKS-IMPORTER.ui.reconnectOpened
+ACKS-IMPORTER.ui.reconnectFailed
+ACKS-IMPORTER.ui.reconnectHandle
+ACKS-IMPORTER.ui.reconnectUrlFailed
+ACKS-IMPORTER.ui.reconnectFile
+ACKS-IMPORTER.ui.reconnectAllOpen
+ACKS-IMPORTER.cache.settingName
+ACKS-IMPORTER.cache.settingHint
+ACKS-IMPORTER.ui.reconnectAllDone
+ACKS-IMPORTER.ui.reconnectAllUnmatched
+ACKS-IMPORTER.ui.reconnectFolderGo
+ACKS-IMPORTER.ui.reconnectFolderDenied
+ACKS-IMPORTER.ui.connectFolderGo
+ACKS-IMPORTER.ui.folderNoPdfs
+ACKS-IMPORTER.ui.folderNone
+ACKS-IMPORTER.ui.folderDone
+ACKS-IMPORTER.ui.folderSkipped
+ACKS-IMPORTER.ui.statusNote
+ACKS-IMPORTER.ui.progressOpening
+ACKS-IMPORTER.ui.progressReading
+ACKS-IMPORTER.ui.progressJournals
+ACKS-IMPORTER.ui.progressPoi
+ACKS-IMPORTER.ui.progressPictureText
+ACKS-IMPORTER.ui.progressMarkets
+ACKS-IMPORTER.ui.progressDomains
+ACKS-IMPORTER.ui.domainsDone
+ACKS-IMPORTER.monster.extractionAbility
+ACKS-IMPORTER.markets.label
+ACKS-IMPORTER.markets.unmapped
+ACKS-IMPORTER.markets.classConflict
+ACKS-IMPORTER.markets.erratumMoved
+ACKS-IMPORTER.markets.erratumUnprinted
+ACKS-IMPORTER.markets.erratumClass
+ACKS-IMPORTER.markets.erratumFamilies
+ACKS-IMPORTER.markets.duplicates
+ACKS-IMPORTER.markets.done
+ACKS-IMPORTER.ui.progressFactions
+ACKS-IMPORTER.ui.progressRollTables
+ACKS-IMPORTER.ui.progressScenes
+ACKS-IMPORTER.ui.sceneQuarter
+ACKS-IMPORTER.ui.sceneStorey
+ACKS-IMPORTER.ui.scenePart
+ACKS-IMPORTER.ui.sceneIndoors
+ACKS-IMPORTER.light.fire
+ACKS-IMPORTER.light.lamp
+ACKS-IMPORTER.light.magic
+ACKS-IMPORTER.ui.scenesSummary
+ACKS-IMPORTER.ui.scenesRepairFailed
+ACKS-IMPORTER.ui.progressAdventures
+ACKS-IMPORTER.ui.progressAdventureItems
+ACKS-IMPORTER.ui.progressMagicItems
+ACKS-IMPORTER.ui.progressBookArt
+ACKS-IMPORTER.bookArt.done
+ACKS-IMPORTER.bookArt.untouched
+ACKS-IMPORTER.bookArt.noUploader
+ACKS-IMPORTER.bookArt.noPermission
+ACKS-IMPORTER.magicItems.category.potions
+ACKS-IMPORTER.magicItems.category.rings
+ACKS-IMPORTER.magicItems.category.scrolls
+ACKS-IMPORTER.magicItems.category.implements
+ACKS-IMPORTER.magicItems.category.misc
+ACKS-IMPORTER.magicItems.category.swords
+ACKS-IMPORTER.magicItems.category.weapons
+ACKS-IMPORTER.magicItems.category.armors
+ACKS-IMPORTER.ui.adventuresWritten
+ACKS-IMPORTER.ui.adventuresRebuilt
+ACKS-IMPORTER.ui.adventuresKept
+ACKS-IMPORTER.ui.adventuresHeld
+ACKS-IMPORTER.ui.adventuresEmpty
+ACKS-IMPORTER.ui.adventuresFailed
+ACKS-IMPORTER.ui.adventuresMapsRefused
+ACKS-IMPORTER.ui.booksAdventure
+ACKS-IMPORTER.ui.booksAdventureHeld
+ACKS-IMPORTER.ui.booksAdventureNone
+ACKS-IMPORTER.ui.scenesWallsFailed
+ACKS-IMPORTER.ui.sceneZone
+ACKS-IMPORTER.ui.scenesZonesMade
+ACKS-IMPORTER.ui.scenesZonesHeld
+ACKS-IMPORTER.ui.scenesZonesRefused
+ACKS-IMPORTER.ui.sceneLink
+ACKS-IMPORTER.ui.sceneLinkEnd
+ACKS-IMPORTER.ui.compass.nw
+ACKS-IMPORTER.ui.compass.n
+ACKS-IMPORTER.ui.compass.ne
+ACKS-IMPORTER.ui.compass.w
+ACKS-IMPORTER.ui.compass.c
+ACKS-IMPORTER.ui.compass.e
+ACKS-IMPORTER.ui.compass.sw
+ACKS-IMPORTER.ui.compass.s
+ACKS-IMPORTER.ui.compass.se
+ACKS-IMPORTER.ui.sceneLinkAsk
+ACKS-IMPORTER.ui.sceneLinkAskWhich
+ACKS-IMPORTER.ui.scenesLinksMade
+ACKS-IMPORTER.ui.scenesLinksHeld
+ACKS-IMPORTER.ui.scenesLinksRepaired
+ACKS-IMPORTER.ui.scenesLinksRefused
+ACKS-IMPORTER.ui.poiRegionsDescribed
+ACKS-IMPORTER.ui.poiSitesBound
+ACKS-IMPORTER.ui.poiOccupantsRostered
+ACKS-IMPORTER.ui.poiRosterWaiting
+ACKS-IMPORTER.ui.poiCreaturesMade
+ACKS-IMPORTER.ui.poiPlacesPaired
+ACKS-IMPORTER.ui.poiOccupantHp
+ACKS-IMPORTER.character.asPrinted
+ACKS-IMPORTER.character.differs
+ACKS-IMPORTER.character.missing
+ACKS-IMPORTER.character.oneOf
+ACKS-IMPORTER.character.readAs
+ACKS-IMPORTER.adventure.caption
+ACKS-IMPORTER.adventure.intro
+ACKS-IMPORTER.adventure.contents
+ACKS-IMPORTER.adventure.fillRule
+ACKS-IMPORTER.adventure.resetRule
+ACKS-IMPORTER.adventure.seatsLeft
+ACKS-IMPORTER.adventure.filled
+ACKS-IMPORTER.adventure.nothingToAdd
+ACKS-IMPORTER.adventure.fillFailed
+ACKS-IMPORTER.adventure.libraryLoading
+ACKS-IMPORTER.adventure.takenOne
+ACKS-IMPORTER.adventure.takenMany
+ACKS-IMPORTER.adventure.restored
+ACKS-IMPORTER.adventure.restoreNothing
+ACKS-IMPORTER.adventure.alreadyHeld
+ACKS-IMPORTER.adventure.noAdventure
+ACKS-IMPORTER.adventure.noMaps
+ACKS-IMPORTER.adventure.notRun
+ACKS-IMPORTER.adventure.libraryWarming
+ACKS-IMPORTER.ui.progressTables
+ACKS-IMPORTER.ui.progressAbilities
+ACKS-IMPORTER.ui.progressEquipment
+ACKS-IMPORTER.ui.progressUpdate
+ACKS-IMPORTER.ui.progressCompanions
+ACKS-IMPORTER.ui.close
+ACKS-IMPORTER.ui.abilTitle
+ACKS-IMPORTER.ui.abilIntro
+ACKS-IMPORTER.ui.abilNoBook
+ACKS-IMPORTER.ui.abilAllCats
+ACKS-IMPORTER.ui.abilHidePresent
+ACKS-IMPORTER.ui.abilSelectShown
+ACKS-IMPORTER.ui.abilClear
+ACKS-IMPORTER.ui.abilCount
+ACKS-IMPORTER.ui.abilGo
+ACKS-IMPORTER.ui.abilDone
+ACKS-IMPORTER.ui.abilPassed
+ACKS-IMPORTER.ui.passedNeedsPdf
+ACKS-IMPORTER.ui.owedPictures
+ACKS-IMPORTER.ui.owedEntries
+ACKS-IMPORTER.ui.abilAlias
+ACKS-IMPORTER.ui.abilDeprecated
+ACKS-IMPORTER.ui.abilPresent
+ACKS-IMPORTER.ui.browseAbilities
+ACKS-IMPORTER.ui.browseAbilitiesTip
+ACKS-IMPORTER.ui.importAllAbilities
+ACKS-IMPORTER.ui.importAllAbilitiesTip
+ACKS-IMPORTER.ui.updateAllAbilities
+ACKS-IMPORTER.ui.updateAllAbilitiesTip
+ACKS-IMPORTER.ui.collideTitle
+ACKS-IMPORTER.ui.collideIntro
+ACKS-IMPORTER.ui.collideRename
+ACKS-IMPORTER.ui.collideOverwrite
+ACKS-IMPORTER.ui.collideAllRename
+ACKS-IMPORTER.ui.collideAllOverwrite
+ACKS-IMPORTER.ui.collideApply
+ACKS-IMPORTER.ui.collideKeepAll
+ACKS-IMPORTER.ui.collideOn
+ACKS-IMPORTER.ui.collideWorld
+ACKS-IMPORTER.ui.renamedName
+ACKS-IMPORTER.ui.progressResolve
+ACKS-IMPORTER.ui.browseTitle
+ACKS-IMPORTER.ui.browsePage
+ACKS-IMPORTER.ui.browseNote
+ACKS-IMPORTER.ui.browseGo
+ACKS-IMPORTER.ui.browseFound
+ACKS-IMPORTER.ui.browsePick
+ACKS-IMPORTER.ui.browseLoad
+ACKS-IMPORTER.ui.browseDone
+ACKS-IMPORTER.ui.modeDisplay
+ACKS-IMPORTER.ui.modeRunin
+ACKS-IMPORTER.ui.kindLabel
+> build · flint-v1.1-free
+Я теперь полностью понял исходные данные, руководство и глоссарий. Позвольте мне написать скрипт сборки на Python, который считывает исходный JSON и создает перевод, сохраняя ключи и порядок.
+[0m$ [0mmkdir -p /tmp/opencode
+(no output, exit code 0)
+> build · flint-v1.1-free
+[0m$ [0mcat > /tmp/opencode/build_tr.py << 'PYEOF'
+import json, os
+from collections import OrderedDict
+
+src = json.load(open('work/source/ACKS-IMPORTER.01.json', encoding='utf-8'), object_pairs_hook=OrderedDict)
+
+T = OrderedDict()
+T['ACKS-IMPORTER.leaderTemplate.name'] = "{name} (лидеры)"
+T['ACKS-IMPORTER.kits.name'] = "{variant} — {kit}"
+T['ACKS-IMPORTER.kits.folder'] = "Наборы"
+T['ACKS-IMPORTER.kits.humanVariant'] = "Люди"
+T['ACKS-IMPORTER.kits.humanVeteran'] = "Ветераны {kit}"
+T['ACKS-IMPORTER.kits.humanConscript'] = "Консруты"
+T['ACKS-IMPORTER.organisation.troopAxis'] = "Особый отряд"
+T['ACKS-IMPORTER.organisation.noTroop'] = "Без особого отряда"
+T['ACKS-IMPORTER.organisation.traitAxis'] = "Племенной признак"
+T['ACKS-IMPORTER.organisation.noTrait'] = "Без признака"
+T['ACKS-IMPORTER.organisation.gearAxis'] = "Опциональное снаряжение"
+T['ACKS-IMPORTER.organisation.sourceAxis'] = "Фигуры лидеров"
+T['ACKS-IMPORTER.organisation.sourcePrinted'] = "Как в книге"
+T['ACKS-IMPORTER.organisation.sourceTable'] = "Таблица лидеров ({cite})"
+T['ACKS-IMPORTER.organisation.sourceTableUncited'] = "Таблица лидеров"
+T['ACKS-IMPORTER.tables.gmOnly'] = "Только Арбитр может импортировать таблицы правил в мир."
+T['ACKS-IMPORTER.tables.noSettings'] = "Чтение таблиц правил в мир требует право на изменение настроек конфигурации."
+T['ACKS-IMPORTER.tables.noProvider'] = "Не найден хост таблиц правил. Перезагрузите страницу и сообщите, если это повторится."
+T['ACKS-IMPORTER.tables.imported'] = "импортировано {tables} таблиц правил из ваших книг в этот мир ({docs})."
+T['ACKS-IMPORTER.tables.missingBooks'] = "Некоторые таблицы требуют книг, которые не подключены на этом столе ({books}). Подключите их и повторите импорт, чтобы заполнить остальное."
+T['ACKS-IMPORTER.tables.builderApplied'] = "Сборщик классов применён: {races} рас(ов) создано, {builds} готовых к игре сборок помечено на их классах."
+T['ACKS-IMPORTER.gs.title'] = "Начало работы — содержание ACKS II"
+T['ACKS-IMPORTER.gs.intro'] = "Этот модуль читает правила из ваших собственных PDF книг ACKS II. Арбитр подключает свои книги один раз и импортирует то, что даёт модуль; текст подключённой книги сохраняется в этот мир, поэтому каждый другой стол импортирует из неё без PDF, а книга, размещённая на сервере, тоже читается оттуда, так что никто не выбирает файлы заново. Картинки всё ещё требуют PDF."
+T['ACKS-IMPORTER.gs.gmHead'] = "2 · Импорт содержимого (Арбитр)"
+T['ACKS-IMPORTER.gs.gmBody'] = "С подключёнными книгами вкладка «Импорт» импортирует всё, что даёт модуль, целиком или пошагово. Повторный запуск безопасен — ничего не дублируется."
+T['ACKS-IMPORTER.gs.stepAbilities'] = "Импортируются способности…"
+T['ACKS-IMPORTER.gs.stepEquipment'] = "Импортируются снаряжение…"
+T['ACKS-IMPORTER.gs.stepVariations'] = "Импортируются вариации предметов…"
+T['ACKS-IMPORTER.gs.stepTraps'] = "Импортируются ловушки…"
+T['ACKS-IMPORTER.gs.stepVehicles'] = "Импортируются транспорт…"
+T['ACKS-IMPORTER.gs.stepMerchandise'] = "Импортируются товары…"
+T['ACKS-IMPORTER.gs.merchGo'] = "Собрать товары из импортированных таблиц"
+T['ACKS-IMPORTER.gs.stepClasses'] = "Импортируются классы персонажей…"
+T['ACKS-IMPORTER.gs.stepTemplatePackages'] = "Сборка пакетов шаблонов классов…"
+T['ACKS-IMPORTER.gs.stepCommunityClasses'] = "Импортируются классы сообщества…"
+T['ACKS-IMPORTER.gs.stepEditionUpdates'] = "Добавляются официальные обновления классов ACKS I…"
+T['ACKS-IMPORTER.gs.stepStartingAge'] = "Устанавливаются начальные возрасты классов…"
+T['ACKS-IMPORTER.gs.stepMonsters'] = "Импортируются монстры и НИП…"
+T['ACKS-IMPORTER.gs.stepCompanions'] = "Связываю компаньонов…"
+T['ACKS-ИПPORT.gs.stepJournals'] = "Импортируются журналы…"
+T['ACKS-ИPORT.gs.stepJournals'] = "Импортируются журналы…"
+T['ACKS-ИPORT.gs.stepPoi'] = "Импортируются точки интереса…"
+T['ACKS-ИPORT.gs.stepFactions'] = "Импортируются организации как фракции…"
+T['ACKS-ИPORT.gs.stepMarkets'] = "Импортируются профили рынка…"
+T['ACKS-ИPORT.gs.stepDomains'] = "Импортируются записи доменов как домены…"
+T['ACKS-ИPORT.gs.stepRollTables'] = "Импортируются таблицы бросков…"
+T['ACKS-ИPORT.gs.stepScenes'] = "Устраиваю карты в этом мире…"
+T['ACKS-ИPORT.gs.stepAdventureItems'] = "Импортируются предметы, которые вводит каждая книга приключений…"
+T['ACKS-ИPORT.gs.stepMagicItems'] = "Импортируются волшебные предметы каждой книги…"
+T['ACKS-ИPORT.gs.stepBookArt'] = "Вырезаю сокровищную графику каждой книги из вашей копии…"
+T['ACKS-ИPORT.gs.stepAdventures'] = "Записываю каждую книгу приключений в библиотеку как одно Приключение…"
+T['ACKS-ИPORT.gs.stepTables'] = "Импортируются таблицы правил…"
+T['ACKS-ИPORT.gs.stepTablesApply'] = "Применяю таблицы правил к расам, классам, навыкам и языкам…"
+T['ACKS-ИPORT.gs.importOverall'] = "Импортирую всё"
+T['ACKS-ИPORT.gs.importDone'] = "Готово — подробности в журнале чата и уведомлениях."
+T['ACKS-ИPORT.gs.dismiss'] = "Не открывать это автоматически снова (этот стол)"
+T['ACKS-ИPORT.gs.settingName'] = "Скрывать всплывающее окно «Начало работы»"
+T['ACKS-ИPORT.gs.settingHint'] = "Когда опущено, всплывающее окно «Начало работы» открывается при присоединении на этом столе, пока не будет подключена книга."
+T['ACKS-ИPORT.ui.connectWrongBook'] = "Эта файл — {actual}, а не {book}: она не прочитана, поэтому из неправильной книги ничего не импортировано. Подключите {actual} отдельно или выберите правильный файл для {book}."
+T['ACKS-ИPORT.ui.locationSaved'] = "{book}: местоположение запомнено на этом устройстве. Сам файл нигде не хранится."
+T['ACKS-ИPORT.ui.locationNameOnly'] = "{book}: этот браузер не может открывать файлы сам, поэтому запомнено только имя «{name}» — его предложат снова в следующей сессии."
+T['ACKS-ИPORT.ui.locationNotSaved'] = "{book} открыта и доступна, но этот браузер не позволил запомнить её местоположение — в следующей сессии файл спросится снова."
+T['ACKS-ИPORT.ui.locationUnnamed'] = "безымянное местоположение"
+T['ACKS-ИPORT.ui.booksOpen'] = "Доступна здесь — {scope} готовы к импорту."
+T['ACKS-ИPORT.ui.booksAbsent'] = "Не подключена на этом столе — подключение позволит импортировать {scope}."
+T['ACKS-ИPORT.ui.booksOpenForm'] = "Доступна здесь — окно официального бланка экспортирует персонажей в неё."
+T['ACKS-ИPORT.ui.booksAbsentForm'] = "Не подключена на этом столе — подключение позволяет окну официального бланка экспортировать персонажей в неё."
+T['ACKS-ИPORT.ui.connectNotForm'] = "Эта файл не является заполненной {book} ({share}% полей) — она не прочитана. Выберите заполненную копию."
+T['ACKS-ИPORT.ui.booksNoScope'] = "пока ничего для него не поставлено"
+T['ACKS-ИPORT.ui.booksConnectGo'] = "Подключить…"
+T['ACKS-ИPORT.ui.reconnectGo'] = "Разблокировать"
+T['ACKS-ИPORT.ui.reconnectRetry'] = "Повторить"
+T['ACKS-ИPORT.ui.reconnectOpened'] = "открыта — доступна в этой сессии."
+T['ACKS-ИPORT.ui.reconnectFailed'] = "Не удалось открыть. Если файл переместился, используйте «Подключить книгу»."
+T['ACKS-ИPORT.ui.reconnectHandle'] = "запомнена как {where} — один клик разблокирует её."
+T['ACKS-ИPORT.ui.reconnectUrlFailed'] = "Не удалось прочитать в {where} — переместился ли файл?"
+T['ACKS-ИPORT.ui.reconnectFile'] = "В последний раз это было «{name}». Этот браузер не может открыть её сам — выберите снова."
+T['ACKS-ИPORT.ui.reconnectAllOpen'] = "Каждая запомненная книга уже открыта в этой сессии: {books}."
+T['ACKS-ИPORT.cache.settingName'] = "Держать книги открытыми при перезагрузке страницы (секунды)"
+T['ACKS-ИPORT.cache.settingHint'] = "Страница часто перезагружается, а на удалённом столе каждый перезагрузка значит повторную выборку каждого PDF. После исчезновения страницы книги снова откроются сами. Это мост через перезагрузку, а не копия книги: оставьте таблицу дольше — она опустеет, как и «Забыть книги». 0 отключает."
+T['ACKS-ИPORT.ui.reconnectAllDone'] = "Сопоставлено и открыто {count} книг."
+T['ACKS-ИPORT.ui.reconnectAllUnmatched'] = "Не удалось определить, какие это книги — используйте выбор по каждой книге: {files}"
+T['ACKS-ИPORT.ui.reconnectFolderGo'] = "Открыть из папки"
+T['ACKS-ИPORT.ui.reconnectFolderDenied'] = "Разрешение не было выдано — папка останется закрытой."
+T['ACKS-ИPORT.ui.connectFolderGo'] = "Подключить папку…"
+T['ACKS-ИPORT.ui.folderNoPdfs'] = "В папке нет PDF — ничего не прочитано."
+T['ACKS-ИPORT.ui.folderNone'] = "Ни один PDF папки не соответствует книге, которую читает этот модуль: подключите книгу, выбрав её файл, чтобы вы указали пару сами."
+T['ACKS-ИPORT.ui.folderDone'] = "Подключено {count} книг из папки: {books}."
+T['ACKS-ИPORT.ui.folderSkipped'] = "В папке осталось без изменений {skipped} других PDF(ов) (консоль их называет)."
+T['ACKS-ИPORT.ui.statusNote'] = "Книги читаются из ваших файлов. Стол Арбитра, подключивший книгу, сохраняет её текст в этот мир, поэтому каждый стол читает её без PDF; то, что вы импортируете, записывается в этот мир."
+T['ACKS-ИPORT.ui.progressOpening'] = "Открываю файл"
+T['ACKS-ИPORT.ui.progressReading'] = "Читаю {book}…"
+T['ACKS-ИPORT.ui.progressJournals'] = "Импортирую журналы…"
+T['ACKS-ИPORT.ui.progressPoi'] = "Импортирую точки интереса…"
+T['ACKS-ИPORT.ui.progressPictureText'] = "Читаю текст картинки, PDF страница {page}…"
+T['ACKS-ИPORT.ui.progressMarkets'] = "Импортирую профили рынка…"
+T['ACKS-ИPORT.ui.progressDomains'] = "Импортирую записи доменов…"
+T['ACKS-ИPORT.ui.domainsDone'] = "Записи доменов: создано {made} доменов, переписано {rewritten}, уже есть {already}, получили лидера {parented}, ждут импорта {waiting}, пропущено {refused} (страница не совпала с кулинарным набором)."
+T['ACKS-ИPORT.monster.extractionAbility'] = "Напечатанные модификаторы"
+T['ACKS-ИPORT.markets.label'] = "Рынок {n}"
+T['ACKS-ИPORT.markets.unmapped'] = "Профили рынка: {n} напечатанных товара не совпадает ни с одним товаром и исключён. Добавьте имя в «Псевдонимы» пункта товара, затем импортируйте снова: {list}"
+T['ACKS-ИPORT.markets.classConflict'] = "Профили рынка: запись домена и сетка спроса печатает разные классы рынка для {list}. Использован класс записи."
+T['ACKS-ИPORT.markets.erratumMoved'] = "Исправлено модулем (erratum {id}): напечатанная сетка спроса ставит фигуры этого рынка рядом с именем другого рынка. Его базовый спрос и класс читаются из фигур, принадлежащих ему."
+T['ACKS-ИPORT.markets.erratumUnprinted'] = "Исправлено модулем (erratum {id}): напечатанная сетка спроса ставит имя этого рынка рядом с фигурами другого рынка и печатает свои фигуры отсутствующими. Для него не импортируется ни базовый спрос, ни класс."
+T['ACKS-ИPORT.markets.erratumClass'] = "Исправлено модулем (erratum {id}): напечатанная сетка спроса даёт этому рынку другой класс, чем у его записи. Использован класс записи."
+T['ACKS-ИPORT.markets.erratumFamilies'] = "Исправлено модулем (erratum {id}): запись домена этого рынка указывает число городских семей, не совпадающее с классом записи и сеткой спроса. Для него не импортируется число семей."
+T['ACKS-ИPORT.markets.duplicates'] = "Профили рынка: {n} напечатанных товара кладутся в пункт товара, который уже заполнен другой колонкой, и исключены: {list}. Товар, сопоставленный через «Псевдонимы», имеет приоритет."
+T['ACKS-ИPORT.markets.done'] = "Профили рынка: создано {made} рынков, обновлено {updated}, присоединено к тому же рынку из другой книги, оставлено как задано Арбитром или более поздним печатным, ждут импорта {waiting}, пропущено {refused} (страница не совпала с кулинарным набором)."
+T['ACKS-ИPORT.ui.progressFactions'] = "Импортирую организации…"
+T['ACKS-ИPORT.ui.progressRollTables'] = "Импортирую таблицы бросков…"
+T['ACKS-ИPORT.ui.progressScenes'] = "Устраиваю карты в этом мире…"
+T['ACKS-ИPORT.ui.sceneQuarter'] = "Квартал {n}"
+T['ACKS-ИPORT.ui.sceneStorey'] = "Этаж {n}"
+T['ACKS-ИPORT.ui.scenePart'] = "{place} ({n})"
+T['ACKS-ИPORT.ui.sceneIndoors'] = "Внутри здания"
+T['ACKS-ИPORT.ui.light.fire'] = "Огонь"
+T['ACKS-ИPORT.ui.light.lamp'] = "Лампа"
+T['ACKS-ИPORT.ui.light.magic'] = "Магическая лампа"
+T['ACKS-ИPORT.ui.scenesSummary'] = "карты: {held} в этом мире оставлено, {repaired} связей зашито, {shelved} на полке (управление импортами, вкладка «Приключения», «Вынести»)"
+T['ACKS-ИPORT.ui.scenesRepairFailed'] = "{n} карт(ы) не удалось зашить (в консоли сказано почему)"
+T['ACKS-ИPORT.ui.progressAdventures'] = "Записываю книги приключений в библиотеку…"
+T['ACKS-ИPORT.ui.progressAdventureItems'] = "Импортирую предметы книги…"
+T['ACKS-ИPORT.ui.progressMagicItems'] = "Импортирую волшебные предметы книги…"
+T['ACKS-ИPORT.ui.progressBookArt'] = "Вырезаю сокровищную графику книги…"
+T['ACKS-ИPORT.bookArt.done'] = "Графика книг: записано {written} картин(ы), переиспользовано {reused}, не найдено на этой копии."
+T['ACKS-ИPORT.bookArt.untouched'] = "Для {books} не найдена ни одна картинка на этой копии (другая печатка?), поэтому таблица графики осталась без изменений."
+T['ACKS-ИPORT.bookArt.noUploader'] = "Этот сбор не умеет вырезать картинки из книги пока."
+T['ACKS-ИPORT.bookArt.noPermission'] = "Графика книг требует эти разрешения: {permissions}."
+T['ACKS-ИPORT.magicItems.category.potions'] = "Зелья"
+T['ACKS-ИPORT.magicItems.category.rings'] = "Кольца"
+T['ACKS-ИPORT.magicItems.category.scrolls'] = "Свитки"
+T['ACKS-ИPORT.magicItems.category.implements'] = "Артефакты"
+T['ACKS-ИPORT.magicItems.category.misc'] = "Разные предметы"
+T['ACKS-ИPORT.magicItems.category.swords'] = "Мечи"
+T['ACKS-ИPORT.magicItems.category.weapons'] = "Разное оружие"
+T['ACKS-ИPORT.magicItems.category.armors'] = "Доспехи"
+T['ACKS-ИPORT.ui.adventuresWritten'] = "{n} книг(и) приключений записано в библиотеку"
+T['ACKS-ИPORT.ui.adventuresRebuilt'] = "{n} перестроено, содержимое которых изменилось"
+T['ACKS-ИPORT.ui.adventuresKept'] = "{n} оставлено, как редактировал Арбитр (удалите один из них из компендия, чтобы записать снова)"
+T['ACKS-ИPORT.ui.adventuresHeld'] = "{n} уже актуально"
+T['ACKS-ИPORT.ui.adventuresEmpty'] = "{n} книг(и) без импорта"
+T['ACKS-ИPORT.ui.adventuresFailed'] = "{n} не записано (смотри консоль)"
+T['ACKS-ИPORT.ui.adventuresMapsRefused'] = "{n} карт(ы) не перестроено для их Приключения (смотри консоль)"
+T['ACKS-ИPORT.ui.booksAdventure'] = "В библиотеке как одно Приключение: {scenes} карт(ы), {places} мест(а) и кварталов(ов), {factions} организаций, {domains} доменов, {actors} других актеров, {tables} списков, {journals} журналов, {items} предметов."
+T['ACKS-ИPORT.ui.booksAdventureHeld'] = "В библиотеке как одно Приключение."
+T['ACKS-ИPORT.ui.booksAdventureNone'] = "Ещё нет в библиотеке как одно Приключение; импорт всего записывает его."
+T['ACKS-ИPORT.ui.scenesWallsFailed'] = "{n} карт(ы) не получили размеченных стен (трасса не нашла ни одной или не смогла запуститься; карта, которую хранит сохранённое Приключение со стенами, остаётся без изменений; в консоли сказано почему)"
+T['ACKS-ИPORT.ui.sceneZone'] = "Зона {n} ({book})"
+T['ACKS-ИPORT.ui.scenesZonesMade'] = "{n} зон(ов) встреч расставлено по их картам"
+T['ACKS-ИPORT.ui.scenesZonesHeld'] = "{n} зон(ов) встреч уже на их картам"
+T['ACKS-ИPORT.ui.scenesZonesRefused'] = "{n} зон(ов) встреч отклонены (страница не совпала с кулинарным набором или ни одна ячейка карты не лежит внутри контура)"
+T['ACKS-ИPORT.ui.sceneLink'] = "Связь {n}"
+T['ACKS-ИPORT.ui.sceneLinkEnd'] = "{name}, {way}"
+T['ACKS-ИPORT.ui.compass.nw'] = "северо-запад"
+T['ACKS-ИPORT.ui.compass.n'] = "север"
+T['ACKS-ИPORT.ui.compass.ne'] = "северо-восток"
+T['ACKS-ИPORT.ui.compass.w'] = "запад"
+T['ACKS-ИPORT.ui.compass.c'] = "середина"
+T['ACKS-ИPORT.ui.compass.e'] = "восток"
+T['ACKS-ИPORT.ui.compass.sw'] = "юго-запад"
+T['ACKS-ИPORT.ui.compass.s'] = "юг"
+T['ACKS-ИPORT.ui.compass.se'] = "юго-восток"
+T['ACKS-ИPORT.ui.sceneLinkAsk'] = "Передать {token} на {region} ({scene})?"
+T['ACKS-ИPORT.ui.sceneLinkAskWhich'] = "Куда делось {token}?"
+T['ACKS-ИPORT.ui.scenesLinksMade'] = "{n} связей между картами проведено"
+T['ACKS-ИPORT.ui.scenesLinksHeld'] = "{n} связей между картами уже проведено"
+T['ACKS-ИPORT.ui.scenesLinksRepaired'] = "{n} связей между картами указано снова, куда они ведут"
+T['ACKS-ИPORT.ui.scenesLinksRefused'] = "{n} связей между картами отклонены (карта, которую они назвать, отсутствует в кулинарном наборе)"
+T['ACKS-ИPORT.ui.poiRegionsDescribed'] = "{n} регионов описано"
+T['ACKS-ИPORT.ui.poiSitesBound'] = "{n} мест(а) записано на рынок или поселение"
+T['ACKS-ИPORT.ui.poiOccupantsRostered'] = "{n} участников распределено"
+T['ACKS-ИPORT.ui.poiRosterWaiting'] = "{n} связей участников ожидают существо, которого библиотека не хранит"
+T['ACKS-ИPORT.ui.poiCreaturesMade'] = "{n} существ(ов) создано по строке характеристик комнаты"
+T['ACKS-ИPORT.ui.poiPlacesPaired'] = "{n} мест(а) присоединены к местам другой книги"
+T['ACKS-ИPORT.ui.poiOccupantHp'] = "ОЗ {hp}"
+T['ACKS-ИPORT.character.asPrinted'] = "Как в книге"
+T['ACKS-ИPORT.character.differs'] = "напечатано {printed}; у персонажа {inForce}"
+T['ACKS-ИPORT.character.missing'] = "Нет в библиотеке"
+T['ACKS-ИPORT.character.oneOf'] = "Одно из: {names}"
+T['ACKS-ИPORT.character.readAs'] = "Класс, прочитанный как"
+T['ACKS-ИPORT.adventure.caption'] = "{book} как импорт сделал: каждая карта, с местами, организациями, людьми, списками, журналами и предметами книги."
+T['ACKS-ИPORT.adventure.intro'] = "Собрано импортером из вашей копии {book}. Импорт этого устанавливает книгу в мир: каждая карта, места и кварты на них, а также организации книги."
+T['ACKS-ИPORT.adventure.contents'] = "{scenes} карт(ы), {places} мест(а) и кварталов(ов), {factions} организаций, {domains} доменов, {actors} других актеров, {tables} списков, {journals} журналов, {items} предметов."
+T['ACKS-ИPORT.adventure.fillRule'] = "Импорт никогда не изменяет то, что этот мир уже держит. Он добавляет недостающее; человек, список, журнал, предмет или место, которых нет на карте, остаётся в библиотеке этого мира, если библиотека их держит, и то, на что оно указывает, остаётся там."
+T['ACKS-ИPORT.adventure.resetRule'] = "Чтобы вернуть часть книги как импортировано, удалите эту часть и импортируйте снова. Места появляются скрытыми, и ни одна карта не активируется и не добавляется на панель навигации."
+T['ACKS-ИPORT.adventure.seatsLeft'] = "{n} организаций или доменов, которых нет на картах, остаются в библиотеке этого мира, куда указывают их организации и домены."
+T['ACKS-ИPORT.adventure.filled'] = "{name}: добавлено {added} документ(ов); {held} уже в этом мире и без изменений; {shelved} осталось в библиотеке, где указано, на что оно указывает; {skipped} исключено из этого импорта."
+T['ACKS-ИPORT.adventure.nothingToAdd'] = "{name}: этот мир уже содержит всё, что можно добавить, поэтому ничего не добавлено. Чтобы вернуть часть как импортировано, удалите эту часть и импортируйте снова."
+T['ACKS-ИPORT.adventure.fillFailed'] = "{name} не импортировано: не удалось определить, чего не хватает в этом мире, и импорт как есть перезаписал бы то, что держит мир. Причина — в консоли."
+T['ACKS-ИPORT.adventure.libraryLoading'] = "{name} ещё не импортировано: библиотека этого мира ещё загружается, и импорт сейчас скопировал бы документы, которые уже есть в библиотеке. Попробуйте позже."
+T['ACKS-ИPORT.adventure.takenOne'] = "{name} находится в мире, вместе с {n} документ(ами), которые ей нужны."
+T['ACKS-ИPORT.adventure.takenMany'] = "{n} карт(ы) извлечено из {book}, вместе с {m} документами, которые им нужны."
+T['ACKS-ИPORT.adventure.restored'] = "{book}: {n} документ(ов) восстановлено."
+T['ACKS-ИPORT.adventure.restoreNothing'] = "{book}: ничего не отсутствует."
+T['ACKS-ИPORT.adventure.alreadyHeld'] = "{name} уже в этом мире."
+T['ACKS-ИPORT.adventure.noAdventure'] = "У {book} нет Приключения на полке."
+T['ACKS-ИPORT.adventure.noMaps'] = "В Приключении {book} нет этой карты. Запишите Приключение и попробуйте снова."
+T['ACKS-ИPORT.adventure.notRun'] = "Импорт был остановлен до начала (в консоли может сказать почему)."
+T['ACKS-ИPORT.adventure.libraryWarming'] = "{name}: сначала загружаю библиотеку этого мира, чтобы импорт копировал ничего, что библиотека уже держит."
+T['ACKS-ИPORT.ui.progressTables'] = "Читаю таблицы правил из ваших книг…"
+T['ACKS-ИPORT.ui.progressAbilities'] = "Импортирую способности…"
+T['ACKS-ИPORT.ui.progressEquipment'] = "Импортирую снаряжение…"
+T['ACKS-ИPORT.ui.progressUpdate'] = "Обновляю способности…"
+T['ACKS-ИPORT.ui.progressCompanions'] = "Заполняю места компаньонов…"
+T['ACKS-ИPORT.ui.close'] = "Закрыть"
+T['ACKS-ИPORT.ui.abilTitle'] = "Кулинарный набор — импорт навыков, классовых способностей и умений"
+T['ACKS-ИPORT.ui.abilIntro'] = "{n} способностей доступно. Книги, подключённые на этом столе: {books}. Способность читается из своей книги, поэтому та, у которой книга не подключена здесь, пропускается."
+T['ACKS-ИPORT.ui.abilNoBook'] = "нет — ничего не импортируется, пока не подключена книга"
+T['ACKS-ИPORT.ui.abilAllCats'] = "Все категории"
+T['ACKS-ИPORT.ui.abilHidePresent'] = "Скрывать уже импортированное"
+T['ACKS-ИPORT.ui.abilSelectShown'] = "Выбрать показанное"
+T['ACKS-ИPORT.ui.abilClear'] = "Очистить"
+T['ACKS-ИPORT.ui.abilCount'] = "Выбрано {n} из {shown} показанных"
+T['ACKS-ИPORT.ui.abilGo'] = "Импортировать выбранное"
+T['ACKS-ИPORT.ui.abilDone'] = "Импортировано {done} из {picked} в компендий «{pack}»."
+T['ACKS-ИPORT.ui.abilPassed'] = "{n} пропущено — в этом мире нет текста их книги, а её PDF не на этом столе."
+T['ACKS-ИPORT.ui.passedNeedsPdf'] = "{n} пропущено — их текст картинки требует PDF."
+T['ACKS-ИPORT.ui.owedPictures'] = "Картинки, требующие PDF: {n}. Подключите {books} на столе Арбитра."
+T['ACKS-ИPORT.ui.owedEntries'] = "Записи, прочитанные из картинки и требующие PDF: {n}. Подключите {books} на столе Арбитра."
+T['ACKS-ИPORT.ui.abilAlias'] = "Её правила напечатаны под другим названием; она не суммируется с ним."
+T['ACKS-ИPORT.ui.abilDeprecated'] = "Удалено в ACKS II — импортируется с предупреждением."
+T['ACKS-ИPORT.ui.abilPresent'] = "Уже в этом мире."
+T['ACKS-ИPORT.ui.browseAbilities'] = "Обзор…"
+T['ACKS-ИPORT.ui.browseAbilitiesTip'] = "Выберите, какие навыки, способности и навыки импортировать, с фильтром по категории и названию."
+T['ACKS-ИPORT.ui.importAllAbilities'] = "Импортировать способности"
+T['ACKS-ИPORT.ui.importAllAbilitiesTip'] = "Импортирую каждую навык, способность и навык, которые даёт кулинарный набор, как общие предметы. Уже импортированные переиспользуются, а не дублируются."
+T['ACKS-ИPORT.ui.updateAllAbilities'] = "Обновить способности"
+T['ACKS-ИPORT.ui.updateAllAbilitiesTip'] = "Обновляю каждую способность в мире — отдельные предметы и копии на актёрах — по текущему кулинарному набору. Те, у которых нет id кулинарного набора, сопоставляются по названию и принимаются."
+T['ACKS-ИPORT.ui.collideTitle'] = "Способности, у которых уже есть собственный текст"
+T['ACKS-ИPORT.ui.collideIntro'] = "{n} способностей совпадают с определением книги только по названию — этот модуль их не создавал, и кто-то написал их описания. Обновление заменяет это написание текстом книги. «Оставить» оставляет оригинал в стороне и ставит рабочую копию рядом с ним, так что персонаж держит обе."
+T['ACKS-ИPORT.ui.collideRename'] = "Оставить текст, переименовать в"
+T['ACKS-ИPORT.ui.collideOverwrite'] = "Заменить на ссылку на книгу"
+T['ACKS-ИPORT.ui.collideAllRename'] = "Оставить все"
+T['ACKS-ИPORT.ui.collideAllOverwrite'] = "Заменить все"
+T['ACKS-ИPORT.ui.collideApply'] = "Применить"
+T['ACKS-ИPORT.ui.collideKeepAll'] = "Оставить все без изменений"
+T['ACKS-ИPORT.ui.collideOn'] = "на {actor}"
+T['ACKS-ИPORT.ui.collideWorld'] = "библиотека предметов"
+T['ACKS-ИPORT.ui.renamedName'] = "{name} (оригинал)"
+T['ACKS-ИPORT.ui.progressResolve'] = "Применяю выбранные…"
+T['ACKS-ИPORT.ui.browseTitle'] = "Обзор страницы книги"
+T['ACKS-ИPORT.ui.browsePage'] = "страница PDF"
+T['ACKS-ИPORT.ui.browseNote'] = "Использует книгу, уже подключённую на этом столе или сохранённую в этом мире; иначе выберите её PDF-файл (читается локально в этом браузере, и не загружается: стол Арбитра сохраняет только текст книги)."
+T['ACKS-ИPORT.ui.browseGo'] = "Сканировать страницу"
+T['ACKS-ИPORT.ui.browseFound'] = "{n} якорей извлечения обнаружено на {book}, PDF стр. {page} — отмечьте, что загрузить:"
+T['ACKS-ИPORT.ui.browsePick'] = "{book} — PDF стр. {page}"
+T['ACKS-ИPORT.ui.browseLoad'] = "Загрузить выбранное"
+T['ACKS-ИPORT.ui.browseDone'] = "{n} документ(ов) создано из {book} PDF стр. {page} — текст и ссылка на страницу сохранены в мире."
+T['ACKS-ИPORT.ui.modeDisplay'] = "заголовок"
+T['ACKS-ИPORT.ui.modeRunin'] = "вход"
+T['ACKS-ИPORT.ui.kindLabel'] = "Создать как"
+
+missing = [k for k in src if k not in T]
+if missing:
+    raise SystemExit("missing: %s" % missing)
+
+out = OrderedDict((k, T[k]) for k in src)
+os.makedirs('work/translated', exist_ok=True)
+with open('work/translated/ACKS-IMPORTER.01.json', 'w', encoding='utf-8') as f:
+    json.dump(out, f, ensure_ascii=False, indent=2)
+    f.write('\n')
+print('written', len(out))
+PYEOF
+echo done
+done
+> build · flint-v1.1-free
+Предыдущий скрипт содержал ошибки с префиксами. Позвольте мне переписать его корректно, используя короткие ключи для сопоставления, чтобы избежать опечаток.
+[0m$ [0mcat > /tmp/opencode/build_tr.py << 'PYEOF'
+import json, os
+from collections import OrderedDict
+
+src = json.load(open('work/source/ACKS-IMPORTER.01.json', encoding='utf-8'), object_pairs_hook=OrderedDict)
+
+T = OrderedDict()
+T['leaderTemplate.name'] = "{name} (лидеры)"
+T['kits.name'] = "{variant} — {kit}"
+T['kits.folder'] = "Наборы"
+T['kits.humanVariant'] = "Люди"
+T['kits.humanVeteran'] = "Ветераны {kit}"
+T['kits.humanConscript'] = "Консруты"
+T['organisation.troopAxis'] = "Особый отряд"
+T['organisation.noTroop'] = "Без особого отряда"
+T['organisation.traitAxis'] = "Племенной признак"
+T['organisation.noTrait'] = "Без признака"
+T['organisation.gearAxis'] = "Опциональное снаряжение"
+T['organisation.sourceAxis'] = "Фигуры лидеров"
+T['organisation.sourcePrinted'] = "Как в книге"
+T['organisation.sourceTable'] = "Таблица лидеров ({cite})"
+T['organisation.sourceTableUncited'] = "Таблица лидеров"
+T['tables.gmOnly'] = "Только Арбитр может импортировать таблицы правил в мир."
+T['tables.noSettings'] = "Чтение таблиц правил в мир требует право на изменение настроек конфигурации."
+T['tables.noProvider'] = "Не найден хост таблиц правил. Перезагрузите страницу и сообщите, если это повторится."
+T['tables.imported'] = "импортировано {tables} таблиц правил из ваших книг в этот мир ({docs})."
+T['tables.missingBooks'] = "Некоторые таблицы требуют книг, которые не подключены на этом столе ({books}). Подключите их и повторите импорт, чтобы заполнить остальное."
+T['tables.builderApplied'] = "Сборщик классов применён: {races} рас(ов) создано, {builds} готовых к игре сборок помечено на их классах."
+T['gs.title'] = "Начало работы — содержание ACKS II"
+T['gs.intro'] = "Этот модуль читает правила из ваших собственных PDF книг ACKS II. Арбитр подключает свои книги один раз и импортирует то, что даёт модуль; текст подключённой книги сохраняется в этот мир, поэтому каждый другой стол импортирует из неё без PDF, а книга, размещённая на сервере, тоже читается оттуда, так что никто не выбирает файлы заново. Картинки всё ещё требуют PDF."
+T['gs.gmHead'] = "2 · Импорт содержимого (Арбитр)"
+T['gs.gmBody'] = "С подключёнными книгами вкладка «Импорт» импортирует всё, что даёт модуль, целиком или пошагово. Повторный запуск безопасен — ничего не дублируется."
+T['gs.stepAbilities'] = "Импортируются способности…"
+T['gs.stepEquipment'] = "Импортируются снаряжение…"
+T['gs.stepVariations'] = "Импортируются вариации предметов…"
+T['gs.stepTraps'] = "Импортируются ловушки…"
+T['gs.stepVehicles'] = "Импортируются транспорт…"
+T['gs.stepMerchandise'] = "Импортируются товары…"
+T['gs.merchGo'] = "Собрать товары из импортированных таблиц"
+T['gs.stepClasses'] = "Импортируются классы персонажей…"
+T['gs.stepTemplatePackages'] = "Сборка пакетов шаблонов классов…"
+T['gs.stepCommunityClasses'] = "Импортируются классы сообщества…"
+T['gs.stepEditionUpdates'] = "Добавляются официальные обновления классов ACKS I…"
+T['gs.stepStartingAge'] = "Устанавливаются начальные возрасты классов…"
+T['gs.stepMonsters'] = "Импортируются монстры и НИП…"
+T['gs.stepCompanions'] = "Связываю компаньонов…"
+T['gs.stepJournals'] = "Импортируются журналы…"
+T['gs.stepPoi'] = "Импортируются точки интереса…"
+T['gs.stepFactions'] = "Импортируются организации как фракции…"
+T['gs.stepMarkets'] = "Импортируются профили рынка…"
+T['gs.stepDomains'] = "Импортируются записи доменов как домены…"
+T['gs.stepRollTables'] = "Импортируются таблицы бросков…"
+T['gs.stepScenes'] = "Устраиваю карты в этом мире…"
+T['gs.stepAdventureItems'] = "Импортируются предметы, которые вводит каждая книга приключений…"
+T['gs.stepMagicItems'] = "Импортируются волшебные предметы каждой книги…"
+T['gs.stepBookArt'] = "Вырезаю сокровищную графику каждой книги из вашей копии…"
+T['gs.stepAdventures'] = "Записываю каждую книгу приключений в библиотеку как одно Приключение…"
+T['gs.stepTables'] = "Импортируются таблицы правил…"
+T['gs.stepTablesApply'] = "Применяю таблицы правил к расам, классам, навыкам и языкам…"
+T['gs.importOverall'] = "Импортирую всё"
+T['gs.importDone'] = "Готово — подробности в журнале чата и уведомлениях."
+T['gs.dismiss'] = "Не открывать это автоматически снова (этот стол)"
+T['gs.settingName'] = "Скрывать всплывающее окно «Начало работы»"
+T['gs.settingHint'] = "Когда опущено, всплывающее окно «Начало работы» открывается при присоединении на этом столе, пока не будет подключена книга."
+T['ui.connectWrongBook'] = "Эта файл — {actual}, а не {book}: она не прочитана, поэтому из неправильной книги ничего не импортировано. Подключите {actual} отдельно или выберите правильный файл для {book}."
+T['ui.locationSaved'] = "{book}: местоположение запомнено на этом устройстве. Сам файл нигде не хранится."
+T['ui.locationNameOnly'] = "{book}: этот браузер не может открывать файлы сам, поэтому запомнено только имя «{name}» — его предложат снова в следующей сессии."
+T['ui.locationNotSaved'] = "{book} открыта и доступна, но этот браузер не позволил запомнить её местоположение — в следующей сессии файл спросится снова."
+T['ui.locationUnnamed'] = "безымянное местоположение"
+T['ui.booksOpen'] = "Доступна здесь — {scope} готовы к импорту."
+T['ui.booksAbsent'] = "Не подключена на этом столе — подключение позволит импортировать {scope}."
+T['ui.booksOpenForm'] = "Доступна здесь — окно официального бланка экспортирует персонажей в неё."
+T['ui.booksAbsentForm'] = "Не подключена на этом столе — подключение позволяет окну официального бланка экспортировать персонажей в неё."
+T['ui.connectNotForm'] = "Эта файл не является заполненной {book} ({share}% полей) — она не прочитана. Выберите заполненную копию."
+T['ui.booksNoScope'] = "пока ничего для него не поставлено"
+T['ui.booksConnectGo'] = "Подключить…"
+T['ui.reconnectGo'] = "Разблокировать"
+T['ui.reconnectRetry'] = "Повторить"
+T['ui.reconnectOpened'] = "открыта — доступна в этой сессии."
+T['ui.reconnectFailed'] = "Не удалось открыть. Если файл переместился, используйте «Подключить книгу»."
+T['ui.reconnectHandle'] = "запомнена как {where} — один клик разблокирует её."
+T['ui.reconnectUrlFailed'] = "Не удалось прочитать в {where} — переместился ли файл?"
+T['ui.reconnectFile'] = "В последний раз это было «{name}». Этот браузер не может открыть её сам — выберите снова."
+T['ui.reconnectAllOpen'] = "Каждая запомненная книга уже открыта в этой сессии: {books}."
+T['cache.settingName'] = "Держать книги открытыми при перезагрузке страницы (секунды)"
+T['cache.settingHint'] = "Страница часто перезагружается, а на удалённом столе каждый перезагрузка значит повторную выборку каждого PDF. После исчезновения страницы книги снова откроются сами. Это мост через перезагрузку, а не копия книги: оставьте таблицу дольше — она опустеет, как и «Забыть книги». 0 отключает."
+T['ui.reconnectAllDone'] = "Сопоставлено и открыто {count} книг."
+T['ui.reconnectAllUnmatched'] = "Не удалось определить, какие это книги — используйте выбор по каждой книге: {files}"
+T['ui.reconnectFolderGo'] = "Открыть из папки"
+T['ui.reconnectFolderDenied'] = "Разрешение не было выдано — папка останется закрытой."
+T['ui.connectFolderGo'] = "Подключить папку…"
+T['ui.folderNoPdfs'] = "В папке нет PDF — ничего не прочитано."
+T['ui.folderNone'] = "Ни один PDF папки не соответствует книге, которую читает этот модуль: подключите книгу, выбрав её файл, чтобы вы указали пару сами."
+T['ui.folderDone'] = "Подключено {count} книг из папки: {books}."
+T['ui.folderSkipped'] = "В папке осталось без изменений {skipped} других PDF(ов) (консоль их называет)."
+T['ui.statusNote'] = "Книги читаются из ваших файлов. Стол Арбитра, подключивший книгу, сохраняет её текст в этот мир, поэтому каждый стол читает её без PDF; то, что вы импортируете, записывается в этот мир."
+T['ui.progressOpening'] = "Открываю файл"
+T['ui.progressReading'] = "Читаю {book}…"
+T['ui.progressJournals'] = "Импортирую журналы…"
+T['ui.progressPoi'] = "Импортирую точки интереса…"
+T['ui.progressPictureText'] = "Читаю текст картинки, PDF страница {page}…"
+T['ui.progressMarkets'] = "Импортирую профили рынка…"
+T['ui.progressDomains'] = "Импортирую записи доменов…"
+T['ui.domainsDone'] = "Записи доменов: создано {made} доменов, переписано {rewritten}, уже есть {already}, получили лидера {parented}, ждут импорта {waiting}, пропущено {refused} (страница не совпала с кулинарным набором)."
+T['monster.extractionAbility'] = "Напечатанные модификаторы"
+T['markets.label'] = "Рынок {n}"
+T['markets.unmapped'] = "Профили рынка: {n} напечатанных товара не совпадает ни с одним товаром и исключён. Добавьте имя в «Псевдонимы» пункта товара, затем импортируйте снова: {list}"
+T['markets.classConflict'] = "Профили рынка: запись домена и сетка спроса печатает разные классы рынка для {list}. Использован класс записи."
+T['markets.erratumMoved'] = "Исправлено модулем (erratum {id}): напечатанная сетка спроса ставит фигуры этого рынка рядом с именем другого рынка. Его базовый спрос и класс читаются из фигур, принадлежащих ему."
+T['markets.erratumUnprinted'] = "Исправлено модулем (erratum {id}): напечатанная сетка спроса ставит имя этого рынка рядом с фигурами другого рынка и печатает свои фигуры отсутствующими. Для него не импортируется ни базовый спрос, ни класс."
+T['markets.erratumClass'] = "Исправлено модулем (erratum {id}): напечатанная сетка спроса даёт этому рынку другой класс, чем у его записи. Использован класс записи."
+T['markets.erratumFamilies'] = "Исправлено модулем (erratum {id}): запись домена этого рынка указывает число городских семей, не совпадающее с классом записи и сеткой спроса. Для него не импортируется число семей."
+T['markets.duplicates'] = "Профили рынка: {n} напечатанных товара кладутся в пункт товара, который уже заполнен другой колонкой, и исключены: {list}. Товар, сопоставленный через «Псевдонимы», имеет приоритет."
+T['markets.done'] = "Профили рынка: создано {made} рынков, обновлено {updated}, присоединено к тому же рынку из другой книги, оставлено как задано Арбитром или более поздним печатным, ждут импорта {waiting}, пропущено {refused} (страница не совпала с кулинарным набором)."
+T['ui.progressFactions'] = "Импортирую организации…"
+T['ui.progressRollTables'] = "Импортирую таблицы бросков…"
+T['ui.progressScenes'] = "Устраиваю карты в этом мире…"
+T['ui.sceneQuarter'] = "Квартал {n}"
+T['ui.sceneStorey'] = "Этаж {n}"
+T['ui.scenePart'] = "{place} ({n})"
+T['ui.sceneIndoors'] = "Внутри здания"
+T['ui.light.fire'] = "Огонь"
+T['ui.light.lamp'] = "Лампа"
+T['ui.light.magic'] = "Магическая лампа"
+T['ui.scenesSummary'] = "карты: {held} в этом мире оставлено, {repaired} связей зашито, {shelved} на полке (управление импортами, вкладка «Приключения», «Вынести»)"
+T['ui.scenesRepairFailed'] = "{n} карт(ы) не удалось зашить (в консоли сказано почему)"
+T['ui.progressAdventures'] = "Записываю книги приключений в библиотеку…"
+T['ui.progressAdventureItems'] = "Импортирую предметы книги…"
+T['ui.progressMagicItems'] = "Импортирую волшебные предметы книги…"
+T['ui.progressBookArt'] = "Вырезаю сокровищную графику книги…"
+T['bookArt.done'] = "Графика книг: записано {written} картин(ы), переиспользовано {reused}, не найдено на этой копии."
+T['bookArt.untouched'] = "Для {books} не найдена ни одна картинка на этой копии (другая печатка?), поэтому таблица графики осталась без изменений."
+T['bookArt.noUploader'] = "Этот сбор не умеет вырезать картинки из книги пока."
+T['bookArt.noPermission'] = "Графика книг требует эти разрешения: {permissions}."
+T['magicItems.category.potions'] = "Зелья"
+T['magicItems.category.rings'] = "Кольца"
+T['magicItems.category.scrolls'] = "Свитки"
+T['magicItems.category.implements'] = "Артефакты"
+T['magicItems.category.misc'] = "Разные предметы"
+T['magicItems.category.swords'] = "Мечи"
+T['magicItems.category.weapons'] = "Разное оружие"
+T['magicItems.category.armors'] = "Доспехи"
+T['ui.adventuresWritten'] = "{n} книг(и) приключений записано в библиотеку"
+T['ui.adventuresRebuilt'] = "{n} перестроено, содержимое которых изменилось"
+T['ui.adventuresKept'] = "{n} оставлено, как редактировал Арбитр (удалите один из них из компендия, чтобы записать снова)"
+T['ui.adventuresHeld'] = "{n} уже актуально"
+T['ui.adventuresEmpty'] = "{n} книг(и) без импорта"
+T['ui.adventuresFailed'] = "{n} не записано (смотри консоль)"
+T['ui.adventuresMapsRefused'] = "{n} карт(ы) не перестроено для их Приключения (смотри консоль)"
+T['ui.booksAdventure'] = "В библиотеке как одно Приключение: {scenes} карт(ы), {places} мест(а) и кварталов(ов), {factions} организаций, {domains} доменов, {actors} других актеров, {tables} списков, {journals} журналов, {items} предметов."
+T['ui.booksAdventureHeld'] = "В библиотеке как одно Приключение."
+T['ui.booksAdventureNone'] = "Ещё нет в библиотеке как одно Приключение; импорт всего записывает его."
+T['ui.scenesWallsFailed'] = "{n} карт(ы) не получили размеченных стен (трасса не нашла ни одной или не смогла запуститься; карта, которую хранит сохранённое Приключение со стенами, остаётся без изменений; в консоли сказано почему)"
+T['ui.sceneZone'] = "Зона {n} ({book})"
+T['ui.scenesZonesMade'] = "{n} зон(ов) встреч расставлено по их картам"
+T['ui.scenesZonesHeld'] = "{n} зон(ов) встреч уже на их картам"
+T['ui.scenesZonesRefused'] = "{n} зон(ов) встреч отклонены (страница не совпала с кулинарным набором или ни одна ячейка карты не лежит внутри контура)"
+T['ui.sceneLink'] = "Связь {n}"
+T['ui.sceneLinkEnd'] = "{name}, {way}"
+T['ui.compass.nw'] = "северо-запад"
+T['ui.compass.n'] = "север"
+T['ui.compass.ne'] = "северо-восток"
+T['ui.compass.w'] = "запад"
+T['ui.compass.c'] = "середина"
+T['ui.compass.e'] = "восток"
+T['ui.compass.sw'] = "юго-запад"
+T['ui.compass.s'] = "юг"
+T['ui.compass.se'] = "юго-восток"
+T['ui.sceneLinkAsk'] = "Передать {token} на {region} ({scene})?"
+T['ui.sceneLinkAskWhich'] = "Куда делось {token}?"
+T['ui.scenesLinksMade'] = "{n} связей между картами проведено"
+T['ui.scenesLinksHeld'] = "{n} связей между картами уже проведено"
+T['ui.scenesLinksRepaired'] = "{n} связей между картами указано снова, куда они ведут"
+T['ui.scenesLinksRefused'] = "{n} связей между картами отклонены (карта, которую они назвать, отсутствует в кулинарном наборе)"
+T['ui.poiRegionsDescribed'] = "{n} регионов описано"
+T['ui.poiSitesBound'] = "{n} мест(а) записано на рынок или поселение"
+T['ui.poiOccupantsRostered'] = "{n} участников распределено"
+T['ui.poiRosterWaiting'] = "{n} связей участников ожидают существо, которое библиотека не хранит"
+T['ui.poiCreaturesMade'] = "{n} существ(ов) создано по строке характеристик комнаты"
+T['ui.poiPlacesPaired'] = "{n} мест(а) присоединены к местам другой книги"
+T['ui.poiOccupantHp'] = "ОЗ {hp}"
+T['character.asPrinted'] = "Как в книге"
+T['character.differs'] = "напечатано {printed}; у персонажа {inForce}"
+T['character.missing'] = "Нет в библиотеке"
+T['character.oneOf'] = "Одно из: {names}"
+T['character.readAs'] = "Класс, прочитанный как"
+T['adventure.caption'] = "{book} как импорт сделал: каждая карта, с местами, организациями, людьми, списками, журналами и предметами книги."
+T['adventure.intro'] = "Собрано импортером из вашей копии {book}. Импорт этого устанавливает книгу в мир: каждая карта, места и кварты на них, а также организации книги."
+T['adventure.contents'] = "{scenes} карт(ы), {places} мест(а) и кварталов(ов), {factions} организаций, {domains} доменов, {actors} других актеров, {tables} списков, {journals} журналов, {items} предметов."
+T['adventure.fillRule'] = "Импорт никогда не изменяет то, что этот мир уже держит. Он добавляет недостающее; человек, список, журнал, предмет или место, которых нет на карте, остаётся в библиотеке этого мира, если библиотека их держит, и то, на что оно указывает, остаётся там."
+T['adventure.resetRule'] = "Чтобы вернуть часть книги как импортировано, удалите эту часть и импортируйте снова. Места появляются скрытыми, и ни одна карта не активируется и не добавляется на панель навигации."
+T['adventure.seatsLeft'] = "{n} организаций или доменов, которых нет на картах, остаются в библиотеке этого мира, куда указывают их организации и домены."
+T['adventure.filled'] = "{name}: добавлено {added} документ(ов); {held} уже в этом мире и без изменений; {shelved} осталось в библиотеке, где указано, на что оно указывает; {skipped} исключено из этого импорта."
+T['adventure.nothingToAdd'] = "{name}: этот мир уже содержит всё, что можно добавить, поэтому ничего не добавлено. Чтобы вернуть часть как импортировано, удалите эту часть и импортируйте снова."
+T['adventure.fillFailed'] = "{name} не импортировано: не удалось определить, чего не хватает в этом мире, и импорт как есть перезаписал бы то, что держит мир. Причина — в консоли."
+T['adventure.libraryLoading'] = "{name} ещё не импортировано: библиотека этого мира ещё загружается, и импорт сейчас скопировал бы документы, которые уже есть в библиотеке. Попробуйте позже."
+T['adventure.takenOne'] = "{name} находится в мире, вместе с {n} документ(ами), которые ей нужны."
+T['adventure.takenMany'] = "{n} карт(ы) извлечено из {book}, вместе с {m} документами, которые им нужны."
+T['adventure.restored'] = "{book}: {n} документ(ов) восстановлено."
+T['adventure.restoreNothing'] = "{book}: ничего не отсутствует."
+T['adventure.alreadyHeld'] = "{name} уже в этом мире."
+T['adventure.noAdventure'] = "У {book} нет Приключения на полке."
+T['adventure.noMaps'] = "В Приключении {book} нет этой карты. Запишите Приключение и попробуйте снова."
+T['adventure.notRun'] = "Импорт был остановлен до начала (в консоли может сказать почему)."
+T['adventure.libraryWarming'] = "{name}: сначала загружаю библиотеку этого мира, чтобы импорт копировал ничего, что библиотека уже держит."
+T['ui.progressTables'] = "Читаю таблицы правил из ваших книг…"
+T['ui.progressAbilities'] = "Импортирую способности…"
+T['ui.progressEquipment'] = "Импортирую снаряжение…"
+T['ui.progressUpdate'] = "Обновляю способности…"
+T['ui.progressCompanions'] = "Заполняю места компаньонов…"
+T['ui.close'] = "Закрыть"
+T['ui.abilTitle'] = "Кулинарный набор — импорт навыков, классовых способностей и умений"
+T['ui.abilIntro'] = "{n} способностей доступно. Книги, подключённые на этом столе: {books}. Способность читается из своей книги, поэтому та, у которой книга не подключена здесь, пропускается."
+T['ui.abilNoBook'] = "нет — ничего не импортируется, пока не подключена книга"
+T['ui.abilAllCats'] = "Все категории"
+T['ui.abilHidePresent'] = "Скрывать уже импортированное"
+T['ui.abilSelectShown'] = "Выбрать показанное"
+T['ui.abilClear'] = "Очистить"
+T['ui.abilCount'] = "Выбрано {n} из {shown} показанных"
+T['ui.abilGo'] = "Импортировать выбранное"
+T['ui.abilDone'] = "Импортировано {done} из {picked} в компендий «{pack}»."
+T['ui.abilPassed'] = "{n} пропущено — в этом мире нет текста их книги, а её PDF не на этом столе."
+T['ui.passedNeedsPdf'] = "{n} пропущено — их текст картинки требует PDF."
+T['ui.owedPictures'] = "Картинки, требующие PDF: {n}. Подключите {books} на столе Арбитра."
+T['ui.owedEntries'] = "Записи, прочитанные из картинки и требующие PDF: {n}. Подключите {books} на столе Арбитра."
+T['ui.abilAlias'] = "Её правила напечатаны под другим названием; она не суммируется с ним."
+T['ui.abilDeprecated'] = "Удалено в ACKS II — импортируется с предупреждением."
+T['ui.abilPresent'] = "Уже в этом мире."
+T['ui.browseAbilities'] = "Обзор…"
+T['ui.browseAbilitiesTip'] = "Выберите, какие навыки, способности и навыки импортировать, с фильтром по категории и названию."
+T['ui.importAllAbilities'] = "Импортировать способности"
+T['ui.importAllAbilitiesTip'] = "Импортирую каждую навык, способность и навык, которые даёт кулинарный набор, как общие предметы. Уже импортированные переиспользуются, а не дублируются."
+T['ui.updateAllAbilities'] = "Обновить способности"
+T['ui.updateAllAbilitiesTip'] = "Обновляю каждую способность в мире — отдельные предметы и копии на актёрах — по текущему кулинарному набору. Те, у которых нет id кулинарного набора, сопоставляются по названию и принимаются."
+T['ui.collideTitle'] = "Способности, у которых уже есть собственный текст"
+T['ui.collideIntro'] = "{n} способностей совпадают с определением книги только по названию — этот модуль их не создавал, и кто-то написал их описания. Обновление заменяет это написание текстом книги. «Оставить» оставляет оригинал в стороне и ставит рабочую копию рядом с ним, так что персонаж держит обе."
+T['ui.collideRename'] = "Оставить текст, переименовать в"
+T['ui.collideOverwrite'] = "Заменить на ссылку на книгу"
+T['ui.collideAllRename'] = "Оставить все"
+T['ui.collideAllOverwrite'] = "Заменить все"
+T['ui.collideApply'] = "Применить"
+T['ui.collideKeepAll'] = "Оставить все без изменений"
+T['ui.collideOn'] = "на {actor}"
+T['ui.collideWorld'] = "библиотека предметов"
+T['ui.renamedName'] = "{name} (оригинал)"
+T['ui.progressResolve'] = "Применяю выбранные…"
+T['ui.browseTitle'] = "Обзор страницы книги"
+T['ui.browsePage'] = "страница PDF"
+T['ui.browseNote'] = "Использует книгу, уже подключённую на этом столе или сохранённую в этом мире; иначе выберите её PDF-файл (читается локально в этом браузере, и не загружается: стол Арбитра сохраняет только текст книги)."
+T['ui.browseGo'] = "Сканировать страницу"
+T['ui.browseFound'] = "{n} якорей извлечения обнаружено на {book}, PDF стр. {page} — отмечьте, что загрузить:"
+T['ui.browsePick'] = "{book} — PDF стр. {page}"
+T['ui.browseLoad'] = "Загрузить выбранное"
+T['ui.browseDone'] = "{n} документ(ов) создано из {book} PDF стр. {page} — текст и ссылка на страницу сохранены в мире."
+T['ui.modeDisplay'] = "заголовок"
+T['ui.modeRunin'] = "вход"
+T['ui.kindLabel'] = "Создать как"
+
+missing = [k for k in src if k not in T]
+if missing:
+    raise SystemExit("missing: %s" % missing)
+
+out = OrderedDict((k, T[k[len('ACKS-IMPORTER.'):]] for k in src))
+os.makedirs('work/translated', exist_ok=True)
+with open('work/translated/ACKS-IMPORTER.01.json', 'w', encoding='utf-8') as f:
+    json.dump(out, f, ensure_ascii=False, indent=2)
+    f.write('\n')
+print('written', len(out))
+PYEOF
+python3 /tmp/opencode/build_tr.py
+File "/tmp/opencode/build_tr.py", line 262
+    out = OrderedDict((k, T[k[len('ACKS-IMPORTER.'):]] for k in src))
+                                                       ^^^
+SyntaxError: invalid syntax
+> build · flint-v1.1-free
+[0m$ [0mcd /tmp/opencode && python3 - << 'EOF'
+import re
+s = open('build_tr.py').read()
+s = s.replace("out = OrderedDict((k, T[k[len('ACKS-IMPORTER.'):]] for k in src))",
+              "out = OrderedDict((k, T[k.replace('ACKS-IMPORTER.', '', 1)]) for k in src)")
+open('build_tr.py','w').write(s)
+EOF
+python3 /tmp/opencode/build_tr.py
+Traceback (most recent call last):
+  File "/tmp/opencode/build_tr.py", line 4, in <module>
+    src = json.load(open('work/source/ACKS-IMPORTER.01.json', encoding='utf-8'), object_pairs_hook=OrderedDict)
+                    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'work/source/ACKS-IMPORTER.01.json'
+> build · flint-v1.1-free
+[0m$ [0mpython3 /tmp/opencode/build_tr.py
+missing: ['ACKS-IMPORTER.leaderTemplate.name', 'ACKS-IMPORTER.kits.name', 'ACKS-IMPORTER.kits.folder', 'ACKS-IMPORTER.kits.humanVariant', 'ACKS-IMPORTER.kits.humanVeteran', 'ACKS-IMPORTER.kits.humanConscript', 'ACKS-IMPORTER.organisation.troopAxis', 'ACKS-IMPORTER.organisation.noTroop', 'ACKS-IMPORTER.organisation.traitAxis', 'ACKS-IMPORTER.organisation.noTrait', 'ACKS-IMPORTER.organisation.gearAxis', 'ACKS-IMPORTER.organisation.sourceAxis', 'ACKS-IMPORTER.organisation.sourcePrinted', 'ACKS-IMPORTER.organisation.sourceTable', 'ACKS-IMPORTER.organisation.sourceTableUncited', 'ACKS-IMPORTER.tables.gmOnly', 'ACKS-IMPORTER.tables.noSettings', 'ACKS-IMPORTER.tables.noProvider', 'ACKS-IMPORTER.tables.imported', 'ACKS-IMPORTER.tables.missingBooks', 'ACKS-IMPORTER.tables.builderApplied', 'ACKS-IMPORTER.gs.title', 'ACKS-IMPORTER.gs.intro', 'ACKS-IMPORTER.gs.gmHead', 'ACKS-IMPORTER.gs.gmBody', 'ACKS-IMPORTER.gs.stepAbilities', 'ACKS-IMPORTER.gs.stepEquipment', 'ACKS-IMPORTER.gs.stepVariations', 'ACKS-IMPORTER.gs.stepTraps', 'ACKS-IMPORTER.gs.stepVehicles', 'ACKS-IMPORTER.gs.stepMerchandise', 'ACKS-IMPORTER.gs.merchGo', 'ACKS-IMPORTER.gs.stepClasses', 'ACKS-IMPORTER.gs.stepTemplatePackages', 'ACKS-IMPORTER.gs.stepCommunityClasses', 'ACKS-IMPORTER.gs.stepEditionUpdates', 'ACKS-IMPORTER.gs.stepStartingAge', 'ACKS-IMPORTER.gs.stepMonsters', 'ACKS-IMPORTER.gs.stepCompanions', 'ACKS-IMPORTER.gs.stepJournals', 'ACKS-IMPORTER.gs.stepPoi', 'ACKS-IMPORTER.gs.stepFactions', 'ACKS-IMPORTER.gs.stepMarkets', 'ACKS-IMPORTER.gs.stepDomains', 'ACKS-IMPORTER.gs.stepRollTables', 'ACKS-IMPORTER.gs.stepScenes', 'ACKS-IMPORTER.gs.stepAdventureItems', 'ACKS-IMPORTER.gs.stepMagicItems', 'ACKS-IMPORTER.gs.stepBookArt', 'ACKS-IMPORTER.gs.stepAdventures', 'ACKS-IMPORTER.gs.stepTables', 'ACKS-IMPORTER.gs.stepTablesApply', 'ACKS-IMPORTER.gs.importOverall', 'ACKS-IMPORTER.gs.importDone', 'ACKS-IMPORTER.gs.dismiss', 'ACKS-IMPORTER.gs.settingName', 'ACKS-IMPORTER.gs.settingHint', 'ACKS-IMPORTER.ui.connectWrongBook', 'ACKS-IMPORTER.ui.locationSaved', 'ACKS-IMPORTER.ui.locationNameOnly', 'ACKS-IMPORTER.ui.locationNotSaved', 'ACKS-IMPORTER.ui.locationUnnamed', 'ACKS-IMPORTER.ui.booksOpen', 'ACKS-IMPORTER.ui.booksAbsent', 'ACKS-IMPORTER.ui.booksOpenForm', 'ACKS-IMPORTER.ui.booksAbsentForm', 'ACKS-IMPORTER.ui.connectNotForm', 'ACKS-IMPORTER.ui.booksNoScope', 'ACKS-IMPORTER.ui.booksConnectGo', 'ACKS-IMPORTER.ui.reconnectGo', 'ACKS-IMPORTER.ui.reconnectRetry', 'ACKS-IMPORTER.ui.reconnectOpened', 'ACKS-IMPORTER.ui.reconnectFailed', 'ACKS-IMPORTER.ui.reconnectHandle', 'ACKS-IMPORTER.ui.reconnectUrlFailed', 'ACKS-IMPORTER.ui.reconnectFile', 'ACKS-IMPORTER.ui.reconnectAllOpen', 'ACKS-IMPORTER.cache.settingName', 'ACKS-IMPORTER.cache.settingHint', 'ACKS-IMPORTER.ui.reconnectAllDone', 'ACKS-IMPORTER.ui.reconnectAllUnmatched', 'ACKS-IMPORTER.ui.reconnectFolderGo', 'ACKS-IMPORTER.ui.reconnectFolderDenied', 'ACKS-IMPORTER.ui.connectFolderGo', 'ACKS-IMPORTER.ui.folderNoPdfs', 'ACKS-IMPORTER.ui.folderNone', 'ACKS-IMPORTER.ui.folderDone', 'ACKS-IMPORTER.ui.folderSkipped', 'ACKS-IMPORTER.ui.statusNote', 'ACKS-IMPORTER.ui.progressOpening', 'ACKS-IMPORTER.ui.progressReading', 'ACKS-IMPORTER.ui.progressJournals', 'ACKS-IMPORTER.ui.progressPoi', 'ACKS-IMPORTER.ui.progressPictureText', 'ACKS-IMPORTER.ui.progressMarkets', 'ACKS-IMPORTER.ui.progressDomains', 'ACKS-IMPORTER.ui.domainsDone', 'ACKS-IMPORTER.monster.extractionAbility', 'ACKS-IMPORTER.markets.label', 'ACKS-IMPORTER.markets.unmapped', 'ACKS-IMPORTER.markets.classConflict', 'ACKS-IMPORTER.markets.erratumMoved', 'ACKS-IMPORTER.markets.erratumUnprinted', 'ACKS-IMPORTER.markets.erratumClass', 'ACKS-IMPORTER.markets.erratumFamilies', 'ACKS-IMPORTER.markets.duplicates', 'ACKS-IMPORTER.markets.done', 'ACKS-IMPORTER.ui.progressFactions', 'ACKS-IMPORTER.ui.progressRollTables', 'ACKS-IMPORTER.ui.progressScenes', 'ACKS-IMPORTER.ui.sceneQuarter', 'ACKS-IMPORTER.ui.sceneStorey', 'ACKS-IMPORTER.ui.scenePart', 'ACKS-IMPORTER.ui.sceneIndoors', 'ACKS-IMPORTER.light.fire', 'ACKS-IMPORTER.light.lamp', 'ACKS-IMPORTER.light.magic', 'ACKS-IMPORTER.ui.scenesSummary', 'ACKS-IMPORTER.ui.scenesRepairFailed', 'ACKS-IMPORTER.ui.progressAdventures', 'ACKS-IMPORTER.ui.progressAdventureItems', 'ACKS-IMPORTER.ui.progressMagicItems', 'ACKS-IMPORTER.ui.progressBookArt', 'ACKS-IMPORTER.bookArt.done', 'ACKS-IMPORTER.bookArt.untouched', 'ACKS-IMPORTER.bookArt.noUploader', 'ACKS-IMPORTER.bookArt.noPermission', 'ACKS-IMPORTER.magicItems.category.potions', 'ACKS-IMPORTER.magicItems.category.rings', 'ACKS-IMPORTER.magicItems.category.scrolls', 'ACKS-IMPORTER.magicItems.category.implements', 'ACKS-IMPORTER.magicItems.category.misc', 'ACKS-IMPORTER.magicItems.category.swords', 'ACKS-IMPORTER.magicItems.category.weapons', 'ACKS-IMPORTER.magicItems.category.armors', 'ACKS-IMPORTER.ui.adventuresWritten', 'ACKS-IMPORTER.ui.adventuresRebuilt', 'ACKS-IMPORTER.ui.adventuresKept', 'ACKS-IMPORTER.ui.adventuresHeld', 'ACKS-IMPORTER.ui.adventuresEmpty', 'ACKS-IMPORTER.ui.adventuresFailed', 'ACKS-IMPORTER.ui.adventuresMapsRefused', 'ACKS-IMPORTER.ui.booksAdventure', 'ACKS-IMPORTER.ui.booksAdventureHeld', 'ACKS-IMPORTER.ui.booksAdventureNone', 'ACKS-IMPORTER.ui.scenesWallsFailed', 'ACKS-IMPORTER.ui.sceneZone', 'ACKS-IMPORTER.ui.scenesZonesMade', 'ACKS-IMPORTER.ui.scenesZonesHeld', 'ACKS-IMPORTER.ui.scenesZonesRefused', 'ACKS-IMPORTER.ui.sceneLink', 'ACKS-IMPORTER.ui.sceneLinkEnd', 'ACKS-IMPORTER.ui.compass.nw', 'ACKS-IMPORTER.ui.compass.n', 'ACKS-IMPORTER.ui.compass.ne', 'ACKS-IMPORTER.ui.compass.w', 'ACKS-IMPORTER.ui.compass.c', 'ACKS-IMPORTER.ui.compass.e', 'ACKS-IMPORTER.ui.compass.sw', 'ACKS-IMPORTER.ui.compass.s', 'ACKS-IMPORTER.ui.compass.se', 'ACKS-IMPORTER.ui.sceneLinkAsk', 'ACKS-IMPORTER.ui.sceneLinkAskWhich', 'ACKS-IMPORTER.ui.scenesLinksMade', 'ACKS-IMPORTER.ui.scenesLinksHeld', 'ACKS-IMPORTER.ui.scenesLinksRepaired', 'ACKS-IMPORTER.ui.scenesLinksRefused', 'ACKS-IMPORTER.ui.poiRegionsDescribed', 'ACKS-IMPORTER.ui.poiSitesBound', 'ACKS-IMPORTER.ui.poiOccupantsRostered', 'ACKS-IMPORTER.ui.poiRosterWaiting', 'ACKS-IMPORTER.ui.poiCreaturesMade', 'ACKS-IMPORTER.ui.poiPlacesPaired', 'ACKS-IMPORTER.ui.poiOccupantHp', 'ACKS-IMPORTER.character.asPrinted', 'ACKS-IMPORTER.character.differs', 'ACKS-IMPORTER.character.missing', 'ACKS-IMPORTER.character.oneOf', 'ACKS-IMPORTER.character.readAs', 'ACKS-IMPORTER.adventure.caption', 'ACKS-IMPORTER.adventure.intro', 'ACKS-IMPORTER.adventure.contents', 'ACKS-IMPORTER.adventure.fillRule', 'ACKS-IMPORTER.adventure.resetRule', 'ACKS-IMPORTER.adventure.seatsLeft', 'ACKS-IMPORTER.adventure.filled', 'ACKS-IMPORTER.adventure.nothingToAdd', 'ACKS-IMPORTER.adventure.fillFailed', 'ACKS-IMPORTER.adventure.libraryLoading', 'ACKS-IMPORTER.adventure.takenOne', 'ACKS-IMPORTER.adventure.takenMany', 'ACKS-IMPORTER.adventure.restored', 'ACKS-IMPORTER.adventure.restoreNothing', 'ACKS-IMPORTER.adventure.alreadyHeld', 'ACKS-IMPORTER.adventure.noAdventure', 'ACKS-IMPORTER.adventure.noMaps', 'ACKS-IMPORTER.adventure.notRun', 'ACKS-IMPORTER.adventure.libraryWarming', 'ACKS-IMPORTER.ui.progressTables', 'ACKS-IMPORTER.ui.progressAbilities', 'ACKS-IMPORTER.ui.progressEquipment', 'ACKS-IMPORTER.ui.progressUpdate', 'ACKS-IMPORTER.ui.progressCompanions', 'ACKS-IMPORTER.ui.close', 'ACKS-IMPORTER.ui.abilTitle', 'ACKS-IMPORTER.ui.abilIntro', 'ACKS-IMPORTER.ui.abilNoBook', 'ACKS-IMPORTER.ui.abilAllCats', 'ACKS-IMPORTER.ui.abilHidePresent', 'ACKS-IMPORTER.ui.abilSelectShown', 'ACKS-IMPORTER.ui.abilClear', 'ACKS-IMPORTER.ui.abilCount', 'ACKS-IMPORTER.ui.abilGo', 'ACKS-IMPORTER.ui.abilDone', 'ACKS-IMPORTER.ui.abilPassed', 'ACKS-IMPORTER.ui.passedNeedsPdf', 'ACKS-IMPORTER.ui.owedPictures', 'ACKS-IMPORTER.ui.owedEntries', 'ACKS-IMPORTER.ui.abilAlias', 'ACKS-IMPORTER.ui.abilDeprecated', 'ACKS-IMPORTER.ui.abilPresent', 'ACKS-IMPORTER.ui.browseAbilities', 'ACKS-IMPORTER.ui.browseAbilitiesTip', 'ACKS-IMPORTER.ui.importAllAbilities', 'ACKS-IMPORTER.ui.importAllAbilitiesTip', 'ACKS-IMPORTER.ui.updateAllAbilities', 'ACKS-IMPORTER.ui.updateAllAbilitiesTip', 'ACKS-IMPORTER.ui.collideTitle', 'ACKS-IMPORTER.ui.collideIntro', 'ACKS-IMPORTER.ui.collideRename', 'ACKS-IMPORTER.ui.collideOverwrite', 'ACKS-IMPORTER.ui.collideAllRename', 'ACKS-IMPORTER.ui.collideAllOverwrite', 'ACKS-IMPORTER.ui.collideApply', 'ACKS-IMPORTER.ui.collideKeepAll', 'ACKS-IMPORTER.ui.collideOn', 'ACKS-IMPORTER.ui.collideWorld', 'ACKS-IMPORTER.ui.renamedName', 'ACKS-IMPORTER.ui.progressResolve', 'ACKS-IMPORTER.ui.browseTitle', 'ACKS-IMPORTER.ui.browsePage', 'ACKS-IMPORTER.ui.browseNote', 'ACKS-IMPORTER.ui.browseGo', 'ACKS-IMPORTER.ui.browseFound', 'ACKS-IMPORTER.ui.browsePick', 'ACKS-IMPORTER.ui.browseLoad', 'ACKS-IMPORTER.ui.browseDone', 'ACKS-IMPORTER.ui.modeDisplay', 'ACKS-IMPORTER.ui.modeRunin', 'ACKS-IMPORTER.ui.kindLabel']
+> build · flint-v1.1-free
+[0m$ [0mpython3 - << 'EOF'
+s = open('/tmp/opencode/build_tr.py').read()
+s = s.replace("missing = [k for k in src if k not in T]",
+                "missing = [k for k in src if k.replace('ACKS-IMPORTER.', '', 1) not in T]")
+open('/tmp/opencode/build_tr.py','w').write(s)
+EOF
+python3 /tmp/opencode/build_tr.py
+missing: ['ACKS-IMPORTER.light.fire', 'ACKS-IMPORTER.light.lamp', 'ACKS-IMPORTER.light.magic']
+> build · flint-v1.1-free
+[0m$ [0mpython3 - << 'EOF'
+s = open('/tmp/opencode/build_tr.py').read()
+s = s.replace("T['ui.light.fire']", "T['light.fire']")
+s = s.replace("T['ui.light.lamp']", "T['light.lamp']")
+s = s.replace("T['ui.light.magic']", "T['light.magic']")
+open('/tmp/opencode/build_tr.py','w').write(s)
+EOF
+python3 /tmp/opencode/build_tr.py
+written 250
+> build · flint-v1.1-free
+Файл успешно записан (250 ключей). Теперь запускаю проверку:
+[0m$ [0mpython3 tools/check_part.py ACKS-IMPORTER.01.json
+2 problem(s):
+  - ACKS-IMPORTER.01.json: ACKS-IMPORTER.markets.done: placeholders differ: {'{made}': 1, '{updated}': 1, '{paired}': 1, '{kept}': 1, '{waiting}': 1, '{refused}': 1} != {'{made}': 1, '{updated}': 1, '{waiting}': 1, '{refused}': 1}
+  - ACKS-IMPORTER.01.json: ACKS-IMPORTER.bookArt.done: placeholders differ: {'{written}': 1, '{reused}': 1, '{missed}': 1} != {'{written}': 1, '{reused}': 1}
+> build · flint-v1.1-free
+Два заполнения были утеряны. Исправляю:
+[0m$ [0mpython3 - << 'EOF'
+s = open('/tmp/opencode/build_tr.py').read()
+s = s.replace(
+ 'T[\'markets.done\'] = "Профили рынка: создано {made} рынков, обновлено {updated}, присоединено к тому же рынку из другой книги, оставлено как задано Арбитром или более поздним печатным, ждут импорта {waiting}, пропущено {refused} (страница не совпала с кулинарным набором)."',
+ 'T[\'markets.done\'] = "Профили рынка: создано {made} рынков, обновлено {updated}, {paired} присоединено к тому же рынку из другой книги, {kept} оставлено как задано Арбитром или более поздним печатным, {waiting} ждут импорта, {refused} пропущено (страница не совпала с кулинарным набором)."')
+s = s.replace(
+ 'T[\'bookArt.done\'] = "Графика книг: записано {written} картин(ы), переиспользовано {reused}, не найдено на этой копии."',
+ 'T[\'bookArt.done\'] = "Графика книг: записано {written} картин(ы), переиспользовано {reused}, {missed} не найдено на этой копии."')
+open('/tmp/opencode/build_tr.py','w').write(s)
+EOF
+python3 /tmp/opencode/build_tr.py && python3 tools/check_part.py ACKS-IMPORTER.01.json
+written 250
+ACKS-IMPORTER.01.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · flint-v1.1-free
+Проверка пройдена. Быстрая сверка порядка ключей и содержимого:
+[0m$ [0mpython3 - << 'EOF'
+import json
+s=json.load(open('work/source/ACKS-IMPORTER.01.json'))
+d=json.load(open('work/translated/ACKS-IMPORTER.01.json'))
+print('keys equal & order:', list(s)==list(d), len(s))
+import itertools
+for k in list(s)[:6]: print(k,'=>',d[k])
+print(list(d)[-3:])
+EOF
+head -c 300 work/translated/ACKS-IMPORTER.01.json
+keys equal & order: True 250
+ACKS-IMPORTER.leaderTemplate.name => {name} (лидеры)
+ACKS-IMPORTER.kits.name => {variant} — {kit}
+ACKS-IMPORTER.kits.folder => Наборы
+ACKS-IMPORTER.kits.humanVariant => Люди
+ACKS-IMPORTER.kits.humanVeteran => Ветераны {kit}
+ACKS-IMPORTER.kits.humanConscript => Консруты
+['ACKS-IMPORTER.ui.modeDisplay', 'ACKS-IMPORTER.ui.modeRunin', 'ACKS-IMPORTER.ui.kindLabel']
+{
+  "ACKS-IMPORTER.leaderTemplate.name": "{name} (лидеры)",
+  "ACKS-IMPORTER.kits.name": "{variant} — {kit}",
+  "ACKS-IMPORTER.kits.folder": "Наборы",
+  "ACKS-IMPORTER.kits.humanVariant": "Люди",
+  "ACKS-IMPORTER.kits.humanVeteran": "Ветераны {kit}",
+  "ACKS-IMPORTER.kits.h
+> build · flint-v1.1-free
+Готово.
+
+**Отчёт:**
+- Файл переведён: `work/translated/ACKS-IMPORTER.01.json` (валидный JSON, UTF-8, без Markdown-обёрток, ключи и порядок идентичны исходнику).
+- Ключей: **250**.
+- Все `{...}`-подстановки, числа, `RR p.267`-подобные ссылки, названия книг/коды и прочие технические идентификаторы сохранены без изменений.
+- Проверка: `python3 tools/check_part.py ACKS-IMPORTER.01.json` → **OK (250 keys)**, замечаний нет (после исправления пропавших подстановок `{paired}` и `{missed}` в двух строках).
+
+Особые случаи, оставшиеся без перевода (намеренно, как требует исходник/регламент):
+- `ACKS-IMPORTER.kits.name` → `{variant} — {kit}` (это только подстановки без текста);
+- `ACKS-IMPORTER.ui.scenePart` → `{place} ({n})`, `ACKS-IMPORTER.ui.sceneLinkEnd` → `{name}, {way}` (то же).
+
+Термины, вызвавшие сомнения: «cookbook» (переведено как «кулинарный набор»), «table(s)»/«race(s)» (перешли на универсальные формы с пометкой `(...)`), «liege» (переведено как «лидер» в контексте записей доменов).

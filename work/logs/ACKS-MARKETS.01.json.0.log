@@ -1,0 +1,326 @@
+[0m
+> build · flint-v1.1-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · flint-v1.1-free
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-MARKETS.01.json 
+> build · flint-v1.1-free
+[0m→ [0mRead work/glossary.tsv 
+> build · flint-v1.1-free
+Теперь я посмотрю на скрипт проверки, чтобы понять его критерии.
+[0m→ [0mRead tools/check_part.py 
+> build · flint-v1.1-free
+Проверка требует, чтобы ключи совпадали, количество плейсхолдеров и HTML-теги были одинаковыми. Сначала я получу точный список ключей.
+[0m$ [0mpython3 -c "
+import json
+d=json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MARKETS.01.json'))
+print(len(d))
+for k,v in d.items(): print(k)
+"
+250
+ACKS-MARKETS.setting.extendedSearch
+ACKS-MARKETS.setting.extendedSearchHint
+ACKS-MARKETS.setting.enforceCaps
+ACKS-MARKETS.setting.enforceCapsHint
+ACKS-MARKETS.setting.randomTariff
+ACKS-MARKETS.setting.randomTariffHint
+ACKS-MARKETS.merch.grainVegetables
+ACKS-MARKETS.merch.salt
+ACKS-MARKETS.merch.beerAle
+ACKS-MARKETS.merch.pottery
+ACKS-MARKETS.merch.commonWood
+ACKS-MARKETS.merch.wineSpirits
+ACKS-MARKETS.merch.oilsSauces
+ACKS-MARKETS.merch.preservedFish
+ACKS-MARKETS.merch.preservedMeat
+ACKS-MARKETS.merch.glassware
+ACKS-MARKETS.merch.rareWood
+ACKS-MARKETS.merch.commonMetal
+ACKS-MARKETS.merch.commonFurs
+ACKS-MARKETS.merch.textiles
+ACKS-MARKETS.merch.dyesPigments
+ACKS-MARKETS.merch.botanicals
+ACKS-MARKETS.merch.clothing
+ACKS-MARKETS.merch.tools
+ACKS-MARKETS.merch.armorWeapons
+ACKS-MARKETS.merch.monsterParts
+ACKS-MARKETS.merch.ivory
+ACKS-MARKETS.merch.rareFurs
+ACKS-MARKETS.merch.spices
+ACKS-MARKETS.merch.finePorcelain
+ACKS-MARKETS.merch.preciousMetals
+ACKS-MARKETS.merch.silk
+ACKS-MARKETS.merch.rareBooksArt
+ACKS-MARKETS.merch.semipreciousStones
+ACKS-MARKETS.merch.gems
+ACKS-MARKETS.merch.masterworks
+ACKS-MARKETS.merchandise.sheet
+ACKS-MARKETS.merchandise.ageHeadersSetting
+ACKS-MARKETS.merchandise.tier.common
+ACKS-MARKETS.merchandise.tier.precious
+ACKS-MARKETS.merchandise.tier.none
+ACKS-MARKETS.merchandise.legend.identity
+ACKS-MARKETS.merchandise.legend.prices
+ACKS-MARKETS.merchandise.legend.dailyStones
+ACKS-MARKETS.merchandise.legend.environment
+ACKS-MARKETS.merchandise.legend.age
+ACKS-MARKETS.merchandise.legend.terrain
+ACKS-MARKETS.merchandise.legend.racial
+ACKS-MARKETS.merchandise.legend.random
+ACKS-MARKETS.merchandise.legend.flags
+ACKS-MARKETS.merchandise.legend.names
+ACKS-MARKETS.merchandise.legend.source
+ACKS-MARKETS.merchandise.legend.description
+ACKS-MARKETS.merchandise.field.name
+ACKS-MARKETS.merchandise.field.key
+ACKS-MARKETS.merchandise.field.tier
+ACKS-MARKETS.merchandise.field.container
+ACKS-MARKETS.merchandise.field.pricePerStoneGp
+ACKS-MARKETS.merchandise.field.priceStepGp
+ACKS-MARKETS.merchandise.field.marketClass
+ACKS-MARKETS.merchandise.field.randomTable
+ACKS-MARKETS.merchandise.field.randomMin
+ACKS-MARKETS.merchandise.field.randomMax
+ACKS-MARKETS.merchandise.field.randomSpecial
+ACKS-MARKETS.merchandise.field.tariffExempt
+ACKS-MARKETS.merchandise.field.seasonalPrice
+ACKS-MARKETS.merchandise.field.sharesDemandOf
+ACKS-MARKETS.merchandise.field.requiresPower
+ACKS-MARKETS.merchandise.field.aliases
+ACKS-MARKETS.merchandise.field.lootKinds
+ACKS-MARKETS.merchandise.field.itemCategories
+ACKS-MARKETS.merchandise.field.sourceBook
+ACKS-MARKETS.merchandise.field.sourcePage
+ACKS-MARKETS.merchandise.hint.key
+ACKS-MARKETS.merchandise.hint.tier
+ACKS-MARKETS.merchandise.hint.container
+ACKS-MARKETS.merchandise.hint.pricePerStoneGp
+ACKS-MARKETS.merchandise.hint.priceStepGp
+ACKS-MARKETS.merchandise.hint.dailyStones
+ACKS-MARKETS.merchandise.hint.environment
+ACKS-MARKETS.merchandise.hint.racial
+ACKS-MARKETS.merchandise.hint.random
+ACKS-MARKETS.merchandise.hint.randomSpecial
+ACKS-MARKETS.merchandise.hint.tariffExempt
+ACKS-MARKETS.merchandise.hint.seasonalPrice
+ACKS-MARKETS.merchandise.hint.sharesDemandOf
+ACKS-MARKETS.merchandise.hint.requiresPower
+ACKS-MARKETS.merchandise.hint.sourcePage
+ACKS-MARKETS.merchandise.env.age
+ACKS-MARKETS.merchandise.env.seaCoast
+ACKS-MARKETS.merchandise.env.lakeShore
+ACKS-MARKETS.merchandise.env.riverBank
+ACKS-MARKETS.merchandise.env.rainforest
+ACKS-MARKETS.merchandise.env.savanna
+ACKS-MARKETS.merchandise.env.desert
+ACKS-MARKETS.merchandise.env.steppe
+ACKS-MARKETS.merchandise.env.scrub
+ACKS-MARKETS.merchandise.env.grasslands
+ACKS-MARKETS.merchandise.env.forest
+ACKS-MARKETS.merchandise.env.taiga
+ACKS-MARKETS.merchandise.env.tundra
+ACKS-MARKETS.merchandise.env.plains
+ACKS-MARKETS.merchandise.env.hills
+ACKS-MARKETS.merchandise.env.mountains
+ACKS-MARKETS.merchandise.racial.add
+ACKS-MARKETS.merchandise.racial.remove
+ACKS-MARKETS.merchandise.racial.race
+ACKS-MARKETS.merchandise.racial.value
+ACKS-MARKETS.merchandise.racial.none
+ACKS-MARKETS.merchandise.migrate.noCreate
+ACKS-MARKETS.merchandise.migrate.noType
+ACKS-MARKETS.merchandise.migrate.done
+ACKS-MARKETS.on
+ACKS-MARKETS.off
+ACKS-MARKETS.availability.noMarket
+ACKS-MARKETS.availability.untradeable
+ACKS-MARKETS.availability.unavailable
+ACKS-MARKETS.availability.pending
+ACKS-MARKETS.availability.exhausted
+ACKS-MARKETS.availability.available
+ACKS-MARKETS.availability.held
+ACKS-MARKETS.purchase.title
+ACKS-MARKETS.purchase.buyer
+ACKS-MARKETS.purchase.qty
+ACKS-MARKETS.purchase.previewLabel
+ACKS-MARKETS.purchase.dedicated
+ACKS-MARKETS.purchase.dedicatedHint
+ACKS-MARKETS.purchase.merchantRanks
+ACKS-MARKETS.purchase.merchantCha
+ACKS-MARKETS.purchase.merchantChaCite
+ACKS-MARKETS.purchase.merchantHint
+ACKS-MARKETS.purchase.submit
+ACKS-MARKETS.trade.filter
+ACKS-MARKETS.trade.item
+ACKS-MARKETS.trade.cost
+ACKS-MARKETS.trade.availability
+ACKS-MARKETS.trade.buy
+ACKS-MARKETS.trade.emptyCatalog
+ACKS-MARKETS.trade.searchDay
+ACKS-MARKETS.trade.searchDayHint
+ACKS-MARKETS.trade.searchDayLog
+ACKS-MARKETS.trade.demandHeader
+ACKS-MARKETS.trade.masterworkContact
+ACKS-MARKETS.trade.masterworkHint
+ACKS-MARKETS.trade.capWaived
+ACKS-MARKETS.trade.buyReason
+ACKS-MARKETS.trade.boughtLine
+ACKS-MARKETS.trade.totalLine
+ACKS-MARKETS.trade.existence
+ACKS-MARKETS.trade.bought
+ACKS-MARKETS.trade.stage.base
+ACKS-MARKETS.trade.stage.condition
+ACKS-MARKETS.trade.stage.demand
+ACKS-MARKETS.trade.stage.bargaining
+ACKS-MARKETS.trade.error.noBuyer
+ACKS-MARKETS.trade.error.noMarket
+ACKS-MARKETS.trade.error.notYours
+ACKS-MARKETS.trade.error.duplicate
+ACKS-MARKETS.trade.error.noSource
+ACKS-MARKETS.trade.error.untradeable
+ACKS-MARKETS.trade.error.masterworkGated
+ACKS-MARKETS.trade.error.unavailable
+ACKS-MARKETS.trade.error.partyTooSmall
+ACKS-MARKETS.trade.error.capExceeded
+ACKS-MARKETS.trade.error.insufficientGold
+ACKS-MARKETS.trade.error.notAtMarket
+ACKS-MARKETS.trade.error.noMarketAccess
+ACKS-MARKETS.trade.error.payoutRefused
+ACKS-MARKETS.trade.error.searchDisabled
+ACKS-MARKETS.sale.header
+ACKS-MARKETS.sale.title
+ACKS-MARKETS.sale.previewLabel
+ACKS-MARKETS.sale.carried
+ACKS-MARKETS.sale.estimate
+ACKS-MARKETS.sale.sell
+ACKS-MARKETS.sale.submit
+ACKS-MARKETS.sale.sold
+ACKS-MARKETS.sale.destroyHint
+ACKS-MARKETS.sale.basis.base
+ACKS-MARKETS.sale.basis.apparent
+ACKS-MARKETS.sale.basis.selfMade
+ACKS-MARKETS.sale.basis.buyPremium
+ACKS-MARKETS.trade.soldLine
+ACKS-MARKETS.trade.earnedLine
+ACKS-MARKETS.trade.error.noItem
+ACKS-MARKETS.trade.stage.apparent
+ACKS-MARKETS.trade.stage.selfMade
+ACKS-MARKETS.imports.header
+ACKS-MARKETS.imports.hub
+ACKS-MARKETS.imports.hubNone
+ACKS-MARKETS.imports.hubLocal
+ACKS-MARKETS.imports.hubRegional
+ACKS-MARKETS.imports.waitDays
+ACKS-MARKETS.imports.waitWeeks
+ACKS-MARKETS.imports.hubHint
+ACKS-MARKETS.imports.eta
+ACKS-MARKETS.imports.etaDays
+ACKS-MARKETS.imports.placed
+ACKS-MARKETS.imports.payReason
+ACKS-MARKETS.imports.orderedLine
+ACKS-MARKETS.imports.paid
+ACKS-MARKETS.imports.arrivedLine
+ACKS-MARKETS.imports.lostLine
+ACKS-MARKETS.imports.processed
+ACKS-MARKETS.trade.error.hubOut
+ACKS-MARKETS.imports.processNow
+ACKS-MARKETS.trade.stage.buyPremium
+ACKS-MARKETS.magic.header
+ACKS-MARKETS.magic.isMagic
+ACKS-MARKETS.magic.kind
+ACKS-MARKETS.magic.kinds.potion
+ACKS-MARKETS.magic.kinds.scroll
+ACKS-MARKETS.magic.kinds.weapon
+ACKS-MARKETS.magic.kinds.armor
+ACKS-MARKETS.magic.kinds.misc
+ACKS-MARKETS.magic.rarity
+ACKS-MARKETS.magic.rarities.common
+ACKS-MARKETS.magic.rarities.uncommon
+ACKS-MARKETS.magic.rarities.rare
+ACKS-MARKETS.magic.rarities.veryRare
+ACKS-MARKETS.magic.rarities.legendary
+ACKS-MARKETS.magic.apparentValue
+ACKS-MARKETS.magic.baseCost
+ACKS-MARKETS.magic.selfMade
+ACKS-MARKETS.magic.identified
+ACKS-MARKETS.magic.states.none
+ACKS-MARKETS.magic.states.partial
+ACKS-MARKETS.magic.states.full
+ACKS-MARKETS.magic.stateLine
+ACKS-MARKETS.identify.header
+ACKS-MARKETS.identify.who
+ACKS-MARKETS.identify.methodLabel
+ACKS-MARKETS.identify.attempt
+ACKS-MARKETS.identify.noneAvailable
+ACKS-MARKETS.identify.automatic
+ACKS-MARKETS.identify.backfire
+ACKS-MARKETS.identify.attemptLine
+ACKS-MARKETS.identify.failed
+ACKS-MARKETS.identify.result.partial
+ACKS-MARKETS.identify.result.full
+ACKS-MARKETS.identify.riskNote
+ACKS-MARKETS.identify.method.trialUse
+ACKS-MARKETS.identify.method.sipPotion
+ACKS-MARKETS.identify.method.weaponBonus
+ACKS-MARKETS.identify.method.alchemy
+ACKS-MARKETS.identify.method.arcaneDabbling
+ACKS-MARKETS.identify.method.magicalEngineering
+ACKS-MARKETS.identify.method.loremastery
+ACKS-MARKETS.identify.method.magicResearch
+ACKS-MARKETS.identify.error.noMethod
+> build · flint-v1.1-free
+Проверка 250 ключей, порядок сохраняется, а плейсхолдеры должны совпадать. Теперь я создам скрипт, который считывает исходный файл и применяет перевод (чтобы ключи/порядок остались точными, а не были переписаны вручную).
+[0m← [0mWrite /tmp/opencode/build_translated.py
+Created file successfully: /tmp/opencode/build_translated.py
+> build · flint-v1.1-free
+[0m$ [0mpython3 /tmp/opencode/build_translated.py
+wrote /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MARKETS.01.json with 250 keys
+> build · flint-v1.1-free
+[0m$ [0mpython3 tools/check_part.py ACKS-MARKETS.01.json
+ACKS-MARKETS.01.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · flint-v1.1-free
+Проверка пройдена. Позвольте мне быстро перепроверить сохранность ключей, порядка, плейсхолдеров и HTML-тегов.
+[0m$ [0mpython3 - <<'EOF'
+import json,re
+src=json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MARKETS.01.json'))
+dst=json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MARKETS.01.json'))
+PH=re.compile(r"\{[^{}]+\}"); HT=re.compile(r"<[^>]+>")
+assert list(src)==list(dst), "key order differs"
+bad=[]
+for k in src:
+    s,t=src[k],dst[k]
+    if sorted(PH.findall(s))!=sorted(PH.findall(t)): bad.append((k,'placeholders'))
+    if sorted(HT.findall(s))!=sorted(HT.findall(t)): bad.append((k,'html'))
+    if s==t: bad.append((k,'unchanged'))
+print('keys:',len(dst))
+print('issues:',bad)
+# show a few translated values
+for k in ["ACKS-MARKETS.merch.grainVegetables","ACKS-MARKETS.merchandise.hint.randomSpecial","ACKS-MARKETS.identify.backfire","ACKS-MARKETS.trade.totalLine"]:
+    print(k,'=>',dst[k])
+EOF
+keys: 250
+issues: [('ACKS-MARKETS.purchase.merchantChaCite', 'unchanged')]
+ACKS-MARKETS.merch.grainVegetables => Зерно и овощи
+ACKS-MARKETS.merchandise.hint.randomSpecial => Отметить, когда таблица перечисляет этот товар как «Особый», а не в виде числового диапазона.
+ACKS-MARKETS.identify.backfire => Обратный удар! (естественный {natural})
+ACKS-MARKETS.trade.totalLine => Итого уплачено: {total} зм
+> build · flint-v1.1-free
+Готово. Итог:
+
+- **Файлы:** `work/translated/ACKS-MARKETS.01.json` (переведён из `work/source/ACKS-MARKETS.01.json`).
+- **Количество ключей:** 250 (порядок и набор ключей идентичны исходнику; числа плейсхолдеров `{...}` и HTML-теги сохранены).
+- **Результат проверки:** `python3 tools/check_part.py ACKS-MARKETS.01.json` → `ACKS-MARKETS.01.json: OK (250 keys)` — замечаний нет.
+
+Замечания/особые случаи:
+- `ACKS-MARKETS.purchase.merchantChaCite` остался как `RR 376` — это техническая ссылка, её не трогали (по правилу сохранения ссылок вида `RR 372`).
+- «gp» заменён на «зм» (денежная единица, по правилу 9 глоссария); числа, формулы (`{n}`, `{dice}`, `day(s)` → `день(дней)`) и подстановки `{name}`, `{qty}`, `{total}`, `{remaining}`, `{chance}`, `{crowd}`, `{natural}`, `{state}`, `{class}` и др. сохранены.
+- Термины, где был выбор (сомнения): `Tier` → «Диапазон», `Scrub` → «Листовая», `seat` → «позиция», `scrub`-точки местности; названия книг/источники (`Game Settings, Shop sources`) оставлены как есть.
+
+Отчёт:
+- какие файлы перевёл: `work/translated/ACKS-MARKETS.01.json`;
+- сколько ключей: 250;
+- какие термины вызвали сомнения: `Tier`, `Scrub`, `seat`, `gp`/`day(s)`/`(s)`;
+- результаты check: OK (250 keys).

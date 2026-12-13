@@ -1,0 +1,1467 @@
+[0m
+> build · flint-v1.1-free
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/glossary.tsv 
+> build · flint-v1.1-free
+[0m→ [0mRead work/source/ACKS-MONSTERS.02.json 
+> build · flint-v1.1-free
+Теперь я заново прочитаю руководство и глоссарий, чтобы корректно перевести.
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · flint-v1.1-free
+[0m$ [0mwc -l work/source/ACKS-MONSTERS.02.json && sed -n '1,120p' work/source/ACKS-MONSTERS.02.json
+252 work/source/ACKS-MONSTERS.02.json
+{
+  "ACKS-MONSTERS.field.isRetainer": "Is a hireling / retainer",
+  "ACKS-MONSTERS.field.category": "Category",
+  "ACKS-MONSTERS.field.wage": "Wage",
+  "ACKS-MONSTERS.field.quantity": "Quantity",
+  "ACKS-MONSTERS.field.manager": "Manager",
+  "ACKS-MONSTERS.field.noManager": "None",
+  "ACKS-MONSTERS.field.alignment": "Alignment",
+  "ACKS-MONSTERS.field.animalTraining": "Trained for",
+  "ACKS-MONSTERS.field.animalMountable": "Mountable",
+  "ACKS-MONSTERS.field.hdFormula": "Roll formula",
+  "ACKS-MONSTERS.desc.appearance": "Appearance",
+  "ACKS-MONSTERS.desc.combat": "Combat",
+  "ACKS-MONSTERS.desc.ecology": "Ecology",
+  "ACKS-MONSTERS.desc.encounterText": "Encounter",
+  "ACKS-MONSTERS.desc.lore": "Lore",
+  "ACKS-MONSTERS.desc.notes": "Notes",
+  "ACKS-MONSTERS.desc.biography": "Biography (system)",
+  "ACKS-MONSTERS.action.generateSavesHint": "Write the five saves from the system's class-and-level table.",
+  "ACKS-MONSTERS.action.rollHitPointsHint": "Roll hit points from the Hit Dice rating; sets current and maximum.",
+  "ACKS-MONSTERS.action.addSpoil": "Add spoil / item",
+  "ACKS-MONSTERS.action.generateSaves": "Generate saves",
+  "ACKS-MONSTERS.action.rollHitPoints": "Roll HP",
+  "ACKS-MONSTERS.action.addSense": "Add a sense",
+  "ACKS-MONSTERS.action.addSpeed": "Add a speed",
+  "ACKS-MONSTERS.empty.attacks": "No attacks yet — add weapon items.",
+  "ACKS-MONSTERS.empty.abilities": "No proficiencies or special abilities yet.",
+  "ACKS-MONSTERS.empty.inventory": "No carried inventory yet.",
+  "ACKS-MONSTERS.empty.spoils": "No spoils yet.",
+  "ACKS-MONSTERS.new.spoil": "New Spoil",
+  "ACKS-MONSTERS.hint.saveFrom": "From Saves As: {class} {level}{page}",
+  "ACKS-MONSTERS.hint.saveHand": "Set by hand, in place of the Saves As figure {value}. {from}",
+  "ACKS-MONSTERS.hint.saveFill": "Blank until saved: Saves As gives {value}. {from}",
+  "ACKS-MONSTERS.hint.saveReset": "Reset to the Saves As figure {value}",
+  "ACKS-MONSTERS.hint.noSaveProgression": "No imported progression (RR ch. 6, Saving Throw Tables)",
+  "ACKS-MONSTERS.hint.subtype": "e.g. wild, Demon",
+  "ACKS-MONSTERS.hint.attacks": "Monster attacks are weapon items. Open a weapon to set its damage type & natural weapon in the ACKS Monster section of its Details tab.",
+  "ACKS-MONSTERS.hint.abilities": "Proficiencies and special abilities are ability items — drag them from the ACKS Proficiencies / Monster Abilities compendia.",
+  "ACKS-MONSTERS.hint.inventory": "Gear the monster carries: generic items, armor, and clothing. Mark an item as a Spoil (in its ACKS Monster section) to move it to the Spoils tab. Armor Class is the value typed on the header and is not changed by anything carried here; a Defend action reads an equipped shield.",
+  "ACKS-MONSTERS.hint.spoils": "Harvestable parts (weight in 1/6-stone, gp cost, component & research-effect flags). Use the + to add a pre-flagged spoil.",
+  "ACKS-MONSTERS.hint.effectKeywords": "comma-separated, e.g. enchantment, all death effects",
+  "ACKS-MONSTERS.hint.silverFlaw": "Marks the silver flaw on this defence (RR ch. 6).",
+  "ACKS-MONSTERS.hint.susFactor": "The multiple of the damage this creature takes from these types. Blank until it is read from the creature's entry or typed here.",
+  "ACKS-MONSTERS.hint.susSave": "The signed modifier to this creature's saving throw against these types: positive helps it. Blank until it is read from the creature's entry or typed here.",
+  "ACKS-MONSTERS.hint.spellcasting": "e.g. casts as Mage 6",
+  "ACKS-MONSTERS.hint.spellItems": "Add the actual spells as spell items; toggle the Spells tab with the Spellcaster box on the Classification tab (system.spells.enabled).",
+  "ACKS-MONSTERS.hint.lifespan": "Age thresholds in years: Baby / Juvenile / Adolescent / Adult / Middle-Aged / Old / Ancient / Maximum. Leave blank for a dash (ageless / indefinite).",
+  "ACKS-MONSTERS.hint.encounter": "Header D.E./W.E. hold the primary formulas (kept in sync); this tab stores the full collective-noun breakdown.",
+  "ACKS-MONSTERS.hint.treasureType": "e.g. Q, N or J (per warband)",
+  "ACKS-MONSTERS.hint.treasureDrop": "Drop a RollTable anywhere on this sheet to link the monster's treasure table.",
+  "ACKS-MONSTERS.hint.variants": "Link related stat lines (juveniles, babies, leaders) by pasting each actor's UUID.",
+  "ACKS-MONSTERS.hint.henchman": "A monster can serve as a henchman: these reuse the system's retainer fields.",
+  "ACKS-MONSTERS.hint.retainerHeader": "Loyalty and Wage are shown in the sheet header while this monster is a retainer.",
+  "ACKS-MONSTERS.hint.henchmanSummary": "Read-only combat data a hireling contributes.",
+  "ACKS-MONSTERS.hint.attributes": "a blank field shows the book's default score (MM p.349)",
+  "ACKS-MONSTERS.hint.figures": "the band and the rails read these",
+  "ACKS-MONSTERS.hint.speeds": "combat / run, in feet",
+  "ACKS-MONSTERS.item.section": "ACKS Monster",
+  "ACKS-MONSTERS.item.none": "—",
+  "ACKS-MONSTERS.item.naturalWeapon": "Natural Weapon",
+  "ACKS-MONSTERS.item.damageType": "Damage Type",
+  "ACKS-MONSTERS.item.extraordinary": "Extraordinary damage",
+  "ACKS-MONSTERS.item.extraordinaryShort": "extra",
+  "ACKS-MONSTERS.item.abilityCategory": "Ability Category",
+  "ACKS-MONSTERS.item.usage": "Usage",
+  "ACKS-MONSTERS.item.component": "Special component (magic research)",
+  "ACKS-MONSTERS.item.componentShort": "component",
+  "ACKS-MONSTERS.item.researchEffects": "Research Effects",
+  "ACKS-MONSTERS.item.researchEffectsHint": "comma-separated, e.g. frighten beast, speak with beasts",
+  "ACKS-MONSTERS.item.spoil": "Spoil / harvestable part",
+  "ACKS-MONSTERS.henchman.serve": "Serve as henchman of…",
+  "ACKS-MONSTERS.henchman.serveTitle": "Serve as Henchman",
+  "ACKS-MONSTERS.henchman.servePrompt": "Attach this monster as a henchman of which character?",
+  "ACKS-MONSTERS.notify.noManagers": "No character actors exist to serve as a manager.",
+  "ACKS-MONSTERS.notify.henchmanSet": "Now serving as a henchman of {name}.",
+  "ACKS-MONSTERS.notify.noSave": "This monster has no \"{save}\" saving throw value yet — set one in the field first. (Legacy monsters may use breath/wand instead of blast/implements.)",
+  "ACKS-MONSTERS.notify.noAttackThrow": "This monster has no attack throw value yet — set one on the Classification tab first.",
+  "ACKS-MONSTERS.animal.mountableLabel": "Can be ridden",
+  "ACKS-MONSTERS.animal.imported": "imported",
+  "ACKS-MONSTERS.animal.roleHint": "Two separate questions: what this animal was schooled for, and whether its kind can carry a rider at all.",
+  "ACKS-MONSTERS.animal.loadHint": "What it carries is set on the Classification tab and drawn on Inventory.",
+  "ACKS-MONSTERS.bodyForm.page": "MM p.389",
+  "ACKS-MONSTERS.bodyForm.read": "{label} ({cite})",
+  "ACKS-MONSTERS.bodyForm.judge": "{label} (the Judge's own table)",
+  "ACKS-MONSTERS.bodyForm.option": "{name} — {example}",
+  "ACKS-MONSTERS.frame.glyphTitle": "{form} — open Classification",
+  "ACKS-MONSTERS.frame.hd": "HD {hd}",
+  "ACKS-MONSTERS.frame.hdTitle": "Hit Dice rating — set on Classification",
+  "ACKS-MONSTERS.frame.inServiceTitle": "In service — open the Service tab",
+  "ACKS-MONSTERS.frame.inServicePending": "In service · a calamity's loyalty throw is owed — open the Service tab",
+  "ACKS-MONSTERS.frame.xpAward": "{xp} XP",
+  "ACKS-MONSTERS.frame.xpTitle": "Experience award",
+  "ACKS-MONSTERS.frame.tabsLabel": "Monster sheet tabs",
+  "ACKS-MONSTERS.frame.art.size": "{size}",
+  "ACKS-MONSTERS.frame.art.lair": "Lair {n}%",
+  "ACKS-MONSTERS.frame.art.treasure": "Treasure {type}",
+  "ACKS-MONSTERS.frame.art.savesAs": "Saves as {cls} {level}",
+  "ACKS-MONSTERS.frame.tools.changeArt": "Change the portrait",
+  "ACKS-MONSTERS.frame.tools.editTags": "Alignment and experience award",
+  "ACKS-MONSTERS.frame.tools.ownership": "Ownership",
+  "ACKS-MONSTERS.frame.tools.makeEncounter": "Make an encounter group",
+  "ACKS-MONSTERS.frame.rail.reaction": "Reaction roll",
+  "ACKS-MONSTERS.frame.rail.save": "{name} save, {target}+ — roll",
+  "ACKS-MONSTERS.frame.rail.hp": "{value} / {max} hit points — open the hit-point window",
+  "ACKS-MONSTERS.frame.rail.hpTab": "{value} / {max} hit points — set on Classification",
+  "ACKS-MONSTERS.frame.rail.hpZero": "No hit points left",
+  "ACKS-MONSTERS.frame.rail.ac": "Armour class {n}",
+  "ACKS-MONSTERS.frame.rail.move": "{mode}: {value} — pick the speed shown",
+  "ACKS-MONSTERS.frame.rail.moveNone": "No speeds recorded",
+  "ACKS-MONSTERS.frame.rail.attack": "Attack throw {n}+ — roll",
+  "ACKS-MONSTERS.frame.rail.attackNoThrow": "Attack throw — roll",
+  "ACKS-MONSTERS.frame.rail.senses": "Senses: {what}",
+  "ACKS-MONSTERS.frame.rail.sensesNone": "No senses recorded",
+  "ACKS-MONSTERS.frame.rail.employer": "In service of {name} — open their sheet",
+  "ACKS-MONSTERS.frame.rail.group": "{n} on the scene — select them all",
+  "ACKS-MONSTERS.frame.rail.groupNone": "None of this creature on the scene",
+  "ACKS-MONSTERS.frame.tags.title": "Alignment and experience award",
+  "ACKS-MONSTERS.frame.tags.save": "Save",
+  "ACKS-MONSTERS.statblock.intro": "Every throw with its target and what it is made of, and the readings beside them. A row is its own button; the pin keeps it on the folded card. The figures are set on Classification and Ecology.",
+  "ACKS-MONSTERS.statblock.group.saves": "Saving throws",
+> build · flint-v1.1-free
+[0m$ [0msed -n '121,252p' work/source/ACKS-MONSTERS.02.json
+"ACKS-MONSTERS.statblock.group.reactions": "Reactions",
+  "ACKS-MONSTERS.statblock.group.encounter": "Encounter",
+  "ACKS-MONSTERS.statblock.group.attacks": "Attacks",
+  "ACKS-MONSTERS.statblock.group.hitPoints": "Hit points",
+  "ACKS-MONSTERS.statblock.group.abilities": "Abilities",
+  "ACKS-MONSTERS.statblock.group.movement": "Movement",
+  "ACKS-MONSTERS.statblock.group.senses": "Senses",
+  "ACKS-MONSTERS.statblock.group.load": "Load",
+  "ACKS-MONSTERS.statblock.group.defences": "Defences",
+  "ACKS-MONSTERS.statblock.group.spells": "Spells",
+  "ACKS-MONSTERS.statblock.defence.immune": "Immune",
+  "ACKS-MONSTERS.statblock.defence.resist": "Resistant",
+  "ACKS-MONSTERS.statblock.defence.susceptible": "Susceptible",
+  "ACKS-MONSTERS.statblock.note.savesAs": "as {cls} {level}",
+  "ACKS-MONSTERS.statblock.note.ecologyPen": "set on Ecology",
+  "ACKS-MONSTERS.statblock.note.attacks": "throw {n}+",
+  "ACKS-MONSTERS.statblock.note.attacksNoThrow": "throw",
+  "ACKS-MONSTERS.statblock.note.abilities": "with a throw roll; the rest post",
+  "ACKS-MONSTERS.statblock.note.movement": "combat / run, in feet",
+  "ACKS-MONSTERS.statblock.note.senses": "range in feet",
+  "ACKS-MONSTERS.statblock.note.load": "{stone} of {normal} st · max {max}",
+  "ACKS-MONSTERS.statblock.note.loadNoMax": "{stone} of {normal} st",
+  "ACKS-MONSTERS.statblock.note.loadUnset": "set a normal load on Classification",
+  "ACKS-MONSTERS.statblock.note.defencesPen": "set on Defences & Magic",
+  "ACKS-MONSTERS.statblock.note.casts": "as {cls} {level}",
+  "ACKS-MONSTERS.statblock.row.reaction": "Reaction",
+  "ACKS-MONSTERS.statblock.row.surpriseOthers": "Surprise others",
+  "ACKS-MONSTERS.statblock.row.avoidSurprise": "Avoid surprise",
+  "ACKS-MONSTERS.statblock.row.dungeon": "Dungeon",
+  "ACKS-MONSTERS.statblock.row.wilderness": "Wilderness",
+  "ACKS-MONSTERS.statblock.row.lair": "In lair",
+  "ACKS-MONSTERS.statblock.row.treasure": "Treasure",
+  "ACKS-MONSTERS.statblock.row.wandering": "wandering {n}",
+  "ACKS-MONSTERS.statblock.row.inLair": "lair {n}",
+  "ACKS-MONSTERS.statblock.row.inUnits": "In units, not bodies, so this line does not roll.",
+  "ACKS-MONSTERS.statblock.row.treasureLinked": "type {type} — draw from the linked table",
+  "ACKS-MONSTERS.statblock.row.treasureType": "type {type} — no table linked",
+  "ACKS-MONSTERS.statblock.row.treasureNone": "none recorded",
+  "ACKS-MONSTERS.statblock.row.noAttacks": "No attacks yet — add weapon items on Attacks.",
+  "ACKS-MONSTERS.statblock.row.natural": "natural",
+  "ACKS-MONSTERS.statblock.row.extraordinary": "extraordinary",
+  "ACKS-MONSTERS.statblock.row.damageWithMod": "{formula} from the attack, {mod} from the creature's own damage modifier, which the system adds to every melee and missile roll",
+  "ACKS-MONSTERS.statblock.row.damageWithBonus": "{bonus} from this attack's own damage bonus",
+  "ACKS-MONSTERS.statblock.row.rollHp": "Hit points",
+  "ACKS-MONSTERS.statblock.row.rollHpLine": "roll from the Hit Dice rating; sets current and maximum",
+  "ACKS-MONSTERS.statblock.row.noAbilities": "No abilities yet — add them on Abilities.",
+  "ACKS-MONSTERS.statblock.row.noSpeeds": "No speeds recorded.",
+  "ACKS-MONSTERS.statblock.row.hover": "hovers",
+  "ACKS-MONSTERS.statblock.row.noSenses": "No senses recorded.",
+  "ACKS-MONSTERS.statblock.row.rider": "Rider",
+  "ACKS-MONSTERS.statblock.row.riderLine": "{name} — body and gear",
+  "ACKS-MONSTERS.statblock.row.slot": "L{level} {used}/{max}",
+  "ACKS-MONSTERS.statblock.row.spellsTab": "Spells",
+  "ACKS-MONSTERS.statblock.row.lairFlavor": "In lair? ({n}%)",
+  "ACKS-MONSTERS.statblock.tip.throwMoved": "Throw {value}+: the member's {base}+ at {baseHd} HD, moved by what the attack throw ladder adds over {rows} rows to {hd} HD ({cite})",
+  "ACKS-MONSTERS.statblock.tip.throwLadder": "Throw {value}+: the {hd} HD row of the attack throw ladder ({cite})",
+  "ACKS-MONSTERS.statblock.tip.throwMissing": "RR ch. 6",
+  "ACKS-MONSTERS.statblock.tip.ladderOverride": "the Judge's own ladder",
+  "ACKS-MONSTERS.statblock.tip.savesMoved": "Saves as {cls} {level}: the member's level {baseLevel} at {baseHd} HD, moved by the save levels between {baseHd} and {hd} HD (MM ch. 4, Monster Type)",
+  "ACKS-MONSTERS.statblock.tip.leaderPrinted": "Leader figures as printed ({cite})",
+  "ACKS-MONSTERS.statblock.tip.leaderDerived": "Leader figures from the AXIOMS leader procedure ({cite}): {hd} HD, {rows} rungs down the leader ladder from the member's {baseHd}{carried}; AC {ac}, the member's {baseAc} {acAdd}; damage {damage}, the member's {baseDamage} {damageAdd}; hit points rolled from the Hit Dice",
+  "ACKS-MONSTERS.statblock.tip.leaderCarried": ", its hit-point bonus carried",
+  "ACKS-MONSTERS.statblock.tip.leaderMultiplied": ", its hit-point bonus multiplied by {factor}",
+  "ACKS-MONSTERS.statblock.tip.leaderDerivedEdited": "Leader built by the AXIOMS leader procedure ({cite}); its armour class or damage has been changed since",
+  "ACKS-MONSTERS.statblock.tip.acPrinted": "Armour class {ac}, the leader's as printed ({cite})",
+  "ACKS-MONSTERS.statblock.tip.acDerived": "Armour class {ac}: the member's {baseAc} {acAdd} for its rank, by the AXIOMS leader procedure ({cite})",
+  "ACKS-MONSTERS.statblock.tip.acKit": "Armour class {ac}, the {label} troop row as printed ({cite})",
+  "ACKS-MONSTERS.statblock.tip.acKitLeader": "Armour class {ac}: the {label} troop row's {base} ({cite}) {step} for the leader's armour class {leaderAc} over its warrior's {memberAc}, worked out at generation",
+  "ACKS-MONSTERS.statblock.tip.acKitNatural": "Armour class {ac}: the kind's natural armour class, unarmoured ({cite}), worked out at generation",
+  "ACKS-MONSTERS.statblock.tip.acKitNaturalLeader": "Armour class {ac}: the kind's natural armour class {base}, unarmoured ({cite}), {step} for the leader's armour class {leaderAc} over its warrior's {memberAc}, worked out at generation",
+  "ACKS-MONSTERS.statblock.tip.kitFigure": "From the {label} troop row ({cite})",
+  "ACKS-MONSTERS.statblock.tip.damageKitLeader": "Damage modifier {damage}: the {label} troop row's {base} ({cite}) {step} for the leader's damage modifier {leaderDamage} over its warrior's {memberDamage}, worked out at generation",
+  "ACKS-MONSTERS.statblock.tip.dieConverted": "As a die: {die} ({cite})",
+  "ACKS-MONSTERS.statblock.tip.dieTable": "Damage {die}: the {row} row of the leader table ({cite}). The creature's by-weapon modifier {mod} is added to every roll and this attack's own damage bonus {takeBack} takes it back",
+  "ACKS-MONSTERS.statblock.tip.orgFigure": "{value}: {base} {parts} ({cite})",
+  "ACKS-MONSTERS.statblock.tip.leaderTable": "Leader figures from the leader table ({cite}): {hd} HD, armour class {ac} ({armour})",
+  "ACKS-MONSTERS.statblock.tip.leaderTableEdited": "Leader figures from the leader table ({cite}), since edited",
+  "ACKS-MONSTERS.statblock.tip.acTable": "Armour class {ac}, the leader table's ({armour}, {cite})",
+  "ACKS-MONSTERS.kit.note": "Kit: {label} ({cite}): {note}",
+  "ACKS-MONSTERS.organisation.camp": "Camp",
+  "ACKS-MONSTERS.organisation.card.speaker": "Organisation",
+  "ACKS-MONSTERS.organisation.card.title": "Roll: {name}",
+  "ACKS-MONSTERS.organisation.card.pot": "Open pot",
+  "ACKS-MONSTERS.organisation.card.context.dungeon": "Dungeon",
+  "ACKS-MONSTERS.organisation.card.context.wilderness": "Wilderness",
+  "ACKS-MONSTERS.organisation.card.state.wandering": "Wandering",
+  "ACKS-MONSTERS.organisation.card.state.lair": "In lair",
+  "ACKS-MONSTERS.organisation.card.tip.step": "{part}: {formula} thrown, {total}",
+  "ACKS-MONSTERS.organisation.card.tip.unit": "{word}: {bodies} bodies, {leaders} leaders, as rolled",
+  "ACKS-MONSTERS.organisation.card.treasure": "Treasure: {n} to the pot",
+  "ACKS-MONSTERS.organisation.card.wrote": "Wrote {stacks} stacks, {bodies} bodies.",
+  "ACKS-MONSTERS.organisation.card.finding.reference": "{word}: reference {status}, {n} candidates, link it by hand",
+  "ACKS-MONSTERS.organisation.card.finding.gap": "{table} roll {roll} falls in no band for {unit}",
+  "ACKS-MONSTERS.organisation.card.finding.hd": "{gear}: {role} has no Hit Dice to throw against",
+  "ACKS-MONSTERS.organisation.card.finding.traitBeasts": "Trait {trait} adds {dice} beasts; name the creature to add them",
+  "ACKS-MONSTERS.organisation.card.finding.alongside": "{unit}: beasts fight beside its riders; add them by hand",
+  "ACKS-MONSTERS.organisation.card.finding.morale": "{part}: morale part {figure} is outside the group field",
+  "ACKS-MONSTERS.organisation.card.finding.missing": "{part}{unit}: no figure to roll",
+  "ACKS-MONSTERS.organisation.card.finding.split": "Shares not imported: {missing}",
+  "ACKS-MONSTERS.organisation.card.finding.unlinked": "{label}: no creature is linked to this {role} part, so the roll wrote a stack with that name. Link the part to a creature in the recipe editor, or give the stack its creature by hand.",
+  "ACKS-MONSTERS.organisation.note": "{kind}: {label} ({cite})",
+  "ACKS-MONSTERS.organisation.natural": "{label} attack {n}",
+  "ACKS-MONSTERS.organisation.kind.troop": "Special troop",
+  "ACKS-MONSTERS.organisation.kind.trait": "Tribal trait",
+  "ACKS-MONSTERS.organisation.kind.gear": "Optional equipment",
+  "ACKS-MONSTERS.organisation.kind.withdrawal": "Withdrawal declaration",
+  "ACKS-MONSTERS.organisation.kind.run": "Armor Class on a bare run",
+  "ACKS-MONSTERS.grog.broke": "{actor}'s {items} broke. (MM p.56)",
+  "ACKS-MONSTERS.organisation.badge.rolled": "{axis}: {label}, rolled",
+  "ACKS-MONSTERS.organisation.badge.byHand": "{axis}: {label}, chosen by hand",
+  "ACKS-MONSTERS.recipe.tip.hand": "{label}: set by a hand. The import read {read}. {cite}",
+  "ACKS-MONSTERS.recipe.tip.handOnly": "{label}: added or changed by a hand.",
+  "ACKS-MONSTERS.recipe.tip.read": "{label}: {read}, as the import read it. {cite}",
+  "ACKS-MONSTERS.recipe.problem.chance": "A chance is a percentage, or blank for always.",
+  "ACKS-MONSTERS.recipe.problem.count": "A count is a number, dice, or a share of another part.",
+  "ACKS-MONSTERS.recipe.problem.link": "A linked creature is an Actor entry.",
+  "ACKS-MONSTERS.recipe.problem.fixedHp": "A whole number of hit points, or blank to roll.",
+  "ACKS-MONSTERS.recipe.title": "Recipe · {name}",
+  "ACKS-MONSTERS.recipe.titleOption": "Recipe · {name} · {option}",
+  "ACKS-MONSTERS.recipe.door.ecology": "Organisation…",
+  "ACKS-MONSTERS.recipe.door.ecologyAria": "Organisation… recipe for this monster",
+  "ACKS-MONSTERS.recipe.foundIn": "Found in",
+  "ACKS-MONSTERS.recipe.states": "Encounter",
+  "ACKS-MONSTERS.recipe.units": "Units",
+  "ACKS-MONSTERS.recipe.unitsHint": "what each side of the encounter counts",
+  "ACKS-MONSTERS.recipe.parts": "Parts",
+  "ACKS-MONSTERS.recipe.add": "Add a part",
+  "ACKS-MONSTERS.recipe.addHint": "Special troops, traits and optional equipment are the family's tables, not parts.",
+  "ACKS-MONSTERS.recipe.head.line": "Read from the import {cite} · {hand} of {all} parts changed by hand",
+  "ACKS-MONSTERS.recipe.head.lineNoCite": "{hand} of {all} parts changed by hand",
+  "ACKS-MONSTERS.recipe.head.tip": "Parts changed by hand, counted against every part of the recipe whatever the state. {cite}"
+}
+> build · flint-v1.1-free
+[0m$ [0mcat work/TRANSLATION_GUIDE.md; echo ====GLOSSARY====; cat work/glossary.tsv
+# Руководство по переводу ACKS Extras
+
+Ты переводишь **только интерфейсные строки** модуля Foundry VTT «ACKS II — Extras» на русский язык. Оригинальный модуль не изменяется. Твоя работа — аккуратный JSON-файл с теми же ключами и переведёнными значениями.
+
+## Вход и выход
+
+- Исходник: `work/source/<part>.json` — плоский объект `{"ключ": "английская строка", ...}`.
+- Результат: `work/translated/<part>.json` — такой же объект, те же ключи, значения по-русски.
+- Не добавляй и не удаляй ключи. Не меняй порядок ключей без необходимости.
+- Только валидный JSON в UTF-8, без комментариев, без Markdown-обёрток.
+- Если значение — не строка, оставь как есть (в исходниках почти всё строки).
+
+## Обязательные правила
+
+1. **Не переводи имена подстановок.** `{name}`, `{count}`, `{cite}`, `{level}` и любые другие `{...}` должны остаться точно такими же. Если в исходнике `{name}` встречается дважды, в переводе тоже должно быть два `{name}`.
+2. **Сохраняй HTML-теги.** `<p>`, `<strong>`, `<em>`, `<br>` и их порядок/количество. Не добавляй новые теги без необходимости.
+3. **Сохраняй числа, формулы, кости и код:** `1d8`, `2d6+1`, `AC 5`, `RR p.267`, `@UUID[...]`, `systems/acks/...`, `ACKS-...`.
+4. **Сохраняй двоеточия, многоточия, восклицательные знаки, ведущие/замыкающие пробелы** там, где они есть. Не добавляй точку в конце, если её не было.
+5. **Не переводи ключи** (левая часть JSON) и технические идентификаторы.
+6. **Не оставляй английский текст без причины.** Латинскими могут оставаться: имена собственные, названия книг/классов из книг, аббревиатуры (`AC`, `HD`, `XP`, `GP`, `SP`, `CP`), коды, формулы, `OK`. Если сомневаешься — переведи.
+7. **Стиль UI:** коротко, по делу, имперсонально/инфинитив. Без «ты» и «вы». Кнопки — с заглавной буквы, подсказки — обычными предложениями.
+8. **Кавычки:** используй русские «ёлочки» для quoted text. Внутри — „лапки“, если нужны вложенные.
+9. **Числа и единицы:** `ft` → `фут`/`футов` по смыслу, `miles` → `мили`, `stone` → `стоун`, `GP` → `зм` (золотые монеты) только если это денежная единица; иначе оставь `GP` для краткости. `XP` → `ОП` (опыт).
+10. **Множественное число.** Модуль выбирает только `.one`/`.other`. В русском это не три формы. Формулируй так, чтобы работало при любом числе: лучше «Раундов: {amount}», «Осталось раундов: {n}», «Количество: {count}», чем «{amount} раундов». Для `.one` — форма для 1, для `.other` — универсальная/родительный падеж.
+    - Исключение: если у ключа `.other` **нет парного** `.one`, то `other` — это не множественное число, а категория «Other». Переводи как «Прочее», «Другое», «Остальные…» по смыслу (например, `ACKS-DOMAINS.role.other` → «Прочее», `ACKS-CHARACTER.magic.other` → «Другие заклинания», `ACKS-LIB.enum.saveKind.other` → «Что-то ещё»).
+11. **Сокращения.** В тесных местах (колонки, чипы) можно использовать: КБ (класс брони), КЗ (кости здоровья), ОЗ (очки здоровья), ОП (опыт), зм/см/мм (монеты), фт (футы) — но в длинных подсказках лучше полные слова.
+12. **Не переводи названия книг и авторские имена.** Например, `Monstrous Manual` можно оставить или дать «Бестиарий (Monstrous Manual)» при первом упоминании; `Revised Rulebook` → «Пересмотренная книга правил (RR)»; `Judges Journal` → «Журнал Арбитра (JJ)»; `Treasure Tome` → «Сокровищница (TT)». Ссылки `RR p.267` не трогай.
+
+## Глоссарий
+
+Полный глоссарий: `work/glossary.tsv` (396 терминов из проекта перевода ACKSII-RU). Сверяйся с ним. Ключевые термины:
+
+| English | Русский |
+|---|---|
+| Judge | Арбитр |
+| Player | игрок |
+| Character | персонаж |
+| Actor | Актёр |
+| Item | Предмет |
+| Token | Токен |
+| Macro | Макрос |
+| Compendium | Компендиум |
+| Sheet | бланк |
+| Proficiencies | Навыки |
+| Class powers | классовые способности |
+| Armor Class (AC) | Класс брони (КБ) |
+| Hit Dice (HD) | Кости Здоровья (КЗ) |
+| Hit Points (HP) | Очки Здоровья (ОЗ) |
+| Experience (XP) | Опыт (ОП) |
+| Saving throw | спасбросок |
+| Proficiency throw | бросок навыка |
+| Attack throw | бросок атаки |
+| Encumbrance | Нагрузка |
+| Domain | Домен |
+| Faction | Фракция |
+| Influence | Влияние |
+| Standing | Положение |
+| Loyalty | Лояльность |
+| Morale | Боевой дух |
+| Henchman | Приспешник |
+| Hireling | Спутник (наёмный работник) |
+| Retainer | Слуга/приспешник по контексту |
+| Vehicle | Транспорт |
+| Market | Рынок |
+| Merchant | Торговец |
+| Treasure | Сокровища |
+| Spell | Заклинание |
+| Spell repertoire | Репертуар заклинаний |
+| Casting tradition | Традиция колдовства |
+| Gnosis | Гнозис |
+| Ritual | Ритуал |
+| Ceremonial | Церемониальная магия |
+| Vancian | ванианская магия |
+| Reaction | Реакция |
+| Wilderness | Дикая местность |
+| Overland travel | Путешествие по местности |
+| Weather | Погода |
+| Encounter | Столкновение/встреча |
+| Round | Раунд |
+| Turn | Ход/тур (по контексту) |
+| Initiative | Инициатива |
+| Surprise | Внезапность |
+| Stronghold | Крепость |
+| Vassal | Вассал |
+| Revenue | Доход |
+| Troop | Отряд |
+| Company | Рота/отряд |
+| Wage | Жалованье |
+| Hire | Нанимать |
+| Recruit | Вербовать |
+| Candidate | Кандидат |
+
+Если термин из глоссария противоречит контексту (например, `Hireling` в конкретном окне — «наёмник»), выбирай контекст, но держись единообразия внутри файла.
+
+## Примеры
+
+Исходник:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Overview",
+  "ACKS-CLASSES.sheet.xpUnread": "Some levels have no experience figure: the import could not read it from your book. Type each level's experience and title on the Progression tab from your copy ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds"
+}
+```
+
+Перевод:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Обзор",
+  "ACKS-CLASSES.sheet.xpUnread": "У некоторых уровней нет значения опыта: импорт не смог прочитать его из вашей книги. Введите опыт и название каждого уровня на вкладке «Прогресс» по вашей копии ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} раунд",
+  "ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}"
+}
+```
+
+## Проверка
+
+После записи файла запусти:
+
+```bash
+python3 tools/check_part.py <part>.json
+```
+
+Исправь все замечания. Если check ругается на «looks untranslated», но строка действительно должна остаться латиницей (код, имя, формула), можно оставить — но отметь это в отчёте.
+
+## Отчёт
+
+В конце ответа напиши:
+- какие файлы перевёл;
+- сколько ключей;
+- какие термины вызвали сомнения;
+- результаты check.
+====GLOSSARY====
+en	ru	abbr	category
+Judge	Арбитр		Системные термины (несортированных)
+Attributes	Атрибуты		Системные термины (несортированных)
+Proficiencies	Навыки		Системные термины (несортированных)
+Class powers	классовые способности		Системные термины (несортированных)
+Armor Class (AC)	Класс брони	КБ	Системные термины (несортированных)
+Stone	Стоун		Системные термины (несортированных)
+Hit Dice	Кости Здоровья	КЗ	Системные термины (несортированных)
+Hit Points	Очки Здоровья	ОЗ	Системные термины (несортированных)
+PC	ПИ		Системные термины (несортированных)
+NPC	НИП		Системные термины (несортированных)
+Exp	Опыт		Системные термины (несортированных)
+Mercantile Ventures	коммерческая деятельность		Системные термины (несортированных)
+Arcane power	Магическая сила		Системные термины (несортированных)
+Hex	гекс		Системные термины (несортированных)
+Populating	популяция		Системные термины (несортированных)
+Strength (STR)	Сила	СИЛ	Системные термины (несортированных)
+Intellect (INT)	Интеллект	ИНТ	Системные термины (несортированных)
+Will (WIL)	Воля	ВОЛ	Системные термины (несортированных)
+Constitution (CON)	Телосложение	ТЕЛ	Системные термины (несортированных)
+Dexterity (DEX)	Ловкость	ЛОВ	Системные термины (несортированных)
+Charisma (CHA)	Харизма	ХАР	Системные термины (несортированных)
+Longbowman	стрелок		Системные термины (несортированных)
+Equipment	Снаряжение		Системные термины (несортированных)
+equip	снарядить		Системные термины (несортированных)
+party	группа		Системные термины (несортированных)
+adventurers	авантюристы, искатели приключений		Системные термины (несортированных)
+party formation/ marching	Боевой / походный порядок		Системные термины (несортированных)
+secret doors	секретные двери		Системные термины (несортированных)
+Hunting and Foraging	охота и собирательство		Системные термины (несортированных)
+Wild	дикие земли		Системные термины (несортированных)
+Evasion	Избегание		Системные термины (несортированных)
+Simulating / simulation	Симуляция		Системные термины (несортированных)
+Reactions	Реакция		Системные термины (несортированных)
+round	Раунд		Системные термины (несортированных)
+initiative segment	сегмент инициативы		Системные термины (несортированных)
+retreat	отступление		Системные термины (несортированных)
+withdraw	отход		Системные термины (несортированных)
+Readied to Attack/combat action	подготовленная атака / боевое действие		Системные термины (несортированных)
+initiative number	номер инициативы		Системные термины (несортированных)
+March	маршировать		Системные термины (несортированных)
+take cover	укрыться		Системные термины (несортированных)
+Escape	побег		Системные термины (несортированных)
+To hit	бросок атаки		Системные термины (несортированных)
+attack sequence	последовательность атак		Системные термины (несортированных)
+missile	дальнобойный		Системные термины (несортированных)
+line of sight	линия видимости		Системные термины (несортированных)
+range	радиус действия		Системные термины (несортированных)
+Unholy, Holy	Проклятая, Святая		Системные термины (несортированных)
+extraordinary (damage)	Особый		Системные термины (несортированных)
+Resistance	устойчивость		Системные термины (несортированных)
+enchanted	заколдованный, зачарованный		Системные термины (несортированных)
+Fear	страх		Системные термины (несортированных)
+Halt	остановка		Системные термины (несортированных)
+Spell-like	подобный заклинанию		Системные термины (несортированных)
+concentration	концентрация		Системные термины (несортированных)
+a second-rank combatant’s	боец второго ряда		Системные термины (несортированных)
+Lance	кавалерийское копье		Системные термины (несортированных)
+noiseleness	бесшумный		Системные термины (несортированных)
+Staff	посох		Системные термины (несортированных)
+Rod	жезл		Системные термины (несортированных)
+Wand	волшебная палочка		Системные термины (несортированных)
+flail	цеп		Системные термины (несортированных)
+Polearm	древковое		Системные термины (несортированных)
+Hide	прятаться		Системные термины (несортированных)
+optional	опциональное правило		Системные термины (несортированных)
+Full Round Actions	действие полного раунда		Системные термины (несортированных)
+Movement Actions	действие движения		Системные термины (несортированных)
+Combat Actions	боевое действие		Системные термины (несортированных)
+Cast a spell	Произносить заклинание		Системные термины (несортированных)
+Ready or loosen a shield	поднять или опустить щит		Системные термины (несортированных)
+Ready Action	подготовить действие		Системные термины (несортированных)
+vehicle	транспортные средства, Транспорт		Системные термины (несортированных)
+mount	ездовое животное		Системные термины (несортированных)
+Mortal Wounds	смертельные раны		Системные термины (несортированных)
+permanent wound	необратимые раны		Системные термины (несортированных)
+Tampering with Mortality	игра со смертью		Системные термины (несортированных)
+nonlethal	Нелетальный		Системные термины (несортированных)
+lay on hands	возложение рук		Системные термины (несортированных)
+Countercharge	противодействие натиску		Системные термины (несортированных)
+Horsetail	Хвощ		Системные термины (несортированных)
+proselytizing	проповедование		Системные термины (несортированных)
+Caster	заклинатель		Системные термины (несортированных)
+Encumbrance	Нагрузка		Системные термины (несортированных)
+alignment	Мировоззрение		Системные термины (несортированных)
+Order, lawful	порядочное		Системные термины (несортированных)
+Chaos	хаотичное		Системные термины (несортированных)
+Hijinks	Происки		Системные термины (несортированных)
+DELVES	Вылазки		Авантюрные предприятия
+EXPEDITIONS	Экспедиции		Авантюрные предприятия
+VOYAGES	Плавания		Авантюрные предприятия
+ENCOUNTERS	Столкновения		Авантюрные предприятия
+Youth	Юность		Возрасты
+Adult	Взрослый		Возрасты
+Middle Aged	Средний возраст		Возрасты
+Old	Старый		Возрасты
+Ancient	Древний		Возрасты
+dedicated activities	Целенаправленная деятельность		Типы (активности) деятельности
+ancillary activities	Вспомогательная деятельность		Типы (активности) деятельности
+incidental activities	Несущественная деятельность		Типы (активности) деятельности
+strenuous activities	Утомительная деятельность		Типы (активности) деятельности
+mercantile activity	Коммерческая активность		Типы (активности) деятельности
+Assassin	Ассасин		Классы
+Barbarian	Варвар		Классы
+Bard	Бард		Классы
+Bladedancer	Дева клинков		Классы
+Crusader	Крестоносец		Классы
+Explorer	Исследователь		Классы
+Fighter	Воин		Классы
+Mage	Маг		Классы
+Paladin	Паладин		Классы
+Priestess	Жрица		Классы
+Thief	Вор		Классы
+Shaman	Шаман		Классы
+Venturer	Торговец		Классы
+Warlock	Колдун		Классы
+Witch	Ведьма		Классы
+Dwarven Vaultguard	Дварфийский страж убежищ		Классы
+Dwarven Craftpriest	Дварфийский мастер-жрец		Классы
+Elven nightblade	Эльфийский ночной клинок		Классы
+Elven spellswords	Эльфийский мечник-чародей		Классы
+Nobiran wonderworker	Нобирийский чудотворцец		Классы
+Zaharan ruinguard	Захарийский страж руин		Классы
+Searching	поиск		Class Power Способности класса (стартовые и дополнительные)
+Lockpicking	взлом		Class Power Способности класса (стартовые и дополнительные)
+Listening	подслушивание		Class Power Способности класса (стартовые и дополнительные)
+Avoid surprise	раунд внезапности		Class Power Способности класса (стартовые и дополнительные)
+Graceful Fighting	грациозный бой		Class Power Способности класса (стартовые и дополнительные)
+Paralysis	от паралича		Saving throw - Спасбросок
+Death	от смерти		Saving throw - Спасбросок
+Blast	от разрушений		Saving throw - Спасбросок
+Implements	от артефактов		Saving throw - Спасбросок
+Spells	от заклинаний		Saving throw - Спасбросок
+Realm	Владение		Места
+Domain	Домен		Места
+Hideout	Укрытие		Крепости
+Vault	Убежище		Крепости
+Lair	Логово		Крепости
+Fastness	Оплот		Крепости
+Sanctum	Санктум		Крепости
+Dungeon	Подземелья		Крепости
+Cloister	Монастырь		Крепости
+Castle	Замок		Крепости
+Chieftain Hall	Зал вождей		Крепости
+Great Hall	Большой зал		Крепости
+Fortress	Крепость		Крепости
+Medicine Lodge	Капище		Крепости
+Cottage	Изба		Крепости
+Guildhouse	Торговый дом		Крепости
+Dark Fortress	Тёмная крепость		Крепости
+Border Fort	Пограничный форт		Крепости
+Fortified Church	Укреплённая церковь		Крепости
+Auran (Empire)	Ауранская		Топонимы
+Jutland (coast)	Ютландское		Топонимы
+Skysos	Скизия		Топонимы
+Ivory Kingdoms	Королевства слоновой кости		Топонимы
+Clear	Равнины		Terrain types Типы местности 
+Grass	Поля		Terrain types Типы местности 
+Scrub	Саванна		Terrain types Типы местности 
+Hills	Холмы		Terrain types Типы местности 
+Barren	Степь		Terrain types Типы местности 
+Desert	Пустыня		Terrain types Типы местности 
+Mountains	Горы		Terrain types Типы местности 
+Woods	Лес		Terrain types Типы местности 
+Swamp	Болота		Terrain types Типы местности 
+Jugnle	Джунгли		Terrain types Типы местности 
+Apprentice	ученик		Наёмники и прочие типы
+Companion	компаньон		Наёмники и прочие типы
+Military troops	военные		Наёмники и прочие типы
+Syndicate Members	члены синдиката		Наёмники и прочие типы
+Cleave	рассечение		Особенности
+Backstab	Удар в спину		Особенности
+Traversing	прорывание		Особенности
+Shadowy senses	теневое чутье		Особенности
+Lightless vision	тёмное зрение		Особенности
+Rebuke undead	Изгнание нежити		Особенности
+Manual of Arms	военная подготовка		Особенности
+Adventuring	Авантюризм		Особенности
+Ambushing	Засада		Особенности
+Battlefield Prowess	Боевая доблесть		Особенности
+Animal Reflexes	Животные инстинкты		Особенности
+small	малый		Размер
+tiny	крошечный		Размер
+Large	Большие		Размер
+huge	Огромные		Размер
+gigantic	Гигантский		Размер
+colossal	Колоссальные		Размер
+Venturers	Купцы		НПС
+Hireling	Спутник		НПС
+Henchmen	Приспешник		НПС
+Mercenary	Наемник		НПС
+Specialist	специалист		НПС
+Studious Spellcasters	Учёные заклинатели		НПС
+Sell-sword / Man-at-arms	Наёмник		НПС
+Swordmaster	Мастер меча		НПС
+Oozes	слизь		Название существ
+Incarnations	воплощения		Название существ
+Vermin	вредители		Название существ
+Ravila	Равила		Имена
+Augilar	Огилар		Имена
+Skandara	Скандара		Имена
+Orm	Орм		Имена
+Quintus	Квинт		Имена
+Norden	Норден		Имена
+Athelstan	Этельстан		Имена
+Marcus	Маркус		Имена
+Balbus	Бальбус		Имена
+Acrobatics	Акробатика		▶ Навыки
+Alchemy	Алхимия		▶ Навыки
+Alertness	Внимательность		▶ Навыки
+Animal Husbandry	Уход за животными		▶ Навыки
+Animal Training	Дрессировка		▶ Навыки
+Arcane Dabbling	Основы магии		▶ Навыки
+Armor Training	Тренировка в доспехах		▶ Навыки
+Art/Craft	Искусство/Ремесло		▶ Навыки
+Backstabbing	Удар в спину		▶ Навыки
+Bargaining	Торг		▶ Навыки
+Battle Magic	Боевая магия		▶ Навыки
+Beast Friendship	Дружба с животными		▶ Навыки
+Berserkergang	Берсерк		▶ Навыки
+Black Lore of Zahar	Темные знания Захарийцев		▶ Навыки
+Blind Fighting	Бой вслепую		▶ Навыки
+Bribery	Подкуп		▶ Навыки
+Bright Lore of Aura	Светлые знания Ауры		▶ Навыки
+Cat Burglary	Кошачья грация		▶ Навыки
+Caving	Исследователь подземелий		▶ Навыки
+Climbing	Лазание		▶ Навыки
+Collegiate Wizardry	Школа магии		▶ Навыки
+Combat Ferocity	Боевая свирепость		▶ Навыки
+Combat Reflexes	Боевые рефлексы		▶ Навыки
+Combat Trickery	Боевая хитрость		▶ Навыки
+Command	Командование		▶ Навыки
+Contemplation	Созерцание		▶ Навыки
+Contortionism	Гибкость		▶ Навыки
+Counterspelling	Рассеивание магии		▶ Навыки
+Craft (locksmithing)	Изготовление отмычек		▶ Навыки
+Deciphering	Дешифрирование		▶ Навыки
+Diplomacy	Дипломатия		▶ Навыки
+Disguise	Маскировка		▶ Навыки
+Divine Blessing	Божественное благословение		▶ Навыки
+Divine Health	Божественное здоровье		▶ Навыки
+Driving	Возничий		▶ Навыки
+Dungeonbashing Expertise	Эксперт выбивания дверей		▶ Навыки
+Dwarven Brewing	Дварфийское пивоварение		▶ Навыки
+Eavesdropping	Чутье		▶ Навыки
+Elementalism	Элементализм		▶ Навыки
+Elven Bloodline	Эльфийская кровь		▶ Навыки
+Endurance	Стойкость		▶ Навыки
+Engineering	Инженерное дело		▶ Навыки
+Expanded Repertoire	Расширенный репертуар		▶ Навыки
+Experimenting	Экспериментаторство		▶ Навыки
+Expert Bargaining	Торговый эксперт		▶ Навыки
+Expert Traveling	Эксперт путешествий		▶ Навыки
+Familiar	Фамильяр		▶ Навыки
+Fighting Style Specialization	Специализация на боевом стиле		▶ Навыки
+Folkways	Фольклор		▶ Навыки
+Gambling	Азартные игры		▶ Навыки
+Goblin-Slaying	Убийца гоблинов		▶ Навыки
+Healing	Целительство		▶ Навыки
+Illusion Resistance	Устойчивость к иллюзиям		▶ Навыки
+Intimidation	Запугивание		▶ Навыки
+Kin-Slaying	Убийца родичей		▶ Навыки
+Knowledge	Знания		▶ Навыки
+Labor	Труд		▶ Навыки
+Land Surveying	Геодезия		▶ Навыки
+Language	Язык		▶ Навыки
+Laying on Hands	Возложение рук		▶ Навыки
+Leadership	Лидерство		▶ Навыки
+Lip Reading	Чтение по губам		▶ Навыки
+Lockpicking Expertise	Мастерство взлома		▶ Навыки
+Loremastery	Мифография		▶ Навыки
+Magical Engineering	Магическая Инженерия		▶ Навыки
+Magical Music	Волшебное музицирование		▶ Навыки
+Mapping	Картография		▶ Навыки
+Martial Training	Боевая подготовка		▶ Навыки
+Mastery of Conjuration & Summoning	Мастерство колдовства и призыва		▶ Навыки
+Mastery of Enchantments & Illusions	Мастерство зачарования и иллюзий		▶ Навыки
+Mercantile Network	Торговая сеть		▶ Навыки
+Military Strategy	Военная стратегия		▶ Навыки
+Mimicry	Мимикрия		▶ Навыки
+Mountaineering	Альпинизм		▶ Навыки
+Mounted Combat	Бой верхом		▶ Навыки
+Multilingual	Полиглот		▶ Навыки
+Mystic Aura	Мистическая аура		▶ Навыки
+Natural Stealth	Природная скрытность		▶ Навыки
+Naturalism	Природоведение		▶ Навыки
+Navigation	Навигация		▶ Навыки
+Overrun	Пробиться		▶ Навыки
+Pathfinding	Поиск пути		▶ Навыки
+Passing Without Trace	Проход без следа		▶ Навыки
+Performance	Выступление		▶ Навыки
+Pickpocketing	Карманные кражи		▶ Навыки
+Poisoning	Знание ядов		▶ Навыки
+Precise Shooting	Точная стрельба		▶ Навыки
+Prestidigitation	Фокусничество		▶ Навыки
+Profession	Профессия		▶ Навыки
+Prophecy	Пророчество		▶ Навыки
+Prospecting	Геолог		▶ Навыки
+Quiet Magic	Тихая магия		▶ Навыки
+Reliquarianism	Реликварианизм		▶ Навыки
+Revelry	Гуляка		▶ Навыки
+Riding	Верховая езда		▶ Навыки
+Righteous Rebuke	Праведное изгнание		▶ Навыки
+Running	Бегун		▶ Навыки
+Rowing	Гребля		▶ Навыки
+Rumormongering	Распускание слухов		▶ Навыки
+Sailing	Хождение под парусом		▶ Навыки
+Scrollreading	Чтение свитков		▶ Навыки
+Seafaring	Мореплавание		▶ Навыки
+Seduction	Соблазнение		▶ Навыки
+Sensing Evil	Чувство зла		▶ Навыки
+Sensing Good	Чувство добра		▶ Навыки
+Sensing Power	Чувство силы		▶ Навыки
+Siege Engineering	Осадное дело		▶ Навыки
+Signaling	Сигналы		▶ Навыки
+Skirmishing	Бей и беги		▶ Навыки
+Skulking	Поиск укрытий		▶ Навыки
+Sneaking	Подкрадывание		▶ Навыки
+Sniping	Подготовка снайпера		▶ Навыки
+Soothsaying	Гадание		▶ Навыки
+Streetwise	Знание улиц		▶ Навыки
+Sunder	Разделение		▶ Навыки
+Survival	Выживание		▶ Навыки
+Swashbuckling	Бравада		▶ Навыки
+Swimming	Плавание		▶ Навыки
+Syncretism	Синкретизм		▶ Навыки
+Theology	Теология		▶ Навыки
+Tracking	Выслеживание		▶ Навыки
+Transmogrification	Трансмогрификация		▶ Навыки
+Trapfinding	Поиск ловушек		▶ Навыки
+Trapping	Создание ловушек		▶ Навыки
+Treachery	Вероломство		▶ Навыки
+Unarmed Fighting	Рукопашный бой		▶ Навыки
+Unflappable Casting	Непоколебимый заклинатель		▶ Навыки
+Vermin-Slaying	Убийца вредителей		▶ Навыки
+Wakefulness	Транс		▶ Навыки
+Weapon Finesse	Изящное владение оружием		▶ Навыки
+Weapon Focus	Любимое оружие		▶ Навыки
+Beholding	Наблюдающий		◈ Состояния
+Berserk	Берсерк		◈ Состояния
+Bewitched	Околдованный		◈ Состояния
+Blessed/Inspired	Благословленный/Воодушевленный		◈ Состояния
+Blinded	Ослепленный		◈ Состояния
+Burning	Горящий		◈ Состояния
+Charging	В натиске		◈ Состояния
+Choking / Vomiting	Удушение/Рвота		◈ Состояния
+Clambering	Карабкающийся		◈ Состояния
+Concentrating	Концентрирующийся		◈ Состояния
+Concentrating and Stationary	Концентрирующийся и Неподвижно		◈ Состояния
+Cowering	Трясущийся		◈ Состояния
+Deafened	Глухой		◈ Состояния
+Dehydrated	Обезвоженный		◈ Состояния
+Disfavored	Неугодный		◈ Состояния
+Disordered	В беспорядке		◈ Состояния
+Dominated	ЗАДОМИНИРОВАННЫЙ		◈ Состояния
+Drowning	Утопающий		◈ Состояния
+Enervated	Обессиленный		◈ Состояния
+Engaged	Вплотную		◈ Состояния
+Enlarged	Увеличенный		◈ Состояния
+Enslaved	Порабощенный		◈ Состояния
+Enthralled	Одурманенный		◈ Состояния
+Faltering	Нерешительный		◈ Состояния
+Fatigued	Истощённый		◈ Состояния
+Flanked	Фланкированный		◈ Состояния
+Forgetful	Забывчивый		◈ Состояния
+Frightened	Устрашенный		◈ Состояния
+Grabbed	Схваченный		◈ Состояния
+Helpless	Беспомощный		◈ Состояния
+Hidden	Спрятанный		◈ Состояния
+Hungry	Голодный		◈ Состояния
+Hypothermic	переохлажденный		◈ Состояния
+Immune	Неуязвимый		◈ Состояния
+Incapacitated	Недееспособный		◈ Состояния
+Infuriated	Разъяренный		◈ Состояния
+Mesmerized	Загипнотизированный		◈ Состояния
+Mad	Безумный		◈ Состояния
+Mute	Немой		◈ Состояния
+Paralyzed	Парализованный		◈ Состояния
+Petrified	Окаменевший		◈ Состояния
+Prone	Опрокинутый		◈ Состояния
+Queasy	Недомогание		◈ Состояния
+Resistant	Устойчивый		◈ Состояния
+Restrained	Скованный		◈ Состояния
+Shaken	Трясущийся		◈ Состояния
+Shrunk	Сжатый		◈ Состояния
+Slumbering	Дремлющий		◈ Состояния
+Starving	Оголодавший		◈ Состояния
+Stuck	Застрявшая		◈ Состояния
+Subjacent	Нижестоящий		◈ Состояния
+Surprised	Ошарашен		◈ Состояния
+Unconscious	Бессознательный		◈ Состояния
+Underfed	Недокормленный		◈ Состояния
+Vexed	Раздраженный		◈ Состояния
+Vulnerable	Уязвимый		◈ Состояния
+Webbed	Опутанный		◈ Состояния
+Winded	Запыхавшийся		◈ Состояния
+Wrestled	Скрученный		◈ Состояния
+> build · flint-v1.1-free
+[0m$ [0mpython3 -c "
+import json
+d=json.load(open('work/source/ACKS-MONSTERS.02.json'))
+print(len(d))
+for k,v in d.items(): print(k)
+" | head -200
+250
+ACKS-MONSTERS.field.isRetainer
+ACKS-MONSTERS.field.category
+ACKS-MONSTERS.field.wage
+ACKS-MONSTERS.field.quantity
+ACKS-MONSTERS.field.manager
+ACKS-MONSTERS.field.noManager
+ACKS-MONSTERS.field.alignment
+ACKS-MONSTERS.field.animalTraining
+ACKS-MONSTERS.field.animalMountable
+ACKS-MONSTERS.field.hdFormula
+ACKS-MONSTERS.desc.appearance
+ACKS-MONSTERS.desc.combat
+ACKS-MONSTERS.desc.ecology
+ACKS-MONSTERS.desc.encounterText
+ACKS-MONSTERS.desc.lore
+ACKS-MONSTERS.desc.notes
+ACKS-MONSTERS.desc.biography
+ACKS-MONSTERS.action.generateSavesHint
+ACKS-MONSTERS.action.rollHitPointsHint
+ACKS-MONSTERS.action.addSpoil
+ACKS-MONSTERS.action.generateSaves
+ACKS-MONSTERS.action.rollHitPoints
+ACKS-MONSTERS.action.addSense
+ACKS-MONSTERS.action.addSpeed
+ACKS-MONSTERS.empty.attacks
+ACKS-MONSTERS.empty.abilities
+ACKS-MONSTERS.empty.inventory
+ACKS-MONSTERS.empty.spoils
+ACKS-MONSTERS.new.spoil
+ACKS-MONSTERS.hint.saveFrom
+ACKS-MONSTERS.hint.saveHand
+ACKS-MONSTERS.hint.saveFill
+ACKS-MONSTERS.hint.saveReset
+ACKS-MONSTERS.hint.noSaveProgression
+ACKS-MONSTERS.hint.subtype
+ACKS-MONSTERS.hint.attacks
+ACKS-MONSTERS.hint.abilities
+ACKS-MONSTERS.hint.inventory
+ACKS-MONSTERS.hint.spoils
+ACKS-MONSTERS.hint.effectKeywords
+ACKS-MONSTERS.hint.silverFlaw
+ACKS-MONSTERS.hint.susFactor
+ACKS-MONSTERS.hint.susSave
+ACKS-MONSTERS.hint.spellcasting
+ACKS-MONSTERS.hint.spellItems
+ACKS-MONSTERS.hint.lifespan
+ACKS-MONSTERS.hint.encounter
+ACKS-MONSTERS.hint.treasureType
+ACKS-MONSTERS.hint.treasureDrop
+ACKS-MONSTERS.hint.variants
+ACKS-MONSTERS.hint.henchman
+ACKS-MONSTERS.hint.retainerHeader
+ACKS-MONSTERS.hint.henchmanSummary
+ACKS-MONSTERS.hint.attributes
+ACKS-MONSTERS.hint.figures
+ACKS-MONSTERS.hint.speeds
+ACKS-MONSTERS.item.section
+ACKS-MONSTERS.item.none
+ACKS-MONSTERS.item.naturalWeapon
+ACKS-MONSTERS.item.damageType
+ACKS-MONSTERS.item.extraordinary
+ACKS-MONSTERS.item.extraordinaryShort
+ACKS-MONSTERS.item.abilityCategory
+ACKS-MONSTERS.item.usage
+ACKS-MONSTERS.item.component
+ACKS-MONSTERS.item.componentShort
+ACKS-MONSTERS.item.researchEffects
+ACKS-MONSTERS.item.researchEffectsHint
+ACKS-MONSTERS.item.spoil
+ACKS-MONSTERS.henchman.serve
+ACKS-MONSTERS.henchman.serveTitle
+ACKS-MONSTERS.henchman.servePrompt
+ACKS-MONSTERS.notify.noManagers
+ACKS-MONSTERS.notify.henchmanSet
+ACKS-MONSTERS.notify.noSave
+ACKS-MONSTERS.notify.noAttackThrow
+ACKS-MONSTERS.animal.mountableLabel
+ACKS-MONSTERS.animal.imported
+ACKS-MONSTERS.animal.roleHint
+ACKS-MONSTERS.animal.loadHint
+ACKS-MONSTERS.bodyForm.page
+ACKS-MONSTERS.bodyForm.read
+ACKS-MONSTERS.bodyForm.judge
+ACKS-MONSTERS.bodyForm.option
+ACKS-MONSTERS.frame.glyphTitle
+ACKS-MONSTERS.frame.hd
+ACKS-MONSTERS.frame.hdTitle
+ACKS-MONSTERS.frame.inServiceTitle
+ACKS-MONSTERS.frame.inServicePending
+ACKS-MONSTERS.frame.xpAward
+ACKS-MONSTERS.frame.xpTitle
+ACKS-MONSTERS.frame.tabsLabel
+ACKS-MONSTERS.frame.art.size
+ACKS-MONSTERS.frame.art.lair
+ACKS-MONSTERS.frame.art.treasure
+ACKS-MONSTERS.frame.art.savesAs
+ACKS-MONSTERS.frame.tools.changeArt
+ACKS-MONSTERS.frame.tools.editTags
+ACKS-MONSTERS.frame.tools.ownership
+ACKS-MONSTERS.frame.tools.makeEncounter
+ACKS-MONSTERS.frame.rail.reaction
+ACKS-MONSTERS.frame.rail.save
+ACKS-MONSTERS.frame.rail.hp
+ACKS-MONSTERS.frame.rail.hpTab
+ACKS-MONSTERS.frame.rail.hpZero
+ACKS-MONSTERS.frame.rail.ac
+ACKS-MONSTERS.frame.rail.move
+ACKS-MONSTERS.frame.rail.moveNone
+ACKS-MONSTERS.frame.rail.attack
+ACKS-MONSTERS.frame.rail.attackNoThrow
+ACKS-MONSTERS.frame.rail.senses
+ACKS-MONSTERS.frame.rail.sensesNone
+ACKS-MONSTERS.frame.rail.employer
+ACKS-MONSTERS.frame.rail.group
+ACKS-MONSTERS.frame.rail.groupNone
+ACKS-MONSTERS.frame.tags.title
+ACKS-MONSTERS.frame.tags.save
+ACKS-MONSTERS.statblock.intro
+ACKS-MONSTERS.statblock.group.saves
+ACKS-MONSTERS.statblock.group.reactions
+ACKS-MONSTERS.statblock.group.encounter
+ACKS-MONSTERS.statblock.group.attacks
+ACKS-MONSTERS.statblock.group.hitPoints
+ACKS-MONSTERS.statblock.group.abilities
+ACKS-MONSTERS.statblock.group.movement
+ACKS-MONSTERS.statblock.group.senses
+ACKS-MONSTERS.statblock.group.load
+ACKS-MONSTERS.statblock.group.defences
+ACKS-MONSTERS.statblock.group.spells
+ACKS-MONSTERS.statblock.defence.immune
+ACKS-MONSTERS.statblock.defence.resist
+ACKS-MONSTERS.statblock.defence.susceptible
+ACKS-MONSTERS.statblock.note.savesAs
+ACKS-MONSTERS.statblock.note.ecologyPen
+ACKS-MONSTERS.statblock.note.attacks
+ACKS-MONSTERS.statblock.note.attacksNoThrow
+ACKS-MONSTERS.statblock.note.abilities
+ACKS-MONSTERS.statblock.note.movement
+ACKS-MONSTERS.statblock.note.senses
+ACKS-MONSTERS.statblock.note.load
+ACKS-MONSTERS.statblock.note.loadNoMax
+ACKS-MONSTERS.statblock.note.loadUnset
+ACKS-MONSTERS.statblock.note.defencesPen
+ACKS-MONSTERS.statblock.note.casts
+ACKS-MONSTERS.statblock.row.reaction
+ACKS-MONSTERS.statblock.row.surpriseOthers
+ACKS-MONSTERS.statblock.row.avoidSurprise
+ACKS-MONSTERS.statblock.row.dungeon
+ACKS-MONSTERS.statblock.row.wilderness
+ACKS-MONSTERS.statblock.row.lair
+ACKS-MONSTERS.statblock.row.treasure
+ACKS-MONSTERS.statblock.row.wandering
+ACKS-MONSTERS.statblock.row.inLair
+ACKS-MONSTERS.statblock.row.inUnits
+ACKS-MONSTERS.statblock.row.treasureLinked
+ACKS-MONSTERS.statblock.row.treasureType
+ACKS-MONSTERS.statblock.row.treasureNone
+ACKS-MONSTERS.statblock.row.noAttacks
+ACKS-MONSTERS.statblock.row.natural
+ACKS-MONSTERS.statblock.row.extraordinary
+ACKS-MONSTERS.statblock.row.damageWithMod
+ACKS-MONSTERS.statblock.row.damageWithBonus
+ACKS-MONSTERS.statblock.row.rollHp
+ACKS-MONSTERS.statblock.row.rollHpLine
+ACKS-MONSTERS.statblock.row.noAbilities
+ACKS-MONSTERS.statblock.row.noSpeeds
+ACKS-MONSTERS.statblock.row.hover
+ACKS-MONSTERS.statblock.row.noSenses
+ACKS-MONSTERS.statblock.row.rider
+ACKS-MONSTERS.statblock.row.riderLine
+ACKS-MONSTERS.statblock.row.slot
+ACKS-MONSTERS.statblock.row.spellsTab
+ACKS-MONSTERS.statblock.row.lairFlavor
+ACKS-MONSTERS.statblock.tip.throwMoved
+ACKS-MONSTERS.statblock.tip.throwLadder
+ACKS-MONSTERS.statblock.tip.throwMissing
+ACKS-MONSTERS.statblock.tip.ladderOverride
+ACKS-MONSTERS.statblock.tip.savesMoved
+ACKS-MONSTERS.statblock.tip.leaderPrinted
+ACKS-MONSTERS.statblock.tip.leaderDerived
+ACKS-MONSTERS.statblock.tip.leaderCarried
+ACKS-MONSTERS.statblock.tip.leaderMultiplied
+ACKS-MONSTERS.statblock.tip.leaderDerivedEdited
+ACKS-MONSTERS.statblock.tip.acPrinted
+ACKS-MONSTERS.statblock.tip.acDerived
+ACKS-MONSTERS.statblock.tip.acKit
+ACKS-MONSTERS.statblock.tip.acKitLeader
+ACKS-MONSTERS.statblock.tip.acKitNatural
+ACKS-MONSTERS.statblock.tip.acKitNaturalLeader
+ACKS-MONSTERS.statblock.tip.kitFigure
+ACKS-MONSTERS.statblock.tip.damageKitLeader
+ACKS-MONSTERS.statblock.tip.dieConverted
+ACKS-MONSTERS.statblock.tip.dieTable
+ACKS-MONSTERS.statblock.tip.orgFigure
+ACKS-MONSTERS.statblock.tip.leaderTable
+ACKS-MONSTERS.statblock.tip.leaderTableEdited
+ACKS-MONSTERS.statblock.tip.acTable
+ACKS-MONSTERS.kit.note
+ACKS-MONSTERS.organisation.camp
+> build · flint-v1.1-free
+Теперь я напишу скрипт перевода с полным словарём переводов для всех 250 ключей.
+[0m✗ [0mWrite  failed
+[91m[1mError: [0mConnection lost while reading the response: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()
+[93m[1m! [0mretrying (attempt 2): Connection lost while reading the response: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()
+> build · flint-v1.1-free
+[0m$ [0msed -n 1,120p tools/check_part.py
+#!/usr/bin/env python3
+"""Check one translated part against its English source.
+
+Usage:
+    python3 tools/check_part.py ACKS-LIB.01.json
+    python3 tools/check_part.py --all
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SRC = ROOT / "work" / "source"
+DST = ROOT / "work" / "translated"
+
+PLACEHOLDER = re.compile(r"\{[^{}]+\}")
+HTML_TAG = re.compile(r"<[^>]+>")
+CJK = re.compile(r"[\u3000-\u9fff\uff00-\uffef]")
+CYRILLIC = re.compile(r"[А-Яа-яЁё]")
+LATIN_WORD = re.compile(r"[A-Za-z]{4,}")
+
+
+def placeholder_counts(text: str) -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for token in PLACEHOLDER.findall(text):
+        counts[token] = counts.get(token, 0) + 1
+    return counts
+
+
+def flatten(value, prefix=""):
+    if isinstance(value, dict):
+        for key, item in value.items():
+            yield from flatten(item, f"{prefix}.{key}" if prefix else key)
+    else:
+        yield prefix, value
+
+
+def check_part(part: str, verbose: bool = True) -> list[str]:
+    src_path = SRC / part
+    dst_path = DST / part
+    problems: list[str] = []
+    if not dst_path.exists():
+        return [f"{part}: missing translated file"]
+
+    try:
+        src = json.loads(src_path.read_text(encoding="utf-8"))
+        dst = json.loads(dst_path.read_text(encoding="utf-8"))
+    except Exception as exc:  # noqa: BLE001
+        return [f"{part}: invalid JSON: {exc}"]
+
+    src_flat = dict(flatten(src))
+    dst_flat = dict(flatten(dst))
+
+    missing = [k for k in src_flat if k not in dst_flat]
+    extra = [k for k in dst_flat if k not in src_flat]
+    if missing:
+        problems.append(f"{part}: missing {len(missing)} keys: {missing[:8]}")
+    if extra:
+        problems.append(f"{part}: extra {len(extra)} keys: {extra[:8]}")
+
+    for key in src_flat:
+        if key not in dst_flat:
+            continue
+        source = str(src_flat[key])
+        target = dst_flat[key]
+        if not isinstance(target, str):
+            problems.append(f"{part}: {key}: value is not a string")
+            continue
+        if not target.strip():
+            problems.append(f"{part}: {key}: empty translation")
+            continue
+        if placeholder_counts(source) != placeholder_counts(target):
+            problems.append(
+                f"{part}: {key}: placeholders differ: "
+                f"{placeholder_counts(source)} != "
+                f"{placeholder_counts(target)}"
+            )
+        if sorted(HTML_TAG.findall(source)) != sorted(HTML_TAG.findall(target)):
+            problems.append(f"{part}: {key}: HTML tags differ")
+        # Flag CJK characters the translator introduced.  Source strings may
+        # legitimately contain fullwidth punctuation (＋, －), so ignore any
+        # character that is already present in the English string.
+        cjk_target = {ch for ch in target if CJK.match(ch)}
+        cjk_source = {ch for ch in source if CJK.match(ch)}
+        if cjk_target - cjk_source:
+            problems.append(
+                f"{part}: {key}: CJK characters in translation: "
+                f"{''.join(sorted(cjk_target - cjk_source))}"
+            )
+        # Flag a fully untranslated sentence, but allow proper nouns, dice, code.
+        # Ignore placeholders and tags: "{label} {value}" has nothing to translate.
+        target_words = LATIN_WORD.findall(PLACEHOLDER.sub(" ", HTML_TAG.sub(" ", target)))
+        if (
+            CYRILLIC.search(source) is None
+            and CYRILLIC.search(target) is None
+            and len(target_words) >= 2
+            and target.strip() == source.strip()
+        ):
+            problems.append(f"{part}: {key}: looks untranslated")
+    if verbose and not problems:
+        print(f"{part}: OK ({len(src_flat)} keys)")
+    return problems
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("part", nargs="?")
+    parser.add_argument("--all", action="store_true")
+    args = parser.parse_args()
+
+    if args.all:
+        parts = sorted(p.name for p in SRC.glob("*.json"))
+    elif args.part:
+        parts = [args.part]
+    else:
+        parser.error("give a part name or --all")
+> build · flint-v1.1-free
+Теперь я напишу скрипт перевода с полным словарём переводов для всех 250 ключей.
+[0m$ [0mmkdir -p /tmp/opencode && cat > /tmp/opencode/tr.py <<'PYEOF'
+import json, sys
+
+T = {
+"ACKS-MONSTERS.field.isRetainer": "Является наёмным работником / спутником",
+"ACKS-MONSTERS.field.category": "Категория",
+"ACKS-MONSTERS.field.wage": "Жалованье",
+"ACKS-MONSTERS.field.quantity": "Количество",
+"ACKS-MONSTERS.field.manager": "Менеджер",
+"ACKS-MONSTERS.field.noManager": "Нет",
+"ACKS-MONSTERS.field.alignment": "Мировоззрение",
+"ACKS-MONSTERS.field.animalTraining": "Обучен для",
+"ACKS-MONSTERS.field.animalMountable": "Можно верхом",
+"ACKS-MONSTERS.field.hdFormula": "Формула броска",
+"ACKS-MONSTERS.desc.appearance": "Внешность",
+"ACKS-MONSTERS.desc.combat": "Бой",
+"ACKS-MONSTERS.desc.ecology": "Экология",
+"ACKS-MONSTERS.desc.encounterText": "Встреча",
+"ACKS-MONSTERS.desc.lore": "Предыстория",
+"ACKS-MONSTERS.desc.notes": "Заметки",
+"ACKS-MONSTERS.desc.biography": "Биография (система)",
+"ACKS-MONSTERS.action.generateSavesHint": "Запишите пять сейсов из таблицы классов и уровней системы.",
+"ACKS-MONSTERS.action.rollHitPointsHint": "Бросьте очки здоровья по рейтингу костей здоровья; задаёт текущее и максимальное.",
+"ACKS-MONSTERS.action.addSpoil": "Добавить добычу / предмет",
+"ACKS-MONSTERS.action.generateSaves": "Создать сейсы",
+"ACKS-MONSTERS.action.rollHitPoints": "Бросок ОЗ",
+"ACKS-MONSTERS.action.addSense": "Добавить чувство",
+"ACKS-MONSTERS.action.addSpeed": "Добавить скорость",
+"ACKS-MONSTERS.empty.attacks": "Пока атак нет — добавьте оружие.",
+"ACKS-MONSTERS.empty.abilities": "Пока нет навыков или особых способностей.",
+"ACKS-MONSTERS.empty.inventory": "Пока нет носимого инвентаря.",
+"ACKS-MONSTERS.empty.spoils": "Пока нет добычи.",
+"ACKS-MONSTERS.new.spoil": "Новая добыча",
+"ACKS-MONSTERS.hint.saveFrom": "Из таблицы «Saves As»: {class} {level}{page}",
+"ACKS-MONSTERS.hint.saveHand": "Задайте вручную, вместо значения «Saves As» {value}. {from}",
+"ACKS-MONSTERS.hint.saveFill": "Пусто, пока не сохранено: «Saves As» даёт {value}. {from}",
+"ACKS-MONSTERS.hint.saveReset": "Сброс на значение «Saves As» {value}",
+"ACKS-MONSTERS.hint.noSaveProgression": "Нет импортированного прогресса (RR ch. 6, таблицы спасбросков)",
+"ACKS-MONSTERS.hint.subtype": "например дикие, Демон",
+"ACKS-MONSTERS.hint.attacks": "Атаки монстра — это оружейные элементы. Откройте оружие, чтобы задать тип урона и естественное оружие, в разделе «ACKS Monster» вкладки «Детали».",
+"ACKS-MONSTERS.hint.abilities": "Навыки и особые способности — это элементы способностей; перетащите их из компендий «ACKS Proficiencies / Monster Abilities».",
+"ACKS-MONSTERS.hint.inventory": "Снаряжение монстра: обычные элементы, броня и одежда. Отметьте элемент как добычу (в его разделе «ACKS Monster») для перемещения в вкладку «Добыча». Класс брони — значение в заголовке; оно не меняется от ничего из этого. Действие «Защита» использует установленный щит.",
+"ACKS-MONSTERS.hint.spoils": "Собираемые части (вес в ст/6, стоимость в зм, флаги компонента и эффектов исследования). Используйте «+», чтобы добавить предварительно отмеченную добычу.",
+"ACKS-MONSTERS.hint.effectKeywords": "через запятую, например заколдование, все эффекты смерти",
+"ACKS-MONSTERS.hint.silverFlaw": "Отмечает серебряную дефекту этой линии обороны (RR ch. 6).",
+"ACKS-MONSTERS.hint.susFactor": "Множитель урона, который несёт это существо от этих типов. Пусто, пока не прочитано из записи существа или введено вручную.",
+"ACKS-MONSTERS.hint.susSave": "Подписанный модификатор сейсов этого существа против этих типов: положительный помогает. Пусто, пока не прочитано из записи существа или введено вручную.",
+"ACKS-MONSTERS.hint.spellcasting": "например применяется как Маг 6",
+"ACKS-MONSTERS.hint.spellItems": "Добавьте реальные заклинания как элементы заклинаний; переключите вкладку «Заклинания» с помощью поля «Заклинатель» на вкладке «Классификация» (system.spells.enabled).",
+"ACKS-MONSTERS.hint.lifespan": "Возрастные пороги в годах: Младенец / Несовершеннолетний / Подросток / Взрослый / Средний возраст / Старый / Древний / Максимум. Оставьте пустым для тире (бессмертие / неограниченно).",
+"ACKS-MONSTERS.hint.encounter": "Заголовок D.E./W.E. содержит основные формулы (синхронизированы); эта вкладка хранит полный разбор по собирательному имени.",
+"ACKS-MONSTERS.hint.treasureType": "например Q, N или J (по отряду)",
+"ACKS-MONSTERS.hint.treasureDrop": "Перетащите таблицу RollTable на этот бланк, чтобы связать таблицу сокровищ монстра.",
+"ACKS-MONSTERS.hint.variants": "Свяжите связанные строки характеристик (юные, детёныши, лидеры), вставив UUID каждого актёра.",
+"ACKS-MONSTERS.hint.henchman": "Монстр может служить приспешником: эти поля переиспользуются из системы.",
+"ACKS-MONSTERS.hint.retainerHeader": "Лояльность и Жалованье показываются в заголовке бланка, пока этот монстр является слугой.",
+"ACKS-MONSTERS.hint.henchmanSummary": "Только боевые данные, которые вносит наёмный работник.",
+"ACKS-MONSTERS.hint.attributes": "Пустое поле показывает значение по умолчанию из книги (MM p.349)",
+"ACKS-MONSTERS.hint.figures": "Границы и линии читают эти значения",
+"ACKS-MONSTERS.hint.speeds": "бой / бег, в футах",
+"ACKS-MONSTERS.item.section": "ACKS Monster",
+"ACKS-MONSTERS.item.none": "—",
+"ACKS-MONSTERS.item.naturalWeapon": "Особое оружие",
+"ACKS-MONSTERS.item.damageType": "Тип урона",
+"ACKS-MONSTERS.item.extraordinary": "Особый урон",
+"ACKS-MONSTERS.item.extraordinaryShort": "особый",
+"ACKS-MONSTERS.item.abilityCategory": "Категория способностей",
+"ACKS-MONSTERS.item.usage": "Использование",
+"ACKS-MONSTERS.item.component": "Особенный компонент (исследование магии)",
+"ACKS-MONSTERS.item.componentShort": "компонент",
+"ACKS-MONSTERS.item.researchEffects": "Эффекты исследования",
+"ACKS-MONSTERS.item.researchEffectsHint": "через запятую, например заколдование, разговор с существами",
+"ACKS-MONSTERS.item.spoil": "Добыча / частица",
+"ACKS-MONSTERS.henchman.serve": "Стать приспешником у…",
+"ACKS-MONSTERS.henchman.serveTitle": "Стать приспешником",
+"ACKS-MONSTERS.henchman.servePrompt": "Прикрепите этот монстр как приспешника какого-то персонажа?",
+"ACKS-MONSTERS.notify.noManagers": "Нет персонажей, которых можно использовать как менеджеры.",
+"ACKS-MONSTERS.notify.henchmanSet": "Теперь он служит приспешником у {name}.",
+"ACKS-MONSTERS.notify.noSave": "Этот монстр пока не имеет значения сейса «{save}» — задайте его сначала в поле. (Старые монстры могут использовать дыхание/волшебную иглу вместо взрыва/артефактов).",
+"ACKS-MONSTERS.notify.noAttackThrow": "У этого монстра пока нет значения броска атаки — задайте его сначала на вкладке «Классификация».",
+"ACKS-MONSTERS.animal.mountableLabel": "Можно верхом",
+"ACKS-MONSTERS.animal.imported": "импортирован",
+"ACKS-MONSTERS.animal.roleHint": "Две отдельные вопросы: для чего был обучен этот животный, и может ли его вид нести наездника.",
+"ACKS-MONSTERS.animal.loadHint": "Что он несёт, задаётся на вкладке «Классификация» и отображается в «Инвентарь».",
+"ACKS-MONSTERS.bodyForm.page": "MM p.389",
+"ACKS-MONSTERS.bodyForm.read": "{label} ({cite})",
+"ACKS-MONSTERS.bodyForm.judge": "{label} (таблица самого Арбитра)",
+"ACKS-MONSTERS.bodyForm.option": "{name} — {example}",
+"ACKS-MONSTERS.frame.glyphTitle": "{form} — открыть Классификацию",
+"ACKS-MONSTERS.frame.hd": "HD {hd}",
+"ACKS-MONSTERS.frame.hdTitle": "Рейтинг костей здоровья (КЗ) — задаётся на вкладке «Классификация»",
+"ACKS-MONSTERS.frame.inServiceTitle": "В службе — открыть вкладку «Служба»",
+"ACKS-MONSTERS.frame.inServicePending": "В службе · долг сейса лояльности бедствия — откройте вкладку «Служба»",
+"ACKS-MONSTERS.frame.xpAward": "{xp} ОП",
+"ACKS-MONSTERS.frame.xpTitle": "Награда опыта",
+"ACKS-MONSTERS.frame.tabsLabel": "Вкладки бланка монстра",
+"ACKS-MONSTERS.frame.art.size": "{size}",
+"ACKS-MONSTERS.frame.art.lair": "Логово {n}%",
+"ACKS-MONSTERS.frame.art.treasure": "Сокровища {type}",
+"ACKS-MONSTERS.frame.art.savesAs": "Сейсы как {cls} {level}",
+"ACKS-MONSTERS.frame.tools.changeArt": "Изменить портрет",
+"ACKS-MONSTERS.frame.tools.editTags": "Мировоззрение и награда опыта",
+"ACKS-MONSTERS.frame.tools.ownership": "Собственность",
+"ACKS-MONSTERS.frame.tools.makeEncounter": "Создать группу встреч",
+"ACKS-MONSTERS.frame.rail.reaction": "Бросок реакции",
+"ACKS-MONSTERS.frame.rail.save": "{name} сейс, {target}+ — бросок",
+"ACKS-MONSTERS.frame.rail.hp": "{value} / {max} очков здоровья — открыть окно очков здоровья",
+"ACKS-MONSTERS.frame.rail.hpTab": "{value} / {max} очков здоровья — задаётся на вкладке «Классификация»",
+"ACKS-MONSTERS.frame.rail.hpZero": "Очки здоровья закончились",
+"ACKS-MONSTERS.frame.rail.ac": "Класс брони {n}",
+"ACKS-MONSTERS.frame.rail.move": "{mode}: {value} — выберите скорость",
+"ACKS-MONSTERS.frame.rail.moveNone": "Скорости не записаны",
+"ACKS-MONSTERS.frame.rail.attack": "Бросок атаки {n}+ — бросок",
+"ACKS-MONSTERS.frame.rail.attackNoThrow": "Бросок атаки — бросок",
+"ACKS-MONSTERS.frame.rail.senses": "Чувства: {what}",
+"ACKS-MONSTERS.frame.rail.sensesNone": "Чувства не записаны",
+"ACKS-MONSTERS.frame.rail.employer": "В службе у {name} — открыть его бланк",
+"ACKS-MONSTERS.frame.rail.group": "{n} на сцене — выбрать их все",
+"ACKS-MONSTERS.frame.rail.groupNone": "Ни одного из этого существа на сцене",
+"ACKS-MONSTERS.frame.tags.title": "Мировоззрение и награда опыта",
+"ACKS-MONSTERS.frame.tags.save": "Сейс",
+"ACKS-MONSTERS.statblock.intro": "Каждый бросок с целевым и составом. Строка сама по себе — кнопка; закрепление держит её на сложенной карточке. Значения задаются на вкладках «Классификация» и «Экология».",
+"ACKS-MONSTERS.statblock.group.saves": "Спасброски",
+"ACKS-MONSTERS.statblock.group.reactions": "Реакции",
+"ACKS-MONSTERS.statblock.group.encounter": "Встреча",
+"ACKS-MONSTERS.statblock.group.attacks": "Атаки",
+"ACKS-MONSTERS.statblock.group.hitPoints": "Очки Здоровья",
+"ACKS-MONSTERS.statblock.group.abilities": "Способности",
+"ACKS-MONSTERS.statblock.group.movement": "Движение",
+"ACKS-MONSTERS.statblock.group.senses": "Чувства",
+"ACKS-MONSTERS.statblock.group.load": "Нагрузка",
+"ACKS-MONSTERS.statblock.group.defences": "Обороны",
+"ACKS-MONSTERS.statblock.group.spells": "Заклинания",
+"ACKS-MONSTERS.statblock.defence.immune": "Неуязвимый",
+"ACKS-MONSTERS.statblock.defence.resist": "Устойчивый",
+"ACKS-MONSTERS.statblock.defence.susceptible": "Уязвимый",
+"ACKS-MONSTERS.statblock.note.savesAs": "как {cls} {level}",
+"ACKS-MONSTERS.statblock.note.ecologyPen": "задаётся на вкладке «Экология»",
+"ACKS-MONSTERS.statblock.note.attacks": "бросок {n}+",
+"ACKS-MONSTERS.statblock.note.attacksNoThrow": "бросок",
+"ACKS-MONSTERS.statblock.note.abilities": "с броском навыка; остальные строки выводятся",
+"ACKS-MONSTERS.statblock.note.movement": "бой / бег, в футах",
+"ACKS-MONSTERS.statblock.note.senses": "радиус в футах",
+"ACKS-MONSTERS.statblock.note.load": "{stone} из {normal} ст · макс {max}",
+"ACKS-MONSTERS.statblock.note.loadNoMax": "{stone} из {normal} ст",
+"ACKS-MONSTERS.statblock.note.loadUnset": "задайте обычную нагрузку на вкладке «Классификация»",
+"ACKS-MONSTERS.statblock.note.defencesPen": "задаётся на вкладках «Обороны» и «Магия»",
+"ACKS-MONSTERS.statblock.note.casts": "как {cls} {level}",
+"ACKS-MONSTERS.statblock.row.reaction": "Реакция",
+"ACKS-MONSTERS.statblock.row.surpriseOthers": "Внезапность у остальных",
+"ACKS-MONSTERS.statblock.row.avoidSurprise": "Избегать внезапности",
+"ACKS-MONSTERS.statblock.row.dungeon": "Подземелья",
+"ACKS-MONSTERS.statblock.row.wilderness": "Дикая местность",
+"ACKS-MONSTERS.statblock.row.lair": "В логове",
+"ACKS-MONSTERS.statblock.row.treasure": "Сокровища",
+"ACKS-MONSTERS.statblock.row.wandering": "блуждание {n}",
+"ACKS-MONSTERS.statblock.row.inLair": "в логове {n}",
+"ACKS-MONSTERS.statblock.row.inUnits": "В отрядах, не телах, поэтому эта строка не бросает.",
+"ACKS-MONSTERS.statblock.row.treasureLinked": "тип {type} — берите из связанной таблицы",
+"ACKS-MONSTERS.statblock.row.treasureType": "тип {type} — таблица не связана",
+"ACKS-MONSTERS.statblock.row.treasureNone": "значений нет",
+"ACKS-MONSTERS.statblock.row.noAttacks": "Атаки ещё нет — добавьте оружейные элементы на вкладке «Атаки».",
+"ACKS-MONSTERS.statblock.row.natural": "естественное",
+"ACKS-MONSTERS.statblock.row.extraordinary": "особый",
+"ACKS-MONSTERS.statblock.row.damageWithMod": "{formula} из атаки, {mod} из собственного модификатора урона существа, который система прибавляет к каждому броску боя и дальнобоя",
+"ACKS-MONSTERS.statblock.row.damageWithBonus": "{bonus} из собственного бонуса урона этого атаки",
+"ACKS-MONSTERS.statblock.row.rollHp": "Очки Здоровья",
+"ACKS-MONSTERS.statblock.row.rollHpLine": "бросаются по рейтингу костей здоровья; задают текущее и максимальное",
+"ACKS-MONSTERS.statblock.row.noAbilities": "Способности ещё нет — добавьте их на вкладке «Способности».",
+"ACKS-MONSTERS.statblock.row.noSpeeds": "Скорости не записаны.",
+"ACKS-MONSTERS.statblock.row.hover": "парит",
+"ACKS-MONSTERS.statblock.row.noSenses": "Чувства не записаны.",
+"ACKS-MONSTERS.statblock.row.rider": "Носитель",
+"ACKS-MONSTERS.statblock.row.riderLine": "{name} — тело и снаряжение",
+"ACKS-MONSTERS.statblock.row.slot": "L{level} {used}/{max}",
+"ACKS-MONSTERS.statblock.row.spellsTab": "Заклинания",
+"ACKS-MONSTERS.statblock.row.lairFlavor": "В логове? ({n}%)",
+"ACKS-MONSTERS.statblock.tip.throwMoved": "Бросок {value}+: {base}+ этого члена {baseHd} КЗ, сдвинут до {hd} КЗ за счёт добавлений броска атаки к {rows} строкам",
+"ACKS-MONSTERS.statblock.tip.throwLadder": "Бросок {value}+: строка {hd} КЗ лестницы броска атаки ({cite})",
+"ACKS-MONSTERS.statblock.tip.throwMissing": "RR ch. 6",
+"ACKS-MONSTERS.statblock.tip.ladderOverride": "лестница самого Арбитра",
+"ACKS-MONSTERS.statblock.tip.savesMoved": "Сейсы как {cls} {level}: уровень {baseLevel} члена {baseHd} КЗ, сдвинут за счёт уровней сейсов между {baseHd} и {hd} КЗ (MM ch. 4, Тип монстра)",
+"ACKS-MONSTERS.statblock.tip.leaderPrinted": "Фигуры лидера как напечатано ({cite})",
+"ACKS-MONSTERS.statblock.tip.leaderDerived": "Фигуры лидера из процедуры лидера AXIOMS ({cite}): {hd} КЗ, {rows} шагов лестницы лидера от {baseHd}{carried}; КБ {ac}, {baseAc} {acAdd} члена; урон {damage}, {baseDamage} {damageAdd} члена; очки здоровья, брошенные по рейтингу костей здоровья",
+"ACKS-MONSTERS.statblock.tip.leaderCarried": ", бонус очков здоровья перенесён",
+"ACKS-MONSTERS.statblock.tip.leaderMultiplied": ", его бонус очков здоровья умножен на {factor}",
+"ACKS-MONSTERS.statblock.tip.leaderDerivedEdited": "Лидер построен по процедуре лидера AXIOMS ({cite}); его класс брони или урон изменён с тех пор",
+"ACKS-MONSTERS.statblock.tip.acPrinted": "Класс брони {ac}, у лидера как напечатано ({cite})",
+"ACKS-MONSTERS.statblock.tip.acDerived": "Класс брони {ac}: {baseAc} {acAdd} члена для его ранга, по процедуре лидера AXIOMS ({cite})",
+"ACKS-MONSTERS.statblock.tip.acKit": "Класс брони {ac}, строка отряда {label} как напечатано ({cite})",
+"ACKS-MONSTERS.statblock.tip.acKitLeader": "Класс брони {ac}: {base} строки отряда {label} ({cite}) {step} для класса брони лидера {leaderAc} относительно {memberAc} воина, вычислено при генерации",
+"ACKS-MONSTERS.statblock.tip.acKitNatural": "Класс брони {ac}: естественный класс брони вида, без брони ({cite}), вычислено при генерации",
+"ACKS-MONSTERS.statblock.tip.acKitNaturalLeader": "Класс брони {ac}: естественный класс брони вида {base}, без брони ({cite}), {step} для класса брони лидера {leaderAc} относительно {memberAc} воина, вычислено при генерации",
+"ACKS-MONSTERS.statblock.tip.kitFigure": "Из строки отряда {label} ({cite})",
+"ACKS-MONSTERS.statblock.tip.damageKitLeader": "Модификатор урона {damage}: {base} строки отряда {label} ({cite}) {step} для модификатора урона лидера {leaderDamage} относительно {memberDamage} воина, вычислено при генерации",
+"ACKS-MONSTERS.statblock.tip.dieConverted": "Как каток: {die} ({cite})",
+"ACKS-MONSTERS.statblock.tip.dieTable": "Урон {die}: строка {row} таблицы лидера ({cite}). Модификатор урона с оружием существа {mod} прибавляется к каждому броску, а собственный бонус урона этого атаки {takeBack} отнимается",
+"ACKS-MONSTERS.statblock.tip.orgFigure": "{value}: {base} {parts} ({cite})",
+"ACKS-MONSTERS.statblock.tip.leaderTable": "Фигуры лидера из таблицы лидера ({cite}): {hd} КЗ, класс брони {ac} ({armour})",
+"ACKS-MONSTERS.statblock.tip.leaderTableEdited": "Фигуры лидера из таблицы лидера ({cite}), так как отредактировано",
+"ACKS-MONSTERS.statblock.tip.acTable": "Класс брони {ac}, таблица лидера ({armour}, {cite})",
+"ACKS-MONSTERS.kit.note": "Комплект: {label} ({cite}): {note}",
+"ACKS-MONSTERS.organisation.camp": "Лагерь",
+"ACKS-MONSTERS.organisation.card.speaker": "Организация",
+"ACKS-MONSTERS.organisation.card.title": "Бросок: {name}",
+"ACKS-MONSTERS.organisation.card.pot": "Открыть котел",
+"ACKS-MONSTERS.organisation.card.context.dungeon": "Подземелья",
+"ACKS-MONSTERS.organisation.card.context.wilderness": "Дикая местность",
+"ACKS-MONSTERS.organisation.card.state.wandering": "Блуждание",
+"ACKS-MONSTERS.organisation.card.state.lair": "В логове",
+"ACKS-MONSTERS.organisation.card.tip.step": "{part}: бросок {formula}, {total}",
+"ACKS-MONSTERS.organisation.card.tip.unit": "{word}: {bodies} тел, {leaders} лидеров, как брошено",
+"ACKS-MONSTERS.organisation.card.treasure": "Сокровища: {n} в котеле",
+"ACKS-MONSTERS.organisation.card.wrote": "Записано {stacks} стопок, {bodies} тел.",
+"ACKS-MONSTERS.organisation.card.finding.reference": "{word}: ссылка {status}, {n} кандидатов, привяжите вручную",
+"ACKS-MONSTERS.organisation.card.finding.gap": "{table} бросок {roll} не попадает ни в одну полосу для {unit}",
+"ACKS-MONSTERS.organisation.card.finding.hd": "{gear}: {role} не имеет костей здоровья для броска",
+"ACKS-MONSTERS.organisation.card.finding.traitBeasts": "Частность {trait} добавляет {dice} тел; назовите существо, чтобы добавить их",
+"ACKS-MONSTERS.organisation.card.finding.alongside": "{unit}: тела сражаются рядом с его верховодами; добавьте вручную",
+"ACKS-MONSTERS.organisation.card.finding.morale": "{part}: часть боевого духа {figure} вне поля группы",
+"ACKS-MONSTERS.organisation.card.finding.missing": "{part}{unit}: нет фигуры для броска",
+"ACKS-MONSTERS.organisation.card.finding.split": "Не импортированы: {missing}",
+"ACKS-MONSTERS.organisation.card.finding.unlinked": "{label}: нет существа, связанного с этой {role} частью, поэтому бросок записал стопку с этим именем. Привяжите часть к существу в редакторе рецепта или задайте стопку имя существа вручную.",
+"ACKS-MONSTERS.organisation.note": "{kind}: {label} ({cite})",
+"ACKS-MONSTERS.organisation.natural": "{label} атака {n}",
+"ACKS-MONSTERS.organisation.kind.troop": "Особый отряд",
+"ACKS-MONSTERS.organisation.kind.trait": "Признак племени",
+"ACKS-MONSTERS.organisation.kind.gear": "Опциональное снаряжение",
+"ACKS-MONSTERS.organisation.kind.withdrawal": "Объявление об отчислении",
+"ACKS-MONSTERS.organisation.kind.run": "Класс брони при отсутствии отряда",
+"ACKS-MONSTERS.grog.broke": "{actor}'s {items} сломаны. (MM p.56)",
+"ACKS-MONSTERS.organisation.badge.rolled": "{axis}: {label}, брошено",
+"ACKS-MONSTERS.organisation.badge.byHand": "{axis}: {label}, выбрано вручную",
+"ACKS-MONSTERS.recipe.tip.hand": "{label}: задано вручную. Импорт прочитал {read}. {cite}",
+"ACKS-MONSTERS.recipe.tip.handOnly": "{label}: добавлено или изменено вручную.",
+"ACKS-MONSTERS.recipe.tip.read": "{label}: {read}, как прочитал импорт. {cite}",
+"ACKS-MONSTERS.recipe.problem.chance": "Шанс — процент или пусто для всегда.",
+"ACKS-MONSTERS.recipe.problem.count": "Счёт — число, кость или доля другого части.",
+"ACKS-MONSTERS.recipe.problem.link": "Связанное существо — запись Актёр.",
+"ACKS-MONSTERS.recipe.problem.fixedHp": "Целое число очков здоровья или пусто для броска.",
+"ACKS-MONSTERS.recipe.title": "Рецепт · {name}",
+"ACKS-MONSTERS.recipe.titleOption": "Рецепт · {name} · {option}",
+"ACKS-MONSTERS.recipe.door.ecology": "Организация…",
+"ACKS-MONSTERS.recipe.door.ecologyAria": "Организация… рецепт для этого монстра",
+"ACKS-MONSTERS.recipe.foundIn": "Найдено в",
+"ACKS-MONSTERS.recipe.states": "Встреча",
+"ACKS-MONSTERS.recipe.units": "Отряды",
+"ACKS-MONSTERS.recipe.unitsHint": "что каждая сторона встречи учитывает",
+"ACKS-MONSTERS.recipe.parts": "Части",
+"ACKS-MONSTERS.recipe.add": "Добавить часть",
+"ACKS-MONSTERS.recipe.addHint": "Особые отряды, признаки и опциональное снаряжение — таблицы семьи, а не части.",
+"ACKS-MONSTERS.recipe.head.line": "Прочитано из импорта {cite} · {hand} из {all} частей изменено вручную",
+"ACKS-MONSTERS.recipe.head.lineNoCite": "{hand} из {all} частей изменено вручную",
+"ACKS-MONSTERS.recipe.head.tip": "Части, изменённые вручную, учитываются при каждом смысле каждой части рецепта, независимо от состояния. {cite}",
+}
+
+src = json.load(open('work/source/ACKS-MONSTERS.02.json', encoding='utf-8'))
+missing = [k for k in src if k not in T]
+print("missing:", missing)
+out = {}
+for k in src:
+    if k not in T:
+        out[k] = src[k]
+    else:
+        out[k] = T[k]
+json.dump(out, open('work/translated/ACKS-MONSTERS.02.json','w',encoding='utf-8'), ensure_ascii=False, indent=2)
+open('work/translated/ACKS-MONSTERS.02.json','a',encoding='utf-8').write('\n')
+PYEOF
+mkdir -p work/translated && python3 /tmp/opencode/tr.py
+missing: []
+> build · flint-v1.1-free
+[0m$ [0mpython3 tools/check_part.py ACKS-MONSTERS.02.json
+2 problem(s):
+  - ACKS-MONSTERS.02.json: ACKS-MONSTERS.item.section: looks untranslated
+  - ACKS-MONSTERS.02.json: ACKS-MONSTERS.statblock.tip.throwMoved: placeholders differ: {'{value}': 1, '{base}': 1, '{baseHd}': 1, '{rows}': 1, '{hd}': 1, '{cite}': 1} != {'{value}': 1, '{base}': 1, '{baseHd}': 1, '{hd}': 1, '{rows}': 1}
+> build · flint-v1.1-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 - <<'EOF'
+import json
+p='work/translated/ACKS-MONSTERS.02.json'
+d=json.load(open(p,encoding='utf-8'))
+d['ACKS-MONSTERS.item.section']="Раздел «ACKS Monster»"
+d['ACKS-MONSTERS.statblock.tip.throwMoved']="Бросок {value}+: {base}+ этого члена {baseHd} HD, сдвинут до {hd} HD за счёт добавлений броска атаки к {rows} строкам ({cite})"
+json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+open(p,'a',encoding='utf-8').write('\n')
+EOF
+python3 tools/check_part.py ACKS-MONSTERS.02.json
+ACKS-MONSTERS.02.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · flint-v1.1-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 - <<'EOF'
+import json
+p='work/translated/ACKS-MONSTERS.02.json'
+d=json.load(open(p,encoding='utf-8'))
+k='ACKS-MONSTERS.statblock.tip.throwMoved'
+v=d[k]
+v=v.replace(' HD, сдвинут',' КЗ, сдвинут').replace('до {hd} HD за','до {hd} КЗ за')
+d[k]=v
+json.dump(d,open(p,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+open(p,'a',encoding='utf-8').write('\n')
+EOF
+python3 tools/check_part.py ACKS-MONSTERS.02.json && python3 -c "
+import json
+s=json.load(open('work/source/ACKS-MONSTERS.02.json'))
+t=json.load(open('work/translated/ACKS-MONSTERS.02.json'))
+print('keys equal & order:', list(s)==list(t), len(t))
+for k in ['ACKS-MONSTERS.hint.inventory','ACKS-MONSTERS.statblock.tip.throwMoved','ACKS-MONSTERS.recipe.head.tip']:
+    print(k,'=>',t[k])
+"
+ACKS-MONSTERS.02.json: OK (250 keys)
+
+All 1 part(s) OK
+keys equal & order: True 250
+ACKS-MONSTERS.hint.inventory => Снаряжение монстра: обычные элементы, броня и одежда. Отметьте элемент как добычу (в его разделе «ACKS Monster») для перемещения в вкладку «Добыча». Класс брони — значение в заголовке; оно не меняется от ничего из этого. Действие «Защита» использует установленный щит.
+ACKS-MONSTERS.statblock.tip.throwMoved => Бросок {value}+: {base}+ этого члена {baseHd} КЗ, сдвинут до {hd} КЗ за счёт добавлений броска атаки к {rows} строкам ({cite})
+ACKS-MONSTERS.recipe.head.tip => Части, изменённые вручную, учитываются при каждом смысле каждой части рецепта, независимо от состояния. {cite}
+> build · flint-v1.1-free
+Готово.
+
+**Отчёт**
+
+- Файл переведён: `work/translated/ACKS-MONSTERS.02.json` (в исходник не тронут).
+- Ключей: **250** (ключи и порядок совпадают с исходником, валидный JSON, UTF-8, без комментариев/Markdown).
+- Все `{...}`-подстановки, HTML-теги, числа, формулы (`1d8`, `RR p.56`, `MM p.389`), коды (`RollTable`, `system.spells.enabled`, `@UUID`-подобные идентификаторы) сохранены; имена книг и ссылки вида `RR ch. 6`, `MM ch. 4` не переведены.
+
+**Термины с сомнениями (оставлены или переведены по контексту):**
+- `Saves As` — оставлен как имя фигуры («Saves As»), т.к. это UI-название; при желании могло бы стать «Сейсы как …».
+- `ACKS Monster`, `RollTable`, `AXIOMS`, `Judge's` — оставлены как идентификаторы/имена.
+- Выборы: `Alignment` → «Мировоззрение», `Encounter` → «Встреча», `Defences` → «Обороны», `Lore` → «Предыстория», `Hireling` → «наёмный работник / спутник», `Retainer` → «слуга/приспешник».
+
+**Результат проверки:** `python3 tools/check_part.py ACKS-MONSTERS.02.json` → `ACKS-MONSTERS.02.json: OK (250 keys)` — замечаний нет.

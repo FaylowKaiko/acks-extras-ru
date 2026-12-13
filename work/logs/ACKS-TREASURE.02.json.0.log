@@ -1,0 +1,54 @@
+[0m
+> build · iceman-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-TREASURE.02.json 
+> build · iceman-free
+[0m$ [0mcat > /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-TREASURE.02.json << 'JSON'
+{
+  "ACKS-TREASURE.tip.memberSpeed": "{name} перемещается на {n} фт. с текущей нагрузкой: темп этого участника в списке группы ({cite})",
+  "ACKS-TREASURE.tip.memberLoad": "Переносится {load} ст. из {cap} ст. грузоподъёмности: нагрузка {name} относительно максимума ({cite})",
+  "ACKS-TREASURE.tip.partyMoves": "Самый медленный из учитываемых участников при текущей нагрузке каждого ({cite})",
+  "ACKS-TREASURE.tip.leftoverPart": "{name}: {why}",
+  "ACKS-TREASURE.grab.done": "Быстрый разбор: взято {n}. Группа движется со скоростью {speed} фт.",
+  "ACKS-TREASURE.grab.leftover": "Никому не подошло и остаётся в общей куче: {names}.",
+  "ACKS-TREASURE.grab.takesNothing": "Ничего не берут: {who}.",
+  "ACKS-TREASURE.grab.excluded": "{name} ({why})",
+  "ACKS-TREASURE.grab.why.noDocument": "нет бланка для переноски груза",
+  "ACKS-TREASURE.grab.why.casualty": "выбыл",
+  "ACKS-TREASURE.grab.why.noCapacity": "грузоподъёмность не указана",
+  "ACKS-TREASURE.grab.why.noLoad": "нагрузка не указана",
+  "ACKS-TREASURE.grab.why.noFigure": "нет значения темпа",
+  "ACKS-TREASURE.grab.code.tooHeavy": "тяжелее, чем может вынести любой участник",
+  "ACKS-TREASURE.grab.code.noRoom": "нет свободного места",
+  "ACKS-TREASURE.grab.code.failed": "не удалось передать",
+  "ACKS-TREASURE.refuse.noParty": "У этой кучи нет группы для дележа.",
+  "ACKS-TREASURE.refuse.nothingToGrab": "Нет перевёрнутых предметов, которые можно взять.",
+  "ACKS-TREASURE.refuse.notAuthorized": "Только Арбитр или пользователь, владеющий всеми участниками группы, может разделить эту кучу.",
+  "ACKS-TREASURE.refuse.noGm": "Нет подключённого Арбитра, чтобы переместить карты кучи.",
+  "ACKS-TREASURE.refuse.lairUnmet": "Не отмечена встреча в логове, поэтому только Арбитр может раздать этот список.",
+  "ACKS-TREASURE.hoard.coin.cp": "Медь",
+  "ACKS-TREASURE.hoard.coin.sp": "Серебро",
+  "ACKS-TREASURE.hoard.coin.ep": "Электрум",
+  "ACKS-TREASURE.hoard.coin.gp": "Золото",
+  "ACKS-TREASURE.hoard.coin.pp": "Платина"
+}
+JSON
+
+(no output, exit code 0)
+> build · iceman-free
+[0m$ [0mpython3 tools/check_part.py ACKS-TREASURE.02.json
+ACKS-TREASURE.02.json: OK (26 keys)
+
+All 1 part(s) OK
+> build · iceman-free
+**Файл:** `work/translated/ACKS-TREASURE.02.json` (из `work/source/ACKS-TREASURE.02.json`)
+
+**Ключей:** 26
+
+**Сомнительные места:**
+- `refuse.nothingToGrab` — «turned» переведено как «перевёрнутых» (по контексту карточек добычи); если в UI это другой статус, формулировку стоит уточнить.
+- `refuse.notAuthorized` — «seat» передано как «пользователь, владеющий…» (контекст прав/владения в Foundry).
+- Сокращения единиц: `ft` → `фт.`, `st` → `ст.` (компактно и нейтрально для любого числа).
+
+**Проверка:** `python3 tools/check_part.py ACKS-TREASURE.02.json` → `ACKS-TREASURE.02.json: OK (26 keys)` / `All 1 part(s) OK`

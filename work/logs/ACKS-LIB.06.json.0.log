@@ -1,0 +1,158 @@
+[0m
+> build · flint-v1.1-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-LIB.06.json 
+> build · flint-v1.1-free
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+> build · flint-v1.1-free
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-LIB.06.json 
+> build · flint-v1.1-free
+[0m→ [0mRead work/glossary.tsv 
+> build · flint-v1.1-free
+[0m→ [0mRead tools/check_part.py 
+> build · flint-v1.1-free
+Now I'll write a script that loads the source JSON and applies a full translation map (key = English string, value = Russian translation).
+[0m← [0mWrite /tmp/opencode/tr.py
+Wrote file successfully: /tmp/opencode/tr.py
+> build · flint-v1.1-free
+[0m$ [0mpython3 /tmp/opencode/tr.py
+File "/tmp/opencode/tr.py", line 221
+    'Until the bearer's next turn ends': 'До конца следующего хода обладателя',
+                                                                             ^
+SyntaxError: unterminated string literal (detected at line 221)
+> build · flint-v1.1-free
+[0m$ [0mgrep -n "bearer's\|target's\|Judge's\|monster's\|spell}'s\|{target}'s\|{attacker}'s\|weapon's\|follower's\|{spell}'s\|{name}: {spell}" /tmp/opencode/tr.py
+22:    "Judge's call": 'Решение Арбитра',
+27:    "Put the target's hit points back to what they were before this hit.": 'Верните очки здоровья цели к тому, какими они были до этого попадания.',
+30:    "{defense} meets this damage and is the Judge's to apply by hand ({cite})": '{defense} встречает этот урон, и применить его вручную должен Арбитр ({cite})',
+33:    "This hit is the Judge's to apply by hand.": 'Это попадание применяется Арбитром вручную.',
+47:    "{target}'s own armour class": 'Класс брони {target}',
+51:    "{target} is under {spell}'s ward, and {attacker} is within its scope.": '{target} под защитой от {spell}, и {attacker} в пределах её действия.',
+52:    "{target} is under {spell}'s ward, and {attacker} is within its scope. {attacker}'s save target ({save}): {number}.": '{target} под защитой от {spell}, и {attacker} в пределах её действия. У {attacker} цель для спасброска ({save}): {number}.',
+53:    "{name}: {spell}'s saving-throw figure depends on what is resisted and is left out.": "{name}: фигура спасброска {spell} зависит от того, что устойчиво, и не включается.",
+56:    "{name}, saving throw: {spell}'s figure ({value}) cannot be told to apply to this throw and is left out.": "{name}, спасбросок: фигура {spell} ({value}) не может быть определена как применимая к этому броску и не включается.",
+102:    "the follower's favourites": 'фавориты следователя',
+221:    'Until the bearer's next turn ends': 'До конца следующего хода обладателя',
+222:    'Until the bearer's following turn begins': 'До начала следующего хода обладателя',
+> build · flint-v1.1-free
+[0m$ [0mgrep -n "'[^']*'[^:]*'" /tmp/opencode/tr.py | grep -n "bearer's\|natural\|monster's\|weapon's\|target's\|Judge's\|spell}'s"
+14:22:    "Judge's call": 'Решение Арбитра',
+19:27:    "Put the target's hit points back to what they were before this hit.": 'Верните очки здоровья цели к тому, какими они были до этого попадания.',
+22:30:    "{defense} meets this damage and is the Judge's to apply by hand ({cite})": '{defense} встречает этот урон, и применить его вручную должен Арбитр ({cite})',
+24:33:    "This hit is the Judge's to apply by hand.": 'Это попадание применяется Арбитром вручную.',
+38:51:    "{target} is under {spell}'s ward, and {attacker} is within its scope.": '{target} под защитой от {spell}, и {attacker} в пределах её действия.',
+59:77:    'Natural {natural}{terms} = {total}': 'Естественный {natural}{terms} = {total}',
+60:78:    'The natural {natural} decided it, not the total (RR p. 10).': 'Естественный {natural} решил это, а не сумма (RR p. 10).',
+203:221:    'Until the bearer's next turn ends': 'До конца следующего хода обладателя',
+204:222:    'Until the bearer's following turn begins': 'До начала следующего хода обладателя',
+> build · flint-v1.1-free
+[0m$ [0mgrep -n "'[^']*'[^{]*'" /tmp/opencode/tr.py | grep "bearer's\|natural {natural}\|monster's\|weapon's"
+78:    'The natural {natural} decided it, not the total (RR p. 10).': 'Естественный {natural} решил это, а не сумма (RR p. 10).',
+221:    'Until the bearer's next turn ends': 'До конца следующего хода обладателя',
+222:    'Until the bearer's following turn begins': 'До начала следующего хода обладателя',
+> build · flint-v1.1-free
+[0m$ [0mgrep -n "bearer'\|weapon's\|monster's" /tmp/opencode/tr.py
+221:    'Until the bearer's next turn ends': 'До конца следующего хода обладателя',
+222:    'Until the bearer's following turn begins': 'До начала следующего хода обладателя',
+> build · flint-v1.1-free
+[0m$ [0mgrep -n "At the start of\|At the end of\|Damage die set\|Roll number appearing" /tmp/opencode/tr.py
+70:    'Damage die set by hand on this card, in place of the weapon\'s.': 'Кость урона установлена вручную на этом бланке вместо кости оружия.',
+126:    'Roll number appearing · {where} · {formula}, as this monster\'s sheet stores it': 'Номер, появляющийся · {where} · {formula}, как хранится на бланке этого монстра',
+228:    'At the start of the bearer\'s turn': 'В начале хода обладателя',
+229:    'At the end of the bearer\'s turn': 'В конце хода обладателя',
+> build · flint-v1.1-free
+[0m$ [0mcd /tmp/opencode && python3 - <<'EOF'
+import re
+p='tr.py'
+s=open(p,encoding='utf-8').read()
+s=s.replace("    'The natural {natural} decided it, not the total (RR p. 10).':", '    "The natural {natural} decided it, not the total (RR p. 10).":')
+s=s.replace("    'Until the bearer's next turn ends':", '    "Until the bearer's next turn ends":')
+s=s.replace("    'Until the bearer's following turn begins':", '    "Until the bearer's following turn begins":')
+open(p,'w',encoding='utf-8').write(s)
+EOF
+python3 /tmp/opencode/tr.py
+File "<stdin>", line 5
+    s=s.replace("    'Until the bearer's next turn ends':", '    "Until the bearer's next turn ends":')
+                                                                                                   ^
+SyntaxError: unterminated string literal (detected at line 5)
+  File "/tmp/opencode/tr.py", line 221
+    'Until the bearer's next turn ends': 'До конца следующего хода обладателя',
+                                                                             ^
+SyntaxError: unterminated string literal (detected at line 221)
+> build · flint-v1.1-free
+[0m← [0mEdit /tmp/opencode/tr.py
+Index: /tmp/opencode/tr.py
+===================================================================
+--- /tmp/opencode/tr.py
++++ /tmp/opencode/tr.py
+@@ -74,9 +74,9 @@
+     'Situational modifier': 'Ситуативный модификатор',
+     'Added to the roll.': 'Добавляется к броску.',
+     'Roll': 'Бросок',
+     'Natural {natural}{terms} = {total}': 'Естественный {natural}{terms} = {total}',
+-    'The natural {natural} decided it, not the total (RR p. 10).': 'Естественный {natural} решил это, а не сумма (RR p. 10).',
++    "The natural {natural} decided it, not the total (RR p. 10).": 'Естественный {natural} решил это, а не сумма (RR p. 10).',
+     'Style': 'Стиль',
+     'Weapons': 'Оружие',
+     'Armour': 'Доспехи',
+     'Vitals': 'Сводка',
+
+[0m← [0mEdit /tmp/opencode/tr.py
+Index: /tmp/opencode/tr.py
+===================================================================
+--- /tmp/opencode/tr.py
++++ /tmp/opencode/tr.py
+@@ -217,10 +217,10 @@
+     'Melee attack throw': 'Броск атаки ближнего боя',
+     'Missile attack throw': 'Бросок атаки дальнобойного',
+     'Once, at the cast': 'Однократно, при заклинании',
+     'For the duration': 'На время действия',
+-    'Until the bearer's next turn ends': 'До конца следующего хода обладателя',
+-    'Until the bearer's following turn begins': 'До начала следующего хода обладателя',
++    "Until the bearer's next turn ends": 'До конца следующего хода обладателя',
++    "Until the bearer's following turn begins": 'До начала следующего хода обладателя',
+     'For a number of rounds': 'На число раундов',
+     'Does not repeat': 'Не повторяется',
+     'Each round': 'Каждый раунд',
+     'Each later round': 'Каждый следующий раунд',
+
+> build · flint-v1.1-free
+[0m$ [0mpython3 /tmp/opencode/tr.py
+wrote /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-LIB.06.json with 250 keys
+> build · flint-v1.1-free
+[0m$ [0mpython3 tools/check_part.py ACKS-LIB.06.json
+ACKS-LIB.06.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · flint-v1.1-free
+[0m$ [0mpython3 -c "
+import json
+s=json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-LIB.06.json'))
+d=json.load(open('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-LIB.06.json'))
+print(len(s), len(d), list(s)==list(d))
+for k in list(s)[:6]+['ACKS-LIB.defense.band.immunities','ACKS-LIB.attackApply.step.round','ACKS-LIB.enum.effectRecurSave.cast']:
+    print(k, '|', s[k], '=>', d[k])
+"
+250 250 True
+ACKS-LIB.attack.unarmed | Unarmed => Безоружённый
+ACKS-LIB.attack.improvised | Improvised => Импровизированное
+ACKS-LIB.attack.improvisedThrown | Improvised (thrown) => Импровизированное (брошенное)
+ACKS-LIB.loyaltyRoll.blank | {name} has no loyalty score to roll with. Set one on the sheet's Loyalty field. => {name} не имеет счёта лояльности для броска. Задайте его на бланке в поле «Лояльность».
+ACKS-LIB.attack.badDamage | {item} lists its damage as "{formula}", which is not a dice formula, so its hits roll no damage. Set a damage formula on the item. => {item} указывает урон как «{formula}», что не является формулой костей, поэтому его попадания не наносят урона. Задайте формулу урона на предмете.
+ACKS-LIB.attack.noThrow | {name} has no attack throw value yet. Set one on its sheet before rolling an attack. => {name} пока не имеет значения броска атаки. Задайте его на бланке перед броском атаки.
+ACKS-LIB.defense.band.immunities | Immune => Неуязвимый
+ACKS-LIB.attackApply.step.round | Rounded {before} to {after} => Округлено {before} в {after}
+ACKS-LIB.enum.effectRecurSave.cast | A pass ends the cast => Успех завершает заклинание
+> build · flint-v1.1-free
+Готово.
+
+- Файл переведён: `work/translated/ACKS-LIB.06.json`
+- Сколько файлов: 1; ключей: 250 (все ключи на месте, порядок сохранён, значения — строки на русском; подстановки `{name}`, `{cite}`, формулы, коды, HTML-теги и «RR p. 10»/`RR ch. 6` сохранены)
+- Термины/места с сомнениями (выбранные варианты по глоссарию и правилам guide):
+  - `Vitals` → «Сводка», `Enc` → «Нагрузка», `st` → «ст» (аббревиатуры в тесных местах);
+  - шаблонные фразы вида `{defense} {before} to {after}` / `Rounded {before} to {after}` переведены как «… {before} в {after}» / «Округлено {before} в {after}» (сохранены все плейсхолдеры);
+  - `Dismiss` → «Скрыть», `This seat does not own the target.` → «Эта позиция не принадлежит цели.», `a defense` → «оборона» — интерпретации, не зафиксированных глоссарием.
+- Результат проверки: `ACKS-LIB.06.json: OK (250 keys)` — замечаний нет.

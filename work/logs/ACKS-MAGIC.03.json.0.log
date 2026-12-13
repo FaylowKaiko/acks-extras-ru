@@ -1,0 +1,917 @@
+[0m
+> build · iceman-free
+[0m$ [0msed -n '1,220p' /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/TRANSLATION_GUIDE.md
+# Руководство по переводу ACKS Extras
+
+Ты переводишь **только интерфейсные строки** модуля Foundry VTT «ACKS II — Extras» на русский язык. Оригинальный модуль не изменяется. Твоя работа — аккуратный JSON-файл с теми же ключами и переведёнными значениями.
+
+## Вход и выход
+
+- Исходник: `work/source/<part>.json` — плоский объект `{"ключ": "английская строка", ...}`.
+- Результат: `work/translated/<part>.json` — такой же объект, те же ключи, значения по-русски.
+- Не добавляй и не удаляй ключи. Не меняй порядок ключей без необходимости.
+- Только валидный JSON в UTF-8, без комментариев, без Markdown-обёрток.
+- Если значение — не строка, оставь как есть (в исходниках почти всё строки).
+
+## Обязательные правила
+
+1. **Не переводи имена подстановок.** `{name}`, `{count}`, `{cite}`, `{level}` и любые другие `{...}` должны остаться точно такими же. Если в исходнике `{name}` встречается дважды, в переводе тоже должно быть два `{name}`.
+2. **Сохраняй HTML-теги.** `<p>`, `<strong>`, `<em>`, `<br>` и их порядок/количество. Не добавляй новые теги без необходимости.
+3. **Сохраняй числа, формулы, кости и код:** `1d8`, `2d6+1`, `AC 5`, `RR p.267`, `@UUID[...]`, `systems/acks/...`, `ACKS-...`.
+4. **Сохраняй двоеточия, многоточия, восклицательные знаки, ведущие/замыкающие пробелы** там, где они есть. Не добавляй точку в конце, если её не было.
+5. **Не переводи ключи** (левая часть JSON) и технические идентификаторы.
+6. **Не оставляй английский текст без причины.** Латинскими могут оставаться: имена собственные, названия книг/классов из книг, аббревиатуры (`AC`, `HD`, `XP`, `GP`, `SP`, `CP`), коды, формулы, `OK`. Если сомневаешься — переведи.
+7. **Стиль UI:** коротко, по делу, имперсонально/инфинитив. Без «ты» и «вы». Кнопки — с заглавной буквы, подсказки — обычными предложениями.
+8. **Кавычки:** используй русские «ёлочки» для quoted text. Внутри — „лапки“, если нужны вложенные.
+9. **Числа и единицы:** `ft` → `фут`/`футов` по смыслу, `miles` → `мили`, `stone` → `стоун`, `GP` → `зм` (золотые монеты) только если это денежная единица; иначе оставь `GP` для краткости. `XP` → `ОП` (опыт).
+10. **Множественное число.** Модуль выбирает только `.one`/`.other`. В русском это не три формы. Формулируй так, чтобы работало при любом числе: лучше «Раундов: {amount}», «Осталось раундов: {n}», «Количество: {count}», чем «{amount} раундов». Для `.one` — форма для 1, для `.other` — универсальная/родительный падеж.
+    - Исключение: если у ключа `.other` **нет парного** `.one`, то `other` — это не множественное число, а категория «Other». Переводи как «Прочее», «Другое», «Остальные…» по смыслу (например, `ACKS-DOMAINS.role.other` → «Прочее», `ACKS-CHARACTER.magic.other` → «Другие заклинания», `ACKS-LIB.enum.saveKind.other` → «Что-то ещё»).
+11. **Сокращения.** В тесных местах (колонки, чипы) можно использовать: КБ (класс брони), КЗ (кости здоровья), ОЗ (очки здоровья), ОП (опыт), зм/см/мм (монеты), фт (футы) — но в длинных подсказках лучше полные слова.
+12. **Не переводи названия книг и авторские имена.** Например, `Monstrous Manual` можно оставить или дать «Бестиарий (Monstrous Manual)» при первом упоминании; `Revised Rulebook` → «Пересмотренная книга правил (RR)»; `Judges Journal` → «Журнал Арбитра (JJ)»; `Treasure Tome` → «Сокровищница (TT)». Ссылки `RR p.267` не трогай.
+
+## Глоссарий
+
+Полный глоссарий: `work/glossary.tsv` (396 терминов из проекта перевода ACKSII-RU). Сверяйся с ним. Ключевые термины:
+
+| English | Русский |
+|---|---|
+| Judge | Арбитр |
+| Player | игрок |
+| Character | персонаж |
+| Actor | Актёр |
+| Item | Предмет |
+| Token | Токен |
+| Macro | Макрос |
+| Compendium | Компендиум |
+| Sheet | бланк |
+| Proficiencies | Навыки |
+| Class powers | классовые способности |
+| Armor Class (AC) | Класс брони (КБ) |
+| Hit Dice (HD) | Кости Здоровья (КЗ) |
+| Hit Points (HP) | Очки Здоровья (ОЗ) |
+| Experience (XP) | Опыт (ОП) |
+| Saving throw | спасбросок |
+| Proficiency throw | бросок навыка |
+| Attack throw | бросок атаки |
+| Encumbrance | Нагрузка |
+| Domain | Домен |
+| Faction | Фракция |
+| Influence | Влияние |
+| Standing | Положение |
+| Loyalty | Лояльность |
+| Morale | Боевой дух |
+| Henchman | Приспешник |
+| Hireling | Спутник (наёмный работник) |
+| Retainer | Слуга/приспешник по контексту |
+| Vehicle | Транспорт |
+| Market | Рынок |
+| Merchant | Торговец |
+| Treasure | Сокровища |
+| Spell | Заклинание |
+| Spell repertoire | Репертуар заклинаний |
+| Casting tradition | Традиция колдовства |
+| Gnosis | Гнозис |
+| Ritual | Ритуал |
+| Ceremonial | Церемониальная магия |
+| Vancian | ванианская магия |
+| Reaction | Реакция |
+| Wilderness | Дикая местность |
+| Overland travel | Путешествие по местности |
+| Weather | Погода |
+| Encounter | Столкновение/встреча |
+| Round | Раунд |
+| Turn | Ход/тур (по контексту) |
+| Initiative | Инициатива |
+| Surprise | Внезапность |
+| Stronghold | Крепость |
+| Vassal | Вассал |
+| Revenue | Доход |
+| Troop | Отряд |
+| Company | Рота/отряд |
+| Wage | Жалованье |
+| Hire | Нанимать |
+| Recruit | Вербовать |
+| Candidate | Кандидат |
+
+Если термин из глоссария противоречит контексту (например, `Hireling` в конкретном окне — «наёмник»), выбирай контекст, но держись единообразия внутри файла.
+
+## Примеры
+
+Исходник:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Overview",
+  "ACKS-CLASSES.sheet.xpUnread": "Some levels have no experience figure: the import could not read it from your book. Type each level's experience and title on the Progression tab from your copy ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} round",
+  "ACKS-ABILITIES.roll.time.rounds.other": "{amount} rounds"
+}
+```
+
+Перевод:
+```json
+{
+  "ACKS-CLASSES.sheet.tab.overview": "Обзор",
+  "ACKS-CLASSES.sheet.xpUnread": "У некоторых уровней нет значения опыта: импорт не смог прочитать его из вашей книги. Введите опыт и название каждого уровня на вкладке «Прогресс» по вашей копии ({cite}).",
+  "ACKS-ABILITIES.roll.time.rounds.one": "{amount} раунд",
+  "ACKS-ABILITIES.roll.time.rounds.other": "Раундов: {amount}"
+}
+```
+
+## Проверка
+
+После записи файла запусти:
+
+```bash
+python3 tools/check_part.py <part>.json
+```
+
+Исправь все замечания. Если check ругается на «looks untranslated», но строка действительно должна остаться латиницей (код, имя, формула), можно оставить — но отметь это в отчёте.
+
+## Отчёт
+
+В конце ответа напиши:
+- какие файлы перевёл;
+- сколько ключей;
+- какие термины вызвали сомнения;
+- результаты check.
+[0m$ [0msed -n '1,220p' /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/glossary.tsv
+en	ru	abbr	category
+Judge	Арбитр		Системные термины (несортированных)
+Attributes	Атрибуты		Системные термины (несортированных)
+Proficiencies	Навыки		Системные термины (несортированных)
+Class powers	классовые способности		Системные термины (несортированных)
+Armor Class (AC)	Класс брони	КБ	Системные термины (несортированных)
+Stone	Стоун		Системные термины (несортированных)
+Hit Dice	Кости Здоровья	КЗ	Системные термины (несортированных)
+Hit Points	Очки Здоровья	ОЗ	Системные термины (несортированных)
+PC	ПИ		Системные термины (несортированных)
+NPC	НИП		Системные термины (несортированных)
+Exp	Опыт		Системные термины (несортированных)
+Mercantile Ventures	коммерческая деятельность		Системные термины (несортированных)
+Arcane power	Магическая сила		Системные термины (несортированных)
+Hex	гекс		Системные термины (несортированных)
+Populating	популяция		Системные термины (несортированных)
+Strength (STR)	Сила	СИЛ	Системные термины (несортированных)
+Intellect (INT)	Интеллект	ИНТ	Системные термины (несортированных)
+Will (WIL)	Воля	ВОЛ	Системные термины (несортированных)
+Constitution (CON)	Телосложение	ТЕЛ	Системные термины (несортированных)
+Dexterity (DEX)	Ловкость	ЛОВ	Системные термины (несортированных)
+Charisma (CHA)	Харизма	ХАР	Системные термины (несортированных)
+Longbowman	стрелок		Системные термины (несортированных)
+Equipment	Снаряжение		Системные термины (несортированных)
+equip	снарядить		Системные термины (несортированных)
+party	группа		Системные термины (несортированных)
+adventurers	авантюристы, искатели приключений		Системные термины (несортированных)
+party formation/ marching	Боевой / походный порядок		Системные термины (несортированных)
+secret doors	секретные двери		Системные термины (несортированных)
+Hunting and Foraging	охота и собирательство		Системные термины (несортированных)
+Wild	дикие земли		Системные термины (несортированных)
+Evasion	Избегание		Системные термины (несортированных)
+Simulating / simulation	Симуляция		Системные термины (несортированных)
+Reactions	Реакция		Системные термины (несортированных)
+round	Раунд		Системные термины (несортированных)
+initiative segment	сегмент инициативы		Системные термины (несортированных)
+retreat	отступление		Системные термины (несортированных)
+withdraw	отход		Системные термины (несортированных)
+Readied to Attack/combat action	подготовленная атака / боевое действие		Системные термины (несортированных)
+initiative number	номер инициативы		Системные термины (несортированных)
+March	маршировать		Системные термины (несортированных)
+take cover	укрыться		Системные термины (несортированных)
+Escape	побег		Системные термины (несортированных)
+To hit	бросок атаки		Системные термины (несортированных)
+attack sequence	последовательность атак		Системные термины (несортированных)
+missile	дальнобойный		Системные термины (несортированных)
+line of sight	линия видимости		Системные термины (несортированных)
+range	радиус действия		Системные термины (несортированных)
+Unholy, Holy	Проклятая, Святая		Системные термины (несортированных)
+extraordinary (damage)	Особый		Системные термины (несортированных)
+Resistance	устойчивость		Системные термины (несортированных)
+enchanted	заколдованный, зачарованный		Системные термины (несортированных)
+Fear	страх		Системные термины (несортированных)
+Halt	остановка		Системные термины (несортированных)
+Spell-like	подобный заклинанию		Системные термины (несортированных)
+concentration	концентрация		Системные термины (несортированных)
+a second-rank combatant’s	боец второго ряда		Системные термины (несортированных)
+Lance	кавалерийское копье		Системные термины (несортированных)
+noiseleness	бесшумный		Системные термины (несортированных)
+Staff	посох		Системные термины (несортированных)
+Rod	жезл		Системные термины (несортированных)
+Wand	волшебная палочка		Системные термины (несортированных)
+flail	цеп		Системные термины (несортированных)
+Polearm	древковое		Системные термины (несортированных)
+Hide	прятаться		Системные термины (несортированных)
+optional	опциональное правило		Системные термины (несортированных)
+Full Round Actions	действие полного раунда		Системные термины (несортированных)
+Movement Actions	действие движения		Системные термины (несортированных)
+Combat Actions	боевое действие		Системные термины (несортированных)
+Cast a spell	Произносить заклинание		Системные термины (несортированных)
+Ready or loosen a shield	поднять или опустить щит		Системные термины (несортированных)
+Ready Action	подготовить действие		Системные термины (несортированных)
+vehicle	транспортные средства, Транспорт		Системные термины (несортированных)
+mount	ездовое животное		Системные термины (несортированных)
+Mortal Wounds	смертельные раны		Системные термины (несортированных)
+permanent wound	необратимые раны		Системные термины (несортированных)
+Tampering with Mortality	игра со смертью		Системные термины (несортированных)
+nonlethal	Нелетальный		Системные термины (несортированных)
+lay on hands	возложение рук		Системные термины (несортированных)
+Countercharge	противодействие натиску		Системные термины (несортированных)
+Horsetail	Хвощ		Системные термины (несортированных)
+proselytizing	проповедование		Системные термины (несортированных)
+Caster	заклинатель		Системные термины (несортированных)
+Encumbrance	Нагрузка		Системные термины (несортированных)
+alignment	Мировоззрение		Системные термины (несортированных)
+Order, lawful	порядочное		Системные термины (несортированных)
+Chaos	хаотичное		Системные термины (несортированных)
+Hijinks	Происки		Системные термины (несортированных)
+DELVES	Вылазки		Авантюрные предприятия
+EXPEDITIONS	Экспедиции		Авантюрные предприятия
+VOYAGES	Плавания		Авантюрные предприятия
+ENCOUNTERS	Столкновения		Авантюрные предприятия
+Youth	Юность		Возрасты
+Adult	Взрослый		Возрасты
+Middle Aged	Средний возраст		Возрасты
+Old	Старый		Возрасты
+Ancient	Древний		Возрасты
+dedicated activities	Целенаправленная деятельность		Типы (активности) деятельности
+ancillary activities	Вспомогательная деятельность		Типы (активности) деятельности
+incidental activities	Несущественная деятельность		Типы (активности) деятельности
+strenuous activities	Утомительная деятельность		Типы (активности) деятельности
+mercantile activity	Коммерческая активность		Типы (активности) деятельности
+Assassin	Ассасин		Классы
+Barbarian	Варвар		Классы
+Bard	Бард		Классы
+Bladedancer	Дева клинков		Классы
+Crusader	Крестоносец		Классы
+Explorer	Исследователь		Классы
+Fighter	Воин		Классы
+Mage	Маг		Классы
+Paladin	Паладин		Классы
+Priestess	Жрица		Классы
+Thief	Вор		Классы
+Shaman	Шаман		Классы
+Venturer	Торговец		Классы
+Warlock	Колдун		Классы
+Witch	Ведьма		Классы
+Dwarven Vaultguard	Дварфийский страж убежищ		Классы
+Dwarven Craftpriest	Дварфийский мастер-жрец		Классы
+Elven nightblade	Эльфийский ночной клинок		Классы
+Elven spellswords	Эльфийский мечник-чародей		Классы
+Nobiran wonderworker	Нобирийский чудотворцец		Классы
+Zaharan ruinguard	Захарийский страж руин		Классы
+Searching	поиск		Class Power Способности класса (стартовые и дополнительные)
+Lockpicking	взлом		Class Power Способности класса (стартовые и дополнительные)
+Listening	подслушивание		Class Power Способности класса (стартовые и дополнительные)
+Avoid surprise	раунд внезапности		Class Power Способности класса (стартовые и дополнительные)
+Graceful Fighting	грациозный бой		Class Power Способности класса (стартовые и дополнительные)
+Paralysis	от паралича		Saving throw - Спасбросок
+Death	от смерти		Saving throw - Спасбросок
+Blast	от разрушений		Saving throw - Спасбросок
+Implements	от артефактов		Saving throw - Спасбросок
+Spells	от заклинаний		Saving throw - Спасбросок
+Realm	Владение		Места
+Domain	Домен		Места
+Hideout	Укрытие		Крепости
+Vault	Убежище		Крепости
+Lair	Логово		Крепости
+Fastness	Оплот		Крепости
+Sanctum	Санктум		Крепости
+Dungeon	Подземелья		Крепости
+Cloister	Монастырь		Крепости
+Castle	Замок		Крепости
+Chieftain Hall	Зал вождей		Крепости
+Great Hall	Большой зал		Крепости
+Fortress	Крепость		Крепости
+Medicine Lodge	Капище		Крепости
+Cottage	Изба		Крепости
+Guildhouse	Торговый дом		Крепости
+Dark Fortress	Тёмная крепость		Крепости
+Border Fort	Пограничный форт		Крепости
+Fortified Church	Укреплённая церковь		Крепости
+Auran (Empire)	Ауранская		Топонимы
+Jutland (coast)	Ютландское		Топонимы
+Skysos	Скизия		Топонимы
+Ivory Kingdoms	Королевства слоновой кости		Топонимы
+Clear	Равнины		Terrain types Типы местности 
+Grass	Поля		Terrain types Типы местности 
+Scrub	Саванна		Terrain types Типы местности 
+Hills	Холмы		Terrain types Типы местности 
+Barren	Степь		Terrain types Типы местности 
+Desert	Пустыня		Terrain types Типы местности 
+Mountains	Горы		Terrain types Типы местности 
+Woods	Лес		Terrain types Типы местности 
+Swamp	Болота		Terrain types Типы местности 
+Jugnle	Джунгли		Terrain types Типы местности 
+Apprentice	ученик		Наёмники и прочие типы
+Companion	компаньон		Наёмники и прочие типы
+Military troops	военные		Наёмники и прочие типы
+Syndicate Members	члены синдиката		Наёмники и прочие типы
+Cleave	рассечение		Особенности
+Backstab	Удар в спину		Особенности
+Traversing	прорывание		Особенности
+Shadowy senses	теневое чутье		Особенности
+Lightless vision	тёмное зрение		Особенности
+Rebuke undead	Изгнание нежити		Особенности
+Manual of Arms	военная подготовка		Особенности
+Adventuring	Авантюризм		Особенности
+Ambushing	Засада		Особенности
+Battlefield Prowess	Боевая доблесть		Особенности
+Animal Reflexes	Животные инстинкты		Особенности
+small	малый		Размер
+tiny	крошечный		Размер
+Large	Большие		Размер
+huge	Огромные		Размер
+gigantic	Гигантский		Размер
+colossal	Колоссальные		Размер
+Venturers	Купцы		НПС
+Hireling	Спутник		НПС
+Henchmen	Приспешник		НПС
+Mercenary	Наемник		НПС
+Specialist	специалист		НПС
+Studious Spellcasters	Учёные заклинатели		НПС
+Sell-sword / Man-at-arms	Наёмник		НПС
+Swordmaster	Мастер меча		НПС
+Oozes	слизь		Название существ
+Incarnations	воплощения		Название существ
+Vermin	вредители		Название существ
+Ravila	Равила		Имена
+Augilar	Огилар		Имена
+Skandara	Скандара		Имена
+Orm	Орм		Имена
+Quintus	Квинт		Имена
+Norden	Норден		Имена
+Athelstan	Этельстан		Имена
+Marcus	Маркус		Имена
+Balbus	Бальбус		Имена
+Acrobatics	Акробатика		▶ Навыки
+Alchemy	Алхимия		▶ Навыки
+Alertness	Внимательность		▶ Навыки
+Animal Husbandry	Уход за животными		▶ Навыки
+Animal Training	Дрессировка		▶ Навыки
+Arcane Dabbling	Основы магии		▶ Навыки
+Armor Training	Тренировка в доспехах		▶ Навыки
+Art/Craft	Искусство/Ремесло		▶ Навыки
+Backstabbing	Удар в спину		▶ Навыки
+Bargaining	Торг		▶ Навыки
+Battle Magic	Боевая магия		▶ Навыки
+Beast Friendship	Дружба с животными		▶ Навыки
+Berserkergang	Берсерк		▶ Навыки
+[0m$ [0mcat /home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/source/ACKS-MAGIC.03.json
+{
+  "ACKS-MAGIC.cast.tip.saveAuto": "{defense}: the save is passed with no roll ({cite})",
+  "ACKS-MAGIC.cast.tip.savePending": "Not priced into this number: {defense} ({cite})",
+  "ACKS-MAGIC.cast.tip.savePartPending": "Not in this number, not yet decided: {label} {value}",
+  "ACKS-MAGIC.cast.tip.cite": "{cite}",
+  "ACKS-MAGIC.cast.failThrow.title": "Failure throw",
+  "ACKS-MAGIC.cast.failThrow.tip": "{condition}: {die} rolled {n}; the spell fails on {edge} or less ({cite})",
+  "ACKS-MAGIC.cast.failThrow.tipJudge": "{condition}: {die} rolled {n}; the spell fails on {edge} or less (figures set by the Judge in the Ruledata Browser)",
+  "ACKS-MAGIC.cast.failThrow.failed": "Failure · the spell fails",
+  "ACKS-MAGIC.cast.failThrow.passed": "Passed",
+  "ACKS-MAGIC.cast.failThrow.page.disfavored": "RR 508",
+  "ACKS-MAGIC.cast.failThrow.page.forgetful": "RR 510",
+  "ACKS-MAGIC.cast.tip.roll": "{formula}: {detail} = {total}",
+  "ACKS-MAGIC.cast.tip.level.hand": "Set by hand: {value}",
+  "ACKS-MAGIC.cast.tip.level.ladder": "From the class's caster-level ladder: {value}",
+  "ACKS-MAGIC.cast.tip.level.class": "From the class level: {value}",
+  "ACKS-MAGIC.cast.tip.level.monster": "From the creature's spellcasting level: {value}",
+  "ACKS-MAGIC.cast.tip.undo": "Put the hit points back and remove the records this entry made.",
+  "ACKS-MAGIC.cast.tip.applyTargets": "Apply the rolled rows to the tokens you have targeted.",
+  "ACKS-MAGIC.cast.tip.situational": "Added to or taken from each target's saving throw for this cast.",
+  "ACKS-MAGIC.cast.tip.capacity": "Read from {source}.",
+  "ACKS-MAGIC.cast.tip.capacitySource.tradition": "the class's casting tradition",
+  "ACKS-MAGIC.cast.tip.capacitySource.pool": "the class's casting pool",
+  "ACKS-MAGIC.cast.tip.capacitySource.core": "the system's spell counts",
+  "ACKS-MAGIC.cast.button.apply": "Apply",
+  "ACKS-MAGIC.cast.button.throw": "Throw",
+  "ACKS-MAGIC.cast.button.undo": "Undo",
+  "ACKS-MAGIC.cast.button.applyTargets": "Apply to my targets",
+  "ACKS-MAGIC.cast.button.save": "Save",
+  "ACKS-MAGIC.cast.button.roll": "Roll",
+  "ACKS-MAGIC.cast.button.nextRound": "Next round",
+  "ACKS-MAGIC.cast.tip.recurSave": "Rolls this creature's saving throw here. The Judge's client checks the figure and applies the result.",
+  "ACKS-MAGIC.cast.tip.recurRoll": "Rolls the row here. The Judge's client checks the figure and applies it.",
+  "ACKS-MAGIC.cast.tip.recurPick": "Rolls the row at your one targeted token, which must be within the spell's range. The Judge's client checks the figure and applies it.",
+  "ACKS-MAGIC.cast.tip.nextRound": "Posts this round's recurring prompts for this cast, for a cast no fight is keeping.",
+  "ACKS-MAGIC.cast.recur.title": "{name}: recurring",
+  "ACKS-MAGIC.cast.recur.round": "Round {round}",
+  "ACKS-MAGIC.cast.recur.pick": "Caster's target",
+  "ACKS-MAGIC.cast.recur.moment.casterTurn": "The caster's turn",
+  "ACKS-MAGIC.cast.recur.moment.bearerStart": "Start of the bearer's turn",
+  "ACKS-MAGIC.cast.recur.moment.bearerEnd": "End of the bearer's turn",
+  "ACKS-MAGIC.cast.notice.recurRefused": "The prompt was not applied: {reason}.",
+  "ACKS-MAGIC.cast.notice.recurOneTarget": "Target exactly one token for this row.",
+  "ACKS-MAGIC.cast.state.applied": "Applied",
+  "ACKS-MAGIC.cast.state.applying": "Applying",
+  "ACKS-MAGIC.cast.state.pending": "Pending",
+  "ACKS-MAGIC.cast.state.throw": "Awaiting throw",
+  "ACKS-MAGIC.cast.state.missed": "Missed",
+  "ACKS-MAGIC.cast.state.judge": "For the Judge",
+  "ACKS-MAGIC.cast.state.undone": "Undone",
+  "ACKS-MAGIC.cast.state.refused": "Not written",
+  "ACKS-MAGIC.cast.state.saved": "Saved",
+  "ACKS-MAGIC.cast.state.failed": "Failed",
+  "ACKS-MAGIC.cast.state.exempt": "Exempt",
+  "ACKS-MAGIC.cast.detail.throw": "Throw {total} against {target}",
+  "ACKS-MAGIC.cast.detail.rolled": "Rolled {rolled}",
+  "ACKS-MAGIC.cast.detail.save": "Save {total}",
+  "ACKS-MAGIC.cast.detail.saveAuto": "{defense}: no roll",
+  "ACKS-MAGIC.cast.detail.judgeDefense": "{defense} meets this damage and is the Judge's to apply by hand ({cite})",
+  "ACKS-MAGIC.cast.save.auto": "Auto",
+  "ACKS-MAGIC.cast.save.none": "None",
+  "ACKS-MAGIC.cast.detail.noSave": "No save",
+  "ACKS-MAGIC.cast.noTarget": "No target",
+  "ACKS-MAGIC.cast.note.reversed": "Reversed form",
+  "ACKS-MAGIC.cast.note.level": "Caster level {value}",
+  "ACKS-MAGIC.cast.note.invocation": "Invocation {value}",
+  "ACKS-MAGIC.cast.tip.invocation.chosen": "Invocation level {value}, chosen up to the tradition's cap of {cap}",
+  "ACKS-MAGIC.cast.tip.invocation.hand": "Invocation level {value}, set by hand",
+  "ACKS-MAGIC.cast.col.applied": "Applied",
+  "ACKS-MAGIC.cast.col.target": "Save",
+  "ACKS-MAGIC.cast.col.result": "Result",
+  "ACKS-MAGIC.cast.col.actions": "Actions",
+  "ACKS-MAGIC.cast.dialog.title": "Cast",
+  "ACKS-MAGIC.cast.dialog.cast": "Cast",
+  "ACKS-MAGIC.cast.dialog.modeLabel": "Form",
+  "ACKS-MAGIC.cast.dialog.mode.normal": "As printed",
+  "ACKS-MAGIC.cast.dialog.mode.reversed": "Reversed",
+  "ACKS-MAGIC.cast.dialog.pick": "Choice",
+  "ACKS-MAGIC.cast.dialog.level": "Caster level",
+  "ACKS-MAGIC.cast.dialog.levelHint": "No class or creature gave a caster level. A figure typed here is marked as set by hand.",
+  "ACKS-MAGIC.cast.dialog.levelLine": "Caster level {value}",
+  "ACKS-MAGIC.cast.dialog.situational": "Situational save modifier",
+  "ACKS-MAGIC.cast.dialog.visibility": "Visibility",
+  "ACKS-MAGIC.cast.dialog.targets": "Targets",
+  "ACKS-MAGIC.cast.dialog.noTargets": "Nothing is targeted. The card posts the rolls and offers Apply.",
+  "ACKS-MAGIC.cast.dialog.capacity": "Spell slots of level {level}: {used} of {max} spent",
+  "ACKS-MAGIC.cast.notice.blocked.noSlot": "No slot is left for this spell's level.",
+  "ACKS-MAGIC.cast.notice.blocked.offList": "This spell is on no list this character casts from.",
+  "ACKS-MAGIC.cast.notice.blocked.severalTargets": "A spell with an attack throw takes one target. Target one token.",
+  "ACKS-MAGIC.cast.notice.blocked.forbidden": "The caster's conditions stop casting.",
+  "ACKS-MAGIC.cast.notice.verdict.noSlot": "No slot is left for this spell's level. Casting anyway.",
+  "ACKS-MAGIC.cast.notice.verdict.offList": "This spell is on no list this character casts from. Casting anyway.",
+  "ACKS-MAGIC.cast.notice.blocked.bookOnly": "This spell is in the spell book, not the repertoire.",
+  "ACKS-MAGIC.cast.notice.verdict.bookOnly": "This spell is in the spell book, not the repertoire. Casting anyway.",
+  "ACKS-MAGIC.cast.notice.verdict.severalTargets": "Several tokens are targeted. The throw is made at the first.",
+  "ACKS-MAGIC.cast.notice.verdict.forbidden": "The caster's conditions stop casting. Casting anyway.",
+  "ACKS-MAGIC.cast.dialog.pickLegend": "Choose one",
+  "ACKS-MAGIC.cast.dialog.rangeUnmeasured": "Range was not checked for every target: the distance could not be measured (no caster token on this scene, or a target on another) or the area's size was not imported.",
+  "ACKS-MAGIC.cast.notice.blocked.outOfRange": "Beyond the spell's range: {names}. Target nearer ones.",
+  "ACKS-MAGIC.cast.notice.verdict.outOfRange": "Beyond the spell's range: {names}. Casting anyway.",
+  "ACKS-MAGIC.cast.notice.blocked.tooManyTargets": "{over} more tokens are targeted than the spell takes ({max}). Target fewer.",
+  "ACKS-MAGIC.cast.notice.verdict.tooManyTargets": "{over} more tokens are targeted than the spell takes ({max}). Casting anyway.",
+  "ACKS-MAGIC.cast.notice.blocked.tooManyInstances": "The split assigns more throws than the spell makes ({max}). Lower the split.",
+  "ACKS-MAGIC.cast.notice.verdict.tooManyInstances": "The split assigns more throws than the spell makes ({max}). Casting anyway.",
+  "ACKS-MAGIC.cast.notice.blocked.overCap": "The invocation level is {over} above the tradition's cap ({max}). Choose a lower one.",
+  "ACKS-MAGIC.cast.notice.verdict.overCap": "The invocation level is {over} above the tradition's cap ({max}). Casting anyway.",
+  "ACKS-MAGIC.cast.notice.blocked.invocationUnset": "Set the invocation level this spell is cast at.",
+  "ACKS-MAGIC.cast.notice.verdict.invocationUnset": "No invocation level is set, so the rows and figures that read it are left out. Casting anyway.",
+  "ACKS-MAGIC.cast.dialog.invocation": "Invocation",
+  "ACKS-MAGIC.cast.dialog.invocationLevel": "Level",
+  "ACKS-MAGIC.cast.dialog.invocationOption": "Level {n}",
+  "ACKS-MAGIC.cast.dialog.invocationAtCap": "Level {n} (cap)",
+  "ACKS-MAGIC.cast.dialog.invocationAbove": "Level {n}, above the cap",
+  "ACKS-MAGIC.cast.dialog.invocationOver": "Level {n}, over the cap",
+  "ACKS-MAGIC.cast.dialog.invocationNone": "Choose a level",
+  "ACKS-MAGIC.cast.dialog.invocationCap": "Cap {cap}",
+  "ACKS-MAGIC.cast.dialog.invocationHand": "Set by hand",
+  "ACKS-MAGIC.cast.tip.invocation.cap": "Cap {cap}: {ladder} · class level {level}",
+  "ACKS-MAGIC.cast.tip.invocation.uncapped": "No cap read: every level of the ladder is offered",
+  "ACKS-MAGIC.cast.implements.legend": "Implements",
+  "ACKS-MAGIC.cast.implements.drop": "Drop an implement set from the inventory",
+  "ACKS-MAGIC.cast.implements.empty": "No implement set. Drop one from the inventory.",
+  "ACKS-MAGIC.cast.implements.notSet": "No implement level is set on this item",
+  "ACKS-MAGIC.cast.implements.tooLow": "Effective {effective} is below invocation {needed}",
+  "ACKS-MAGIC.cast.implements.caption": "Level {level} · effective {effective}",
+  "ACKS-MAGIC.cast.implements.captionTip": "Level {level} less damage {damage} = effective {effective}. Level and damage are set on the item{cite}",
+  "ACKS-MAGIC.cast.implements.noSetReaches": "No implement set reaches invocation {needed}.",
+  "ACKS-MAGIC.cast.implements.noSetReachesWarn": "No implement set reaches invocation {needed}: casting anyway.",
+  "ACKS-MAGIC.cast.implements.notOwned": "You do not own this set, so this cast cannot mark it.",
+  "ACKS-MAGIC.gnosis.label": "Invocation",
+  "ACKS-MAGIC.gnosis.line.lost": "Invocation lost: thrown as a botch.",
+  "ACKS-MAGIC.gnosis.notice.mortalWoundsNotOwner": "Only an owner of the caster opens its Mortal Wounds window.",
+  "ACKS-MAGIC.gnosis.section.throw": "Invocation throw",
+  "ACKS-MAGIC.gnosis.section.marks": "Marks",
+  "ACKS-MAGIC.gnosis.section.mishap": "Mishap",
+  "ACKS-MAGIC.gnosis.row.throw": "Throw",
+  "ACKS-MAGIC.gnosis.row.natural": "Die {natural}",
+  "ACKS-MAGIC.gnosis.row.throwDetail": "{pace}: {parts}",
+  "ACKS-MAGIC.gnosis.row.corruption": "Corruption",
+  "ACKS-MAGIC.gnosis.row.corruptionDetail": "{from} to {to}",
+  "ACKS-MAGIC.gnosis.row.wounds": "Wounds due",
+  "ACKS-MAGIC.gnosis.row.woundsDetail": "{wounds} of {cap}",
+  "ACKS-MAGIC.gnosis.row.stigma": "Stigma",
+  "ACKS-MAGIC.gnosis.row.stigmaDetail": "{from} to {to} of {threshold}",
+  "ACKS-MAGIC.gnosis.row.damage": "Implements damaged",
+  "ACKS-MAGIC.gnosis.row.damageDetail": "{set}: {from} to {to}",
+  "ACKS-MAGIC.gnosis.row.mishapThrow": "Mishap throw",
+  "ACKS-MAGIC.gnosis.row.setLost": "Set lost",
+  "ACKS-MAGIC.gnosis.row.degree": "Degree",
+  "ACKS-MAGIC.gnosis.row.degreeDetail": "{word} (level {level})",
+  "ACKS-MAGIC.gnosis.row.mishap": "Mishap",
+  "ACKS-MAGIC.gnosis.row.mishapDetail": "{die}: face {face}",
+  "ACKS-MAGIC.gnosis.part.target": "Target",
+  "ACKS-MAGIC.gnosis.part.wisdom": "Wisdom",
+  "ACKS-MAGIC.gnosis.part.pace": "Pace",
+  "ACKS-MAGIC.gnosis.part.situational": "Situational",
+  "ACKS-MAGIC.gnosis.part.needs": "Throw needs",
+  "ACKS-MAGIC.gnosis.pace.hasty": "Hasty",
+  "ACKS-MAGIC.gnosis.pace.regular": "Regular",
+  "ACKS-MAGIC.gnosis.pace.methodical": "Methodical",
+  "ACKS-MAGIC.gnosis.outcome.success": "Success",
+  "ACKS-MAGIC.gnosis.outcome.failure": "Failure",
+  "ACKS-MAGIC.gnosis.outcome.botch": "Botch",
+  "ACKS-MAGIC.gnosis.outcome.passed": "Passed",
+  "ACKS-MAGIC.gnosis.outcome.failed": "Failed",
+  "ACKS-MAGIC.gnosis.gridPart.invokerAbilities": "the invoker's abilities",
+  "ACKS-MAGIC.gnosis.gridPart.supplementBonus": "a supplementary bonus",
+  "ACKS-MAGIC.gnosis.band.pace": "Pace",
+  "ACKS-MAGIC.gnosis.band.situational": "Situational modifier",
+  "ACKS-MAGIC.gnosis.band.situationalTip": "Added to the throw. No table gives it: it is set by hand.",
+  "ACKS-MAGIC.gnosis.band.byHand": "Set by hand",
+  "ACKS-MAGIC.gnosis.band.parts": "The parts of the throw",
+  "ACKS-MAGIC.gnosis.blocked.stigmaAtThreshold": "Stigma {stigma} has reached the limit of {threshold}. Purify before invoking.",
+  "ACKS-MAGIC.gnosis.verdict.stigmaAtThreshold": "Stigma {stigma} has reached the limit of {threshold}: casting anyway.",
+  "ACKS-MAGIC.gnosis.blocked.paceNotImported": "No figure is imported for the {pace} pace ({missing}). Import the book, or set its table by hand.",
+  "ACKS-MAGIC.gnosis.verdict.paceNotImported": "No figure is imported for the {pace} pace ({missing}): casting anyway.",
+  "ACKS-MAGIC.gnosis.blocked.nonHastyInCombat": "The {pace} pace is not made while a fight holds the caster. Choose the hasty pace.",
+  "ACKS-MAGIC.gnosis.verdict.nonHastyInCombat": "The {pace} pace while a fight holds the caster: casting anyway.",
+  "ACKS-MAGIC.gnosis.blocked.targetBlank": "The throw's target is not imported for this invocation level. Import the book, or set its table by hand.",
+  "ACKS-MAGIC.gnosis.verdict.targetBlank": "The throw's target is not imported for this invocation level: casting anyway.",
+  "ACKS-MAGIC.gnosis.tip.cite": "See {cite}",
+  "ACKS-MAGIC.gnosis.tip.byHand": "Set by hand",
+  "ACKS-MAGIC.gnosis.tip.target": "Grid row for invocation level {level}, column {column}, invoker level {invoker}",
+  "ACKS-MAGIC.gnosis.tip.gridIncludes": "The grid already counts: {parts}",
+  "ACKS-MAGIC.gnosis.tip.lost": "Lost while performing",
+  "ACKS-MAGIC.gnosis.tip.botchBand": "Botch band, natural die {band}",
+  "ACKS-MAGIC.gnosis.tip.multiplier": "{value} times invocation level {level}{cite}",
+  "ACKS-MAGIC.gnosis.tip.wounds": "Wisdom score {score}, cap {cap}",
+  "ACKS-MAGIC.gnosis.tip.stigmaMarks": "{value} marks{cite}",
+  "ACKS-MAGIC.gnosis.tip.damageMarks": "{value} marks{cite}",
+  "ACKS-MAGIC.gnosis.tip.part.pace": "Pace modifier {value}{cite}",
+  "ACKS-MAGIC.gnosis.tip.part.wisdom": "Wisdom score {score}: modifier {value}",
+  "ACKS-MAGIC.gnosis.tip.part.situational": "Set by hand: {value}",
+  "ACKS-MAGIC.gnosis.reason.noFigure": "No figure is imported, so nothing was written",
+  "ACKS-MAGIC.gnosis.reason.replay": "Already written for this cast",
+  "ACKS-MAGIC.gnosis.reason.failed": "The write failed",
+  "ACKS-MAGIC.gnosis.reason.notOwner": "You do not own it, so it was not marked",
+  "ACKS-MAGIC.gnosis.reason.noSet": "No implement set was picked",
+  "ACKS-MAGIC.gnosis.reason.setLost": "The set was lost",
+  "ACKS-MAGIC.gnosis.cite.damageOnBotch": "BTA p.121",
+  "ACKS-MAGIC.gnosis.cite.creates": "BTA p.122",
+  "ACKS-MAGIC.gnosis.cite.stigmaOnFailure": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.souls": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.rest": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.rite": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.grid": "BTA p.121",
+  "ACKS-MAGIC.gnosis.cite.pace": "BTA p.121",
+  "ACKS-MAGIC.gnosis.cite.degrees": "BTA p.121",
+  "ACKS-MAGIC.gnosis.cite.mishap": "BTA p.128",
+  "ACKS-MAGIC.gnosis.cite.threshold": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.wounds": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.implementCosts": "BTA p.120",
+  "ACKS-MAGIC.gnosis.strip.stigma": "Stigma",
+  "ACKS-MAGIC.gnosis.strip.corruption": "Corruption",
+  "ACKS-MAGIC.gnosis.strip.stigmaParts": "{count} marks: {cast} from casts, {hand} set by hand",
+  "ACKS-MAGIC.gnosis.strip.thresholdFrom": "Threshold {threshold}: {ladder} at class level {level}",
+  "ACKS-MAGIC.gnosis.strip.pointsParts": "{points} points",
+  "ACKS-MAGIC.gnosis.strip.woundScore": "Wisdom score {score}",
+  "ACKS-MAGIC.gnosis.strip.woundCap": "Cap {cap}",
+  "ACKS-MAGIC.gnosis.strip.woundsDue": "Wounds due {wounds}",
+  "ACKS-MAGIC.gnosis.strip.stigmaDown": "Take one stigma mark off by hand",
+  "ACKS-MAGIC.gnosis.strip.stigmaUp": "Add one stigma mark by hand",
+  "ACKS-MAGIC.gnosis.strip.corruptionDown": "Take one corruption point off by hand",
+  "ACKS-MAGIC.gnosis.strip.corruptionUp": "Add one corruption point by hand",
+  "ACKS-MAGIC.gnosis.strip.purify": "Purify: clear all stigma and post a card with an Undo",
+  "ACKS-MAGIC.gnosis.strip.notOwner": "Only an owner of this character changes its stigma or corruption.",
+  "ACKS-MAGIC.gnosis.purify.title": "Purify",
+  "ACKS-MAGIC.gnosis.purify.col.what": "What",
+  "ACKS-MAGIC.gnosis.purify.col.value": "Value",
+  "ACKS-MAGIC.gnosis.purify.row.set": "Implement set",
+  "ACKS-MAGIC.gnosis.purify.row.setNone": "None carried",
+  "ACKS-MAGIC.gnosis.purify.row.rest": "Rest",
+  "ACKS-MAGIC.gnosis.purify.row.rite": "Rite",
+  "ACKS-MAGIC.gnosis.purify.row.removed": "Stigma cleared",
+  "ACKS-MAGIC.gnosis.purify.undone": "Undone: the stigma was put back.",
+  "ACKS-MAGIC.gnosis.purify.undo": "Undo",
+  "ACKS-MAGIC.gnosis.purify.undoTip": "Put the {n} stigma marks back",
+  "ACKS-MAGIC.gnosis.purify.nothing": "There is no stigma to purify.",
+  "ACKS-MAGIC.gnosis.purify.noSet": "Purify needs an implement set this character carries.",
+  "ACKS-MAGIC.gnosis.purify.noSetAnyway": "Purified with no implement set carried.",
+  "ACKS-MAGIC.gnosis.purify.notOwner": "Only an owner of the caster undoes a purify.",
+  "ACKS-MAGIC.gnosis.purify.alreadyUndone": "This purify was already undone.",
+  "ACKS-MAGIC.gnosis.implements.legend": "Implements",
+  "ACKS-MAGIC.gnosis.implements.none": "No implement set carried.",
+  "ACKS-MAGIC.gnosis.implements.title": "Implement set",
+  "ACKS-MAGIC.gnosis.implements.level": "Level",
+  "ACKS-MAGIC.gnosis.implements.levelAria": "Implement level",
+  "ACKS-MAGIC.gnosis.implements.levelTip": "The level set on this item",
+  "ACKS-MAGIC.gnosis.implements.damage": "Damage",
+  "ACKS-MAGIC.gnosis.implements.damageTip": "{damage} marks from {casts} casts",
+  "ACKS-MAGIC.gnosis.implements.effective": "Effective level"
+}
+> build · iceman-free
+[0m$ [0mcat > /tmp/translate_acks_magic_03.py << 'PY'
+import json, pathlib
+
+data = {
+  "ACKS-MAGIC.cast.tip.saveAuto": "{defense}: спасбросок пройден автоматически, без броска ({cite})",
+  "ACKS-MAGIC.cast.tip.savePending": "Не учтено в этом числе: {defense} ({cite})",
+  "ACKS-MAGIC.cast.tip.savePartPending": "Не учтено в этом числе, ещё не решено: {label} {value}",
+  "ACKS-MAGIC.cast.tip.cite": "{cite}",
+  "ACKS-MAGIC.cast.failThrow.title": "Бросок провала",
+  "ACKS-MAGIC.cast.failThrow.tip": "{condition}: {die}, выпало {n}; заклинание проваливается при результате {edge} или меньше ({cite})",
+  "ACKS-MAGIC.cast.failThrow.tipJudge": "{condition}: {die}, выпало {n}; заклинание проваливается при результате {edge} или меньше (значения задаёт Арбитр в браузере данных правил)",
+  "ACKS-MAGIC.cast.failThrow.failed": "Провал · заклинание не сработало",
+  "ACKS-MAGIC.cast.failThrow.passed": "Пройдено",
+  "ACKS-MAGIC.cast.failThrow.page.disfavored": "RR 508",
+  "ACKS-MAGIC.cast.failThrow.page.forgetful": "RR 510",
+  "ACKS-MAGIC.cast.tip.roll": "{formula}: {detail} = {total}",
+  "ACKS-MAGIC.cast.tip.level.hand": "Задано вручную: {value}",
+  "ACKS-MAGIC.cast.tip.level.ladder": "По шкале уровня заклинателя класса: {value}",
+  "ACKS-MAGIC.cast.tip.level.class": "По уровню класса: {value}",
+  "ACKS-MAGIC.cast.tip.level.monster": "По уровню колдовства существа: {value}",
+  "ACKS-MAGIC.cast.tip.undo": "Вернуть очки здоровья и убрать записи, созданные этой записью.",
+  "ACKS-MAGIC.cast.tip.applyTargets": "Применить выпавшие строки к выбранным вами целям-токенам.",
+  "ACKS-MAGIC.cast.tip.situational": "Прибавляется к спасброску каждой цели или вычитается из него для этого сотворения.",
+  "ACKS-MAGIC.cast.tip.capacity": "Берётся из источника: {source}.",
+  "ACKS-MAGIC.cast.tip.capacitySource.tradition": "традиция колдовства класса",
+  "ACKS-MAGIC.cast.tip.capacitySource.pool": "пул колдовства класса",
+  "ACKS-MAGIC.cast.tip.capacitySource.core": "системные значения ячеек заклинаний",
+  "ACKS-MAGIC.cast.button.apply": "Применить",
+  "ACKS-MAGIC.cast.button.throw": "Бросок",
+  "ACKS-MAGIC.cast.button.undo": "Отменить",
+  "ACKS-MAGIC.cast.button.applyTargets": "Применить к моим целям",
+  "ACKS-MAGIC.cast.button.save": "Спасбросок",
+  "ACKS-MAGIC.cast.button.roll": "Бросить",
+  "ACKS-MAGIC.cast.button.nextRound": "Следующий раунд",
+  "ACKS-MAGIC.cast.tip.recurSave": "Делает спасбросок этого существа здесь. Клиент Арбитра проверяет значение и применяет результат.",
+  "ACKS-MAGIC.cast.tip.recurRoll": "Делает бросок по этой строке здесь. Клиент Арбитра проверяет значение и применяет его.",
+  "ACKS-MAGIC.cast.tip.recurPick": "Делает бросок по этой строке для вашей единственной выбранной цели-токена, которая должна быть в пределах дистанции заклинания. Клиент Арбитра проверяет значение и применяет его.",
+  "ACKS-MAGIC.cast.tip.nextRound": "Публикует повторяющиеся подсказки этого раунда для этого сотворения, если его не ведёт бой.",
+  "ACKS-MAGIC.cast.recur.title": "{name}: повторение",
+  "ACKS-MAGIC.cast.recur.round": "Раунд {round}",
+  "ACKS-MAGIC.cast.recur.pick": "Цель заклинателя",
+  "ACKS-MAGIC.cast.recur.moment.casterTurn": "Ход заклинателя",
+  "ACKS-MAGIC.cast.recur.moment.bearerStart": "Начало хода носителя",
+  "ACKS-MAGIC.cast.recur.moment.bearerEnd": "Конец хода носителя",
+  "ACKS-MAGIC.cast.notice.recurRefused": "Подсказка не применена: {reason}.",
+  "ACKS-MAGIC.cast.notice.recurOneTarget": "Выберите ровно один токен для этой строки.",
+  "ACKS-MAGIC.cast.state.applied": "Применено",
+  "ACKS-MAGIC.cast.state.applying": "Применяется",
+  "ACKS-MAGIC.cast.state.pending": "Ожидает",
+  "ACKS-MAGIC.cast.state.throw": "Ожидает броска",
+  "ACKS-MAGIC.cast.state.missed": "Промах",
+  "ACKS-MAGIC.cast.state.judge": "Для Арбитра",
+  "ACKS-MAGIC.cast.state.undone": "Отменено",
+  "ACKS-MAGIC.cast.state.refused": "Не записано",
+  "ACKS-MAGIC.cast.state.saved": "Спасбросок пройден",
+  "ACKS-MAGIC.cast.state.failed": "Спасбросок провален",
+  "ACKS-MAGIC.cast.state.exempt": "Не затронут",
+  "ACKS-MAGIC.cast.detail.throw": "Бросок {total} против {target}",
+  "ACKS-MAGIC.cast.detail.rolled": "Выпало {rolled}",
+  "ACKS-MAGIC.cast.detail.save": "Спасбросок {total}",
+  "ACKS-MAGIC.cast.detail.saveAuto": "{defense}: без броска",
+  "ACKS-MAGIC.cast.detail.judgeDefense": "{defense} подходит к этому урону, и его применение вручную остаётся за Арбитром ({cite})",
+  "ACKS-MAGIC.cast.save.auto": "Авто",
+  "ACKS-MAGIC.cast.save.none": "Нет",
+  "ACKS-MAGIC.cast.detail.noSave": "Без спасброска",
+  "ACKS-MAGIC.cast.noTarget": "Нет цели",
+  "ACKS-MAGIC.cast.note.reversed": "Обратная форма",
+  "ACKS-MAGIC.cast.note.level": "Уровень заклинателя {value}",
+  "ACKS-MAGIC.cast.note.invocation": "Воззвание {value}",
+  "ACKS-MAGIC.cast.tip.invocation.chosen": "Уровень воззвания {value}, выбран до предела традиции {cap}",
+  "ACKS-MAGIC.cast.tip.invocation.hand": "Уровень воззвания {value}, задан вручную",
+  "ACKS-MAGIC.cast.col.applied": "Применено",
+  "ACKS-MAGIC.cast.col.target": "Спасбросок",
+  "ACKS-MAGIC.cast.col.result": "Результат",
+  "ACKS-MAGIC.cast.col.actions": "Действия",
+  "ACKS-MAGIC.cast.dialog.title": "Сотворение",
+  "ACKS-MAGIC.cast.dialog.cast": "Сотворить",
+  "ACKS-MAGIC.cast.dialog.modeLabel": "Форма",
+  "ACKS-MAGIC.cast.dialog.mode.normal": "Как в описании",
+  "ACKS-MAGIC.cast.dialog.mode.reversed": "Обратная",
+  "ACKS-MAGIC.cast.dialog.pick": "Выбор",
+  "ACKS-MAGIC.cast.dialog.level": "Уровень заклинателя",
+  "ACKS-MAGIC.cast.dialog.levelHint": "Ни класс, ни существо не дали уровень заклинателя. Значение, введённое здесь, будет отмечено как заданное вручную.",
+  "ACKS-MAGIC.cast.dialog.levelLine": "Уровень заклинателя {value}",
+  "ACKS-MAGIC.cast.dialog.situational": "Ситуативный модификатор спасброска",
+  "ACKS-MAGIC.cast.dialog.visibility": "Видимость",
+  "ACKS-MAGIC.cast.dialog.targets": "Цели",
+  "ACKS-MAGIC.cast.dialog.noTargets": "Цели не выбраны. Карточка покажет броски и предложит применить их.",
+  "ACKS-MAGIC.cast.dialog.capacity": "Ячейки заклинаний {level}-го уровня: потрачено {used} из {max}",
+  "ACKS-MAGIC.cast.notice.blocked.noSlot": "Для уровня этого заклинания не осталось ячеек.",
+  "ACKS-MAGIC.cast.notice.blocked.offList": "Этого заклинания нет ни в одном списке, из которого этот персонаж может колдовать.",
+  "ACKS-MAGIC.cast.notice.blocked.severalTargets": "Заклинание с броском атаки требует одной цели. Выберите один токен.",
+  "ACKS-MAGIC.cast.notice.blocked.forbidden": "Состояния заклинателя не позволяют колдовать.",
+  "ACKS-MAGIC.cast.notice.verdict.noSlot": "Для уровня этого заклинания не осталось ячеек. Сотворение всё равно.",
+  "ACKS-MAGIC.cast.notice.verdict.offList": "Этого заклинания нет ни в одном списке, из которого этот персонаж может колдовать. Сотворение всё равно.",
+  "ACKS-MAGIC.cast.notice.blocked.bookOnly": "Это заклинание есть в книге заклинаний, но не в репертуаре.",
+  "ACKS-MAGIC.cast.notice.verdict.bookOnly": "Это заклинание есть в книге заклинаний, но не в репертуаре. Сотворение всё равно.",
+  "ACKS-MAGIC.cast.notice.verdict.severalTargets": "Выбрано несколько токенов. Бросок делается по первому.",
+  "ACKS-MAGIC.cast.notice.verdict.forbidden": "Состояния заклинателя не позволяют колдовать. Сотворение всё равно.",
+  "ACKS-MAGIC.cast.dialog.pickLegend": "Выберите один вариант",
+  "ACKS-MAGIC.cast.dialog.rangeUnmeasured": "Дистанция проверена не для всех целей: расстояние не удалось измерить (на сцене нет токена заклинателя или цель находится на другой сцене) либо размер области не был импортирован.",
+  "ACKS-MAGIC.cast.notice.blocked.outOfRange": "Вне дистанции заклинания: {names}. Выберите более близкие цели.",
+  "ACKS-MAGIC.cast.notice.verdict.outOfRange": "Вне дистанции заклинания: {names}. Сотворение всё равно.",
+  "ACKS-MAGIC.cast.notice.blocked.tooManyTargets": "Выбрано на {over} целей больше, чем допускает заклинание ({max}). Выберите меньше целей.",
+  "ACKS-MAGIC.cast.notice.verdict.tooManyTargets": "Выбрано на {over} целей больше, чем допускает заклинание ({max}). Сотворение всё равно.",
+  "ACKS-MAGIC.cast.notice.blocked.tooManyInstances": "Разделение назначает больше бросков, чем делает заклинание ({max}). Уменьшите разделение.",
+  "ACKS-MAGIC.cast.notice.verdict.tooManyInstances": "Разделение назначает больше бросков, чем делает заклинание ({max}). Сотворение всё равно.",
+  "ACKS-MAGIC.cast.notice.blocked.overCap": "Уровень воззвания на {over} выше предела традиции ({max}). Выберите меньший уровень.",
+  "ACKS-MAGIC.cast.notice.verdict.overCap": "Уровень воззвания на {over} выше предела традиции ({max}). Сотворение всё равно.",
+  "ACKS-MAGIC.cast.notice.blocked.invocationUnset": "Задайте уровень воззвания, на котором сотворяется это заклинание.",
+  "ACKS-MAGIC.cast.notice.verdict.invocationUnset": "Уровень воззвания не задан, поэтому строки и значения, зависящие от него, опущены. Сотворение всё равно.",
+  "ACKS-MAGIC.cast.dialog.invocation": "Воззвание",
+  "ACKS-MAGIC.cast.dialog.invocationLevel": "Уровень",
+  "ACKS-MAGIC.cast.dialog.invocationOption": "Уровень {n}",
+  "ACKS-MAGIC.cast.dialog.invocationAtCap": "Уровень {n} (предел)",
+  "ACKS-MAGIC.cast.dialog.invocationAbove": "Уровень {n}, выше предела",
+  "ACKS-MAGIC.cast.dialog.invocationOver": "Уровень {n}, сверх предела",
+  "ACKS-MAGIC.cast.dialog.invocationNone": "Выберите уровень",
+  "ACKS-MAGIC.cast.dialog.invocationCap": "Предел {cap}",
+  "ACKS-MAGIC.cast.dialog.invocationHand": "Задать вручную",
+  "ACKS-MAGIC.cast.tip.invocation.cap": "Предел {cap}: {ladder} · уровень класса {level}",
+  "ACKS-MAGIC.cast.tip.invocation.uncapped": "Предел не определён: доступны все уровни шкалы",
+  "ACKS-MAGIC.cast.implements.legend": "Инструменты",
+  "ACKS-MAGIC.cast.implements.drop": "Перетащите набор инструментов из инвентаря",
+  "ACKS-MAGIC.cast.implements.empty": "Нет набора инструментов. Перетащите его из инвентаря.",
+  "ACKS-MAGIC.cast.implements.notSet": "У этого предмета не задан уровень инструментов",
+  "ACKS-MAGIC.cast.implements.tooLow": "Эффективный уровень {effective} ниже требуемого для воззвания {needed}",
+  "ACKS-MAGIC.cast.implements.caption": "Уровень {level} · эффективный {effective}",
+  "ACKS-MAGIC.cast.implements.captionTip": "Уровень {level} минус повреждения {damage} = эффективный {effective}. Уровень и повреждения задаются у предмета{cite}",
+  "ACKS-MAGIC.cast.implements.noSetReaches": "Ни один набор инструментов не достигает уровня воззвания {needed}.",
+  "ACKS-MAGIC.cast.implements.noSetReachesWarn": "Ни один набор инструментов не достигает уровня воззвания {needed}: сотворение всё равно.",
+  "ACKS-MAGIC.cast.implements.notOwned": "Этот набор вам не принадлежит, поэтому это сотворение не сможет его отметить.",
+  "ACKS-MAGIC.gnosis.label": "Воззвание",
+  "ACKS-MAGIC.gnosis.line.lost": "Воззвание утрачено: бросок засчитан как срыв.",
+  "ACKS-MAGIC.gnosis.notice.mortalWoundsNotOwner": "Окно смертельных ран заклинателя может открыть только его владелец.",
+  "ACKS-MAGIC.gnosis.section.throw": "Бросок воззвания",
+  "ACKS-MAGIC.gnosis.section.marks": "Отметки",
+  "ACKS-MAGIC.gnosis.section.mishap": "Осечка",
+  "ACKS-MAGIC.gnosis.row.throw": "Бросок",
+  "ACKS-MAGIC.gnosis.row.natural": "Кость {natural}",
+  "ACKS-MAGIC.gnosis.row.throwDetail": "{pace}: {parts}",
+  "ACKS-MAGIC.gnosis.row.corruption": "Порча",
+  "ACKS-MAGIC.gnosis.row.corruptionDetail": "{from} до {to}",
+  "ACKS-MAGIC.gnosis.row.wounds": "Наложенные раны",
+  "ACKS-MAGIC.gnosis.row.woundsDetail": "{wounds} из {cap}",
+  "ACKS-MAGIC.gnosis.row.stigma": "Клеймо",
+  "ACKS-MAGIC.gnosis.row.stigmaDetail": "{from} до {to} из {threshold}",
+  "ACKS-MAGIC.gnosis.row.damage": "Повреждение инструментов",
+  "ACKS-MAGIC.gnosis.row.damageDetail": "{set}: {from} до {to}",
+  "ACKS-MAGIC.gnosis.row.mishapThrow": "Бросок осечки",
+  "ACKS-MAGIC.gnosis.row.setLost": "Набор утрачен",
+  "ACKS-MAGIC.gnosis.row.degree": "Степень",
+  "ACKS-MAGIC.gnosis.row.degreeDetail": "{word} (уровень {level})",
+  "ACKS-MAGIC.gnosis.row.mishap": "Осечка",
+  "ACKS-MAGIC.gnosis.row.mishapDetail": "{die}: грань {face}",
+  "ACKS-MAGIC.gnosis.part.target": "Цель",
+  "ACKS-MAGIC.gnosis.part.wisdom": "Воля",
+  "ACKS-MAGIC.gnosis.part.pace": "Темп",
+  "ACKS-MAGIC.gnosis.part.situational": "Ситуативный",
+  "ACKS-MAGIC.gnosis.part.needs": "Требование броска",
+  "ACKS-MAGIC.gnosis.pace.hasty": "Поспешный",
+  "ACKS-MAGIC.gnosis.pace.regular": "Обычный",
+  "ACKS-MAGIC.gnosis.pace.methodical": "Методичный",
+  "ACKS-MAGIC.gnosis.outcome.success": "Успех",
+  "ACKS-MAGIC.gnosis.outcome.failure": "Неудача",
+  "ACKS-MAGIC.gnosis.outcome.botch": "Срыв",
+  "ACKS-MAGIC.gnosis.outcome.passed": "Пройдено",
+  "ACKS-MAGIC.gnosis.outcome.failed": "Провалено",
+  "ACKS-MAGIC.gnosis.gridPart.invokerAbilities": "способности воззвавшего",
+  "ACKS-MAGIC.gnosis.gridPart.supplementBonus": "дополнительный бонус",
+  "ACKS-MAGIC.gnosis.band.pace": "Темп",
+  "ACKS-MAGIC.gnosis.band.situational": "Ситуативный модификатор",
+  "ACKS-MAGIC.gnosis.band.situationalTip": "Прибавляется к броску. Ни одна таблица его не даёт: значение задаётся вручную.",
+  "ACKS-MAGIC.gnosis.band.byHand": "Задано вручную",
+  "ACKS-MAGIC.gnosis.band.parts": "Части броска",
+  "ACKS-MAGIC.gnosis.blocked.stigmaAtThreshold": "Клеймо {stigma} достигло предела {threshold}. Перед воззванием нужно провести очищение.",
+  "ACKS-MAGIC.gnosis.verdict.stigmaAtThreshold": "Клеймо {stigma} достигло предела {threshold}: воззвание всё равно.",
+  "ACKS-MAGIC.gnosis.blocked.paceNotImported": "Для темпа «{pace}» не импортировано значение ({missing}). Импортируйте книгу или задайте таблицу вручную.",
+  "ACKS-MAGIC.gnosis.verdict.paceNotImported": "Для темпа «{pace}» не импортировано значение ({missing}): воззвание всё равно.",
+  "ACKS-MAGIC.gnosis.blocked.nonHastyInCombat": "Темп «{pace}» нельзя использовать, пока заклинатель находится в бою. Выберите поспешный темп.",
+  "ACKS-MAGIC.gnosis.verdict.nonHastyInCombat": "Темп «{pace}» во время боя: воззвание всё равно.",
+  "ACKS-MAGIC.gnosis.blocked.targetBlank": "Цель броска не импортирована для этого уровня воззвания. Импортируйте книгу или задайте таблицу вручную.",
+  "ACKS-MAGIC.gnosis.verdict.targetBlank": "Цель броска не импортирована для этого уровня воззвания: воззвание всё равно.",
+  "ACKS-MAGIC.gnosis.tip.cite": "См. {cite}",
+  "ACKS-MAGIC.gnosis.tip.byHand": "Задано вручную",
+  "ACKS-MAGIC.gnosis.tip.target": "Строка таблицы для уровня воззвания {level}, столбец {column}, уровень воззвавшего {invoker}",
+  "ACKS-MAGIC.gnosis.tip.gridIncludes": "Таблица уже учитывает: {parts}",
+  "ACKS-MAGIC.gnosis.tip.lost": "Утрачено при исполнении",
+  "ACKS-MAGIC.gnosis.tip.botchBand": "Диапазон срыва, натуральное значение {band}",
+  "ACKS-MAGIC.gnosis.tip.multiplier": "{value} × уровень воззвания {level}{cite}",
+  "ACKS-MAGIC.gnosis.tip.wounds": "Показатель Воли {score}, предел {cap}",
+  "ACKS-MAGIC.gnosis.tip.stigmaMarks": "Отметок: {value}{cite}",
+  "ACKS-MAGIC.gnosis.tip.damageMarks": "Отметок: {value}{cite}",
+  "ACKS-MAGIC.gnosis.tip.part.pace": "Модификатор темпа {value}{cite}",
+  "ACKS-MAGIC.gnosis.tip.part.wisdom": "Показатель Воли {score}: модификатор {value}",
+  "ACKS-MAGIC.gnosis.tip.part.situational": "Задано вручную: {value}",
+  "ACKS-MAGIC.gnosis.reason.noFigure": "Значение не импортировано, поэтому запись не сделана",
+  "ACKS-MAGIC.gnosis.reason.replay": "Уже записано для этого сотворения",
+  "ACKS-MAGIC.gnosis.reason.failed": "Не удалось записать",
+  "ACKS-MAGIC.gnosis.reason.notOwner": "Вам не принадлежит, поэтому не отмечено",
+  "ACKS-MAGIC.gnosis.reason.noSet": "Набор инструментов не выбран",
+  "ACKS-MAGIC.gnosis.reason.setLost": "Набор утрачен",
+  "ACKS-MAGIC.gnosis.cite.damageOnBotch": "BTA p.121",
+  "ACKS-MAGIC.gnosis.cite.creates": "BTA p.122",
+  "ACKS-MAGIC.gnosis.cite.stigmaOnFailure": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.souls": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.rest": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.rite": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.grid": "BTA p.121",
+  "ACKS-MAGIC.gnosis.cite.pace": "BTA p.121",
+  "ACKS-MAGIC.gnosis.cite.degrees": "BTA p.121",
+  "ACKS-MAGIC.gnosis.cite.mishap": "BTA p.128",
+  "ACKS-MAGIC.gnosis.cite.threshold": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.wounds": "BTA p.123",
+  "ACKS-MAGIC.gnosis.cite.implementCosts": "BTA p.120",
+  "ACKS-MAGIC.gnosis.strip.stigma": "Клеймо",
+  "ACKS-MAGIC.gnosis.strip.corruption": "Порча",
+  "ACKS-MAGIC.gnosis.strip.stigmaParts": "Отметок: {count}: {cast} от сотворений, {hand} задано вручную",
+  "ACKS-MAGIC.gnosis.strip.thresholdFrom": "Предел {threshold}: {ladder} на уровне класса {level}",
+  "ACKS-MAGIC.gnosis.strip.pointsParts": "Очков: {points}",
+  "ACKS-MAGIC.gnosis.strip.woundScore": "Показатель Воли {score}",
+  "ACKS-MAGIC.gnosis.strip.woundCap": "Предел {cap}",
+  "ACKS-MAGIC.gnosis.strip.woundsDue": "Наложенные раны {wounds}",
+  "ACKS-MAGIC.gnosis.strip.stigmaDown": "Убрать одну отметку клейма вручную",
+  "ACKS-MAGIC.gnosis.strip.stigmaUp": "Добавить одну отметку клейма вручную",
+  "ACKS-MAGIC.gnosis.strip.corruptionDown": "Убрать одно очко порчи вручную",
+  "ACKS-MAGIC.gnosis.strip.corruptionUp": "Добавить одно очко порчи вручную",
+  "ACKS-MAGIC.gnosis.strip.purify": "Очищение: снять всё клеймо и опубликовать карточку с возможностью отмены",
+  "ACKS-MAGIC.gnosis.strip.notOwner": "Только владелец этого персонажа может изменять его клеймо или порчу.",
+  "ACKS-MAGIC.gnosis.purify.title": "Очищение",
+  "ACKS-MAGIC.gnosis.purify.col.what": "Что",
+  "ACKS-MAGIC.gnosis.purify.col.value": "Значение",
+  "ACKS-MAGIC.gnosis.purify.row.set": "Набор инструментов",
+  "ACKS-MAGIC.gnosis.purify.row.setNone": "Не переносится",
+  "ACKS-MAGIC.gnosis.purify.row.rest": "Отдых",
+  "ACKS-MAGIC.gnosis.purify.row.rite": "Обряд",
+  "ACKS-MAGIC.gnosis.purify.row.removed": "Клеймо снято",
+  "ACKS-MAGIC.gnosis.purify.undone": "Отменено: клеймо возвращено.",
+  "ACKS-MAGIC.gnosis.purify.undo": "Отменить",
+  "ACKS-MAGIC.gnosis.purify.undoTip": "Вернуть {n} отметок клейма",
+  "ACKS-MAGIC.gnosis.purify.nothing": "Нет клейма для очищения.",
+  "ACKS-MAGIC.gnosis.purify.noSet": "Для очищения нужен набор инструментов, который переносит этот персонаж.",
+  "ACKS-MAGIC.gnosis.purify.noSetAnyway": "Очищение проведено без переносимого набора инструментов.",
+  "ACKS-MAGIC.gnosis.purify.notOwner": "Только владелец заклинателя может отменить очищение.",
+  "ACKS-MAGIC.gnosis.purify.alreadyUndone": "Это очищение уже было отменено.",
+  "ACKS-MAGIC.gnosis.implements.legend": "Инструменты",
+  "ACKS-MAGIC.gnosis.implements.none": "Набор инструментов не переносится.",
+  "ACKS-MAGIC.gnosis.implements.title": "Набор инструментов",
+  "ACKS-MAGIC.gnosis.implements.level": "Уровень",
+  "ACKS-MAGIC.gnosis.implements.levelAria": "Уровень инструментов",
+  "ACKS-MAGIC.gnosis.implements.levelTip": "Уровень, заданный у этого предмета",
+  "ACKS-MAGIC.gnosis.implements.damage": "Повреждения",
+  "ACKS-MAGIC.gnosis.implements.damageTip": "Отметок: {damage} от {casts} сотворений",
+  "ACKS-MAGIC.gnosis.implements.effective": "Эффективный уровень",
+}
+
+out = pathlib.Path('/home/nikita/Документы/acks-extras-ru/acks-extras-ru/work/translated/ACKS-MAGIC.03.json')
+out.parent.mkdir(parents=True, exist_ok=True)
+out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+print('keys', len(data))
+PY
+python3 /tmp/translate_acks_magic_03.py
+
+keys 250
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 tools/check_part.py ACKS-MAGIC.03.json
+ACKS-MAGIC.03.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · iceman-free
+[0m$ [0mcd /home/nikita/Документы/acks-extras-ru/acks-extras-ru && python3 - <<'PY'
+import json
+src = json.load(open('work/source/ACKS-MAGIC.03.json', encoding='utf-8'))
+dst = json.load(open('work/translated/ACKS-MAGIC.03.json', encoding='utf-8'))
+print('src keys:', len(src))
+print('dst keys:', len(dst))
+print('same keys:', list(src.keys()) == list(dst.keys()))
+# check placeholders preserved
+import re
+def ph(s):
+    return sorted(re.findall(r'\{[^}]+\}', str(s)))
+bad = []
+for k in src:
+    if ph(src[k]) != ph(dst.get(k,'')):
+        bad.append((k, ph(src[k]), ph(dst.get(k,''))))
+print('placeholder mismatches:', len(bad))
+for b in bad[:10]:
+    print(' ', b)
+PY
+
+src keys: 250
+dst keys: 250
+same keys: True
+placeholder mismatches: 0
+> build · iceman-free
+**Файл:** `work/translated/ACKS-MAGIC.03.json` (источник: `work/source/ACKS-MAGIC.03.json`)
+
+- **Ключей:** 250 (все переведены, порядок и набор ключей совпадают с исходником).
+- **Проверка:** `python3 tools/check_part.py ACKS-MAGIC.03.json` → `ACKS-MAGIC.03.json: OK (250 keys)` / `All 1 part(s) OK`. Дополнительно проверено совпадение плейсхолдеров `{...}` — расхождений нет.
+
+**Сомнительные термины (выбранный вариант):**
+- `Wisdom` (в контексте характеристик/модификатора) → **«Воля»** (по глоссарию проекта: Will/WIL = Воля; в ACKS II используется Will).
+- `Invocation` (gnosis/ceremonial) → **«Воззвание»** (уровень воззвания, бросок воззвания).
+- `Mishap` → **«Осечка»**; `Botch` → **«Срыв»**; `Failure` → **«Неудача/Провал»** по контексту.
+- `Stigma` → **«Клеймо»**; `Corruption` → **«Порча»**.
+- `Implement set` → **«Набор инструментов»**.

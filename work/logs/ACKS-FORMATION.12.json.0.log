@@ -1,0 +1,24 @@
+[0m
+> build · hy4-flash-free
+I'll start by reading the two specified files.
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/glossary.tsv 
+> build · hy4-flash-free
+Now let me read the source file to translate.
+[0m→ [0mRead work/source/ACKS-FORMATION.12.json 
+> build · hy4-flash-free
+[0m← [0mWrite work/translated/ACKS-FORMATION.12.json
+Created file successfully: work/translated/ACKS-FORMATION.12.json
+> build · hy4-flash-free
+Now let me run the check script.
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.12.json
+ACKS-FORMATION.12.json: OK (138 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Перевёл `work/source/ACKS-FORMATION.12.json` → `work/translated/ACKS-FORMATION.12.json`.
+
+- **Ключей:** 138 (порядок и состав сохранены).
+- **Проверка:** `python3 tools/check_part.py ACKS-FORMATION.12.json` — `OK`, замечаний нет.
+
+Сомнения по терминам: `stock` переведено как «Скот» (в контексте обоза), `train` — как колонна с «Головка/Хвост», `party` — «отряд» (чтобы не смешивать с подгруппами). Подстановки, пунктуация и латинские сокращения (`ПИ` для PC, `фт`) сохранены.

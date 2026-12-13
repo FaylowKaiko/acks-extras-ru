@@ -1,0 +1,87 @@
+[0m
+> build · hy4-flash-free
+Я начну с чтения двух указанных файлов и исходного JSON.
+[0m→ [0mRead work/glossary.tsv 
+[0m→ [0mRead work/TRANSLATION_GUIDE.md 
+[0m→ [0mRead work/source/ACKS-FORMATION.01.json 
+> build · hy4-flash-free
+Я прочитал оба файла и исходный JSON. Теперь записываю перевод.
+[0m← [0mWrite work/translated/ACKS-FORMATION.01.json
+Created file successfully: work/translated/ACKS-FORMATION.01.json
+> build · hy4-flash-free
+Я заметил опечатку в одной строке — исправляю её перед проверкой.
+[0m← [0mEdit work/translated/ACKS-FORMATION.01.json
+Index: work/translated/ACKS-FORMATION.01.json
+===================================================================
+--- work/translated/ACKS-FORMATION.01.json
++++ work/translated/ACKS-FORMATION.01.json
+@@ -203,9 +203,9 @@
+   "ACKS-FORMATION.sheet.party": "Бланк построения группы",
+   "ACKS-FORMATION.map.section": "Карты и картография",
+   "ACKS-FORMATION.map.sessionLabel": "Рабочая карта:",
+   "ACKS-FORMATION.map.noSession": "Нет активной сессии карты — исследование не наносится на предмет карты. Начните её через «Новая карта» (требуется картограф и просмотр сцены группы).",
+-  "ACKS-FORMATION.map.notViewing": "просмотрите сцену_groups для архивации",
++  "ACKS-FORMATION.map.notViewing": "просмотрите сцену группы для архивации",
+   "ACKS-FORMATION.map.state.on": "Картирование",
+   "ACKS-FORMATION.map.state.off": "Карта не ведётся",
+   "ACKS-FORMATION.map.state.blockedCombat": "Идёт бой, поэтому модуль приостанавливает картирование.",
+   "ACKS-FORMATION.map.state.blockedHurried": "Группа спешит, поэтому модуль приостанавливает картирование.",
+
+> build · hy4-flash-free
+Теперь запускаю обязательную проверку.
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.01.json
+ACKS-FORMATION.01.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Проверка прошла. Дополнительно сверю порядок ключей и подстановки с исходником.
+[0m$ [0mpython3 -c "
+import json,re
+src=json.load(open('work/source/ACKS-FORMATION.01.json'))
+tr=json.load(open('work/translated/ACKS-FORMATION.01.json'))
+print('keys equal & order equal:', list(src)==list(tr))
+bad=[]
+for k in src:
+    a=re.findall(r'\{[^{}]*\}',src[k]); b=re.findall(r'\{[^{}]*\}',tr[k])
+    if a!=b: bad.append((k,a,b))
+print('placeholder mismatches:',len(bad))
+for x in bad[:10]:print(x)
+"
+keys equal & order equal: True
+placeholder mismatches: 2
+('ACKS-FORMATION.app.lightBurnTip.one', ['{remaining}', '{turns}', '{cite}'], ['{turns}', '{remaining}', '{cite}'])
+('ACKS-FORMATION.app.lightBurnTip.other', ['{remaining}', '{turns}', '{cite}'], ['{turns}', '{remaining}', '{cite}'])
+> build · hy4-flash-free
+袠Сверка выявила два случая с изменённым порядком подстановок — привожу к исходному порядку.
+[0m← [0mEdit work/translated/ACKS-FORMATION.01.json
+Index: work/translated/ACKS-FORMATION.01.json
+===================================================================
+--- work/translated/ACKS-FORMATION.01.json
++++ work/translated/ACKS-FORMATION.01.json
+@@ -69,10 +69,10 @@
+   "ACKS-FORMATION.app.turn": "ход",
+   "ACKS-FORMATION.app.turns": "ходы",
+   "ACKS-FORMATION.app.turnsLeft.one": "остался ход",
+   "ACKS-FORMATION.app.turnsLeft.other": "осталось ходов",
+-  "ACKS-FORMATION.app.lightBurnTip.one": "из {turns} ходов остался {remaining} · время горения: {cite}",
+-  "ACKS-FORMATION.app.lightBurnTip.other": "из {turns} ходов осталось {remaining} · время горения: {cite}",
++  "ACKS-FORMATION.app.lightBurnTip.one": "остался {remaining} из {turns} ходов · время горения: {cite}",
++  "ACKS-FORMATION.app.lightBurnTip.other": "осталось {remaining} из {turns} ходов · время горения: {cite}",
+   "ACKS-FORMATION.app.lightJudgeTable": "стол Арбитра",
+   "ACKS-FORMATION.app.lightTypesTip": "Время горения источников света: {cite}",
+   "ACKS-FORMATION.app.magicLightReach": "{bright} / {dim} фт",
+   "ACKS-FORMATION.app.magicLightBrightOnly": "{bright} фт яркого света",
+
+> build · hy4-flash-free
+[0m$ [0mpython3 tools/check_part.py ACKS-FORMATION.01.json
+ACKS-FORMATION.01.json: OK (250 keys)
+
+All 1 part(s) OK
+> build · hy4-flash-free
+Перевод записан в `work/translated/ACKS-FORMATION.01.json`.
+
+- **Ключей:** 250 — состав и порядок полностью совпадают с исходником.
+- **Сохранены:** все `{подстановки}` (в том числе их порядок), HTML-теги, ссылки (`RR p.263`, `JJ ch. 2`, `RR App. B, Blinded` и др.), числа и технические термины (`RollTable`, `UUID`, `HUD`, `Token Config`, `WIS`).
+- **Проверка:** `python3 tools/check_part.py ACKS-FORMATION.01.json` → `OK (250 keys)`, `All 1 part(s) OK`.
+
+Из спорных решений: `Train` переведён как «Обоз», `dungeon turn` — «ход подземелья», `ft` в компактных подсказках сокращён до «фт», а `RR equipment` и `ACKS Encounter Zone` оставлены без перевода как ссылка/название функции. Замечаний от проверки нет.

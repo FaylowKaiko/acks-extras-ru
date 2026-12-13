@@ -1,0 +1,51 @@
+{
+  "id": "acks-extras-ru",
+  "title": "ACKS II — Extras: Русский перевод",
+  "description": "Неофициальный русский перевод интерфейса модуля ACKS II — Extras. Оригинальный модуль не изменяется: языковой пакет подключается отдельно. Переведены окна, настройки, подсказки и чат-карточки ACKS Extras; интерфейс системы ACKS, компендиумы и данные, импортированные из книг, остаются на английском.",
+  "version": "2026.12.9-ru.1",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.369"
+  },
+  "authors": [
+    {
+      "name": "Russian localization contributors"
+    }
+  ],
+  "license": "See LICENSE",
+  "esmodules": [
+    "scripts/ru-shim.mjs"
+  ],
+  "languages": [
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "acks-extras",
+        "type": "module",
+        "reason": "Языковой пакет переводит интерфейс ACKS II — Extras.",
+        "compatibility": {
+          "minimum": "2026.12.9"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "ru-ru",
+        "type": "module",
+        "reason": "Русский язык Foundry и базовые термины интерфейса."
+      }
+    ]
+  },
+  "flags": {
+    "acks-extras-ru": {
+      "sourceVersion": "2026.12.9",
+      "sourceModule": "acks-extras"
+    }
+  }
+}
