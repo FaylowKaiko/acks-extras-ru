@@ -11,8 +11,8 @@
 1. Установите и включите оригинальный модуль **ACKS II — Extras**.
 2. Установите языковой пакет одним из способов:
    - **По ссылке на манифест:** в Foundry откройте **Add-on Modules → Install Module**
-     и вставьте
-     `https://raw.githubusercontent.com/FaylowKaiko/acks-extras-ru/main/module.json`;
+     и вставьте 
+     `https://raw.githubusercontent.com/FaylowKaiko/acks-extras-ru/main/module.json`; (Не работает временно)
    - **Из файла:** скачайте `acks-extras-ru.zip` со страницы
      [Releases](https://github.com/FaylowKaiko/acks-extras-ru/releases) и выберите
      **Install Module → Install from file**;
@@ -103,13 +103,9 @@ python3 tools/build_zip.py
   пакет не входит.
 - ACKS, ACKS II, Adventurer Conqueror King System и связанные названия
   принадлежат **Autarch LLC**.
-- Переводческие строки предназначены для личного использования. Публичное
-  распространение перевода может требовать разрешения правообладателей
-  оригинала и ACKS II. Перед публикацией репозитория получите разрешение.
 
 ## Благодарности
 
 - NocTempre — автор оригинального модуля.
 - Участники проекта [ACKSII-RU](https://github.com/Arzenic983/ACKSII-RU) —
   глоссарий и терминология перевода книг ACKS II.
-- `ru-ru` — русская локализация Foundry VTT.
