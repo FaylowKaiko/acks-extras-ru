@@ -12,7 +12,7 @@
 2. Установите языковой пакет одним из способов:
    - **По ссылке на манифест:** в Foundry откройте **Add-on Modules → Install Module**
      и вставьте 
-     `https://raw.githubusercontent.com/FaylowKaiko/acks-extras-ru/main/module.json`; (Не работает временно)
+     `https://raw.githubusercontent.com/FaylowKaiko/acks-extras-ru/main/module.json`;
    - **Из файла:** скачайте `acks-extras-ru.zip` со страницы
      [Releases](https://github.com/FaylowKaiko/acks-extras-ru/releases) и выберите
      **Install Module → Install from file**;
