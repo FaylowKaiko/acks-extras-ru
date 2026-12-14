@@ -121,7 +121,7 @@
   "ACKS-LIB.effectEditor.field.control": "Контроль",
   "ACKS-LIB.effectEditor.field.controlEnd": "Когда контроль заканчивается",
   "ACKS-LIB.effectEditor.field.ref": "Ссылка",
-  "ACKS-LIB.effectEditor.refDrop": "Перетащите сюда актора, чтобы указать его, или введите его uuid или id импортёра.",
+  "ACKS-LIB.effectEditor.refDrop": "Перетащите сюда актёра, чтобы указать его, или введите его uuid или id импортёра.",
   "ACKS-LIB.effectEditor.creaturesDrop": "Перетащите существо или семейство со вкладки «Актёры», из компендиума или с карты",
   "ACKS-LIB.effectEditor.creatures": "Существа, которых может призвать это заклинание",
   "ACKS-LIB.effectEditor.worldActor": "Актёр мира",

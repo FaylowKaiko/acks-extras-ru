@@ -238,7 +238,7 @@
   "ACKS-FORMATION.rewards.settle": "{from} платит {to} {gp} зм",
   "ACKS-FORMATION.rewards.faceDown": "Найденные карты ещё лежат рубашкой вверх, не учитываются: {count}",
   "ACKS-FORMATION.rewards.failed": "Не удалось выполнить.",
-  "ACKS-FORMATION.rewards.claimWarn": "{lot} был отдан {name}, за которого не отвечает ни одно место за столом.",
+  "ACKS-FORMATION.rewards.claimWarn": "{lot} был отдан {name}, за которого не отвечает ни один пользователь за столом.",
   "ACKS-FORMATION.rewards.payReason": "Дележ сокровищ.",
   "ACKS-FORMATION.rewards.owes": "{from} должен {to} {gp} зм ({why})",
   "ACKS-FORMATION.rewards.owedWhy.noChange": "нет мелких монет для сдачи",

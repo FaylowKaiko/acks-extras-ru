@@ -56,7 +56,7 @@
   "ACKS-EQUIPMENT.variations.hint.hidden": "Игроки видят предмет без этого и с ценой без этого. Эффект всё равно применяется.",
   "ACKS-EQUIPMENT.variations.hint.read": "Если выключено, это видно, но нельзя прочесть.",
   "ACKS-EQUIPMENT.variations.hint.language": "Язык, на котором это написано, если для чтения нужен язык.",
-  "ACKS-EQUIPMENT.itemSheet.tabsLabel": "Разделы листа предмета",
+  "ACKS-EQUIPMENT.itemSheet.tabsLabel": "Разделы бланка предмета",
   "ACKS-EQUIPMENT.itemSheet.of": "из {n}",
   "ACKS-EQUIPMENT.itemSheet.tab.rolls": "Броски",
   "ACKS-EQUIPMENT.itemSheet.tab.chart": "Карта",

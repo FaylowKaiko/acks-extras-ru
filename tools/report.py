@@ -12,8 +12,10 @@ import re
 from collections import OrderedDict
 from pathlib import Path
 
+from upstream import module_dir
+
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT.parent / "module" / "lang" / "en.json"
+SOURCE = module_dir() / "lang" / "en.json"
 TARGET = ROOT / "lang" / "ru.json"
 
 PLURAL_SUFFIX = re.compile(r"\.(one|few|many|other)$")

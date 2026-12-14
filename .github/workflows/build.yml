@@ -1,0 +1,36 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  release:
+    types: [published]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check JSON syntax
+        run: |
+          python3 -c "import json; json.load(open('module.json', encoding='utf-8'))"
+          python3 -c "import json; json.load(open('lang/ru.json', encoding='utf-8'))"
+      - name: Build module archive
+        run: python3 tools/build_zip.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: acks-extras-ru
+          path: |
+            dist/acks-extras-ru.zip
+            module.json
+      - name: Attach archive and manifest to release
+        if: github.event_name == 'release'
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/acks-extras-ru.zip
+            module.json

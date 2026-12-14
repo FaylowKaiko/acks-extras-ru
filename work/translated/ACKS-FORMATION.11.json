@@ -145,7 +145,7 @@
   "ACKS-FORMATION.camp.heads.hoursTip": "Часы, которые это тело провело сегодня без защиты (RR 277-279).",
   "ACKS-FORMATION.camp.heads.dawn.owed": "бросок ожидается",
   "ACKS-FORMATION.camp.heads.dawn.carrying": "{stone} стоунов",
-  "ACKS-FORMATION.camp.heads.hint": "Место меняет закреплённые за ним строки; Арбитр меняет все. «Без сна» сбрасывается при завершении дня, остальные сохраняются до изменения. «Работа в местности» учитывает «Крадёт» для каждого человека.",
+  "ACKS-FORMATION.camp.heads.hint": "Пользователь меняет закреплённые за ним строки; Арбитр меняет все. «Без сна» сбрасывается при завершении дня, остальные сохраняются до изменения. «Работа в местности» читает «Кражи» на голову.",
   "ACKS-FORMATION.camp.throwVaries": "до {modifier} на человека",
   "ACKS-FORMATION.crossing.hook.distance": "Расстояние",
   "ACKS-FORMATION.crossing.hook.ac": "КБ",

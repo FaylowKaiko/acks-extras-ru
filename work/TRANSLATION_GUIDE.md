@@ -40,7 +40,7 @@
 | Token | Токен |
 | Macro | Макрос |
 | Compendium | Компендиум |
-| Sheet | бланк |
+| Sheet | бланк (лист — официальный PDF-бланк) |
 | Proficiencies | Навыки |
 | Class powers | классовые способности |
 | Armor Class (AC) | Класс брони (КБ) |
@@ -59,7 +59,7 @@
 | Morale | Боевой дух |
 | Henchman | Приспешник |
 | Hireling | Спутник (наёмный работник) |
-| Retainer | Слуга/приспешник по контексту |
+| Retainer | Приспешник (в этом модуле — то же, что henchman) |
 | Vehicle | Транспорт |
 | Market | Рынок |
 | Merchant | Торговец |
@@ -75,7 +75,7 @@
 | Wilderness | Дикая местность |
 | Overland travel | Путешествие по местности |
 | Weather | Погода |
-| Encounter | Столкновение/встреча |
+| Encounter | Столкновение (встреча) |
 | Round | Раунд |
 | Turn | Ход/тур (по контексту) |
 | Initiative | Инициатива |
@@ -84,7 +84,7 @@
 | Vassal | Вассал |
 | Revenue | Доход |
 | Troop | Отряд |
-| Company | Рота/отряд |
+| Company | Рота |
 | Wage | Жалованье |
 | Hire | Нанимать |
 | Recruit | Вербовать |

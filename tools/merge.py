@@ -15,8 +15,10 @@ import re
 from collections import OrderedDict
 from pathlib import Path
 
+from upstream import module_dir
+
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT.parent / "module" / "lang" / "en.json"
+SOURCE = module_dir() / "lang" / "en.json"
 PARTS = ROOT / "work" / "translated"
 LITERALS = ROOT / "work" / "literal-labels.json"
 SYSTEM_OVERLAY = ROOT / "work" / "system-overlay-ru.json"

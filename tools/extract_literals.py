@@ -15,8 +15,10 @@ import json
 import re
 from pathlib import Path
 
+from upstream import module_dir
+
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT.parent / "module"
+SOURCE = module_dir()
 OUT = ROOT / "work" / "literal-candidates.json"
 
 # label: "Animal" / title: "..." / text: "..." / name: "..." / placeholder: "..."

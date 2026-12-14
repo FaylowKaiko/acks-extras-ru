@@ -15,8 +15,10 @@ import json
 from collections import OrderedDict
 from pathlib import Path
 
+from upstream import module_dir
+
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT.parent / "module" / "lang" / "en.json"
+SOURCE = module_dir() / "lang" / "en.json"
 OUT = ROOT / "work" / "source"
 MANIFEST = ROOT / "work" / "manifest.json"
 

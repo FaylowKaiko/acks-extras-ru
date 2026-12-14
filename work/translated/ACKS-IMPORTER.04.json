@@ -19,7 +19,7 @@
   "ACKS-IMPORTER.clear.type.Folder": "Папки",
   "ACKS-IMPORTER.clear.count": "{what}: {n}",
   "ACKS-IMPORTER.clear.countTip": "Подсчитано по списку выше; папки — это пустые папки импортёра.",
-  "ACKS-IMPORTER.clear.notActive": "{user} — активный Арбитр; удаление выполняется с его места.",
+  "ACKS-IMPORTER.clear.notActive": "{user} — активный Арбитр; удаление выполняется с его клиента.",
   "ACKS-IMPORTER.clear.scan": "Сканировать снова",
   "ACKS-IMPORTER.clear.cancel": "Отмена",
   "ACKS-IMPORTER.clear.removeButton": "Удалить: {n}",

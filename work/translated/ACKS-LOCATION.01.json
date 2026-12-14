@@ -140,7 +140,7 @@
   "ACKS-LOCATION.repair.check.vaultSweep.hint": "Монеты в банковской колонке актёра или монеты, причитающиеся убежищу после незавершённого переноса. Монеты персонажа попадут в его убежище; монеты остальных присоединятся к тем, что они несут при себе. Перенос выполняется при каждой загрузке мира. Исправление запускает его сейчас для выбранных актёров.",
   "ACKS-LOCATION.repair.check.vaultSweep.pending": "Причитается убежищу после незавершённого переноса: {coin}.",
   "ACKS-LOCATION.repair.check.vaultSweep.banked": "В банке: {coin}.",
-  "ACKS-LOCATION.repair.check.vaultSweep.carried": "В банке, но некуда перенести в убежище: {coin}.",
+  "ACKS-LOCATION.repair.check.vaultSweep.carried": "В банке, но некуда перенести в хранилище: {coin}.",
   "ACKS-LOCATION.repair.check.vaultSweep.done": "Перемещено в убежище ({gp} зм).",
   "ACKS-LOCATION.repair.check.vaultSweep.doneCarried": "Присоединено к монетам при себе ({gp} зм).",
   "ACKS-LOCATION.repair.check.orphanVaults.label": "Хранилище, владелец которого исчез",

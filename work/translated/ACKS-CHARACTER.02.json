@@ -115,7 +115,7 @@
   "ACKS-CHARACTER.stats.shortcutState.some": "частично обучено",
   "ACKS-CHARACTER.stats.shortcutState.none": "не обучено",
   "ACKS-CHARACTER.stats.shortcutAria": "{label}: {state}, оружия {held} из {total}",
-  "ACKS-CHARACTER.stats.shortcutTip": "{label} · {where} · оружия {held} из {total} входит в обучение класса · нажмите, чтобы выдать или отозвать его",
+  "ACKS-CHARACTER.stats.shortcutTip": "{label} · {where} · в обучении класса оружия: {held} из {total} · нажмите, чтобы выдать или отозвать",
   "ACKS-CHARACTER.stats.shortcutTipEmpty": "{label} · {where} · ни одно оружие из таблицы не помещено на него",
   "ACKS-CHARACTER.stats.shortcutsCaption": "Печатные группы",
   "ACKS-CHARACTER.stats.shortcutsPages": "JJ p.290 · RR p.114 · RR p.121",

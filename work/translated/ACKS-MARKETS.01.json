@@ -77,7 +77,7 @@
   "ACKS-MARKETS.merchandise.hint.container": "В чём этот товар упакован и продаётся.",
   "ACKS-MARKETS.merchandise.hint.pricePerStoneGp": "Базовая цена за стоун, в зм (RR 374).",
   "ACKS-MARKETS.merchandise.hint.priceStepGp": "Цена одного шага спроса за стоун, в зм (RR 374).",
-  "ACKS-MARKETS.merchandise.hint.dailyStones": "Стоун, в которых этот товар предлагается, по одной коробке на класс рынка (RR 374).",
+  "ACKS-MARKETS.merchandise.hint.dailyStones": "Стоун, в которых этот товар предлагается: по одному полю на класс рынка (RR 374).",
   "ACKS-MARKETS.merchandise.hint.environment": "Модификатор спроса, добавляемый для каждой возрастной группы поселения и местности. Возможны половины (JJ 202).",
   "ACKS-MARKETS.merchandise.hint.racial": "Модификатор спроса для поселения каждой расы, одна строка на каждую расу (JJ 202).",
   "ACKS-MARKETS.merchandise.hint.random": "Где этот товар находится в случайной таблице товаров (RR 380).",

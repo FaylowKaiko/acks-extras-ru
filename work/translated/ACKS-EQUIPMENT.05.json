@@ -92,7 +92,7 @@
   "ACKS-EQUIPMENT.consolidate.inFightPlayer": "{name} участвует в бою. Объединить после его окончания.",
   "ACKS-EQUIPMENT.consolidate.inFightJudge": "{name} участвует в бою. Объединение всё равно выполнено.",
   "ACKS-EQUIPMENT.lock.manual.noAbilitiesModule": "Совершить бросок {ability} самостоятельно — бросатель способностей недоступен, поэтому автоматический бросок невозможен.",
-  "ACKS-EQUIPMENT.lock.manual.noThrow": "Для {ability} нет броска на этом месте. Подключить свою книгу или совершить бросок самостоятельно.",
+  "ACKS-EQUIPMENT.lock.manual.noThrow": "Для {ability} нет броска у этого пользователя. Подключить свою книгу или совершить бросок самостоятельно.",
   "ACKS-EQUIPMENT.lock.manual.unresolved": "Бросок совершён — цель не удалось определить здесь, поэтому Арбитр решает, откроется ли {name}.",
   "ACKS-EQUIPMENT.loadout.title": "{name} — Комплект снаряжения",
   "ACKS-EQUIPMENT.loadout.hands": "Руки",

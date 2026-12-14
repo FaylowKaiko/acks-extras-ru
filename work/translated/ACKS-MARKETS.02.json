@@ -218,7 +218,7 @@
   "ACKS-MARKETS.report.goodsCount": "Товаров: {n}",
   "ACKS-MARKETS.report.awaiting": "Ожидает решения Арбитра",
   "ACKS-MARKETS.report.awaitingCount": "Ожидают решения Арбитра: {n}",
-  "ACKS-MARKETS.report.awaitingCard": "{trader} выбирает товары в отчёте {report} (количество: {n}, итог: {outcome}) и ждёт вашего ответа.",
+  "ACKS-MARKETS.report.awaitingCard": "{trader} выбрал {n} товаров в отчёте {report} ({outcome}) и ждёт вашего ответа.",
   "ACKS-MARKETS.report.awaitingCardLine": "{good}: спрос на рынке — {demand}",
   "ACKS-MARKETS.report.tip.learned": "Из отчёта, оценка {day}, оценщик: {assessor}",
   "ACKS-MARKETS.report.tip.awaiting": "Выбрано; Арбитр ещё не ответил",
