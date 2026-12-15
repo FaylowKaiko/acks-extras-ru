@@ -248,5 +248,5 @@
   "ACKS-FORMATION.subgroup.refused.cannotMarch": "Это нельзя включить в подгруппу.",
   "ACKS-FORMATION.subgroup.refused.inParty": "Этот персонаж в другой группе. Сначала выведите его оттуда.",
   "ACKS-FORMATION.subgroup.refused.notGrouped": "Этот персонаж не входит ни в одну подгруппу.",
-  "ACKS-FORMATION.subgroup.refused.groupFull": "Эта подгруппа или подгруппы группы не могут вместить больше."
+  "ACKS-FORMATION.request.tablesUnloaded": "Таблицы правил не загрузились, поэтому ничего не сделано. Повторите попытку через мгновение."
 }

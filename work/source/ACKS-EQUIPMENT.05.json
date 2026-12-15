@@ -1,4 +1,5 @@
 {
+  "ACKS-EQUIPMENT.escape.notify.barred": "{name} is {conditions}, which rules its attack out (RR 507-515). The web on {held} is left as it is.",
   "ACKS-EQUIPMENT.escape.notify.burnRelay": "No fire figures are imported, so the Judge sets the web on {name} alight.",
   "ACKS-EQUIPMENT.escape.dialog.target": "Target",
   "ACKS-EQUIPMENT.escape.dialog.noFigure": "No Dungeonbashing figure on this creature ({page}).",

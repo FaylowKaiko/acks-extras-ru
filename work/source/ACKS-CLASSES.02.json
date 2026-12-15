@@ -1,4 +1,5 @@
 {
+  "ACKS-CLASSES.casting.pipsGroup": "{list} level {level} slots: spend or give back by hand",
   "ACKS-CLASSES.cattabs.all": "All",
   "ACKS-CLASSES.cattabs.fighting": "Fighting",
   "ACKS-CLASSES.cattabs.thief": "Thief Skills",
@@ -247,6 +248,5 @@
   "ACKS-CLASSES.legacy.col.character": "Character",
   "ACKS-CLASSES.legacy.col.gp": "gp",
   "ACKS-CLASSES.legacy.col.xp": "XP",
-  "ACKS-CLASSES.legacy.col.note": "Note",
-  "ACKS-CLASSES.legacy.delete": "Strike this entry"
+  "ACKS-CLASSES.legacy.col.note": "Note"
 }

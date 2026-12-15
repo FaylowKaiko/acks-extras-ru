@@ -248,5 +248,5 @@
   "ACKS-MARKETS.identify.method.magicalEngineering": "Магическая инженерия",
   "ACKS-MARKETS.identify.method.loremastery": "Мифография",
   "ACKS-MARKETS.identify.method.magicResearch": "Исследование магии",
-  "ACKS-MARKETS.identify.error.noMethod": "Выберите метод."
+  "ACKS-MARKETS.trade.error.tablesUnloaded": "Таблицы рынка не загрузились, поэтому ничего не записано. Повторите попытку."
 }

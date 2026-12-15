@@ -248,5 +248,5 @@
   "ACKS-CLASSES.casting.capacityTipCite": "{ladder}: {rung} для класса {class} на уровне {level} ({cite})",
   "ACKS-CLASSES.casting.pipSpend": "Потратить ячейку {list} на уровне {level}",
   "ACKS-CLASSES.casting.pipGive": "Вернуть ячейку {list} на уровне {level}",
-  "ACKS-CLASSES.casting.pipsGroup": "Ячейки {list} уровня {level}: тратить или возвращать вручную"
+  "ACKS-CLASSES.sheet.citeHint": "Ссылка на страницу. Если оставить пустым, показывается страница, прочитанная импортом."
 }

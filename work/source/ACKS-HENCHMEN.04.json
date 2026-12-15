@@ -1,4 +1,5 @@
 {
+  "ACKS-HENCHMEN.service.hiredAt": "hired at {where} · {date}",
   "ACKS-HENCHMEN.service.hiredOn": "hired · {date}",
   "ACKS-HENCHMEN.service.employerLine": "level {level}",
   "ACKS-HENCHMEN.service.open": "Open the employer's sheet",
@@ -247,6 +248,5 @@
   "ACKS-HENCHMEN.posting.replacedNone": "Search succeeded ({total} found) — but no rolled leveled henchmen remain in the market this month to re-sign. Fee {fee} gp; the post re-rolls next month.",
   "ACKS-HENCHMEN.posting.gmPlaced": "Placed {name} in the pool — available now. Fields you left blank were rolled.",
   "ACKS-HENCHMEN.posting.levelOnlyNotice": "Henchmen by level is this module's own narrower search, not one of the book's listed search types.",
-  "ACKS-HENCHMEN.location.tab.contents": "Contents",
-  "ACKS-HENCHMEN.location.tab.notes": "Notes"
+  "ACKS-HENCHMEN.location.tab.contents": "Contents"
 }

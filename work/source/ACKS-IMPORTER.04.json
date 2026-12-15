@@ -1,4 +1,8 @@
 {
+  "ACKS-IMPORTER.rasters.why.tiled": "stored in tiles",
+  "ACKS-IMPORTER.rasters.why.strip": "its strips are damaged",
+  "ACKS-IMPORTER.rasters.why.rows": "its strips do not cover the picture",
+  "ACKS-IMPORTER.rasters.why.alpha": "not fully opaque",
   "ACKS-IMPORTER.clear.title": "Clear Unused",
   "ACKS-IMPORTER.clear.intro": "Removes the maps and documents of your adventure books that nothing uses. Take out (Manage Imports, Adventures tab) brings a map back with its places, under the same ids and as the book prints it. An organisation does not come back that way, nor by Restore missing: bring it back with Import Entry on the library's Actor shelf, or by the Adventure's Import. Changes inside a map it already carried (a moved pin, an opened door) are not kept.",
   "ACKS-IMPORTER.clear.scanning": "Looking through this world for what nothing uses. This can take several seconds on a large world.",

@@ -1,4 +1,5 @@
 {
+  "ACKS-CLASSES.legacy.delete": "Удалить эту запись",
   "ACKS-CLASSES.legacy.claimedBy": "принадлежит {name}",
   "ACKS-CLASSES.legacy.empty": "Пока ничего не записано.",
   "ACKS-CLASSES.legacy.recordLegend": "Записать трату",

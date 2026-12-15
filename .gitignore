@@ -2,3 +2,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .venv/
+
+# Per-update reports written by tools/sync_parts.py
+work/pending.json
+work/changed.json

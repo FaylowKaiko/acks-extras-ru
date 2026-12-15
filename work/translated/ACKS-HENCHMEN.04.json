@@ -1,4 +1,5 @@
 {
+  "ACKS-HENCHMEN.service.hiredAt": "найм в {where} · {date}",
   "ACKS-HENCHMEN.service.hiredOn": "нанят · {date}",
   "ACKS-HENCHMEN.service.employerLine": "уровень {level}",
   "ACKS-HENCHMEN.service.open": "Открыть бланк работодателя",
@@ -247,6 +248,5 @@
   "ACKS-HENCHMEN.posting.replacedNone": "Поиск успешен ({total} найдено) — но не осталось брошенных приспешников уровня в рынке в этом месяце для повторного найма. Сбор {fee} зм; объявление перезапрашивается в следующем месяце.",
   "ACKS-HENCHMEN.posting.gmPlaced": "Добавить {name} в общий пул — доступно сразу. Пустые поля были брошены.",
   "ACKS-HENCHMEN.posting.levelOnlyNotice": "Приспешники по уровню — собственный более узкий поиск этого модуля, а не один из типов поиска из книги.",
-  "ACKS-HENCHMEN.location.tab.contents": "Содержимое",
-  "ACKS-HENCHMEN.location.tab.notes": "Заметки"
+  "ACKS-HENCHMEN.location.tab.contents": "Содержимое"
 }

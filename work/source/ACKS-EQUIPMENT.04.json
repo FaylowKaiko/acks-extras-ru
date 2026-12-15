@@ -172,6 +172,7 @@
   "ACKS-EQUIPMENT.part.dualWield": "two-weapon fighting",
   "ACKS-EQUIPMENT.part.nonProficient": "non-proficient armour",
   "ACKS-EQUIPMENT.part.shield": "a shield that grants nothing",
+  "ACKS-EQUIPMENT.part.shieldWeight": "a shield rated by its form",
   "ACKS-EQUIPMENT.part.helm": "an enclosing helmet",
   "ACKS-EQUIPMENT.container.lock": "Lock",
   "ACKS-EQUIPMENT.container.unlock": "Unlock",
@@ -247,6 +248,5 @@
   "ACKS-EQUIPMENT.escape.outcome.undecided": "No figure on the sheet to decide it",
   "ACKS-EQUIPMENT.escape.notify.notOwner": "{name} is not yours to roll for.",
   "ACKS-EQUIPMENT.escape.notify.gone": "That hold on {name} is gone.",
-  "ACKS-EQUIPMENT.escape.notify.goneUnnamed": "That hold is gone.",
-  "ACKS-EQUIPMENT.escape.notify.barred": "{name} is {conditions}, which rules its attack out (RR 507-515). The web on {held} is left as it is."
+  "ACKS-EQUIPMENT.escape.notify.goneUnnamed": "That hold is gone."
 }

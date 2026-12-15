@@ -1,4 +1,5 @@
 {
+  "ACKS-MARKETS.identify.error.noMethod": "Pick a method.",
   "ACKS-MARKETS.identify.error.notApplicable": "That method does not apply to this item.",
   "ACKS-MARKETS.identify.error.notQualified": "That identifier lacks the ability this method needs.",
   "ACKS-MARKETS.identify.error.nothingNew": "That method can teach nothing this item has not already yielded.",
@@ -244,9 +245,8 @@
   "ACKS-MARKETS.report.answer.button": "Answer from the market",
   "ACKS-MARKETS.report.error.falseReport": "This report's figures are typed by the Judge; there is nothing to answer from the market.",
   "ACKS-MARKETS.report.error.nonePending": "No good on this report is awaiting an answer.",
+  "ACKS-MARKETS.report.error.tablesUnloaded": "The market tables did not load, so nothing was written. Try again.",
   "ACKS-MARKETS.trader.research": "Research",
   "ACKS-MARKETS.trader.researchNote": "What you and your party believe about each market's demand.",
-  "ACKS-MARKETS.trader.flag": "Trader",
-  "ACKS-MARKETS.trader.flagTip": "Mark this character a trader.",
-  "ACKS-MARKETS.trader.menuOn": "Trader: on (shows the Trade tab)"
+  "ACKS-MARKETS.trader.flag": "Trader"
 }

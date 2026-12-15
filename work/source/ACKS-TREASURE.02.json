@@ -1,4 +1,8 @@
 {
+  "ACKS-TREASURE.party.quickHint": "Splits what is turned so the party keeps its best pace.",
+  "ACKS-TREASURE.party.moves": "Party moves",
+  "ACKS-TREASURE.party.leftover": "Fits nobody: {names}",
+  "ACKS-TREASURE.cite.pace": "RR ch. 1, Speed and Encumbrance",
   "ACKS-TREASURE.tip.memberSpeed": "{name} moves {n} ft at the load carried: the party roster's pace for them ({cite})",
   "ACKS-TREASURE.tip.memberLoad": "{load} st carried of {cap} st capacity: {name}'s load against the most they can bear ({cite})",
   "ACKS-TREASURE.tip.partyMoves": "The slowest of the members counted, each at the load carried ({cite})",

@@ -2,7 +2,7 @@
   "id": "acks-extras-ru",
   "title": "ACKS II — Extras: Русский перевод",
   "description": "Неофициальный русский перевод интерфейса модуля ACKS II — Extras. Оригинальный модуль не изменяется: языковой пакет подключается отдельно. Переведены окна, настройки, подсказки и чат-карточки ACKS Extras; интерфейс системы ACKS, компендиумы и данные, импортированные из книг, остаются на английском.",
-  "version": "2026.12.9-ru.1",
+  "version": "2026.12.12-ru.1",
   "url": "https://github.com/FaylowKaiko/acks-extras-ru",
   "manifest": "https://raw.githubusercontent.com/FaylowKaiko/acks-extras-ru/main/module.json",
   "download": "https://github.com/FaylowKaiko/acks-extras-ru/releases/latest/download/acks-extras-ru.zip",
@@ -36,7 +36,7 @@
         "type": "module",
         "reason": "Языковой пакет переводит интерфейс ACKS II — Extras.",
         "compatibility": {
-          "minimum": "2026.12.9"
+          "minimum": "2026.12.12"
         }
       }
     ],
@@ -50,7 +50,7 @@
   },
   "flags": {
     "acks-extras-ru": {
-      "sourceVersion": "2026.12.9",
+      "sourceVersion": "2026.12.12",
       "sourceModule": "acks-extras"
     }
   }
