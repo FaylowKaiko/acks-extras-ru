@@ -58,6 +58,17 @@ EXTRA_LABELS = {
     "Missile",
 }
 
+# Diagnostic labels: `label`/`name` fields that only key the importer's work or
+# word its console messages.  They never reach a sheet, so translating them
+# would add language keys Foundry never looks up.
+INTERNAL_LABELS = {
+    "keyed places",
+    "magic items",
+    "no label directly inside brackets",
+    "points of interest",
+    "the world",
+}
+
 
 def main() -> None:
     found: dict[str, dict] = {}
@@ -79,6 +90,9 @@ def main() -> None:
 
     for value in EXTRA_LABELS:
         found.setdefault(value, {"value": value, "files": ["scripts/lib/vocab.mjs"], "count": 1})
+
+    for value in INTERNAL_LABELS:
+        found.pop(value, None)
 
     rows = sorted(found.values(), key=lambda r: (-r["count"], r["value"]))
     OUT.write_text(

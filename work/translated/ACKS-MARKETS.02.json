@@ -1,4 +1,5 @@
 {
+  "ACKS-MARKETS.identify.error.noMethod": "Выберите метод.",
   "ACKS-MARKETS.identify.error.notApplicable": "Этот способ неприменим к этому предмету.",
   "ACKS-MARKETS.identify.error.notQualified": "У этого определителя нет способности, необходимой для данного способа.",
   "ACKS-MARKETS.identify.error.nothingNew": "Этот способ не может дать ничего, чего этот предмет ещё не раскрыл.",
@@ -247,6 +248,5 @@
   "ACKS-MARKETS.trader.research": "Исследование",
   "ACKS-MARKETS.trader.researchNote": "Что вы и ваша группа считаете известным о спросе на каждом рынке.",
   "ACKS-MARKETS.trader.flag": "Торговец",
-  "ACKS-MARKETS.trader.flagTip": "Отметить этого персонажа как торговца.",
-  "ACKS-MARKETS.trader.menuOn": "Торговец: вкл. (показывает вкладку «Торговля»)"
+  "ACKS-MARKETS.report.error.tablesUnloaded": "Таблицы рынка не загрузились, поэтому ничего не записано. Повторите попытку."
 }

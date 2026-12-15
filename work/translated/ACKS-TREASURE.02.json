@@ -1,4 +1,8 @@
 {
+  "ACKS-TREASURE.party.quickHint": "Делит перевёрнутое так, чтобы группа сохраняла лучший темп.",
+  "ACKS-TREASURE.party.moves": "Перемещение группы",
+  "ACKS-TREASURE.party.leftover": "Не подходит никому: {names}",
+  "ACKS-TREASURE.cite.pace": "RR гл. 1, Скорость и нагрузка",
   "ACKS-TREASURE.tip.memberSpeed": "{name} перемещается на {n} фт. с текущей нагрузкой: темп этого участника в списке группы ({cite})",
   "ACKS-TREASURE.tip.memberLoad": "Переносится {load} ст. из {cap} ст. грузоподъёмности: нагрузка {name} относительно максимума ({cite})",
   "ACKS-TREASURE.tip.partyMoves": "Самый медленный из учитываемых участников при текущей нагрузке каждого ({cite})",

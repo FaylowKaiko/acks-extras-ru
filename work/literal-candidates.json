@@ -131,13 +131,6 @@
     "count": 2
   },
   {
-    "value": "Driver",
-    "files": [
-      "scripts/importer/importing/equipment.mjs"
-    ],
-    "count": 2
-  },
-  {
     "value": "Enchantment",
     "files": [
       "scripts/lib/magic-vocab.mjs",
@@ -1025,13 +1018,6 @@
     "count": 1
   },
   {
-    "value": "Berserkergang",
-    "files": [
-      "scripts/importer/extractions.mjs"
-    ],
-    "count": 1
-  },
-  {
     "value": "Bestial",
     "files": [
       "scripts/monsters/config.mjs"
@@ -1056,13 +1042,6 @@
     "value": "Blind",
     "files": [
       "scripts/lib/vocab.mjs"
-    ],
-    "count": 1
-  },
-  {
-    "value": "Blind Fighting",
-    "files": [
-      "scripts/importer/extractions.mjs"
     ],
     "count": 1
   },
@@ -1315,20 +1294,6 @@
     "value": "Colossal",
     "files": [
       "scripts/monsters/config.mjs"
-    ],
-    "count": 1
-  },
-  {
-    "value": "Combat Ferocity",
-    "files": [
-      "scripts/importer/extractions.mjs"
-    ],
-    "count": 1
-  },
-  {
-    "value": "Combat Reflexes",
-    "files": [
-      "scripts/importer/extractions.mjs"
     ],
     "count": 1
   },
@@ -1760,6 +1725,13 @@
     "count": 1
   },
   {
+    "value": "Driver",
+    "files": [
+      "scripts/importer/importing/equipment.mjs"
+    ],
+    "count": 1
+  },
+  {
     "value": "Dual Weapon",
     "files": [
       "scripts/lib/vocab.mjs"
@@ -2138,23 +2110,9 @@
     "count": 1
   },
   {
-    "value": "Grappling Hook",
-    "files": [
-      "scripts/importer/extractions.mjs"
-    ],
-    "count": 1
-  },
-  {
     "value": "Great Axe",
     "files": [
       "scripts/importer/weapon-tables.mjs"
-    ],
-    "count": 1
-  },
-  {
-    "value": "Griffon",
-    "files": [
-      "scripts/importer/extractions.mjs"
     ],
     "count": 1
   },
@@ -2229,13 +2187,6 @@
     "count": 1
   },
   {
-    "value": "Herb, Wolfsbane",
-    "files": [
-      "scripts/importer/extractions.mjs"
-    ],
-    "count": 1
-  },
-  {
     "value": "Heroic Fantasy Handbook",
     "files": [
       "scripts/importer/books.mjs"
@@ -2274,13 +2225,6 @@
     "value": "Hold",
     "files": [
       "scripts/lib/vocab.mjs"
-    ],
-    "count": 1
-  },
-  {
-    "value": "Holy Book",
-    "files": [
-      "scripts/importer/extractions.mjs"
     ],
     "count": 1
   },
@@ -3939,7 +3883,7 @@
   {
     "value": "Starting Template",
     "files": [
-      "scripts/importer/importing/classes.mjs"
+      "scripts/importer/transforms/class-facts.mjs"
     ],
     "count": 1
   },

@@ -248,5 +248,5 @@
   "ACKS-HENCHMEN.service.clockBehind": "отставание: {n} мес.",
   "ACKS-HENCHMEN.service.clockUnset": "не запущен · первая выплата через месяц после зачисления",
   "ACKS-HENCHMEN.service.employer": "Наниматель",
-  "ACKS-HENCHMEN.service.hiredAt": "найм в {where} · {date}"
+  "ACKS-HENCHMEN.wage.tablesMissing": "Спутникам {name} не выплачено жалованье: таблицы жалованья не загрузились. Ничего не перемещено, жалованье остаётся задолженностью."
 }

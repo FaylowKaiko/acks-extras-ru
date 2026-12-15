@@ -248,5 +248,5 @@
   "ACKS-EQUIPMENT.escape.notify.notOwner": "{name} не ваш для броска.",
   "ACKS-EQUIPMENT.escape.notify.gone": "Это удержание на {name} исчезло.",
   "ACKS-EQUIPMENT.escape.notify.goneUnnamed": "Это удержание исчезло.",
-  "ACKS-EQUIPMENT.escape.notify.barred": "{name} в состоянии {conditions}, что исключает его атаку (RR 507-515). Паутина на {held} остаётся без изменений."
+  "ACKS-EQUIPMENT.part.shieldWeight": "щит, вес которого зависит от формы"
 }

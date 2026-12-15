@@ -245,8 +245,8 @@
   "ACKS-TREASURE.party.noGoods": "Не несёт имущества",
   "ACKS-TREASURE.party.down": "Повален: не получает доли при захвате",
   "ACKS-TREASURE.party.quick": "Быстрый захват",
-  "ACKS-TREASURE.party.quickHint": "Делит перевёрнутое так, чтобы группа сохраняла лучший темп.",
-  "ACKS-TREASURE.party.moves": "Перемещение группы",
-  "ACKS-TREASURE.party.leftover": "Не подходит никому: {names}",
-  "ACKS-TREASURE.cite.pace": "RR гл. 1, Скорость и нагрузка"
+  "ACKS-TREASURE.deal.error.count-blank": "Тип {letter}: в одном из условий ячейки {column} нет количества, поэтому оно пропущено. Впишите количество в таблице типов сокровищ «{style}», строка {letter}, в разделе условий.",
+  "ACKS-TREASURE.deal.error.terms-missing": "У ячеек типа {letter} не указаны условия, поэтому они пропущены. Импортируйте «Журнал Арбитра» и «Сокровищницу» снова, чтобы указать их (вкладка «Настройки» → «Настройки игры» → ACKS II — Extras → «Управление импортом» → вкладка «Импорт»).",
+  "ACKS-TREASURE.party.pick": "Группа",
+  "ACKS-TREASURE.party.choose": "Выберите группу"
 }

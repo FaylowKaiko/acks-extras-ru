@@ -1,4 +1,5 @@
 {
+  "ACKS-EQUIPMENT.escape.notify.barred": "{name} в состоянии {conditions}, что исключает его атаку (RR 507-515). Паутина на {held} остаётся без изменений.",
   "ACKS-EQUIPMENT.escape.notify.burnRelay": "Данные об уроне от огня не импортированы, поэтому Арбитр поджигает паутину на {name}.",
   "ACKS-EQUIPMENT.escape.dialog.target": "Цель",
   "ACKS-EQUIPMENT.escape.dialog.noFigure": "На этом существе нет значения «Выбивание дверей» ({page}).",

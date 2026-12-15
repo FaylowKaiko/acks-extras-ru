@@ -15,9 +15,9 @@
     "index": 1,
     "parts": 3,
     "keys": 250,
-    "chars": 9403,
+    "chars": 9408,
     "first": "ACKS-CLASSES.modifiers.section",
-    "last": "ACKS-CLASSES.casting.pipsGroup"
+    "last": "ACKS-CLASSES.casting.pipGive"
   },
   {
     "part": "ACKS-CLASSES.02.json",
@@ -25,98 +25,118 @@
     "index": 2,
     "parts": 3,
     "keys": 250,
-    "chars": 12160,
-    "first": "ACKS-CLASSES.cattabs.all",
-    "last": "ACKS-CLASSES.legacy.delete"
+    "chars": 12197,
+    "first": "ACKS-CLASSES.casting.pipsGroup",
+    "last": "ACKS-CLASSES.legacy.col.note"
   },
   {
     "part": "ACKS-CLASSES.03.json",
     "namespace": "ACKS-CLASSES",
     "index": 3,
     "parts": 3,
-    "keys": 38,
-    "chars": 1461,
-    "first": "ACKS-CLASSES.legacy.claimedBy",
+    "keys": 39,
+    "chars": 1478,
+    "first": "ACKS-CLASSES.legacy.delete",
     "last": "ACKS-CLASSES.legacy.openTooltip"
   },
   {
     "part": "ACKS-LIB.01.json",
     "namespace": "ACKS-LIB",
     "index": 1,
-    "parts": 8,
+    "parts": 10,
     "keys": 250,
-    "chars": 12075,
+    "chars": 6818,
     "first": "ACKS-LIB.disguise.title",
-    "last": "ACKS-LIB.itemRun.card.stepsCombat"
+    "last": "ACKS-LIB.tableColumn.speedFactor"
   },
   {
     "part": "ACKS-LIB.02.json",
     "namespace": "ACKS-LIB",
     "index": 2,
-    "parts": 8,
+    "parts": 10,
     "keys": 250,
-    "chars": 9663,
-    "first": "ACKS-LIB.itemRun.card.stepsWorld",
-    "last": "ACKS-LIB.statusPalette.save"
+    "chars": 3253,
+    "first": "ACKS-LIB.tableColumn.against",
+    "last": "ACKS-LIB.library.restoreTitle"
   },
   {
     "part": "ACKS-LIB.03.json",
     "namespace": "ACKS-LIB",
     "index": 3,
-    "parts": 8,
+    "parts": 10,
     "keys": 250,
-    "chars": 10070,
-    "first": "ACKS-LIB.statusPalette.unsaved",
-    "last": "ACKS-LIB.org.refused.noFaction"
+    "chars": 9900,
+    "first": "ACKS-LIB.library.restoreBody",
+    "last": "ACKS-LIB.itemRun.strip.tag.owed"
   },
   {
     "part": "ACKS-LIB.04.json",
     "namespace": "ACKS-LIB",
     "index": 4,
-    "parts": 8,
+    "parts": 10,
     "keys": 250,
-    "chars": 10542,
-    "first": "ACKS-LIB.org.refused.holderNotGroup",
-    "last": "ACKS-LIB.stack.countTip"
+    "chars": 9819,
+    "first": "ACKS-LIB.itemRun.strip.tag.waiting",
+    "last": "ACKS-LIB.settings.coinScope.hand"
   },
   {
     "part": "ACKS-LIB.05.json",
     "namespace": "ACKS-LIB",
     "index": 5,
-    "parts": 8,
+    "parts": 10,
     "keys": 250,
-    "chars": 9869,
-    "first": "ACKS-LIB.stack.unsizedTip",
-    "last": "ACKS-LIB.storedInput.effectiveTip"
+    "chars": 11387,
+    "first": "ACKS-LIB.socket.noGm",
+    "last": "ACKS-LIB.org.send.press"
   },
   {
     "part": "ACKS-LIB.06.json",
     "namespace": "ACKS-LIB",
     "index": 6,
-    "parts": 8,
+    "parts": 10,
     "keys": 250,
-    "chars": 4787,
-    "first": "ACKS-LIB.attack.unarmed",
-    "last": "ACKS-LIB.enum.summonFormat.calling"
+    "chars": 8310,
+    "first": "ACKS-LIB.org.send.label",
+    "last": "ACKS-LIB.repair.confirmTitle"
   },
   {
     "part": "ACKS-LIB.07.json",
     "namespace": "ACKS-LIB",
     "index": 7,
-    "parts": 8,
+    "parts": 10,
     "keys": 250,
-    "chars": 5914,
-    "first": "ACKS-LIB.enum.summonFormat.conjuration",
-    "last": "ACKS-LIB.effectEditor.attackKind.missile"
+    "chars": 10247,
+    "first": "ACKS-LIB.repair.confirm",
+    "last": "ACKS-LIB.followerCard.starredHint"
   },
   {
     "part": "ACKS-LIB.08.json",
     "namespace": "ACKS-LIB",
     "index": 8,
-    "parts": 8,
-    "keys": 215,
-    "chars": 11214,
-    "first": "ACKS-LIB.effectEditor.attackKind.thrown",
+    "parts": 10,
+    "keys": 250,
+    "chars": 3850,
+    "first": "ACKS-LIB.followerCard.starredNote",
+    "last": "ACKS-LIB.gearRows.deleteRow"
+  },
+  {
+    "part": "ACKS-LIB.09.json",
+    "namespace": "ACKS-LIB",
+    "index": 9,
+    "parts": 10,
+    "keys": 250,
+    "chars": 8596,
+    "first": "ACKS-LIB.gearRows.inReach",
+    "last": "ACKS-LIB.rungEditor.error.duplicate"
+  },
+  {
+    "part": "ACKS-LIB.10.json",
+    "namespace": "ACKS-LIB",
+    "index": 10,
+    "parts": 10,
+    "keys": 122,
+    "chars": 6795,
+    "first": "ACKS-LIB.rungEditor.error.descending",
     "last": "ACKS-LIB.org.chart.generateTip"
   },
   {
@@ -165,18 +185,18 @@
     "index": 4,
     "parts": 5,
     "keys": 250,
-    "chars": 6508,
+    "chars": 6434,
     "first": "ACKS-EQUIPMENT.itemSheet.named.unlocked",
-    "last": "ACKS-EQUIPMENT.escape.notify.barred"
+    "last": "ACKS-EQUIPMENT.escape.notify.goneUnnamed"
   },
   {
     "part": "ACKS-EQUIPMENT.05.json",
     "namespace": "ACKS-EQUIPMENT",
     "index": 5,
     "parts": 5,
-    "keys": 108,
-    "chars": 3264,
-    "first": "ACKS-EQUIPMENT.escape.notify.burnRelay",
+    "keys": 109,
+    "chars": 3364,
+    "first": "ACKS-EQUIPMENT.escape.notify.barred",
     "last": "ACKS-EQUIPMENT.loadout.legal"
   },
   {
@@ -285,18 +305,18 @@
     "index": 11,
     "parts": 12,
     "keys": 250,
-    "chars": 7245,
+    "chars": 7267,
     "first": "ACKS-FORMATION.repair.check.members.label",
-    "last": "ACKS-FORMATION.subgroup.refused.groupFull"
+    "last": "ACKS-FORMATION.subgroup.refused.notGrouped"
   },
   {
     "part": "ACKS-FORMATION.12.json",
     "namespace": "ACKS-FORMATION",
     "index": 12,
     "parts": 12,
-    "keys": 138,
-    "chars": 2865,
-    "first": "ACKS-FORMATION.subgroup.heading",
+    "keys": 139,
+    "chars": 2917,
+    "first": "ACKS-FORMATION.subgroup.refused.groupFull",
     "last": "ACKS-FORMATION.train.empty"
   },
   {
@@ -325,9 +345,9 @@
     "index": 3,
     "parts": 5,
     "keys": 250,
-    "chars": 8679,
+    "chars": 8761,
     "first": "ACKS-HENCHMEN.train.unit.day.one",
-    "last": "ACKS-HENCHMEN.service.hiredAt"
+    "last": "ACKS-HENCHMEN.service.employer"
   },
   {
     "part": "ACKS-HENCHMEN.04.json",
@@ -335,18 +355,18 @@
     "index": 4,
     "parts": 5,
     "keys": 250,
-    "chars": 9150,
-    "first": "ACKS-HENCHMEN.service.hiredOn",
-    "last": "ACKS-HENCHMEN.location.tab.notes"
+    "chars": 9170,
+    "first": "ACKS-HENCHMEN.service.hiredAt",
+    "last": "ACKS-HENCHMEN.location.tab.contents"
   },
   {
     "part": "ACKS-HENCHMEN.05.json",
     "namespace": "ACKS-HENCHMEN",
     "index": 5,
     "parts": 5,
-    "keys": 3,
-    "chars": 21,
-    "first": "ACKS-HENCHMEN.location.tab.trade",
+    "keys": 4,
+    "chars": 26,
+    "first": "ACKS-HENCHMEN.location.tab.notes",
     "last": "ACKS-HENCHMEN.location.tab.research"
   },
   {
@@ -385,9 +405,9 @@
     "index": 1,
     "parts": 3,
     "keys": 250,
-    "chars": 9770,
+    "chars": 10149,
     "first": "ACKS-LOCATION.sheet.location",
-    "last": "ACKS-LOCATION.out.placed"
+    "last": "ACKS-LOCATION.occupant.kind.place"
   },
   {
     "part": "ACKS-LOCATION.02.json",
@@ -395,18 +415,18 @@
     "index": 2,
     "parts": 3,
     "keys": 250,
-    "chars": 8522,
-    "first": "ACKS-LOCATION.out.recalled",
-    "last": "ACKS-LOCATION.sceneSearch.keying.screen.selectTip"
+    "chars": 7871,
+    "first": "ACKS-LOCATION.out.title",
+    "last": "ACKS-LOCATION.sceneSearch.keying.title"
   },
   {
     "part": "ACKS-LOCATION.03.json",
     "namespace": "ACKS-LOCATION",
     "index": 3,
     "parts": 3,
-    "keys": 21,
-    "chars": 525,
-    "first": "ACKS-LOCATION.sceneSearch.keying.tab.drop",
+    "keys": 75,
+    "chars": 2601,
+    "first": "ACKS-LOCATION.sceneSearch.keying.refusal.gone",
     "last": "ACKS-LOCATION.sceneSearch.keying.flag.oldTrapHidden"
   },
   {
@@ -445,9 +465,9 @@
     "index": 1,
     "parts": 3,
     "keys": 250,
-    "chars": 6681,
+    "chars": 6733,
     "first": "ACKS-MARKETS.setting.extendedSearch",
-    "last": "ACKS-MARKETS.identify.error.noMethod"
+    "last": "ACKS-MARKETS.identify.method.magicResearch"
   },
   {
     "part": "ACKS-MARKETS.02.json",
@@ -455,18 +475,18 @@
     "index": 2,
     "parts": 3,
     "keys": 250,
-    "chars": 9858,
-    "first": "ACKS-MARKETS.identify.error.notApplicable",
-    "last": "ACKS-MARKETS.trader.menuOn"
+    "chars": 9877,
+    "first": "ACKS-MARKETS.identify.error.noMethod",
+    "last": "ACKS-MARKETS.trader.flag"
   },
   {
     "part": "ACKS-MARKETS.03.json",
     "namespace": "ACKS-MARKETS",
     "index": 3,
     "parts": 3,
-    "keys": 193,
-    "chars": 7972,
-    "first": "ACKS-MARKETS.trader.menuOff",
+    "keys": 195,
+    "chars": 8033,
+    "first": "ACKS-MARKETS.trader.flagTip",
     "last": "ACKS-MARKETS.setting.familyIncomeHint"
   },
   {
@@ -515,9 +535,9 @@
     "index": 1,
     "parts": 4,
     "keys": 250,
-    "chars": 13609,
+    "chars": 14486,
     "first": "ACKS-IMPORTER.leaderTemplate.name",
-    "last": "ACKS-IMPORTER.ui.kindLabel"
+    "last": "ACKS-IMPORTER.ui.cookbookIntro"
   },
   {
     "part": "ACKS-IMPORTER.02.json",
@@ -525,9 +545,9 @@
     "index": 2,
     "parts": 4,
     "keys": 250,
-    "chars": 16968,
-    "first": "ACKS-IMPORTER.ui.kind.auto",
-    "last": "ACKS-IMPORTER.ui.repairMergedPregenUnstamped"
+    "chars": 17268,
+    "first": "ACKS-IMPORTER.ui.cookbookFilter",
+    "last": "ACKS-IMPORTER.ui.repairMergedEverything"
   },
   {
     "part": "ACKS-IMPORTER.03.json",
@@ -535,18 +555,18 @@
     "index": 3,
     "parts": 4,
     "keys": 250,
-    "chars": 12505,
-    "first": "ACKS-IMPORTER.ui.repairMergedPregenMatches",
-    "last": "ACKS-IMPORTER.rasters.why.alpha"
+    "chars": 12718,
+    "first": "ACKS-IMPORTER.ui.repairMergedBookOwn",
+    "last": "ACKS-IMPORTER.rasters.why.predictor"
   },
   {
     "part": "ACKS-IMPORTER.04.json",
     "namespace": "ACKS-IMPORTER",
     "index": 4,
     "parts": 4,
-    "keys": 74,
-    "chars": 1926,
-    "first": "ACKS-IMPORTER.clear.title",
+    "keys": 78,
+    "chars": 2014,
+    "first": "ACKS-IMPORTER.rasters.why.tiled",
     "last": "ACKS-IMPORTER.ui.reimportKindAdventures"
   },
   {
@@ -645,18 +665,18 @@
     "index": 1,
     "parts": 2,
     "keys": 250,
-    "chars": 7055,
+    "chars": 7336,
     "first": "ACKS-TREASURE.sheet.name",
-    "last": "ACKS-TREASURE.cite.pace"
+    "last": "ACKS-TREASURE.party.quick"
   },
   {
     "part": "ACKS-TREASURE.02.json",
     "namespace": "ACKS-TREASURE",
     "index": 2,
     "parts": 2,
-    "keys": 26,
-    "chars": 818,
-    "first": "ACKS-TREASURE.tip.memberSpeed",
+    "keys": 30,
+    "chars": 935,
+    "first": "ACKS-TREASURE.party.quickHint",
     "last": "ACKS-TREASURE.hoard.coin.pp"
   },
   {

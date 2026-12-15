@@ -1,4 +1,5 @@
 {
+  "ACKS-CLASSES.legacy.delete": "Strike this entry",
   "ACKS-CLASSES.legacy.claimedBy": "claimed by {name}",
   "ACKS-CLASSES.legacy.empty": "Nothing recorded yet.",
   "ACKS-CLASSES.legacy.recordLegend": "Record spending",

@@ -1,4 +1,5 @@
 {
+  "ACKS-CLASSES.casting.pipsGroup": "Ячейки {list} уровня {level}: тратить или возвращать вручную",
   "ACKS-CLASSES.cattabs.all": "Все",
   "ACKS-CLASSES.cattabs.fighting": "Бой",
   "ACKS-CLASSES.cattabs.thief": "Навыки вора",
@@ -247,6 +248,5 @@
   "ACKS-CLASSES.legacy.col.character": "Персонаж",
   "ACKS-CLASSES.legacy.col.gp": "зм",
   "ACKS-CLASSES.legacy.col.xp": "ОП",
-  "ACKS-CLASSES.legacy.col.note": "Примечание",
-  "ACKS-CLASSES.legacy.delete": "Удалить эту запись"
+  "ACKS-CLASSES.legacy.col.note": "Примечание"
 }

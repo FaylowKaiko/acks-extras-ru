@@ -168,6 +168,7 @@
   "ACKS-MARKETS.trade.error.noMarketAccess": "{name} cannot reach {market}: it is on no map, and neither they nor anyone they travel with holds it.",
   "ACKS-MARKETS.trade.error.payoutRefused": "This market could not pay for that. Nothing was sold.",
   "ACKS-MARKETS.trade.error.searchDisabled": "Extended market search is disabled in this world.",
+  "ACKS-MARKETS.trade.error.tablesUnloaded": "The market tables did not load, so nothing was written. Try again.",
   "ACKS-MARKETS.sale.header": "Sell goods",
   "ACKS-MARKETS.sale.title": "Sell {name} — {location}",
   "ACKS-MARKETS.sale.previewLabel": "Sale price per unit",
@@ -247,6 +248,5 @@
   "ACKS-MARKETS.identify.method.arcaneDabbling": "Arcane Dabbling (trigger it)",
   "ACKS-MARKETS.identify.method.magicalEngineering": "Magical Engineering",
   "ACKS-MARKETS.identify.method.loremastery": "Loremastery",
-  "ACKS-MARKETS.identify.method.magicResearch": "Magic research",
-  "ACKS-MARKETS.identify.error.noMethod": "Pick a method."
+  "ACKS-MARKETS.identify.method.magicResearch": "Magic research"
 }
